@@ -1,0 +1,883 @@
+# English layer for content/days/day8.json (written by scripts/gen_day8.py; format: see day0_en.txt).
+
+## d8r1
+text: Name an inventor
+note: Any country, any era
+hint: Count people known for inventing a device, technology or method, including engineers and designers (Kalashnikov, Korolev), scientists with inventions (Newton: the reflecting telescope, Einstein: a refrigerator) and entrepreneurs with patents (Jobs, Musk). Navigators and scientists without inventions (Columbus, Darwin) do not count.
+strip: inventor, the
+reject: columbus, darwin
+why: columbus = a navigator: he reached America but invented nothing
+why: darwin = a scientist: he built a theory but was not an inventor
+golden: a Hollywood actress; with the composer George Antheil she devised frequency hopping, and Wi-Fi, Bluetooth and GPS use related principles
+Эдисон | Edison | thomas edison
+Тесла | Tesla | nikola tesla
+Попов | Popov | alexander popov
+Кулибин | Kulibin | ivan kulibin
+Белл | Bell | alexander graham bell, graham bell
+Леонардо да Винчи | Leonardo da Vinci | da vinci, leonardo
+Братья Райт | Wright brothers | wright, orville wright, wilbur wright
+Гутенберг | Gutenberg | johannes gutenberg
+Уатт | Watt | james watt
+Нобель | Nobel | alfred nobel
+Калашников | Kalashnikov | mikhail kalashnikov
+Стив Джобс | Steve Jobs | jobs
+Генри Форд | Henry Ford | ford
+Илон Маск | Elon Musk | musk
+Архимед | Archimedes | 
+Маркони | Marconi | guglielmo marconi
+Эйнштейн | Einstein | albert einstein
+Ползунов | Polzunov | ivan polzunov
+Сикорский | Sikorsky | igor sikorsky
+Ньютон | Newton | isaac newton
+Циолковский | Tsiolkovsky | 
+Можайский | Mozhaysky | mozhaisky
+Яблочков | Yablochkov | pavel yablochkov
+Лодыгин | Lodygin | alexander lodygin
+Черепановы | Cherepanov brothers | cherepanov
+Ломоносов | Lomonosov | mikhail lomonosov
+Морзе | Morse | samuel morse
+Братья Люмьер | Lumière brothers | lumiere, lumiere brothers
+Королёв | Korolev | sergei korolev
+Котельников | Kotelnikov | gleb kotelnikov
+Зворыкин | Zworykin | vladimir zworykin
+Дизель | Diesel | rudolf diesel
+Карл Бенц | Karl Benz | benz
+Стефенсон | Stephenson | george stephenson
+Кольт | Colt | samuel colt
+Галилей | Galileo | galileo galilei
+Тьюринг | Turing | alan turing
+Эрнё Рубик | Ernő Rubik | rubik, erno rubik
+Туполев | Tupolev | 
+Фарадей | Faraday | michael faraday
+Вольта | Volta | alessandro volta
+Франклин | Franklin | benjamin franklin
+Тим Бернерс-Ли | Tim Berners-Lee | berners-lee
+Даймлер | Daimler | gottlieb daimler
+Пажитнов | Pajitnov | alexey pajitnov
+Термен | Theremin | leon theremin
+Шухов | Shukhov | 
+Паскаль | Pascal | blaise pascal
+Фултон | Fulton | robert fulton
+Зингер | Singer | isaac singer
+Кусто | Cousteau | jacques cousteau
+Гюйгенс | Huygens | christiaan huygens
+Баббидж | Babbage | charles babbage
+Хеди Ламарр | Hedy Lamarr | lamarr
+Дагер | Daguerre | louis daguerre
+Отис | Otis | elisha otis
+Жиллетт | Gillette | king c gillette
+Гатлинг | Gatling | richard gatling
+Бэрд | Baird | john logie baird
+Понятов | Poniatoff | alexander poniatoff
+Нартов | Nartov | andrey nartov
+Истмен | Eastman | george eastman
+Цузе | Zuse | konrad zuse
+Ньепс | Niépce | niepce
+Гудьир | Goodyear | charles goodyear
+Мэри Андерсон | Mary Anderson | 
+Стефани Кволек | Stephanie Kwolek | kwolek
+Джозефина Кокрейн | Josephine Cochrane | cochrane
+Мелитта Бенц | Melitta Bentz | melitta
+Кэрриер | Carrier | willis carrier
+
+## d8r2
+text: Name a mushroom or fungus
+note: Edible, poisonous or any other
+hint: Count any fungus: edible and poisonous mushrooms, bracket fungi, mould, yeast, parasitic fungi (cordyceps, ergot), kombucha. Lichens, mosses and algae do not count.
+strip: mushroom, mushrooms, fungus, the
+reject: lichen, moss, algae, seaweed
+why: lichen = a partnership of a fungus and an alga, not a fungus
+why: moss = a plant
+why: algae = not a fungus
+why: seaweed = not a fungus
+golden: one of its species, the "zombie-ant fungus", makes an infected ant clamp its jaws onto a leaf and die hanging from it; Alfred Russel Wallace discovered it in 1859
+Белый гриб | Porcini | cep, penny bun, king bolete
+Мухомор | Fly agaric | amanita muscaria
+Подберёзовик | Birch bolete | brown birch bolete
+Лисичка | Chanterelle | chanterelles
+Подосиновик | Orange birch bolete | aspen bolete, red-capped scaber stalk
+Шампиньон | Champignon | button mushroom, white mushroom, agaricus
+Опёнок | Honey fungus | honey mushroom, armillaria
+Маслёнок | Slippery jack | suillus
+Сыроежка | Russula | brittlegill
+Груздь | Milk cap | lactarius
+Бледная поганка | Death cap | toadstool, amanita phalloides
+Рыжик | Saffron milk cap | 
+Вешенка | Oyster mushroom | 
+Трюфель | Truffle | 
+Сморчок | Morel | 
+Волнушка | Woolly milkcap | 
+Моховик | Xerocomus | suede bolete
+Дождевик | Puffball | 
+Шиитаке | Shiitake | 
+Строчок | False morel | gyromitra
+Плесень | Mould | mold
+Свинушка | Brown roll-rim | paxillus
+Дрожжи | Yeast | 
+Гриб-зонтик | Parasol mushroom | parasol
+Валуй | Stinking brittlegill | russula foetens
+Чага | Chaga | 
+Трутовик | Bracket fungus | polypore, tinder fungus
+Говорушка | Clitocybe | funnel cap
+Рядовка | Tricholoma | knight mushroom
+Чайный гриб | Kombucha | scoby
+Пеницилл | Penicillium | 
+Сатанинский гриб | Satan's bolete | 
+Польский гриб | Bay bolete | imleria badia
+Навозник | Inky cap | shaggy ink cap
+Энокитаке | Enoki | 
+Псилоцибе | Psilocybe | magic mushrooms, psilocybin mushrooms
+Ежовик гребенчатый | Lion's mane | lion's mane mushroom
+Рейши | Reishi | lingzhi, ganoderma
+Горькушка | Rufous milkcap | 
+Кордицепс | Cordyceps | zombie-ant fungus, ophiocordyceps
+Веселка | Stinkhorn | common stinkhorn
+Мейтаке | Maitake | hen-of-the-woods, grifola
+Аурикулярия | Wood ear | jelly ear, auricularia
+Спорынья | Ergot | 
+Мокруха | Slimy spike-cap | gomphidius
+Синяк | Cornflower bolete | gyroporus cyanescens
+Звездовик | Earthstar | 
+Кандида | Candida | 
+
+## d8r3
+text: Name a Russian word borrowed from German
+hint: Count Russian words that etymological dictionaries (Vasmer, Chernykh) trace to German, directly or through Polish (бутерброд, рюкзак, шлагбаум). The player may give the Russian word, its English meaning or the German source. Words from Dutch (umbrella, sailor, yacht) or English (station) do not count.
+strip: word, the
+reject: station, umbrella, sailor, yacht, hamburger
+why: station = Russian вокзал comes from English (Vauxhall in London)
+why: umbrella = Russian зонтик comes from Dutch zondek
+why: sailor = Russian матрос comes from Dutch matroos
+why: yacht = Russian яхта comes from Dutch jacht
+why: hamburger = the Russian word comes from English, though it is named after Hamburg
+golden: from German Halstuch, "neck cloth": in the 18th century the name went to a neck cloth with long ends
+Бутерброд | Butterbrod | butterbrot
+Рюкзак | Rucksack | backpack
+Штраф | Fine (penalty) | fine, strafe
+Шлагбаум | Barrier gate | schlagbaum, boom barrier
+Бухгалтер | Accountant | buchhalter
+Вундеркинд | Wunderkind | child prodigy
+Ландшафт | Landscape | landschaft
+Картофель | Potato | kartoffel
+Курорт | Resort | kurort
+Шахта | Mine shaft | schacht, mine
+Парикмахер | Hairdresser | perückenmacher
+Ярмарка | Fair | jahrmarkt
+Штаб | Headquarters | stab
+Шрифт | Typeface | font, schrift
+Фейерверк | Fireworks | feuerwerk
+Абзац | Paragraph | absatz
+Вальс | Waltz | walzer
+Шина | Tyre | tire, schiene
+Шланг | Hose | schlange
+Шприц | Syringe | spritze
+Штамп | Stamp | stempel
+Штурм | Assault | sturm
+Цех | Workshop | zeche, shop floor
+Циферблат | Clock face | dial, zifferblatt
+Масштаб | Scale | massstab
+Лагерь | Camp | 
+Глинтвейн | Mulled wine | glühwein, gluhwein
+Шницель | Schnitzel | 
+Шнапс | Schnapps | 
+Торт | Cake | torte
+Фартук | Apron | 
+Шайба | Puck | washer, scheibe
+Капут | Kaput | kaputt
+Штрудель | Strudel | 
+Вафля | Waffle | wafer, waffel
+Ранец | Satchel | ranzen, school bag
+Галстук | Tie | necktie, halstuch
+Крендель | Pretzel | kringel
+Шифер | Slate | schiefer
+Шуруп | Wood screw | screw, schraube
+Гастроли | Tour | touring, gastrolle
+Плацкарт | Reserved seat | platzkarte
+Бюстгальтер | Bra | büstenhalter, brassiere
+Пудель | Poodle | pudel
+Блицкриг | Blitzkrieg | blitz
+Дуршлаг | Colander | durchschlag
+Цейтнот | Time trouble | zeitnot
+Мольберт | Easel | malbrett
+Фельдшер | Paramedic | feldscher
+Шлягер | Hit song | schlager
+Лобзик | Fret saw | laubsäge
+Шулер | Cardsharp | card sharp
+Эрзац | Ersatz | substitute
+Ефрейтор | Lance corporal | gefreiter
+Фрау | Frau | 
+Кунштюк | Trick | kunststück
+Гауптвахта | Guardhouse | hauptwache
+Бакенбарды | Sideburns | backenbart
+Гроссмейстер | Grandmaster | großmeister
+Брандмауэр | Firewall | brandmauer
+Штангенциркуль | Vernier caliper | caliper
+Мундштук | Cigarette holder | mouthpiece
+
+## d8r4
+text: Name a kitchen utensil or a piece of tableware
+note: Not an appliance
+hint: Count tableware and cookware (plates, cups, saucepans) and hand-held kitchen tools (ladle, grater, rolling pin, cezve, meat grinder). Any kettle counts. Large and electric appliances (stove, fridge, microwave, blender, multicooker) do not count.
+strip: the, a
+reject: fridge, refrigerator, stove, cooker, oven, microwave, dishwasher, multicooker, blender, mixer, toaster, coffee machine
+why: fridge = it is an appliance
+why: refrigerator = it is an appliance
+why: stove = it is an appliance
+why: cooker = it is an appliance
+why: oven = it is an appliance
+why: microwave = it is an appliance
+why: dishwasher = it is an appliance
+why: multicooker = it is an appliance
+why: blender = it is an appliance
+why: mixer = it is an appliance
+why: toaster = it is an appliance
+why: coffee machine = it is an appliance
+golden: the press with a spring that seals the filter was created by the Milanese designers Giulio Moneta and Attilio Calimani and patented in the US in 1929
+Кастрюля | Saucepan | pot, stockpot
+Сковорода | Frying pan | skillet, pan
+Тарелка | Plate | 
+Ложка | Spoon | 
+Вилка | Fork | 
+Нож | Knife | 
+Чашка | Cup | 
+Кружка | Mug | 
+Половник | Ladle | 
+Чайник | Kettle | 
+Стакан | Glass | tumbler
+Тёрка | Grater | 
+Дуршлаг | Colander | 
+Миска | Bowl | 
+Разделочная доска | Chopping board | cutting board
+Блюдце | Saucer | 
+Лопатка | Spatula | 
+Скалка | Rolling pin | 
+Венчик | Whisk | 
+Ковш | Small saucepan | dipper
+Бокал | Wine glass | 
+Сотейник | Sauté pan | saute pan
+Противень | Baking tray | baking sheet
+Салатница | Salad bowl | 
+Мясорубка | Meat grinder | mincer
+Форма для выпечки | Baking tin | baking pan, cake tin
+Рюмка | Shot glass | 
+Турка | Cezve | turkish coffee pot, ibrik
+Заварочный чайник | Teapot | 
+Графин | Carafe | decanter
+Кувшин | Jug | pitcher
+Сахарница | Sugar bowl | 
+Солонка | Salt shaker | salt cellar
+Казан | Kazan | cauldron
+Шумовка | Skimmer | slotted spoon
+Вок | Wok | 
+Толкушка | Potato masher | masher
+Щипцы | Tongs | kitchen tongs
+Консервный нож | Can opener | tin opener
+Штопор | Corkscrew | 
+Сито | Sieve | 
+Самовар | Samovar | 
+Поднос | Tray | 
+Контейнер для еды | Food container | container, tupperware
+Прихватка | Oven glove | pot holder, oven mitt
+Супница | Soup tureen | tureen
+Перечница | Pepper pot | pepper shaker
+Ступка | Mortar and pestle | mortar, pestle
+Воронка | Funnel | 
+Овощечистка | Peeler | vegetable peeler
+Кофейник | Coffee pot | 
+Палочки для еды | Chopsticks | 
+Термос | Thermos | vacuum flask
+Чугунок | Cast-iron pot | 
+Чеснокодавка | Garlic press | 
+Блинница | Crêpe pan | crepe pan, pancake pan
+Пиала | Piala | tea bowl
+Мерный стакан | Measuring jug | measuring cup
+Френч-пресс | French press | cafetière, cafetiere, plunger pot
+Яйцерезка | Egg slicer | 
+Гусятница | Roasting pan | roaster
+Креманка | Dessert dish | sundae glass
+Фондюшница | Fondue pot | fondue set
+Кондитерский мешок | Piping bag | 
+Тажин | Tagine | 
+
+## d8r5
+text: Name a desert
+note: Any continent
+hint: Count deserts and semi-deserts on any continent, including cold ones (Antarctica, the Arctic desert), Death Valley and local sand massifs (Chara Sands, Sarykum dune). Steppe, savanna, tundra and oasis do not count.
+strip: desert, the
+reject: steppe, savanna, savannah, oasis, tundra
+why: steppe = a steppe is not a desert
+why: savanna = a savanna is not a desert
+why: savannah = a savanna is not a desert
+why: oasis = a place with water inside a desert
+why: tundra = tundra is not a desert
+golden: a desert in Iran where a NASA satellite measured 70.7 °C on the sand surface in 2005: the highest known land surface temperature on Earth
+Сахара | Sahara | 
+Гоби | Gobi | 
+Каракумы | Karakum | kara kum, garagum
+Атакама | Atacama | 
+Калахари | Kalahari | 
+Кызылкум | Kyzylkum | kyzyl kum
+Намиб | Namib | 
+Антарктида | Antarctica | antarctic desert
+Мохаве | Mojave | 
+Аравийская пустыня | Arabian Desert | 
+Такла-Макан | Taklamakan | taklimakan
+Долина Смерти | Death Valley | 
+Руб-эль-Хали | Rub' al Khali | empty quarter, rub al khali
+Тар | Thar | great indian desert
+Большая пустыня Виктория | Great Victoria Desert | 
+Негев | Negev | 
+Сонора | Sonoran Desert | sonora
+Ливийская пустыня | Libyan Desert | 
+Синайская пустыня | Sinai Desert | sinai
+Арктическая пустыня | Arctic desert | 
+Сирийская пустыня | Syrian Desert | 
+Большая Песчаная пустыня | Great Sandy Desert | 
+Патагонская пустыня | Patagonian Desert | patagonia
+Чарские пески | Chara Sands | 
+Гибсона | Gibson Desert | 
+Симпсон | Simpson Desert | 
+Нубийская пустыня | Nubian Desert | 
+Танами | Tanami | 
+Деште-Кевир | Dasht-e Kavir | kavir
+Чиуауа | Chihuahuan Desert | chihuahua
+Данакиль | Danakil | 
+Деште-Лут | Dasht-e Lut | lut desert, lut
+Большой Бассейн | Great Basin Desert | 
+Тенере | Ténéré | tenere
+Мойынкум | Moyynkum | 
+Сарыкум | Sarykum dune | 
+Белая пустыня | White Desert | 
+Сечура | Sechura | 
+Бетпак-Дала | Betpak-Dala | 
+Ордос | Ordos | 
+Алашань | Alashan | alxa
+Бадын-Джаран | Badain Jaran | 
+
+## d8r6
+text: Name a science fiction or fantasy writer
+note: Science fiction, fantasy, dystopia
+hint: Count authors of science fiction, fantasy, dystopias and supernatural horror, and writers with notable speculative books (Aleksey Tolstoy: Aelita, Orwell: Nineteen Eighty-Four, Swift: Gulliver's Travels). Directors of science fiction films (Lucas, Cameron) and scientists (Hawking) do not count.
+strip: writer, author, the
+reject: lucas, george lucas, cameron, james cameron, hawking, stephen hawking
+why: lucas = a film director, not a writer
+why: george lucas = a film director, not a writer
+why: cameron = a film director, not a writer
+why: james cameron = a film director, not a writer
+why: hawking = a scientist, not a science fiction writer
+why: stephen hawking = a scientist, not a science fiction writer
+golden: she began Frankenstein at 18, when Lord Byron suggested that his friends each write a ghost story; the novel came out when she was 20
+Жюль Верн | Jules Verne | verne
+Стругацкие | Strugatsky brothers | strugatsky, strugatskys
+Беляев | Belyaev | alexander belyaev
+Брэдбери | Bradbury | ray bradbury
+Азимов | Asimov | isaac asimov
+Лем | Lem | stanisław lem, stanislaw lem
+Кир Булычёв | Kir Bulychev | bulychev
+Герберт Уэллс | H. G. Wells | wells, hg wells
+Толкин | Tolkien | j r r tolkien
+Ефремов | Yefremov | ivan yefremov, efremov
+Лукьяненко | Lukyanenko | sergei lukyanenko
+Фрэнк Герберт | Frank Herbert | herbert
+Стивен Кинг | Stephen King | king
+Артур Кларк | Arthur C. Clarke | clarke
+Гарри Гаррисон | Harry Harrison | harrison
+Роулинг | Rowling | j k rowling, jk rowling
+Сапковский | Sapkowski | andrzej sapkowski
+Роберт Шекли | Robert Sheckley | sheckley
+Хайнлайн | Heinlein | robert heinlein
+Джордж Мартин | George R. R. Martin | martin, grrm
+Филип Дик | Philip K. Dick | philip dick
+Терри Пратчетт | Terry Pratchett | pratchett
+Глуховский | Glukhovsky | dmitry glukhovsky
+Алексей Толстой | Aleksey Tolstoy | alexei tolstoy
+Оруэлл | Orwell | george orwell
+Урсула Ле Гуин | Ursula K. Le Guin | le guin
+Лавкрафт | Lovecraft | h p lovecraft
+Уильям Гибсон | William Gibson | gibson
+Дэн Симмонс | Dan Simmons | simmons
+Желязны | Zelazny | roger zelazny
+Ник Перумов | Nick Perumov | perumov
+Хаксли | Huxley | aldous huxley
+Замятин | Zamyatin | yevgeny zamyatin
+Саймак | Simak | clifford simak
+Лю Цысинь | Liu Cixin | liu cixin
+Нил Гейман | Neil Gaiman | gaiman
+Воннегут | Vonnegut | kurt vonnegut
+Дуглас Адамс | Douglas Adams | adams
+Дяченко | Dyachenko | marina and sergey dyachenko
+Головачёв | Golovachev | 
+Казанцев | Kazantsev | 
+Генри Лайон Олди | H. L. Oldie | oldie
+Энди Вейер | Andy Weir | weir
+Свифт | Swift | jonathan swift
+Сьюзен Коллинз | Suzanne Collins | collins
+Орсон Скотт Кард | Orson Scott Card | card
+Мэри Шелли | Mary Shelley | shelley
+Обручев | Obruchev | 
+Крапивин | Krapivin | 
+Мария Семёнова | Maria Semyonova | semyonova
+Ольга Громыко | Olga Gromyko | gromyko
+Макс Фрай | Max Frei | max fry
+Брэндон Сандерсон | Brandon Sanderson | sanderson
+Алексей Пехов | Alexey Pehov | pehov
+Пол Андерсон | Poul Anderson | paul anderson
+Тед Чан | Ted Chiang | chiang
+Эдгар Берроуз | Edgar Rice Burroughs | burroughs
+Ларри Нивен | Larry Niven | niven
+Робин Хобб | Robin Hobb | hobb
+Гансовский | Gansovsky | 
+Снегов | Snegov | 
+Сирано де Бержерак | Cyrano de Bergerac | cyrano
+Хьюго Гернсбек | Hugo Gernsback | gernsback
+
+## d8r7
+text: Name something that can be shiny or brilliant
+hint: Count anything that can be shiny, literally or figuratively (a brilliant mind, a brilliant career).
+strip: shiny, brilliant, the, a
+golden: Russian kanitel is a very thin metal thread for embroidery that was drawn out by hand for hours; hence the Russian idiom "to drag out the kanitel" for dragging things out
+Золото | Gold | 
+Мишура | Tinsel | lametta
+Ёлочная игрушка | Christmas ornament | bauble, christmas ball
+Глаза | Eyes | eye
+Бриллиант | Diamond | brilliant
+Серебро | Silver | 
+Звезда | Star | stars
+Металл | Metal | 
+Лысина | Bald head | bald spot
+Блёстки | Glitter | sequins, spangles
+Фольга | Foil | tin foil, aluminium foil
+Зеркало | Mirror | 
+Монета | Coin | 
+Лак | Varnish | nail polish, lacquer
+Обувь | Shoes | polished shoes, boots
+Украшения | Jewellery | jewelry
+Кольцо | Ring | 
+Снег | Snow | 
+Вода | Water | 
+Лёд | Ice | 
+Стекло | Glass | 
+Нос | Nose | shiny nose
+Волосы | Hair | 
+Машина | Car | 
+Посуда | Dishes | clean dishes
+Гирлянда | Fairy lights | garland
+Фантик | Sweet wrapper | wrapper, candy wrapper
+Губы | Lips | lip gloss
+Солнце | Sun | 
+Чешуя | Fish scales | scales, fish
+Ответ | Answer | brilliant answer
+Ум | Mind | brilliant mind
+Идея | Idea | brilliant idea
+Хром | Chrome | 
+Шёлк | Silk | 
+Жемчуг | Pearl | pearls
+Лакированная кожа | Patent leather | leather
+Паркет | Polished floor | floor, parquet
+Медаль | Medal | 
+Карьера | Career | brilliant career
+Жук | Beetle | 
+Шерсть | Fur | coat
+Кубок | Trophy | cup
+Медь | Copper | 
+Глянец | Gloss | glossy magazine
+Самовар | Samovar | 
+Латунь | Brass | 
+Пот | Sweat | 
+Роса | Dew | 
+Диско-шар | Disco ball | mirror ball
+Лезвие | Blade | 
+Пуговица | Button | 
+Компакт-диск | CD | compact disc
+Кошачьи глаза | Cat's eyes | 
+Доспехи | Armour | armor
+Перламутр | Mother of pearl | nacre
+Ртуть | Mercury | 
+Пирит | Pyrite | fool's gold
+Слюда | Mica | 
+Канитель | Kanitel (metal thread) | gold thread, bullion thread, purl
+Бабочка морфо | Morpho butterfly | morpho
+
+## d8c1
+text: Name something people put in a sandwich
+hint: Count anything put on bread or between slices. The bread itself does not count.
+reject: bread
+why: bread = it is the base of the sandwich
+Колбаса | Sausage | salami, cold cuts
+Сыр | Cheese | 
+Масло | Butter | 
+Ветчина | Ham | 
+Огурец | Cucumber | pickle, gherkin
+Помидор | Tomato | 
+Икра | Caviar | red caviar, roe
+Шпроты | Sprats | 
+Салат | Lettuce | salad leaves
+Рыба | Salmon | fish, red fish
+Яйцо | Egg | 
+Майонез | Mayonnaise | mayo
+Кетчуп | Ketchup | 
+Сало | Salo | lard, pork fat
+Паштет | Pâté | pate
+Горчица | Mustard | 
+Бекон | Bacon | 
+Курица | Chicken | 
+Тунец | Tuna | 
+Авокадо | Avocado | 
+Котлета | Patty | cutlet, burger
+Нутелла | Nutella | chocolate spread
+Лук | Onion | 
+Плавленый сыр | Processed cheese | spreadable cheese
+Варенье | Jam | 
+Зелень | Herbs | dill, parsley
+Арахисовая паста | Peanut butter | 
+Сельдь | Herring | 
+Сосиска | Frankfurter | wiener, hot dog sausage
+Мёд | Honey | 
+Перец | Pepper | bell pepper
+Грибы | Mushrooms | 
+Соус | Sauce | 
+Хамон | Jamón | jamon
+Креветки | Prawns | shrimp
+Кабачковая икра | Courgette caviar | squash caviar
+Хумус | Hummus | 
+Творог | Cottage cheese | quark
+Банан | Banana | 
+Шоколад | Chocolate | 
+
+## d8c2
+text: Name a dance
+strip: dance, the
+Вальс | Waltz | 
+Танго | Tango | 
+Сальса | Salsa | 
+Румба | Rumba | 
+Ча-ча-ча | Cha-cha-cha | cha cha
+Самба | Samba | 
+Хип-хоп | Hip-hop | 
+Лезгинка | Lezginka | 
+Хоровод | Khorovod | round dance
+Балет | Ballet | 
+Ламбада | Lambada | 
+Фламенко | Flamenco | 
+Канкан | Cancan | can-can
+Брейк-данс | Breakdance | breaking
+Твист | Twist | 
+Полька | Polka | 
+Барыня | Barynya | 
+Яблочко | Yablochko | sailor's dance
+Гопак | Hopak | gopak
+Кадриль | Quadrille | 
+Мазурка | Mazurka | 
+Рок-н-ролл | Rock and roll | rock 'n' roll
+Чечётка | Tap dance | tap
+Танец живота | Belly dance | 
+Макарена | Macarena | 
+Медленный танец | Slow dance | 
+Менуэт | Minuet | 
+Летка-енка | Letkajenkka | letka-enka
+Фокстрот | Foxtrot | 
+Бачата | Bachata | 
+Сиртаки | Sirtaki | 
+Джайв | Jive | 
+Пасодобль | Paso doble | 
+Кизомба | Kizomba | 
+Тверк | Twerk | twerking
+Ирландский танец | Irish dance | jig, riverdance
+Тарантелла | Tarantella | 
+Чарльстон | Charleston | 
+Контемпорари | Contemporary dance | contemporary
+Буги-вуги | Boogie-woogie | 
+Хастл | Hustle | 
+Хака | Haka | 
+Вог | Vogue | voguing
+Линди-хоп | Lindy hop | swing
+
+## d8c3
+text: Name something you find in coat pockets
+Ключи | Keys | key
+Телефон | Phone | mobile, smartphone
+Перчатки | Gloves | mittens
+Деньги | Money | change, coins, cash
+Платок | Handkerchief | tissues, tissue, napkin
+Кошелёк | Wallet | purse
+Чеки | Receipts | receipt
+Фантики | Sweet wrappers | wrappers
+Жвачка | Chewing gum | gum
+Наушники | Earphones | headphones, earbuds
+Конфета | Sweet | candy, sweets
+Сигареты | Cigarettes | 
+Зажигалка | Lighter | 
+Мусор | Rubbish | trash
+Проездной | Travel card | transit card, oyster card
+Банковская карта | Bank card | debit card, credit card
+Шапка | Hat | beanie
+Билет | Ticket | 
+Руки | Hands | hand
+Ручка | Pen | 
+Семечки | Sunflower seeds | seeds
+Помада | Lip balm | lipstick
+Дырка | Hole | 
+Пропуск | Pass | badge, id card
+Записка | Note | scrap of paper
+Зарядка | Charger | power bank
+Крошки | Crumbs | 
+Пакет | Plastic bag | bag
+Таблетки | Pills | tablets
+Маска | Face mask | mask
+Резинка для волос | Hair tie | 
+Документы | Documents | passport
+Каштан | Conker | chestnut, acorn, pine cone
+Камешек | Pebble | stone
+Очки | Glasses | sunglasses
+Флешка | USB stick | flash drive
+Батарейка | Battery | 
+Песок | Sand | 
+Скрепка | Paper clip | 
+
+## d8c4
+text: Name something people buy at the last minute before New Year
+Подарки | Presents | gifts, present, gift
+Мандарины | Tangerines | mandarins, clementines
+Майонез | Mayonnaise | mayo
+Шампанское | Champagne | sparkling wine
+Горошек | Green peas | peas, canned peas
+Ёлка | Christmas tree | tree
+Хлеб | Bread | 
+Икра | Caviar | 
+Продукты | Groceries | food
+Алкоголь | Alcohol | vodka, wine
+Бенгальские огни | Sparklers | 
+Хлопушки | Party poppers | christmas crackers, crackers
+Гирлянда | Fairy lights | garland, christmas lights
+Петарды | Fireworks | firecrackers
+Ёлочные игрушки | Baubles | christmas ornaments, decorations
+Открытки | Cards | christmas cards, greeting cards
+Подарочная упаковка | Wrapping paper | gift wrap
+Огурцы | Pickles | gherkins, cucumbers
+Колбаса | Sausage | salami
+Сладости | Sweets | candy, chocolates
+Торт | Cake | 
+Сок | Juice | fizzy drinks, soda
+Батарейки | Batteries | 
+Свечи | Candles | 
+Мишура | Tinsel | 
+Сыр | Cheese | 
+Одежда | Outfit | dress, clothes
+Скотч | Sticky tape | tape, sellotape
+Крабовые палочки | Crab sticks | 
+Мясо | Meat | 
+Овощи | Vegetables | potatoes, carrots
+Курица | Chicken | duck, goose
+Салфетки | Napkins | 
+Лёд | Ice | 
+Календарь | Calendar | 
+Костюм Деда Мороза | Father Frost costume | santa costume
+Одноразовая посуда | Disposable plates | plates, paper plates
+Билеты | Tickets | 
+
+## d8c5
+text: Name a children's writer
+hint: Count writers and poets who wrote for children or whose books became children's reading (Andersen, Pushkin's fairy tales, Mark Twain).
+strip: writer, author, the
+Чуковский | Chukovsky | korney chukovsky, kornei chukovsky
+Маршак | Marshak | samuil marshak
+Носов | Nosov | nikolay nosov
+Барто | Barto | agniya barto
+Михалков | Mikhalkov | sergey mikhalkov
+Астрид Линдгрен | Astrid Lindgren | lindgren
+Успенский | Uspensky | eduard uspensky
+Андерсен | Andersen | hans christian andersen
+Драгунский | Dragunsky | viktor dragunsky
+Роулинг | Rowling | j k rowling, jk rowling
+Льюис Кэрролл | Lewis Carroll | carroll
+Братья Гримм | Brothers Grimm | grimm
+Шарль Перро | Charles Perrault | perrault
+Пушкин | Pushkin | alexander pushkin
+Бианки | Bianki | vitaly bianki
+Остер | Oster | grigory oster
+Гайдар | Gaidar | arkady gaidar
+Алексей Толстой | Aleksey Tolstoy | alexei tolstoy
+Волков | Volkov | alexander volkov
+Заходер | Zakhoder | boris zakhoder
+Милн | Milne | a a milne
+Сутеев | Suteev | suteyev
+Родари | Rodari | gianni rodari
+Мамин-Сибиряк | Mamin-Sibiryak | 
+Кир Булычёв | Kir Bulychev | bulychev
+Катаев | Kataev | valentin kataev
+Тове Янссон | Tove Jansson | jansson
+Крапивин | Krapivin | 
+Ершов | Yershov | ershov
+Марк Твен | Mark Twain | twain
+Киплинг | Kipling | rudyard kipling
+Лев Толстой | Leo Tolstoy | lev tolstoy
+Житков | Zhitkov | 
+Чарушин | Charushin | 
+Пришвин | Prishvin | 
+Токмакова | Tokmakova | 
+Памела Трэверс | P. L. Travers | travers
+Роальд Даль | Roald Dahl | dahl
+Мошковская | Moshkovskaya | 
+Дональд Биссет | Donald Bisset | bisset
+Отфрид Пройслер | Otfried Preußler | preussler
+Сельма Лагерлёф | Selma Lagerlöf | lagerlof
+Джеймс Барри | J. M. Barrie | barrie
+Коллоди | Collodi | carlo collodi
+Гофман | Hoffmann | e t a hoffmann
+Осеева | Oseeva | 
+Олеша | Olesha | yuri olesha
+Сергей Козлов | Sergey Kozlov | 
+Цыферов | Tsyferov | 
+Голявкин | Golyavkin | 
+
+## d8c6
+text: Name something that can be sharp or spicy
+hint: Count sharp or spicy things, literally or figuratively: cutting and pointed objects, spicy food, a sharp mind, tongue or eyesight, an acute angle, sharp pain.
+strip: sharp, spicy, hot, the
+Нож | Knife | 
+Перец | Pepper | chili, chilli
+Иголка | Needle | 
+Ножницы | Scissors | 
+Горчица | Mustard | 
+Хрен | Horseradish | 
+Шутка | Joke | witty remark
+Ум | Mind | sharp mind
+Зубы | Teeth | tooth, fangs
+Меч | Sword | sabre
+Соус | Sauce | hot sauce
+Кинжал | Dagger | 
+Карандаш | Pencil | sharp pencil
+Когти | Claws | claw
+Язык | Tongue | sharp tongue
+Аджика | Adjika | 
+Чеснок | Garlic | 
+Топор | Axe | 
+Шип | Thorn | thorns
+Угол | Acute angle | angle, corner
+Лезвие | Blade | razor
+Гвоздь | Nail | 
+Кактус | Cactus | 
+Зрение | Eyesight | sharp eyes, vision
+Боль | Pain | sharp pain
+Острая еда | Spicy food | curry, food
+Васаби | Wasabi | 
+Стрела | Arrow | 
+Копьё | Spear | 
+Пила | Saw | 
+Вопрос | Issue | burning issue, sharp question
+Табаско | Tabasco | 
+Лук | Onion | 
+Осколок | Shard | broken glass
+Слух | Hearing | 
+Имбирь | Ginger | 
+Нос | Nose | pointed nose
+Каблук | Heel | stiletto
+Сосулька | Icicle | 
+Ситуация | Situation | 
+Скала | Rock | peak
+Аппендицит | Appendicitis | 
+
+## d8c7
+text: Name a Russian city other than Moscow and Saint Petersburg
+hint: Count any Russian city except Moscow and Saint Petersburg, including old names (Sverdlovsk, Gorky). Do not count cities in Crimea or the occupied regions of Ukraine: under international law they are Ukrainian territory.
+strip: city, the
+reject: moscow, saint petersburg, st petersburg, petersburg, leningrad, kyiv, kiev, minsk, sevastopol, simferopol, yalta, kerch, yevpatoria, feodosia, alushta, dzhankoi, bakhchysarai, sudak, saky, armiansk, krasnoperekopsk, donetsk, luhansk, lugansk, mariupol, melitopol, berdiansk, berdyansk, horlivka, makiivka, yenakiieve, alchevsk, krasnodon, sievierodonetsk, lysychansk, kherson, nova kakhovka, kakhovka, enerhodar
+why: moscow = excluded by the prompt
+why: saint petersburg = excluded by the prompt
+why: st petersburg = excluded by the prompt
+why: petersburg = excluded by the prompt
+why: leningrad = this is Saint Petersburg, excluded by the prompt
+why: kyiv = the capital of Ukraine
+why: kiev = the capital of Ukraine
+why: minsk = the capital of Belarus
+why: sevastopol = under international law it is Ukrainian territory
+why: simferopol = under international law it is Ukrainian territory
+why: yalta = under international law it is Ukrainian territory
+why: kerch = under international law it is Ukrainian territory
+why: yevpatoria = under international law it is Ukrainian territory
+why: feodosia = under international law it is Ukrainian territory
+why: alushta = under international law it is Ukrainian territory
+why: dzhankoi = under international law it is Ukrainian territory
+why: bakhchysarai = under international law it is Ukrainian territory
+why: sudak = under international law it is Ukrainian territory
+why: saky = under international law it is Ukrainian territory
+why: armiansk = under international law it is Ukrainian territory
+why: krasnoperekopsk = under international law it is Ukrainian territory
+why: donetsk = under international law it is Ukrainian territory
+why: luhansk = under international law it is Ukrainian territory
+why: lugansk = under international law it is Ukrainian territory
+why: mariupol = under international law it is Ukrainian territory
+why: melitopol = under international law it is Ukrainian territory
+why: berdiansk = under international law it is Ukrainian territory
+why: berdyansk = under international law it is Ukrainian territory
+why: horlivka = under international law it is Ukrainian territory
+why: makiivka = under international law it is Ukrainian territory
+why: yenakiieve = under international law it is Ukrainian territory
+why: alchevsk = under international law it is Ukrainian territory
+why: krasnodon = under international law it is Ukrainian territory
+why: sievierodonetsk = under international law it is Ukrainian territory
+why: lysychansk = under international law it is Ukrainian territory
+why: kherson = under international law it is Ukrainian territory
+why: nova kakhovka = under international law it is Ukrainian territory
+why: kakhovka = under international law it is Ukrainian territory
+why: enerhodar = under international law it is Ukrainian territory
+Новосибирск | Novosibirsk | 
+Екатеринбург | Yekaterinburg | ekaterinburg, sverdlovsk
+Казань | Kazan | 
+Сочи | Sochi | 
+Нижний Новгород | Nizhny Novgorod | gorky
+Владивосток | Vladivostok | 
+Самара | Samara | kuybyshev
+Краснодар | Krasnodar | 
+Ростов-на-Дону | Rostov-on-Don | rostov
+Калининград | Kaliningrad | konigsberg
+Омск | Omsk | 
+Челябинск | Chelyabinsk | 
+Красноярск | Krasnoyarsk | 
+Воронеж | Voronezh | 
+Пермь | Perm | 
+Уфа | Ufa | 
+Волгоград | Volgograd | stalingrad
+Мурманск | Murmansk | 
+Иркутск | Irkutsk | 
+Тула | Tula | 
+Ярославль | Yaroslavl | 
+Саратов | Saratov | 
+Тверь | Tver | 
+Владимир | Vladimir | 
+Тюмень | Tyumen | 
+Суздаль | Suzdal | 
+Псков | Pskov | 
+Великий Новгород | Veliky Novgorod | novgorod
+Архангельск | Arkhangelsk | archangel
+Томск | Tomsk | 
+Хабаровск | Khabarovsk | 
+Рязань | Ryazan | 
+Смоленск | Smolensk | 
+Кострома | Kostroma | 
+Иваново | Ivanovo | 
+Калуга | Kaluga | 
+Курск | Kursk | 
+Белгород | Belgorod | 
+Ульяновск | Ulyanovsk | simbirsk
+Барнаул | Barnaul | 
+Якутск | Yakutsk | 
+Магадан | Magadan | 
+Петропавловск-Камчатский | Petropavlovsk-Kamchatsky | 
+Норильск | Norilsk | 
+Махачкала | Makhachkala | 
+Грозный | Grozny | 
+Анапа | Anapa | 
+Петрозаводск | Petrozavodsk | 
+Астрахань | Astrakhan | 
+Пятигорск | Pyatigorsk | 
+Геленджик | Gelendzhik | 
+Киров | Kirov | vyatka
+Сергиев Посад | Sergiev Posad | 
+Выборг | Vyborg | 
+Южно-Сахалинск | Yuzhno-Sakhalinsk | 
+Кисловодск | Kislovodsk | 
+Комсомольск-на-Амуре | Komsomolsk-on-Amur | 
+Магнитогорск | Magnitogorsk | 
+Воркута | Vorkuta | 
+Анадырь | Anadyr | 

@@ -1,0 +1,898 @@
+# English layer for content/days/day12.json (written by scripts/gen_day12.py; format: see day0_en.txt).
+
+## d12r1
+text: Name a cocktail
+note: A mixed drink
+hint: Count mixed drinks: classic and modern cocktails, shots (B-52), hot ones (mulled wine, grog, punch) and alcohol-free ones (milkshake). Plain drinks (vodka, whiskey, champagne, beer) and the Molotov cocktail do not count.
+strip: cocktail, the, a
+reject: molotov cocktail, champagne, vodka, whiskey, rum, gin, tequila, absinthe, beer, smoothie
+why: molotov cocktail = it is an incendiary weapon, not a drink
+why: champagne = it is a wine, not a mixed drink
+why: vodka = it is a spirit, not a cocktail
+why: whiskey = it is a spirit, not a cocktail
+why: rum = it is a spirit, not a cocktail
+why: gin = it is a spirit; gin and tonic counts
+why: tequila = it is a spirit; tequila sunrise counts
+why: absinthe = it is a spirit, not a cocktail
+why: beer = it is a drink, not a mix; yorsh counts
+why: smoothie = it is blended fruit, not a cocktail
+golden: in 2008 the Louisiana Legislature proclaimed it the official cocktail of New Orleans
+Мохито | Mojito | 
+Маргарита | Margarita | 
+Пина колада | Piña colada | pina colada
+Кровавая Мэри | Bloody Mary | 
+Космополитен | Cosmopolitan | cosmo
+Лонг-Айленд | Long Island Iced Tea | long island
+Б-52 | B-52 | b52
+Секс на пляже | Sex on the Beach | 
+Голубая лагуна | Blue Lagoon | 
+Текила санрайз | Tequila Sunrise | 
+Апероль шприц | Aperol Spritz | spritz, aperol
+Сухой мартини | Dry Martini | martini
+Молочный коктейль | Milkshake | milk shake
+Дайкири | Daiquiri | 
+Белый русский | White Russian | 
+Куба либре | Cuba Libre | rum and coke
+Отвёртка | Screwdriver | 
+Джин-тоник | Gin and tonic | gin tonic, g and t
+Ёрш | Yorsh | beer and vodka
+Негрони | Negroni | 
+Глинтвейн | Mulled wine | gluhwein, glühwein
+Олд фэшн | Old Fashioned | 
+Манхэттен | Manhattan | 
+Виски-кола | Whiskey and Coke | whisky cola, whiskey coke
+Мимоза | Mimosa | 
+Пунш | Punch | 
+Сангрия | Sangria | 
+Кайпиринья | Caipirinha | 
+Северное сияние | Northern Lights (vodka and champagne) | northern lights
+Московский мул | Moscow Mule | 
+Май тай | Mai Tai | 
+Виски сауэр | Whiskey Sour | whisky sour
+Эспрессо мартини | Espresso Martini | 
+Чёрный русский | Black Russian | 
+Беллини | Bellini | 
+Боярский | Boyarsky (shot) | boyarsky
+Грог | Grog | 
+Хиросима | Hiroshima (shot) | hiroshima
+Кир рояль | Kir Royal | kir
+Зомби | Zombie | 
+Голубые Гавайи | Blue Hawaii | blue hawaiian
+Писко сауэр | Pisco Sour | 
+Эгног | Eggnog | egg nog
+Камикадзе | Kamikaze | 
+Текила бум | Tequila Slammer | tequila boom
+Зелёный мексиканец | Green Mexican | 
+Американо | Americano | 
+Хуго | Hugo | 
+Джин физз | Gin Fizz | 
+Том Коллинз | Tom Collins | 
+Мятный джулеп | Mint Julep | julep
+Сингапурский слинг | Singapore Sling | 
+Сайдкар | Sidecar | 
+Френч 75 | French 75 | 
+Александр | Alexander | brandy alexander
+Гимлет | Gimlet | 
+Сазерак | Sazerac | 
+Бульвардье | Boulevardier | 
+Белая леди | White Lady | 
+Авиация | Aviation | 
+Тёмный и бурный | Dark 'n' Stormy | dark and stormy
+Мартинес | Martinez | 
+
+## d12r2
+text: Name a peninsula
+hint: Count peninsulas anywhere, large or small (Crimea, Apennine, Cape Cod). Islands, archipelagos, continents and isthmuses do not count. A country counts only when the peninsula has the same name (Korea, Qatar, Alaska).
+strip: peninsula, the
+reject: crete, sakhalin, greenland, madagascar, australia, caucasus, karelian isthmus, italy, spain
+why: crete = it is an island
+why: sakhalin = it is an island
+why: greenland = it is an island
+why: madagascar = it is an island
+why: australia = it is a continent
+why: caucasus = it is a mountain range and an isthmus, not a peninsula
+why: karelian isthmus = it is an isthmus
+why: italy = it is a country; the peninsula is the Apennine Peninsula
+why: spain = it is a country; the peninsula is the Iberian Peninsula
+golden: its name means "island of Pelops", and since the Corinth Canal was dug it has in effect become an island
+Крым | Crimea | crimean peninsula
+Камчатка | Kamchatka | 
+Апеннинский | Apennine Peninsula | italian peninsula, apennine
+Кольский | Kola Peninsula | kola
+Скандинавский | Scandinavian Peninsula | scandinavia
+Аравийский | Arabian Peninsula | arabia
+Балканский | Balkan Peninsula | balkans
+Пиренейский | Iberian Peninsula | iberia, pyrenean peninsula
+Таймыр | Taymyr Peninsula | taimyr
+Ямал | Yamal Peninsula | yamal
+Аляска | Alaska Peninsula | alaska
+Индостан | Indian subcontinent | hindustan, indian peninsula
+Чукотка | Chukotka Peninsula | chukchi peninsula
+Флорида | Florida Peninsula | florida
+Корейский | Korean Peninsula | korea
+Калифорния | Baja California | lower california, california peninsula
+Синайский | Sinai Peninsula | sinai
+Индокитай | Indochina | indochinese peninsula
+Малаккский | Malay Peninsula | malacca, malaya
+Ютландия | Jutland | 
+Юкатан | Yucatán | yucatan
+Малая Азия | Anatolia | asia minor
+Сомали | Horn of Africa | somali peninsula
+Лабрадор | Labrador Peninsula | labrador
+Пелопоннес | Peloponnese | peloponnesus, morea
+Тамань | Taman Peninsula | taman
+Апшерон | Absheron Peninsula | absheron, apsheron
+Керченский | Kerch Peninsula | 
+Халкидики | Chalkidiki | halkidiki
+Канин | Kanin Peninsula | kanin
+Гыданский | Gydan Peninsula | gydan
+Мангышлак | Mangyshlak Peninsula | mangyshlak
+Бретань | Brittany | 
+Истрия | Istria | 
+Катар | Qatar Peninsula | 
+Галлиполи | Gallipoli | 
+Антарктический | Antarctic Peninsula | 
+Рыбачий | Rybachy Peninsula | rybachy
+Кейп-Код | Cape Cod | 
+Аттика | Attica | 
+Капский | Cape Peninsula | 
+Новая Шотландия | Nova Scotia | 
+Корнуолл | Cornwall | 
+Котантен | Cotentin | 
+Гаспе | Gaspé Peninsula | gaspe
+Онежский | Onega Peninsula | 
+Шаньдун | Shandong Peninsula | 
+Ляодун | Liaodong Peninsula | 
+Мани | Mani Peninsula | 
+Ла-Гуахира | La Guajira Peninsula | guajira
+
+## d12r3
+text: Name a fairy tale by Hans Christian Andersen
+note: Hans Christian Andersen
+hint: Count tales and stories by Hans Christian Andersen under any common translation of the title. Tales by Perrault, the Brothers Grimm, Hoffmann or folk tales do not count.
+strip: tale, fairy tale, andersen, the
+reject: cinderella, little red riding hood, sleeping beauty, puss in boots, snow white, the bremen town musicians, hansel and gretel, rapunzel, the nutcracker, karlsson-on-the-roof, the little prince, frozen
+why: cinderella = a Charles Perrault tale
+why: little red riding hood = a Charles Perrault tale
+why: sleeping beauty = a Charles Perrault tale
+why: puss in boots = a Charles Perrault tale
+why: snow white = a Brothers Grimm tale
+why: the bremen town musicians = a Brothers Grimm tale
+why: hansel and gretel = a Brothers Grimm tale
+why: rapunzel = a Brothers Grimm tale
+why: the nutcracker = a tale by E. T. A. Hoffmann
+why: karlsson-on-the-roof = a book by Astrid Lindgren
+why: the little prince = a book by Antoine de Saint-Exupéry
+why: frozen = a Disney film loosely based on The Snow Queen
+golden: it became the first text of real length published in Esperanto: the language's creator Zamenhof included it in his 1888 Second Book
+Снежная королева | The Snow Queen | 
+Русалочка | The Little Mermaid | 
+Гадкий утёнок | The Ugly Duckling | 
+Дюймовочка | Thumbelina | 
+Принцесса на горошине | The Princess and the Pea | 
+Стойкий оловянный солдатик | The Steadfast Tin Soldier | tin soldier
+Новое платье короля | The Emperor's New Clothes | 
+Огниво | The Tinderbox | 
+Дикие лебеди | The Wild Swans | 
+Девочка со спичками | The Little Match Girl | the little match seller
+Свинопас | The Swineherd | 
+Оле-Лукойе | Ole Lukøje | the sandman, ole lukoie
+Соловей | The Nightingale | 
+Ель | The Fir-Tree | the fir tree
+Пастушка и трубочист | The Shepherdess and the Chimney Sweep | 
+Красные башмачки | The Red Shoes | 
+Тень | The Shadow | 
+Калоши счастья | The Galoshes of Fortune | 
+Штопальная игла | The Darning Needle | 
+Маленький Клаус и Большой Клаус | Little Claus and Big Claus | 
+Сундук-самолёт | The Flying Trunk | 
+Снеговик | The Snowman | 
+Цветы маленькой Иды | Little Ida's Flowers | 
+Дорожный товарищ | The Travelling Companion | 
+Аисты | The Storks | 
+Ганс Чурбан | Clod-Hans | jack the dullard
+Бузинная матушка | The Elder-Tree Mother | 
+Пятеро из одного стручка | Five Peas from a Pod | 
+Лён | The Flax | 
+Старый дом | The Old House | 
+Капля воды | A Drop of Water | 
+Воротничок | The Shirt Collar | 
+Ромашка | The Daisy | 
+Эльф розового куста | The Elf of the Rose | 
+Улитка и розовый куст | The Snail and the Rosebush | 
+Чайник | The Teapot | 
+Что муж ни сделает, то и хорошо | What the Old Man Does Is Always Right | 
+Навозный жук | The Dung Beetle | 
+Прыгуны | The Jumpers | the leaping match
+Иб и Христиночка | Ib and Little Christina | 
+Райский сад | The Garden of Paradise | 
+Старый уличный фонарь | The Old Street Lamp | 
+Девочка, которая наступила на хлеб | The Girl Who Trod on the Loaf | 
+Дочь болотного царя | The Marsh King's Daughter | 
+Ледяная дева | The Ice Maiden | 
+Колокол | The Bell | 
+Счастливое семейство | The Happy Family | 
+Бутылочное горлышко | The Bottle Neck | 
+Блоха и профессор | The Flea and the Professor | 
+Тётушка Зубная боль | Auntie Toothache | 
+Под ивой | Under the Willow Tree | 
+Последний сон старого дуба | The Last Dream of the Old Oak | 
+Эльфийский холм | The Elf Mound | the elfin hill
+Дриада | The Dryad | 
+Серебряная монетка | The Silver Shilling | 
+Свинья-копилка | The Money Pig | 
+Психея | The Psyche | 
+Всему своё место | Everything in Its Right Place | 
+
+## d12r4
+text: Name a body of the Solar System (a planet, moon, dwarf planet or comet)
+note: Stars of other systems and constellations do not count
+hint: Count planets, moons, dwarf planets, comets and asteroids of the Solar System, and the Sun. Stars of other systems (Sirius), galaxies, constellations and made-up planets (Nibiru) do not count.
+strip: planet, moon, dwarf planet, comet, asteroid, the
+reject: sirius, polaris, alpha centauri, proxima centauri, milky way, andromeda, big dipper, great bear, nibiru, oumuamua
+why: sirius = a star outside the Solar System
+why: polaris = a star outside the Solar System
+why: alpha centauri = a star outside the Solar System
+why: proxima centauri = a star outside the Solar System
+why: milky way = it is a galaxy, not a Solar System body
+why: andromeda = a galaxy or a constellation
+why: big dipper = it is an asterism, not a body
+why: great bear = it is a constellation
+why: nibiru = there is no such planet
+why: oumuamua = an interstellar object that passed through the Solar System
+golden: it spins once every 3.9 hours, faster than any other known Solar System body rounded by its own gravity; and it has a ring
+Луна | The Moon | moon
+Марс | Mars | 
+Сатурн | Saturn | 
+Юпитер | Jupiter | 
+Венера | Venus | 
+Земля | Earth | the earth
+Плутон | Pluto | 
+Солнце | The Sun | sun
+Нептун | Neptune | 
+Уран | Uranus | 
+Меркурий | Mercury | 
+Комета Галлея | Halley's Comet | halley, comet halley
+Фобос | Phobos | 
+Церера | Ceres | 
+Европа | Europa | 
+Ганимед | Ganymede | 
+Титан | Titan | 
+Ио | Io | 
+Деймос | Deimos | 
+Каллисто | Callisto | 
+Тритон | Triton | 
+Эрида | Eris | 
+Энцелад | Enceladus | 
+Харон | Charon | 
+Веста | Vesta | 
+Комета Хейла-Боппа | Comet Hale-Bopp | hale-bopp, hale bopp
+Комета Чурюмова-Герасименко | Comet Churyumov-Gerasimenko | 67p, churyumov-gerasimenko
+Макемаке | Makemake | 
+Седна | Sedna | 
+Паллада | Pallas | 
+Миранда | Miranda | 
+Титания | Titania | 
+Оберон | Oberon | 
+Мимас | Mimas | 
+Рея | Rhea | 
+Япет | Iapetus | 
+Юнона | Juno | 
+Апофис | Apophis | 
+Комета Шумейкеров-Леви 9 | Comet Shoemaker-Levy 9 | shoemaker-levy 9, shoemaker levy
+Диона | Dione | 
+Хаумеа | Haumea | 
+Ариэль | Ariel | 
+Тефия | Tethys | 
+Эрос | Eros | 
+Комета Энке | Comet Encke | encke
+Умбриэль | Umbriel | 
+Гиперион | Hyperion | 
+Феба | Phoebe | 
+Амальтея | Amalthea | 
+Нереида | Nereid | 
+Протей | Proteus | 
+Квавар | Quaoar | 
+Аррокот | Arrokoth | 
+Гигея | Hygiea | 
+Комета Свифта-Таттла | Comet Swift-Tuttle | swift-tuttle
+
+## d12r5
+text: Name a Russian word borrowed from the Turkic languages
+note: In Russian or as its English translation
+hint: Count Russian words borrowed from Turkic languages (Vasmer's etymological dictionary), including words with Persian or Arabic roots that came through Turkic (bazar, saray, chemodan). Accept the Russian word or its English translation. Words that came another way (chai, kofe, tamada) do not count.
+strip: word, the
+reject: chai, tea, coffee, tamada, chocolate, kimono
+why: chai = from Chinese
+why: tea = from Chinese
+why: coffee = came through Dutch or English
+why: tamada = from Georgian
+why: chocolate = came through European languages from Nahuatl
+why: kimono = a Japanese word
+golden: from the Turkic and Mongolian "tamga": a brand mark, and in the Golden Horde a trade duty
+Карандаш | Karandash (pencil) | pencil
+Деньги | Dengi (money) | money
+Сарай | Saray (shed) | shed
+Богатырь | Bogatyr (epic hero) | bogatyr, epic hero
+Базар | Bazar (market) | bazaar, market
+Арбуз | Arbuz (watermelon) | watermelon
+Изюм | Izyum (raisins) | raisins, raisin
+Утюг | Utyug (iron) | iron, clothes iron
+Башмак | Bashmak (shoe) | shoe
+Сундук | Sunduk (chest) | chest, trunk
+Казна | Kazna (treasury) | treasury
+Кирпич | Kirpich (brick) | brick
+Караул | Karaul (guard) | guard
+Шашлык | Shashlik | shashlyk, kebab
+Чулан | Chulan (storeroom) | storeroom, pantry
+Товар | Tovar (goods) | goods
+Кафтан | Kaftan | caftan
+Халат | Khalat (robe) | robe, dressing gown
+Штаны | Shtany (trousers) | trousers, pants
+Колпак | Kolpak (cap) | cap
+Хан | Khan | 
+Казак | Kazak (Cossack) | cossack
+Курган | Kurgan (burial mound) | burial mound, barrow
+Чулок | Chulok (stocking) | stocking, stockings
+Каблук | Kabluk (heel) | heel
+Чемодан | Chemodan (suitcase) | suitcase
+Тулуп | Tulup (sheepskin coat) | sheepskin coat
+Сарафан | Sarafan | 
+Табун | Tabun (herd of horses) | herd of horses
+Буран | Buran (snowstorm) | snowstorm, blizzard
+Туман | Tuman (fog) | fog
+Аул | Aul (village) | 
+Кабан | Kaban (wild boar) | wild boar, boar
+Атаман | Ataman | 
+Кумыс | Kumis | koumiss, kumys
+Айран | Ayran | 
+Лапша | Lapsha (noodles) | noodles
+Бардак | Bardak (mess) | mess
+Ярлык | Yarlyk (label) | label, yarlik
+Барсук | Barsuk (badger) | badger
+Ишак | Ishak (donkey) | donkey
+Кушак | Kushak (sash) | sash
+Балаган | Balagan (farce) | farce, booth
+Ямщик | Yamshchik (coachman) | coachman
+Кишлак | Kishlak (village) | 
+Беркут | Berkut (golden eagle) | golden eagle
+Алтын | Altyn (coin) | altyn
+Казан | Kazan (cauldron) | cauldron
+Ералаш | Yeralash (jumble) | jumble
+Шайтан | Shaitan (devil) | shaitan, devil
+Шалаш | Shalash (hut) | hut, shelter
+Кинжал | Kinzhal (dagger) | dagger
+Алмаз | Almaz (diamond) | diamond
+Хозяин | Khozyain (master) | master, host
+Есаул | Yesaul (Cossack officer) | esaul
+Таможня | Tamozhnya (customs) | customs, customs house
+Сурок | Surok (marmot) | marmot
+Балык | Balyk (cured fish) | cured fish
+Бахча | Bakhcha (melon field) | melon field
+Урюк | Uryuk (dried apricots) | dried apricots
+Кишмиш | Kishmish (sultanas) | sultanas
+Кавардак | Kavardak (mess) | chaos
+Очаг | Ochag (hearth) | hearth
+Тюфяк | Tyufyak (mattress) | mattress
+Колчан | Kolchan (quiver) | quiver
+Булат | Bulat (damask steel) | damask steel
+Жемчуг | Zhemchug (pearls) | pearls, pearl
+Чугун | Chugun (cast iron) | cast iron
+Барс | Bars (snow leopard) | snow leopard
+Сабантуй | Sabantuy | 
+Караван | Karavan (caravan) | caravan
+Тамга | Tamga | 
+Тушканчик | Tushkanchik (jerboa) | jerboa
+Кистень | Kisten (flail) | flail
+Чердак | Cherdak (attic) | attic, loft
+Чабан | Chaban (shepherd) | shepherd
+Кабала | Kabala (bondage) | bondage
+Аргамак | Argamak (horse) | 
+Кумач | Kumach (red calico) | red calico
+
+## d12r6
+text: Name an ice hockey player
+note: Any country, any era
+hint: Count real hockey players of any country and era (ice hockey, also bandy). A surname alone counts when it clearly points to a hockey player. Coaches count if they played themselves. Footballers, figure skaters and commentators do not count.
+strip: hockey player, player, the
+reject: arshavin, lev yashin, nikolai ozerov, irina rodnina, puck
+why: arshavin = a footballer
+why: lev yashin = known as a football goalkeeper
+why: nikolai ozerov = a sports commentator, not a player
+why: irina rodnina = a figure skater
+why: puck = it is the puck, not a player
+golden: the first woman to play in a game of a major North American pro league: in 1992 she kept goal for Tampa Bay in an NHL preseason game
+Овечкин | Ovechkin | alexander ovechkin, ovi
+Третьяк | Tretiak | vladislav tretiak, tretyak
+Харламов | Kharlamov | valeri kharlamov
+Малкин | Malkin | evgeni malkin
+Гретцки | Gretzky | wayne gretzky
+Ковальчук | Kovalchuk | ilya kovalchuk
+Дацюк | Datsyuk | pavel datsyuk
+Фетисов | Fetisov | viacheslav fetisov
+Кросби | Crosby | sidney crosby
+Буре | Bure | pavel bure
+Кучеров | Kucherov | nikita kucherov
+Бобров | Bobrov | vsevolod bobrov
+Михайлов | Mikhailov | boris mikhailov
+Панарин | Panarin | artemi panarin
+Капризов | Kaprizov | kirill kaprizov
+Бобровский | Bobrovsky | sergei bobrovsky
+Василевский | Vasilevskiy | andrei vasilevskiy
+Тарасенко | Tarasenko | vladimir tarasenko
+Ягр | Jágr | jaromir jagr, jagr
+Ларионов | Larionov | igor larionov
+Фёдоров | Fedorov | sergei fedorov
+Мальцев | Maltsev | alexander maltsev
+Владимир Петров | Vladimir Petrov | petrov
+Макаров | Makarov | sergei makarov
+Макдэвид | McDavid | connor mcdavid
+Касатонов | Kasatonov | alexei kasatonov
+Лемье | Lemieux | mario lemieux
+Крутов | Krutov | vladimir krutov
+Якушев | Yakushev | alexander yakushev
+Могильный | Mogilny | alexander mogilny
+Тарасов | Tarasov | anatoli tarasov
+Бобби Орр | Bobby Orr | orr
+Горди Хоу | Gordie Howe | howe
+Рагулин | Ragulin | alexander ragulin
+Мессье | Messier | mark messier
+Мозякин | Mozyakin | sergei mozyakin
+Радулов | Radulov | alexander radulov
+Сёмин | Semin | alexander semin
+Шестёркин | Shesterkin | igor shesterkin
+Евгений Кузнецов | Evgeny Kuznetsov | kuznetsov
+Хашек | Hašek | dominik hasek, hasek
+Валерий Каменский | Valeri Kamensky | kamensky
+Андрей Марков | Andrei Markov | markov
+Александр Гусев | Alexander Gusev | gusev
+Виктор Тихонов | Viktor Tikhonov | tikhonov
+Свечников | Svechnikov | andrei svechnikov
+Мичков | Michkov | matvei michkov
+Остон Мэттьюс | Auston Matthews | matthews
+Ткачук | Tkachuk | matthew tkachuk, brady tkachuk, keith tkachuk
+Теему Селянне | Teemu Selänne | selanne, teemu selanne
+Никлас Лидстрём | Nicklas Lidström | lidstrom
+Старшинов | Starshinov | vyacheslav starshinov
+Сергей Гончар | Sergei Gonchar | gonchar
+Матс Сундин | Mats Sundin | sundin
+Петер Форсберг | Peter Forsberg | forsberg
+Жлуктов | Zhluktov | viktor zhluktov
+Мышкин | Myshkin | vladimir myshkin
+Натан Маккиннон | Nathan MacKinnon | mackinnon
+Патрик Кейн | Patrick Kane | 
+Коноваленко | Konovalenko | viktor konovalenko
+Сергей Ломанов | Sergei Lomanov | lomanov
+Манон Реом | Manon Rhéaume | rheaume, manon rheaume
+Хейли Уикенхайзер | Hayley Wickenheiser | wickenheiser
+Хилари Найт | Hilary Knight | 
+Ия Гаврилова | Iya Gavrilova | gavrilova
+
+## d12r7
+text: Name something that can be new
+hint: Count anything that can be called new: things, events, people, set phrases and names (New Testament, New Zealand, new moon).
+strip: new, the, a
+reject: old, something old, new
+why: old = that is the opposite
+why: something old = that is the opposite
+why: new = name a thing that can be new
+golden: a nova is an old star, not a new one: a white dwarf in a close pair suddenly flares up thousands to millions of times brighter
+Год | Year | new year
+Жизнь | Life | new life
+Телефон | Phone | smartphone
+Друг | Friend | friends
+Одежда | Clothes | clothing
+Машина | Car | 
+Квартира | Flat | apartment
+Работа | Job | work
+Платье | Dress | 
+Дом | House | home
+Русский | New Russian | new russians
+День | Day | 
+Луна | Moon | new moon
+Знакомство | Acquaintance | new acquaintance
+Начало | Beginning | start
+Сезон | Season | 
+Песня | Song | 
+Фильм | Film | movie
+Книга | Book | 
+Обувь | Shoes | 
+Игрушка | Toy | 
+Время | Time | times
+Мир | World | new world
+Рекорд | Record | 
+Ученик | Pupil | new kid, newcomer
+Идея | Idea | 
+Новости | News | 
+Любовь | Love | 
+Неделя | Week | 
+Месяц | Month | 
+Свет | New World (the Americas) | the americas
+Завет | New Testament | testament
+Зеландия | New Zealand | zealand
+Закон | Law | 
+Сотрудник | Colleague | new employee
+Мебель | Furniture | 
+Технологии | Technology | 
+Отношения | Relationship | 
+Купюра | Banknote | note, bill
+Йорк | New York | york
+Земля | Novaya Zemlya | new land
+Эра | Era | 
+Ремонт | Renovation | 
+Мода | Fashion | 
+Версия | Version | update
+Модель | Model | 
+Сериал | Series | tv series
+Страница | Page | new page
+Звезда | Star | nova
+Город | Town | city
+Чувства | Feelings | 
+Сапоги | Boots | 
+Орлеан | New Orleans | orleans
+Волна | Wave | new wave
+Правительство | Government | 
+Альбом | Album | 
+Глава | Chapter | 
+Тренд | Trend | 
+Лист | Leaf | clean sheet, fresh start
+Метла | Broom | new broom
+Ворота | Gate | 
+Гвинея | New Guinea | guinea
+Каледония | New Caledonia | caledonia
+Арбат | Novy Arbat | new arbat
+
+## d12c1
+text: Name something people do on 1 January
+Спят | Sleep | sleeping, sleep in, oversleep
+Доедают салаты | Eat leftover salads | leftovers, eat leftovers, eat
+Смотрят телевизор | Watch TV | tv, watch films, watch movies
+Отдыхают | Rest | relax, do nothing, lie on the sofa
+Гуляют | Go for a walk | walk
+Убирают | Tidy up | clean up, cleaning
+Моют посуду | Wash up | do the dishes, dishes
+Опохмеляются | Cure a hangover | hangover, hair of the dog
+Ходят в гости | Visit people | visit friends, visit family, visiting
+Смотрят «Иронию судьбы» | Watch The Irony of Fate | the irony of fate
+Звонят родным | Call relatives | call family, phone calls
+Катаются на коньках | Go skating | skating, skiing, go skiing
+Катаются с горки | Go sledging | sledding, sledging
+Пьют | Drink | drink champagne
+Распаковывают подарки | Open presents | presents, gifts
+Играют в настольные игры | Play board games | board games, games
+Лепят снеговика | Build a snowman | snowman
+Едят мандарины | Eat tangerines | tangerines, mandarins
+Пишут планы на год | Write plans for the year | goals, resolutions, set goals
+Начинают новую жизнь | Start a new life | fresh start
+Идут в спортзал | Go to the gym | gym, workout, go running
+Садятся на диету | Start a diet | diet
+Пьют рассол | Drink pickle brine | brine, pickle juice
+Читают | Read | reading
+Работают | Work | 
+Выносят мусор | Take out the rubbish | take out the trash, rubbish, trash
+Ходят в кино | Go to the cinema | cinema
+Смотрят «Голубой огонёк» | Watch the New Year concert | new year concert
+Фотографируются | Take photos | photos
+Гуляют с собакой | Walk the dog | dog
+Запускают фейерверки | Set off fireworks | fireworks
+Ходят в баню | Go to the bathhouse | sauna, banya
+Купаются в проруби | Ice swimming | winter swimming
+Принимают таблетку | Take a painkiller | aspirin, painkiller
+Едут на дачу | Go to the dacha | dacha
+Встречают рассвет | Watch the sunrise | sunrise
+Обнимаются | Hug | hugs
+Отвечают на поздравления | Answer greetings | reply to messages, messages
+Смотрят «Один дома» | Watch Home Alone | home alone
+Скучают | Get bored | boredom
+Ссорятся | Argue | quarrel
+
+## d12c2
+text: Name a film director
+hint: Count directors of feature and animated films from any country, including actors who directed films themselves (Chaplin, Mikhalkov).
+strip: director, film director, the
+reject: brad pitt
+why: brad pitt = an actor, not a director
+Эльдар Рязанов | Eldar Ryazanov | ryazanov
+Квентин Тарантино | Quentin Tarantino | tarantino
+Леонид Гайдай | Leonid Gaidai | gaidai
+Никита Михалков | Nikita Mikhalkov | mikhalkov
+Стивен Спилберг | Steven Spielberg | spielberg
+Андрей Тарковский | Andrei Tarkovsky | tarkovsky
+Кристофер Нолан | Christopher Nolan | nolan
+Джеймс Кэмерон | James Cameron | cameron
+Фёдор Бондарчук | Fyodor Bondarchuk | bondarchuk
+Алексей Балабанов | Aleksei Balabanov | balabanov
+Георгий Данелия | Georgiy Daneliya | daneliya, danelia
+Альфред Хичкок | Alfred Hitchcock | hitchcock
+Стэнли Кубрик | Stanley Kubrick | kubrick
+Мартин Скорсезе | Martin Scorsese | scorsese
+Сергей Эйзенштейн | Sergei Eisenstein | eisenstein
+Владимир Меньшов | Vladimir Menshov | menshov
+Тим Бёртон | Tim Burton | burton
+Андрей Звягинцев | Andrey Zvyagintsev | zvyagintsev
+Чарли Чаплин | Charlie Chaplin | chaplin
+Гай Ричи | Guy Ritchie | ritchie
+Джордж Лукас | George Lucas | lucas
+Фрэнсис Форд Коппола | Francis Ford Coppola | coppola
+Сергей Бондарчук | Sergei Bondarchuk | 
+Федерико Феллини | Federico Fellini | fellini
+Станислав Говорухин | Stanislav Govorukhin | govorukhin
+Андрей Кончаловский | Andrei Konchalovsky | konchalovsky
+Тимур Бекмамбетов | Timur Bekmambetov | bekmambetov
+Питер Джексон | Peter Jackson | 
+Ридли Скотт | Ridley Scott | 
+Хаяо Миядзаки | Hayao Miyazaki | miyazaki
+Вуди Аллен | Woody Allen | 
+Дэвид Линч | David Lynch | lynch
+Уэс Андерсон | Wes Anderson | 
+Дэвид Финчер | David Fincher | fincher
+Люк Бессон | Luc Besson | besson
+Ларс фон Триер | Lars von Trier | von trier
+Акира Куросава | Akira Kurosawa | kurosawa
+Педро Альмодовар | Pedro Almodóvar | almodovar
+Гильермо дель Торо | Guillermo del Toro | del toro
+Дени Вильнёв | Denis Villeneuve | villeneuve
+Эмир Кустурица | Emir Kusturica | kusturica
+Карен Шахназаров | Karen Shakhnazarov | shakhnazarov
+Валерий Тодоровский | Valery Todorovsky | todorovsky
+Алексей Герман | Aleksei German | german
+Кира Муратова | Kira Muratova | muratova
+Лариса Шепитько | Larisa Shepitko | shepitko
+Татьяна Лиознова | Tatyana Lioznova | lioznova
+Марк Захаров | Mark Zakharov | 
+Василий Шукшин | Vasily Shukshin | shukshin
+Ингмар Бергман | Ingmar Bergman | bergman
+Грета Гервиг | Greta Gerwig | gerwig
+Александр Сокуров | Alexander Sokurov | sokurov
+Павел Лунгин | Pavel Lungin | lungin
+Рената Литвинова | Renata Litvinova | litvinova
+Валерия Гай Германика | Valeria Gai Germanika | germanika
+София Коппола | Sofia Coppola | 
+Кэтрин Бигелоу | Kathryn Bigelow | bigelow
+Жан-Люк Годар | Jean-Luc Godard | godard
+Анна Меликян | Anna Melikian | melikian
+Хлоя Чжао | Chloé Zhao | chloe zhao
+
+## d12c3
+text: Name a kind of porridge
+strip: porridge, the
+reject: risotto, muesli, pilaf
+why: risotto = an Italian rice dish, not porridge
+why: muesli = cereal, not porridge
+why: pilaf = a rice dish, not porridge
+Гречневая | Buckwheat | buckwheat porridge, kasha
+Овсяная | Porridge (oats) | oatmeal, oats, porridge
+Манная | Semolina | semolina porridge, cream of wheat
+Рисовая | Rice porridge | rice pudding, congee
+Пшённая | Millet porridge | millet
+Перловая | Pearl barley | barley porridge
+Кукурузная | Cornmeal porridge | grits
+Ячневая | Barley grits | barley
+Гурьевская | Guryev porridge | guriev porridge
+Тыквенная | Pumpkin porridge | pumpkin
+Пшеничная | Wheat porridge | wheat
+Каша из топора | Axe porridge | stone soup
+Молочная | Milk porridge | 
+Дружба | Druzhba (rice and millet) | druzhba
+Булгур | Bulgur | 
+Мамалыга | Mamaliga | mamaliga
+Полента | Polenta | 
+Кутья | Kutia | kutya
+Киноа | Quinoa | 
+Полбяная | Spelt porridge | spelt
+Кускус | Couscous | 
+Гороховая | Pea porridge | pease pudding
+Чечевичная | Lentil porridge | lentils
+Льняная | Flaxseed porridge | flaxseed
+Толокно | Tolokno (oat flour) | tolokno
+Кулеш | Kulesh | 
+Солдатская | Soldier's porridge | porridge with stewed meat
+Берёзовая каша | Birch porridge (a flogging) | birch porridge
+Амарантовая | Amaranth porridge | amaranth
+Саламата | Salamata | 
+
+## d12c4
+text: Name something that can be sticky
+Скотч | Sticky tape | tape, sellotape, duct tape
+Мёд | Honey | 
+Клей | Glue | 
+Жвачка | Chewing gum | gum
+Руки | Hands | fingers, sticky fingers
+Варенье | Jam | 
+Конфета | Sweet | candy, lollipop, toffee
+Сироп | Syrup | 
+Пластырь | Plaster | band-aid, sticking plaster
+Лента от мух | Flypaper | fly tape
+Смола | Resin | sap, tar
+Слайм | Slime | 
+Сгущёнка | Condensed milk | 
+Наклейка | Sticker | stickers, post-it
+Тесто | Dough | 
+Липучка | Velcro | 
+Пот | Sweat | 
+Паутина | Cobweb | spider web
+Сахарная вата | Candy floss | cotton candy
+Пол | Floor | sticky floor
+Стол | Table | 
+Сок | Juice | 
+Блеск для губ | Lip gloss | 
+Кола | Cola | fizzy drink, soda
+Пластилин | Plasticine | 
+Сопли | Snot | 
+Рис | Rice | sticky rice
+Клейстер | Paste | wallpaper paste
+Ловушка для насекомых | Insect trap | glue trap
+Нектар | Nectar | 
+Росянка | Sundew | 
+Пиво | Beer | 
+Финики | Dates | 
+Крем | Cream | 
+Слизь | Slime (snail) | mucus
+Грязь | Mud | 
+Лак | Varnish | nail polish
+Страх | Fear | 
+Взгляд | Gaze | stare
+Лист | Leaf | young leaves
+
+## d12c5
+text: Name a poem many people know by heart
+note: Title or first line
+hint: Count poems by any poet, including children's poems and excerpts learnt as separate poems (the Lukomorye prologue, Tatyana's letter). A first line is fine.
+strip: poem, verse, the
+У лукоморья дуб зелёный | By the curved seashore an oak stands green | lukomorye, ruslan and ludmila
+Я помню чудное мгновенье | I remember a wonderful moment | to kern
+Бородино | Borodino | 
+Зимнее утро | Winter Morning | frost and sun
+Наша Таня громко плачет | Our Tanya is crying loudly | the ball
+В лесу родилась ёлочка | A little fir tree was born in the forest | the little fir tree
+Белая берёза | White birch | the birch, birch
+Мой дядя самых честных правил | My uncle, man of firm convictions | eugene onegin
+Парус | The Sail | a lonely sail is gleaming white
+Я вас любил | I loved you | i loved you once
+Умом Россию не понять | Russia cannot be understood with the mind | 
+Весенняя гроза | Spring Thunderstorm | i love a storm in early may
+Зимний вечер | Winter Evening | a storm covers the sky with darkness
+Идёт бычок, качается | The little bull walks swaying | the bull
+Ночь, улица, фонарь, аптека | Night, street, lamp, drugstore | night street lamp pharmacy
+Жди меня | Wait for Me | 
+Письмо Татьяны | Tatyana's Letter | i write to you
+Уронили мишку на пол | They dropped the teddy on the floor | the teddy bear
+Зайку бросила хозяйка | The bunny was left by its owner | the bunny
+Мне нравится, что вы больны не мной | I like that you are not obsessed with me | 
+Письмо матери | Letter to Mother | 
+Зимняя ночь | Winter Night | a candle burned on the table
+Что такое хорошо и что такое плохо | What Is Good and What Is Bad | 
+Утёс | The Cliff | 
+Узник | The Prisoner | 
+Стихи о советском паспорте | Verses about the Soviet Passport | 
+Я памятник себе воздвиг нерукотворный | I have raised a monument not made by hands | exegi monumentum
+Дядя Стёпа | Uncle Styopa | 
+Мойдодыр | Moidodyr | 
+Телефон | The Telephone | 
+Тучи | Clouds | 
+Смерть поэта | Death of the Poet | 
+Однажды в студёную зимнюю пору | Once in the Freezing Winter Season | little man the size of a fingernail
+Выхожу один я на дорогу | Alone I Set Out on the Road | 
+Не жалею, не зову, не плачу | I Do Not Regret, I Do Not Call, I Do Not Cry | 
+Шаганэ ты моя, Шаганэ | Shagane, My Shagane | shagane
+Зима! Крестьянин, торжествуя | Winter! The peasant, triumphant | 
+Послушайте! | Listen! | 
+Есть женщины в русских селеньях | There Are Women in Russian Villages | 
+Железная дорога | The Railway | 
+Незнакомка | The Stranger | 
+Я встретил вас | I Met You | 
+Сероглазый король | The Grey-Eyed King | 
+Я убит подо Ржевом | I Was Killed near Rzhev | 
+Не выходи из комнаты | Don't Leave the Room | 
+Быть знаменитым некрасиво | It Is Not Becoming to Be Famous | 
+Пророк | The Prophet | 
+Анчар | The Upas Tree | 
+Silentium! | Silentium! | 
+Детство | Childhood (Here Is My Village) | here is my village
+Весна | Spring (The Grass Is Turning Green) | the grass is turning green
+Я пришёл к тебе с приветом | I Came to You with Greetings | 
+Шёпот, робкое дыханье | Whisper, Timid Breathing | 
+Если | If (Kipling) | if
+Ворон | The Raven | 
+Сонет 66 | Sonnet 66 | 
+Гамлет | Hamlet (Pasternak) | the hum died down
+
+## d12c6
+text: Name something every Russian town has
+reject: kremlin, metro, underground
+why: kremlin = far from every town has a kremlin
+why: metro = only a few cities have a metro
+why: underground = only a few cities have a metro
+Памятник Ленину | Lenin statue | lenin, lenin monument
+Улица Ленина | Lenin Street | 
+Пятёрочка | Pyaterochka (supermarket) | pyaterochka
+Сбербанк | Sberbank | sber
+Администрация | Town hall | city hall, administration
+Вечный огонь | Eternal flame | 
+Ямы на дорогах | Potholes | bad roads
+Школа | School | 
+Больница | Hospital | clinic
+Почта | Post office | russian post
+Церковь | Church | cathedral
+Вокзал | Station | railway station, bus station
+Парк | Park | 
+Магнит | Magnit (supermarket) | magnit
+Пункт выдачи | Parcel pickup point | wildberries, ozon
+Аптека | Pharmacy | chemist
+Полиция | Police station | police
+Дом культуры | House of Culture | culture house
+Торговый центр | Shopping centre | mall, shopping mall
+Хрущёвки | Khrushchyovkas | khrushchyovka, prefab blocks
+Шаурма | Shawarma | 
+Красное и Белое | Krasnoe & Beloe (liquor store) | krasnoe i beloe
+Центральная площадь | Central square | main square, lenin square
+Улица Мира | Mira Street | peace street
+Улица Гагарина | Gagarin Street | 
+Советская улица | Sovetskaya Street | soviet street
+Улица Пушкина | Pushkin Street | 
+Суши | Sushi bar | sushi
+ЗАГС | Registry office | registry
+Рынок | Market | 
+МФЦ | One-stop public service centre | mfc
+Военкомат | Military enlistment office | draft office
+Fix Price | Fix Price | 
+Кинотеатр | Cinema | 
+Стадион | Stadium | 
+Кладбище | Cemetery | 
+Библиотека | Library | 
+Детский сад | Kindergarten | 
+Вкусно и точка | Vkusno i tochka (former McDonald's) | mcdonald's
+Бабушки у подъезда | Grannies on the bench | grannies
+Голуби | Pigeons | 
+Бродячие собаки | Stray dogs | 
+Пробки | Traffic jams | 
+Гаражи | Garages | 
+Гопники | Gopniks | 
+Мэр | Mayor | 
+Доска почёта | Board of honour | 
+Ларёк | Kiosk | 
+Лужи | Puddles | 
+Набережная | Embankment | 
+
+## d12c7
+text: Name something left over after a party
+Грязная посуда | Dirty dishes | dishes, washing up
+Салаты | Leftover salads | leftovers, food
+Мусор | Rubbish | trash, garbage
+Пустые бутылки | Empty bottles | bottles
+Похмелье | Hangover | headache
+Воспоминания | Memories | memory
+Фотографии | Photos | pictures, videos
+Конфетти | Confetti | 
+Подарки | Presents | gifts
+Воздушные шары | Balloons | 
+Усталость | Tiredness | fatigue, exhaustion
+Беспорядок | Mess | 
+Ёлка | Christmas tree | tree
+Лишний вес | Extra weight | extra pounds
+Мишура | Tinsel | 
+Торт | Cake | 
+Долги | Debts | 
+Пустой кошелёк | Empty wallet | no money
+Цветы | Flowers | bouquet
+Мандариновые корки | Tangerine peel | peel
+Обёрточная бумага | Wrapping paper | packaging
+Серпантин | Streamers | 
+Пятна на скатерти | Stains on the tablecloth | stains
+Недопитое шампанское | Leftover champagne | champagne
+Конфеты | Sweets | candy
+Грусть | Sadness | emptiness
+Гости | Guests | sleeping guests
+Окурки | Cigarette butts | 
+Хлопушки | Party poppers | 
+Гильзы от петард | Spent fireworks | firecrackers
+Открытки | Cards | greeting cards
+Свечи | Candles | 
+Пластиковые стаканы | Plastic cups | paper plates
+Тишина | Silence | quiet
+Стыд | Shame | embarrassment
+Новые знакомства | New acquaintances | new friends
+Синяки | Bruises | 
+Колпаки | Party hats | 
+Хлеб | Bread | 
+Злые соседи | Angry neighbours | neighbours

@@ -1,0 +1,924 @@
+# English layer for content/days/day6.json (written by scripts/gen_day6.py; format: see day0_en.txt).
+
+## d6r1
+text: Name a sauce
+hint: Count sauces, dressings and gravies of any cuisine, including thick ones (mustard, horseradish, adjika, guacamole) and sweet ones (chocolate, caramel). Brands (Heinz) and dry seasonings (salt, pepper) do not count.
+strip: sauce, the
+reject: salt, pepper, spices, oil, heinz
+why: salt = a seasoning, not a sauce
+why: pepper = a spice, not a sauce
+why: spices = spices, not a sauce
+why: oil = a fat, not a sauce; cream sauce counts
+why: heinz = a brand; name the sauce itself
+golden: Lea & Perrins lore says the first barrel was thought inedible and left in the basement; tasted again 18 months later, the fermented sauce had mellowed and become palatable
+Кетчуп | Ketchup | catsup
+Майонез | Mayonnaise | mayo
+Соевый | Soy sauce | soy, soya sauce
+Сырный | Cheese sauce | cheese
+Песто | Pesto | 
+Барбекю | Barbecue sauce | bbq, barbecue
+Чесночный | Garlic sauce | garlic
+Тартар | Tartare sauce | tartar sauce, tartare
+Горчица | Mustard | 
+Аджика | Adjika | ajika
+Ткемали | Tkemali | 
+Терияки | Teriyaki | 
+Бешамель | Béchamel | bechamel, white sauce
+Табаско | Tabasco | 
+Томатный | Tomato sauce | tomato
+Сальса | Salsa | 
+Цезарь | Caesar dressing | caesar
+Чили | Chili sauce | chilli sauce, hot sauce
+Кисло-сладкий | Sweet and sour sauce | sweet and sour
+Гуакамоле | Guacamole | 
+Хрен | Horseradish sauce | horseradish
+Болоньезе | Bolognese | bolognese sauce, ragu
+Сливочный | Cream sauce | creamy sauce
+Грибной | Mushroom sauce | 
+Шрирача | Sriracha | 
+Сацебели | Satsebeli | 
+Карбонара | Carbonara | 
+Тысяча островов | Thousand Island | 
+Голландский | Hollandaise | 
+Медово-горчичный | Honey mustard | 
+Подливка | Gravy | 
+Вустерширский | Worcestershire sauce | worcester sauce, worcestershire
+Устричный | Oyster sauce | 
+Наршараб | Narsharab | pomegranate sauce
+Тахини | Tahini | 
+Дзадзики | Tzatziki | 
+Клюквенный | Cranberry sauce | 
+Унаги | Unagi sauce | eel sauce
+Брусничный | Lingonberry sauce | 
+Ранч | Ranch | 
+Беарнский | Béarnaise | bearnaise
+Рыбный | Fish sauce | 
+Шоколадный | Chocolate sauce | 
+Карамельный | Caramel sauce | 
+Кетчунез | Ketchup-mayo | ketchunaise
+Айоли | Aioli | 
+Сациви | Satsivi | 
+Чимичурри | Chimichurri | 
+Ремулад | Rémoulade | remoulade
+Хойсин | Hoisin | 
+Понзу | Ponzu | 
+Демиглас | Demi-glace | demi glace
+Велюте | Velouté | veloute
+Моле | Mole | 
+Хариса | Harissa | 
+Ромеско | Romesco | 
+Камберленд | Cumberland sauce | 
+Гарум | Garum | 
+
+## d6r2
+text: Name a river of the world (not in Russia)
+note: The river must not flow through Russia at all
+hint: Count rivers that do not flow through Russia anywhere, border stretches included. Rivers that rise, flow or end in Russia or on its border (Dnieper, Amur, Ural, Irtysh, Western Dvina, Narva) do not count. Lakes, straits and mythical rivers do not count.
+strip: river, the
+reject: volga, ob, yenisei, lena, don, neva, kama, amur, ussuri, dnieper, dnipro, western dvina, daugava, seversky donets, ural, irtysh, selenga, narva, neman, terek, baikal, victoria, english channel, styx, rio de janeiro
+why: volga = a river of Russia
+why: ob = a river of Russia
+why: yenisei = a river of Russia
+why: lena = a river of Russia
+why: don = a river of Russia
+why: neva = a river of Russia
+why: kama = a river of Russia
+why: amur = it runs along the border of Russia and China
+why: ussuri = it runs along the border of Russia and China
+why: dnieper = it rises in Russia, in Smolensk Oblast
+why: dnipro = it rises in Russia, in Smolensk Oblast
+why: western dvina = it rises in Russia, in Tver Oblast
+why: daugava = it rises in Russia, in Tver Oblast
+why: seversky donets = it rises in Russia, in Belgorod Oblast
+why: ural = it flows through Russia and Kazakhstan
+why: irtysh = it flows through China, Kazakhstan and Russia
+why: selenga = it flows through Mongolia and Russia
+why: narva = it runs along the border of Russia and Estonia
+why: neman = it runs along the border of Russia and Lithuania
+why: terek = it flows through Georgia and Russia
+why: baikal = it is a lake
+why: victoria = it is a lake and a waterfall
+why: english channel = it is a strait
+why: styx = it is a mythical river
+why: rio de janeiro = it is a city, not a river
+golden: the only major river that crosses the equator twice
+Нил | Nile | blue nile, white nile
+Амазонка | Amazon | 
+Миссисипи | Mississippi | 
+Дунай | Danube | 
+Темза | Thames | 
+Сена | Seine | 
+Рейн | Rhine | 
+Янцзы | Yangtze | chang jiang
+Ганг | Ganges | ganga
+Хуанхэ | Yellow River | huang he
+Тигр | Tigris | 
+Евфрат | Euphrates | 
+Миссури | Missouri | 
+Замбези | Zambezi | 
+Иордан | Jordan | 
+Тибр | Tiber | 
+Висла | Vistula | wisla
+Эльба | Elbe | 
+Инд | Indus | 
+Колорадо | Colorado | 
+Меконг | Mekong | 
+Днестр | Dniester | dnister
+Конго | Congo | zaire
+Нигер | Niger | 
+Лимпопо | Limpopo | 
+Влтава | Vltava | moldau
+Луара | Loire | 
+Рона | Rhône | rhone
+По | Po | 
+Рио-Гранде | Rio Grande | 
+Гудзон | Hudson | 
+Ориноко | Orinoco | 
+Сырдарья | Syr Darya | 
+Амударья | Amu Darya | 
+Ниагара | Niagara | 
+Брахмапутра | Brahmaputra | 
+Парана | Paraná | parana
+Одер | Oder | odra
+Шпрее | Spree | 
+Арно | Arno | 
+Тахо | Tagus | tajo, tejo
+Гвадалквивир | Guadalquivir | 
+Майн | Main | 
+Ла-Плата | Río de la Plata | rio de la plata, la plata
+Юкон | Yukon | 
+Святого Лаврентия | Saint Lawrence | st lawrence
+Кура | Kura | 
+Южный Буг | Southern Bug | 
+Припять | Pripyat | prypiat
+Эбро | Ebro | 
+Гаронна | Garonne | 
+Огайо | Ohio | 
+Мозель | Moselle | mosel
+Прут | Prut | 
+Западный Буг | Western Bug | 
+Тиса | Tisza | tisa
+Иравади | Irrawaddy | 
+Оранжевая | Orange River | 
+Дору | Douro | duero
+Сава | Sava | 
+Рио-Негро | Rio Negro | 
+Маккензи | Mackenzie | 
+Потомак | Potomac | 
+Аракс | Aras | araks
+Сенегал | Senegal River | 
+Или | Ili | 
+Маас | Meuse | maas
+Шельда | Scheldt | 
+Сунгари | Songhua | sungari
+Окаванго | Okavango | 
+Шаннон | Shannon | 
+Мадейра | Madeira | 
+Сан-Франсиску | São Francisco | sao francisco
+
+## d6r3
+text: Name something made of glass
+note: Wholly or mostly glass
+hint: Count things made wholly or mostly of glass or crystal: dishes, windows, mirrors, lenses, light bulbs, ornaments, lab glassware, screens, glass fibre. The word glass itself and things of other materials do not count.
+strip: the, a
+reject: sand, diamond, plastic
+why: sand = glass is made from sand, not the other way round
+why: diamond = it is carbon, not glass
+why: plastic = a different material
+golden: a musical instrument of spinning glass bowls, invented by Benjamin Franklin in 1761
+Стакан | Glass | drinking glass, tumbler
+Окно | Window | windows
+Бутылка | Bottle | 
+Зеркало | Mirror | 
+Очки | Glasses | spectacles, eyeglasses
+Ваза | Vase | 
+Банка | Jar | glass jar
+Бокал | Wine glass | goblet
+Лампочка | Light bulb | bulb
+Ёлочные игрушки | Christmas ornaments | baubles, christmas baubles
+Посуда | Glassware | dishes
+Рюмка | Shot glass | shot
+Линза | Lens | lenses
+Витраж | Stained glass | 
+Экран | Screen | display, phone screen
+Аквариум | Aquarium | fish tank
+Бусы | Beads | 
+Тарелка | Plate | 
+Графин | Decanter | carafe
+Колба | Flask | 
+Пробирка | Test tube | 
+Люстра | Chandelier | 
+Чашка | Cup | 
+Дверь | Glass door | door
+Хрусталь | Crystal | crystal glassware
+Кувшин | Jug | pitcher
+Термометр | Thermometer | 
+Статуэтка | Figurine | statuette
+Лобовое стекло | Windscreen | windshield
+Бисер | Seed beads | 
+Стекловата | Glass wool | fibreglass, fiberglass
+Журнальный стол | Glass table | coffee table
+Снежный шар | Snow globe | 
+Флакон | Perfume bottle | phial, vial
+Кружка | Mug | 
+Пепельница | Ashtray | 
+Песочные часы | Hourglass | sand timer
+Объектив | Camera lens | objective lens
+Фары | Headlights | headlight
+Теплица | Greenhouse | 
+Хрустальная туфелька | Glass slipper | cinderella's slipper
+Призма | Prism | 
+Подсвечник | Candlestick | candle holder
+Стеклянные шарики | Marbles | 
+Чайник | Teapot | glass teapot
+Стеклянный глаз | Glass eye | 
+Оптоволокно | Optical fibre | fiber optics, optical fiber
+Мозаика | Mosaic | 
+Шприц | Syringe | 
+Кальян | Hookah | shisha
+Стеклоблоки | Glass blocks | glass brick
+Колокольчик | Bell | 
+Солнечная панель | Solar panel | 
+Муранское стекло | Murano glass | venetian glass
+Креманка | Sundae glass | dessert glass
+Пуговица | Button | 
+Смальта | Smalti | smalt
+Стеклянная гармоника | Glass harmonica | armonica, glass armonica
+
+## d6r4
+text: Name a poet
+note: Any country, any era
+hint: Count anyone known for verse: poets of any country and era, fabulists (Krylov), children's poets (Barto, Marshak), singer-songwriters whose lyrics are published as poetry (Vysotsky, Okudzhava). Writers known only for prose or plays (Dostoevsky, Chekhov) do not count.
+strip: poet, the
+reject: tolstoy, leo tolstoy, dostoevsky, chekhov, bulgakov
+why: tolstoy = which one? The poet is Aleksey Konstantinovich Tolstoy; Leo Tolstoy is known for prose
+why: leo tolstoy = known for prose, not verse
+why: dostoevsky = known for prose, not verse
+why: chekhov = known for prose and plays, not verse
+why: bulgakov = known for prose and plays, not verse
+golden: he called himself the "Chairman of the Globe"
+Пушкин | Pushkin | alexander pushkin
+Лермонтов | Lermontov | mikhail lermontov
+Есенин | Yesenin | esenin, sergei yesenin
+Маяковский | Mayakovsky | vladimir mayakovsky
+Ахматова | Akhmatova | anna akhmatova
+Цветаева | Tsvetaeva | marina tsvetaeva
+Блок | Blok | alexander blok
+Бродский | Brodsky | joseph brodsky
+Тютчев | Tyutchev | fyodor tyutchev
+Некрасов | Nekrasov | nikolai nekrasov
+Фет | Fet | afanasy fet
+Пастернак | Pasternak | boris pasternak
+Мандельштам | Mandelstam | osip mandelstam
+Высоцкий | Vysotsky | vladimir vysotsky
+Гумилёв | Gumilyov | gumilev, nikolai gumilev
+Шекспир | Shakespeare | william shakespeare
+Байрон | Byron | lord byron
+Омар Хайям | Omar Khayyam | khayyam
+Агния Барто | Agniya Barto | barto
+Гомер | Homer | 
+Гёте | Goethe | 
+Чуковский | Chukovsky | korney chukovsky
+Маршак | Marshak | samuil marshak
+Евтушенко | Yevtushenko | evtushenko
+Данте | Dante | dante alighieri
+Крылов | Krylov | ivan krylov
+Михалков | Mikhalkov | sergey mikhalkov
+Вознесенский | Voznesensky | 
+Ахмадулина | Akhmadulina | bella akhmadulina
+Роберт Рождественский | Robert Rozhdestvensky | rozhdestvensky
+Окуджава | Okudzhava | okudzhava, bulat okudzhava
+Твардовский | Tvardovsky | 
+Жуковский | Zhukovsky | vasily zhukovsky
+Державин | Derzhavin | 
+Ломоносов | Lomonosov | 
+Бунин | Bunin | ivan bunin
+Эдгар По | Edgar Allan Poe | poe, edgar poe
+Северянин | Severyanin | igor severyanin
+Бальмонт | Balmont | 
+Брюсов | Bryusov | 
+Заболоцкий | Zabolotsky | 
+Хармс | Kharms | daniil kharms
+Бёрнс | Burns | robert burns
+Асадов | Asadov | 
+Константин Симонов | Konstantin Simonov | simonov
+Грибоедов | Griboyedov | 
+Хлебников | Khlebnikov | velimir khlebnikov
+Петрарка | Petrarch | petrarca
+Киплинг | Kipling | rudyard kipling
+Басё | Basho | matsuo basho
+Гейне | Heine | heinrich heine
+Шиллер | Schiller | 
+Бодлер | Baudelaire | 
+Рембо | Rimbaud | 
+Лорка | Lorca | garcia lorca
+Неруда | Neruda | pablo neruda
+Уитмен | Whitman | walt whitman
+Шевченко | Shevchenko | taras shevchenko
+Расул Гамзатов | Rasul Gamzatov | gamzatov
+Друнина | Drunina | 
+Берггольц | Berggolts | olga bergholz
+Алексей Константинович Толстой | Aleksey Konstantinovich Tolstoy | a k tolstoy
+Вера Полозкова | Vera Polozkova | polozkova
+Рильке | Rilke | rainer maria rilke
+Верлен | Verlaine | 
+Тагор | Tagore | rabindranath tagore
+Шота Руставели | Shota Rustaveli | rustaveli
+Баратынский | Baratynsky | 
+Кольцов | Koltsov | 
+Вергилий | Virgil | vergil
+Тукай | Tukay | gabdulla tukay
+Мицкевич | Mickiewicz | adam mickiewicz
+Леся Украинка | Lesya Ukrainka | 
+Эмили Дикинсон | Emily Dickinson | dickinson
+Овидий | Ovid | 
+Сапфо | Sappho | 
+Руми | Rumi | 
+Низами | Nizami | nizami ganjavi
+Муса Джалиль | Musa Jalil | jalil
+Т. С. Элиот | T. S. Eliot | eliot, ts eliot
+
+## d6r5
+text: Name a Soviet or Russian car (make or model)
+note: Cars, trucks and buses
+hint: Count makes and models of motor vehicles built in the Russian Empire, the USSR (including plants in other republics: Zaporozhets, MAZ, LAZ) and Russia: cars, trucks, buses and popular nicknames of models (Kopeyka, Bukhanka). Foreign makes, tractors, tanks, motorcycles and lunar rovers do not count.
+strip: car, make, model, the
+reject: lunokhod, belarus tractor, t-34, motorcycle
+why: lunokhod = a lunar rover, not a car
+why: belarus tractor = a tractor
+why: t-34 = a tank
+why: motorcycle = a motorcycle, not a car
+golden: in 1912 Nagel's crew drove a Russo-Balt from St Petersburg to Monaco in the Monte Carlo Rally and was the first to reach the finish, although it placed only 9th on points
+Жигули | Zhiguli | 
+Волга | Volga | gaz-21, gaz-24
+Лада | Lada | vaz, avtovaz
+Москвич | Moskvich | azlk
+Нива | Niva | lada niva, lada 4x4
+Запорожец | Zaporozhets | zaz
+УАЗ | UAZ | uaz-469
+КамАЗ | KamAZ | 
+Буханка | Bukhanka (UAZ-452) | uaz-452, loaf
+Победа | Pobeda (GAZ-M20) | gaz-m20
+Чайка | Chaika | chayka, gaz-13, gaz-14
+Газель | GAZelle | gazel
+ГАЗ | GAZ | 
+ЗИЛ | ZIL | zil-130
+Копейка | Kopeyka (VAZ-2101) | vaz-2101
+Девятка | Devyatka (VAZ-2109) | vaz-2109
+Гранта | Lada Granta | granta
+Ока | Oka | vaz-1111
+Семёрка | Semyorka (VAZ-2107) | vaz-2107
+Веста | Lada Vesta | vesta
+Приора | Lada Priora | priora
+Аурус | Aurus | aurus senat
+Шестёрка | Shestyorka (VAZ-2106) | vaz-2106
+Калина | Lada Kalina | kalina
+Восьмёрка | Vosmyorka (VAZ-2108) | vaz-2108
+Десятка | Desyatka (VAZ-2110) | vaz-2110
+Таврия | Tavria | zaz tavria
+ЗИС | ZIS | zis-101
+Урал | Ural (truck) | ural truck
+Патриот | UAZ Patriot | patriot
+ИЖ | Izh | izh kombi
+Пятёрка | Pyatyorka (VAZ-2105) | vaz-2105
+Ларгус | Lada Largus | largus
+Шевроле Нива | Chevrolet Niva | niva travel
+МАЗ | MAZ | 
+БелАЗ | BelAZ | 
+ПАЗ | PAZ | 
+Москвич-412 | Moskvich-412 | 
+Четвёрка | Chetvyorka (VAZ-2104) | vaz-2104
+Лада Икс-Рей | Lada XRAY | xray
+Хантер | UAZ Hunter | hunter
+ГАЗ-69 | GAZ-69 | 
+Соболь | GAZ Sobol | sobol
+КрАЗ | KrAZ | 
+ЛиАЗ | LiAZ | 
+ЛАЗ | LAZ | 
+Москвич-2141 | Moskvich-2141 | aleko
+ГАЗ-66 | GAZ-66 | shishiga
+Тигр | GAZ Tigr | tigr
+ЛуАЗ | LuAZ | luaz-969
+Ё-мобиль | Yo-mobile | yo-mobil, yo mobile
+Маруся | Marussia | marussia motors
+Эволют | Evolute | 
+Руссо-Балт | Russo-Balt | russo balt
+
+## d6r6
+text: Name a language (other than Russian and English)
+note: Living, dead or constructed
+hint: Count human languages: living, dead (Latin, Sanskrit), constructed international ones (Esperanto) and sign languages. Russian and English are excluded by the prompt. Names after a country without its own language (American, Brazilian, Swiss), fictional languages from books and films (Klingon, Elvish) and programming languages do not count.
+strip: language, the
+reject: russian, english, american, mexican, brazilian, austrian, swiss, belgian, canadian, australian, indian, african, klingon, elvish, quenya, sindarin, javascript, morse code, body language
+why: russian = Russian is excluded by the prompt
+why: english = English is excluded by the prompt
+why: american = Americans speak English
+why: mexican = Mexicans speak Spanish
+why: brazilian = Brazilians speak Portuguese
+why: austrian = Austrians speak German
+why: swiss = there is no Swiss language: German, French, Italian and Romansh are spoken there
+why: belgian = there is no Belgian language: Dutch, French and German are spoken there
+why: canadian = Canadians speak English and French
+why: australian = Australians speak English
+why: indian = there is no Indian language: name Hindi, Bengali, Tamil or another language of India
+why: african = there is no African language: name Swahili, Afrikaans, Zulu or another language of Africa
+why: klingon = a fictional language from a film
+why: elvish = a fictional language from a book
+why: quenya = a fictional language from a book
+why: sindarin = a fictional language from a book
+why: javascript = a programming language
+why: morse code = a code, not a language
+why: body language = not a language in the linguistic sense
+golden: Europe's only known language isolate: it is unrelated to any other language
+Испанский | Spanish | castilian
+Французский | French | 
+Немецкий | German | 
+Китайский | Chinese | mandarin, putonghua
+Итальянский | Italian | 
+Японский | Japanese | 
+Арабский | Arabic | 
+Украинский | Ukrainian | 
+Португальский | Portuguese | 
+Корейский | Korean | 
+Турецкий | Turkish | 
+Татарский | Tatar | 
+Белорусский | Belarusian | belarusian language
+Польский | Polish | 
+Латынь | Latin | 
+Хинди | Hindi | 
+Греческий | Greek | modern greek
+Иврит | Hebrew | 
+Казахский | Kazakh | 
+Финский | Finnish | 
+Чешский | Czech | 
+Грузинский | Georgian | 
+Армянский | Armenian | 
+Узбекский | Uzbek | 
+Шведский | Swedish | 
+Нидерландский | Dutch | 
+Эсперанто | Esperanto | 
+Венгерский | Hungarian | 
+Норвежский | Norwegian | 
+Сербский | Serbian | 
+Болгарский | Bulgarian | 
+Персидский | Persian | farsi
+Суахили | Swahili | kiswahili
+Датский | Danish | 
+Румынский | Romanian | moldovan
+Эстонский | Estonian | 
+Латышский | Latvian | 
+Литовский | Lithuanian | 
+Азербайджанский | Azerbaijani | 
+Санскрит | Sanskrit | 
+Древнегреческий | Ancient Greek | 
+Вьетнамский | Vietnamese | 
+Тайский | Thai | 
+Монгольский | Mongolian | 
+Якутский | Yakut | sakha
+Башкирский | Bashkir | 
+Чувашский | Chuvash | 
+Чеченский | Chechen | 
+Идиш | Yiddish | 
+Ирландский | Irish | irish gaelic
+Исландский | Icelandic | 
+Каталанский | Catalan | 
+Индонезийский | Indonesian | 
+Хорватский | Croatian | 
+Таджикский | Tajik | 
+Киргизский | Kyrgyz | 
+Баскский | Basque | euskara
+Малайский | Malay | 
+Урду | Urdu | 
+Бенгальский | Bengali | bangla
+Старославянский | Old Church Slavonic | church slavonic
+Словацкий | Slovak | 
+Туркменский | Turkmen | 
+Тагальский | Tagalog | filipino
+Древнеегипетский | Ancient Egyptian | egyptian
+Албанский | Albanian | 
+Словенский | Slovene | slovenian
+Африкаанс | Afrikaans | 
+Арамейский | Aramaic | 
+Цыганский | Romani | 
+Македонский | Macedonian | 
+Валлийский | Welsh | 
+Пушту | Pashto | 
+Амхарский | Amharic | 
+Кечуа | Quechua | 
+Маори | Maori | te reo maori
+Жестовый язык | Sign language | russian sign language
+Шотландский гэльский | Scottish Gaelic | gaelic
+Навахо | Navajo | 
+
+## d6r7
+text: Name a city that has hosted the Olympic Games (Summer or Winter)
+note: Games already held
+hint: Count cities that hosted the Summer or Winter Olympic Games from 1896 to 2026, Milan and Cortina d'Ampezzo (2026) included. Future hosts (Brisbane 2032), Youth Olympic hosts (Singapore, Nanjing), Universiade and European Games hosts do not count.
+strip: city, the
+reject: brisbane, nice, singapore, nanjing, kazan, minsk, tallinn, pyongyang, new york, madrid, istanbul
+why: brisbane = the 2032 Games are still ahead
+why: nice = the 2030 Games in the French Alps are still ahead
+why: singapore = only the Youth Olympic Games were held there
+why: nanjing = only the Youth Olympic Games were held there
+why: kazan = it hosted the Universiade, not the Olympics
+why: minsk = it hosted the European Games, not the Olympics
+why: tallinn = only the sailing of the 1980 Games was held there; the host city was Moscow
+why: pyongyang = the 2018 Games were held in Pyeongchang, South Korea
+why: new york = it has never hosted the Olympics
+why: madrid = it has never hosted the Olympics
+why: istanbul = it has never hosted the Olympics
+golden: in the 1904 marathon the winner Thomas Hicks was given strychnine with brandy during the race, and Fred Lorz crossed the line first after riding part of the way in a car
+Москва | Moscow | 
+Сочи | Sochi | 
+Лондон | London | 
+Пекин | Beijing | peking
+Токио | Tokyo | 
+Афины | Athens | 
+Париж | Paris | 
+Рио-де-Жанейро | Rio de Janeiro | rio
+Сидней | Sydney | 
+Барселона | Barcelona | 
+Лос-Анджелес | Los Angeles | 
+Ванкувер | Vancouver | 
+Атланта | Atlanta | 
+Сеул | Seoul | 
+Пхёнчхан | Pyeongchang | pyeong chang
+Солт-Лейк-Сити | Salt Lake City | 
+Турин | Turin | torino
+Рим | Rome | 
+Мюнхен | Munich | 
+Монреаль | Montreal | 
+Нагано | Nagano | 
+Берлин | Berlin | 
+Милан | Milan | milano
+Лейк-Плэсид | Lake Placid | 
+Калгари | Calgary | 
+Сараево | Sarajevo | 
+Мехико | Mexico City | 
+Лиллехаммер | Lillehammer | 
+Инсбрук | Innsbruck | 
+Хельсинки | Helsinki | 
+Альбервиль | Albertville | 
+Саппоро | Sapporo | 
+Гренобль | Grenoble | 
+Мельбурн | Melbourne | 
+Стокгольм | Stockholm | 
+Амстердам | Amsterdam | 
+Осло | Oslo | 
+Шамони | Chamonix | 
+Санкт-Мориц | St. Moritz | saint moritz, sankt moritz
+Антверпен | Antwerp | 
+Сент-Луис | St. Louis | saint louis
+Кортина-д'Ампеццо | Cortina d'Ampezzo | cortina
+Гармиш-Партенкирхен | Garmisch-Partenkirchen | garmisch
+Скво-Вэлли | Squaw Valley | palisades tahoe
+
+## d6c1
+text: Name something people keep in the freezer
+Пельмени | Pelmeni | dumplings
+Мясо | Meat | 
+Мороженое | Ice cream | 
+Лёд | Ice | ice cubes
+Овощи | Frozen vegetables | vegetables, veg
+Ягоды | Berries | frozen berries
+Рыба | Fish | 
+Курица | Chicken | 
+Фарш | Mince | minced meat, ground meat
+Вареники | Vareniki | pierogi
+Котлеты | Cutlets | burgers, patties
+Грибы | Mushrooms | 
+Сало | Salo | pork fat, lard
+Масло | Butter | 
+Хлеб | Bread | 
+Водка | Vodka | 
+Зелень | Herbs | dill, parsley
+Блины | Pancakes | blini
+Креветки | Prawns | shrimp
+Пицца | Pizza | frozen pizza
+Фрукты | Fruit | 
+Тесто | Pastry | dough
+Наггетсы | Nuggets | chicken nuggets
+Сосиски | Sausages | 
+Пирожки | Pies | pirozhki
+Голубцы | Cabbage rolls | golubtsy
+Хинкали | Khinkali | 
+Манты | Manti | 
+Бульон | Stock | broth
+Хладоэлемент | Ice pack | cold pack
+Грудное молоко | Breast milk | 
+Кукуруза | Sweetcorn | corn
+Сыр | Cheese | 
+Кофе | Coffee | 
+Торт | Cake | 
+Фаршированные перцы | Stuffed peppers | peppers
+Джинсы | Jeans | 
+Батарейки | Batteries | 
+Кальмары | Squid | 
+Шпинат | Spinach | 
+
+## d6c2
+text: Name a fairy-tale character
+hint: Count characters of folk and literary fairy tales of any country, including fairy-tale novels (Pinocchio, Winnie-the-Pooh, Karlsson). Comic-book superheroes do not count.
+strip: character, hero, heroine, the
+reject: superman, spider-man
+why: superman = a comic-book superhero, not a fairy-tale character
+why: spider-man = a comic-book superhero, not a fairy-tale character
+Колобок | Kolobok | 
+Баба-Яга | Baba Yaga | 
+Иван-дурак | Ivan the Fool | ivan tsarevich, ivanushka
+Золушка | Cinderella | 
+Кощей Бессмертный | Koschei the Deathless | koschei, kashchey
+Красная Шапочка | Little Red Riding Hood | red riding hood
+Емеля | Yemelya | emelya
+Василиса Премудрая | Vasilisa the Wise | vasilisa the beautiful, vasilisa
+Буратино | Buratino | 
+Змей Горыныч | Zmey Gorynych | dragon gorynych
+Снегурочка | Snegurochka | snow maiden
+Морозко | Morozko | father frost, ded moroz
+Белоснежка | Snow White | 
+Дюймовочка | Thumbelina | 
+Алёнушка | Alyonushka | 
+Царевна-лягушка | The Frog Princess | frog princess
+Кот в сапогах | Puss in Boots | 
+Пиноккио | Pinocchio | 
+Мальчик-с-пальчик | Tom Thumb | hop o my thumb
+Русалочка | The Little Mermaid | little mermaid
+Снежная королева | The Snow Queen | snow queen
+Герда | Gerda | 
+Кай | Kai | kay
+Спящая красавица | Sleeping Beauty | 
+Чиполлино | Cipollino | 
+Незнайка | Neznaika | dunno
+Винни-Пух | Winnie-the-Pooh | winnie the pooh, pooh
+Карлсон | Karlsson-on-the-Roof | karlsson, carlson
+Айболит | Doctor Aybolit | aibolit
+Старик Хоттабыч | Old Khottabych | hottabych
+Курочка Ряба | Ryaba the Hen | ryaba
+Серый волк | Grey Wolf | wolf, big bad wolf
+Лиса | Fox | the fox
+Жар-птица | Firebird | 
+Конёк-Горбунок | Humpbacked Horse | the little humpbacked horse
+Царь Салтан | Tsar Saltan | 
+Золотая рыбка | Golden Fish | golden fish, goldfish
+Аладдин | Aladdin | 
+Шрек | Shrek | 
+Алиса | Alice | 
+Питер Пэн | Peter Pan | 
+Гензель и Гретель | Hansel and Gretel | hansel, gretel
+Рапунцель | Rapunzel | 
+Гадкий утёнок | The Ugly Duckling | ugly duckling
+Мойдодыр | Moidodyr | 
+Бармалей | Barmaley | 
+Муха-Цокотуха | Fly-Tsokotukha | the buzzing fly
+Царевна Несмеяна | Princess Nesmeyana | nesmeyana
+Щелкунчик | The Nutcracker | nutcracker
+Синяя Борода | Bluebeard | 
+Балда | Balda | 
+Илья Муромец | Ilya Muromets | 
+Финист Ясный Сокол | Finist the Falcon | finist
+Сивка-Бурка | Sivka-Burka | 
+Али-Баба | Ali Baba | 
+Хозяйка Медной горы | The Mistress of the Copper Mountain | mistress of the copper mountain
+Оле Лукойе | Ole Lukøje | ole lukoje, the sandman
+
+## d6c3
+text: Name something that can be loud
+Музыка | Music | 
+Гром | Thunder | 
+Крик | Scream | shout, shouting
+Смех | Laughter | laugh
+Голос | Voice | 
+Соседи | Neighbours | neighbors, neighbour
+Будильник | Alarm clock | alarm
+Сирена | Siren | 
+Салют | Fireworks | firework
+Взрыв | Explosion | blast
+Дети | Children | kids, child
+Концерт | Concert | gig
+Плач | Crying | a baby crying
+Самолёт | Plane | aeroplane, airplane
+Храп | Snoring | snore
+Дрель | Drill | renovation work
+Поезд | Train | 
+Мотоцикл | Motorbike | motorcycle
+Звонок | Ringing phone | phone ringing, ringtone
+Колонки | Speakers | speaker
+Гудок | Horn | car horn
+Аплодисменты | Applause | 
+Скандал | Row | argument, quarrel
+Выстрел | Gunshot | shot
+Собака | Dog | barking
+Вечеринка | Party | 
+Болельщики | Fans | stadium, crowd
+Пылесос | Vacuum cleaner | hoover
+Барабан | Drum | drums
+Колокол | Bell | 
+Мотор | Engine | motor
+Петух | Rooster | cockerel
+Чих | Sneeze | sneezing
+Хлопок | Bang | clap
+Громкое дело | High-profile case | case
+Заголовок | Headline | 
+Имя | Big name | name
+Заявление | Statement | bold statement
+Свадьба | Wedding | 
+Труба | Trumpet | 
+Рок | Rock | rock music
+Победа | Victory | resounding victory
+
+## d6c4
+text: Name a question relatives ask at a holiday dinner
+hint: Group phrase answers by meaning: "When are you getting married?" and "When's the wedding?" are one answer; "Do you have a boyfriend?" and "Do you have a girlfriend?" are one answer.
+strip: question, the
+Когда свадьба? | When's the wedding? | when are you getting married, when will you get married
+Когда дети? | When are you having kids? | when are the grandchildren coming, when will you have kids
+Как учёба? | How's school? | how are your studies, how is uni
+Как работа? | How's work? | how is work
+Сколько зарабатываешь? | How much do you earn? | what's your salary
+Почему ничего не ешь? | Why aren't you eating? | why are you eating so little
+Есть ли парень? | Are you seeing anyone? | do you have a girlfriend, do you have a boyfriend
+Как дела? | How are you? | how are things
+Положить ещё? | Want some more? | more food, seconds
+Как здоровье? | How's your health? | how are you feeling
+Ты поправился? | Have you put on weight? | gained weight
+Ты похудел? | Have you lost weight? | you're so thin
+Куда поступать будешь? | Where are you going to study? | which university
+Что нового? | What's new? | 
+Какие оценки? | What are your grades like? | how are your grades
+Когда второго? | When are you having a second? | second child
+Почему не звонишь? | Why don't you call? | why don't you ever call
+Кем работаешь? | What do you do? | where do you work
+Почему не пьёшь? | Why aren't you drinking? | are you driving
+Когда квартиру купишь? | When are you buying a flat? | when are you buying a house
+Кем хочешь стать? | What do you want to be? | 
+За что пьём? | What are we drinking to? | who's making a toast
+Где будешь встречать Новый год? | Where are you spending New Year? | 
+Когда приедешь ещё? | When will you visit again? | when are you coming again
+Когда машину купишь? | When are you buying a car? | 
+Когда за ум возьмёшься? | When will you get your act together? | 
+За кого голосовал? | Who did you vote for? | politics
+Сколько платишь за квартиру? | How much is your rent? | 
+Как родители? | How are your parents? | 
+Когда в отпуск? | When's your holiday? | 
+Ты меня уважаешь? | Do you respect me? | 
+Помнишь, каким маленьким был? | Remember when you were little? | 
+Почему без шапки? | Why no hat? | 
+Кто тебя так подстриг? | Who cut your hair like that? | 
+
+## d6c5
+text: Name a famous novel
+hint: Count novels from any country, including a novel in verse (Eugene Onegin), Dead Souls and novel series (Harry Potter, The Lord of the Rings). Short stories, novellas and plays do not count.
+strip: novel, book, the
+reject: mumu, the overcoat, the government inspector, woe from wit, hamlet, romeo and juliet, the little prince, heart of a dog
+why: mumu = a short story
+why: the overcoat = a novella
+why: the government inspector = a play
+why: woe from wit = a play
+why: hamlet = a play
+why: romeo and juliet = a play
+why: the little prince = a novella
+why: heart of a dog = a novella
+Война и мир | War and Peace | 
+Преступление и наказание | Crime and Punishment | 
+Мастер и Маргарита | The Master and Margarita | 
+Анна Каренина | Anna Karenina | 
+Евгений Онегин | Eugene Onegin | 
+Отцы и дети | Fathers and Sons | 
+Идиот | The Idiot | 
+Герой нашего времени | A Hero of Our Time | 
+1984 | Nineteen Eighty-Four | 
+Гарри Поттер | Harry Potter | 
+Унесённые ветром | Gone with the Wind | 
+Гордость и предубеждение | Pride and Prejudice | 
+Мёртвые души | Dead Souls | 
+Три мушкетёра | The Three Musketeers | 
+Граф Монте-Кристо | The Count of Monte Cristo | 
+Братья Карамазовы | The Brothers Karamazov | 
+Тихий Дон | And Quiet Flows the Don | quiet flows the don
+Мартин Иден | Martin Eden | 
+Сто лет одиночества | One Hundred Years of Solitude | 
+Обломов | Oblomov | 
+Доктор Живаго | Doctor Zhivago | 
+Великий Гэтсби | The Great Gatsby | 
+Над пропастью во ржи | The Catcher in the Rye | 
+Капитанская дочка | The Captain's Daughter | 
+Двенадцать стульев | The Twelve Chairs | 
+Властелин колец | The Lord of the Rings | 
+Портрет Дориана Грея | The Picture of Dorian Gray | 
+Джейн Эйр | Jane Eyre | 
+Отверженные | Les Misérables | les miserables
+Собор Парижской Богоматери | The Hunchback of Notre-Dame | notre-dame de paris
+Убить пересмешника | To Kill a Mockingbird | 
+Шантарам | Shantaram | 
+Три товарища | Three Comrades | 
+Атлант расправил плечи | Atlas Shrugged | 
+Дон Кихот | Don Quixote | 
+Робинзон Крузо | Robinson Crusoe | 
+Белая гвардия | The White Guard | 
+Двадцать лет спустя | Twenty Years After | 
+Моби Дик | Moby-Dick | moby dick
+Улисс | Ulysses | 
+Бесы | Demons | the possessed
+Что делать? | What Is to Be Done? | 
+Дракула | Dracula | 
+Франкенштейн | Frankenstein | 
+Финансист | The Financier | 
+Зулейха открывает глаза | Zuleikha | 
+Лолита | Lolita | 
+Парфюмер | Perfume | 
+Маленькие женщины | Little Women | 
+
+## d6c6
+text: Name a game kids played outside in the yard
+strip: game, the
+Прятки | Hide and seek | hide-and-seek
+Догонялки | Tag | tig
+Казаки-разбойники | Cossacks and robbers | cops and robbers
+Классики | Hopscotch | 
+Футбол | Football | soccer
+Вышибалы | Dodgeball | 
+Резиночки | Elastics | french skipping, chinese jump rope
+Жмурки | Blind man's buff | blind man's bluff
+Море волнуется | Statues | sea is rough
+Съедобное-несъедобное | Edible-inedible | 
+Колдунчики | Freeze tag | stuck in the mud
+Цепи кованые | Red rover | chain game
+Войнушка | War games | playing war
+Ножички | Knife game | mumblety-peg, territory
+Испорченный телефон | Chinese whispers | broken telephone, telephone
+Светофор | Colours | colors, traffic lights
+Штандер | Shtander | stander
+Квадрат | Four square | squares
+Скакалка | Skipping rope | jump rope
+Дочки-матери | Playing house | house
+Горячая картошка | Hot potato | 
+Царь горы | King of the hill | 
+Фантики | Wrapper game | sweet wrappers, gum inserts
+Лапта | Lapta | 
+Городки | Gorodki | townlets
+Пионербол | Pioneerball | 
+Бадминтон | Badminton | 
+Секретики | Secret stashes | secrets
+Ручеёк | Stream | brooklet
+Тише едешь, дальше будешь | Red light, green light | grandmother's footsteps
+Бояре | Boyars | 
+Снежки | Snowball fight | snowballs
+Хоккей | Hockey | 
+Али-баба | Ali Baba game | 
+Хали-хало | Hali-halo | 
+Волейбол | Volleyball | 
+Камень, ножницы, бумага | Rock paper scissors | paper scissors stone
+Колечко | Ring game | button button
+Крокодил | Charades | crocodile
+Двенадцать палочек | Twelve sticks | 
+Магазин | Playing shop | shop
+Чижик | Tip-cat | 
+Пристенок | Pitch and toss | penny up the wall
+Лянга | Lyanga | hacky sack
+
+## d6c7
+text: Name a snack people take on a journey
+reject: water, tea, coffee
+why: water = a drink, not a snack
+why: tea = a drink, not a snack
+why: coffee = a drink, not a snack
+Бутерброды | Sandwiches | sandwich
+Яблоко | Apple | apples
+Печенье | Biscuits | cookies, biscuit
+Варёные яйца | Boiled eggs | eggs, hard-boiled eggs
+Шоколадка | Chocolate bar | chocolate
+Орехи | Nuts | 
+Курица | Chicken | roast chicken, chicken legs
+Банан | Banana | bananas
+Пирожки | Pies | pirozhki
+Чипсы | Crisps | chips
+Доширак | Instant noodles | pot noodle, doshirak
+Батончик | Snack bar | protein bar, cereal bar, snickers
+Колбаса | Sausage | salami
+Огурцы | Cucumbers | cucumber
+Сухарики | Croutons | rusks
+Фрукты | Fruit | 
+Помидоры | Tomatoes | tomato
+Сыр | Cheese | 
+Семечки | Sunflower seeds | seeds
+Конфеты | Sweets | candy
+Булочка | Bun | roll
+Мандарины | Tangerines | satsumas, clementines
+Котлеты | Cutlets | patties
+Вафли | Wafers | 
+Сухофрукты | Dried fruit | 
+Шаурма | Shawarma | kebab, doner
+Картошка | Boiled potatoes | potatoes
+Сало | Salo | lard
+Сушки | Sushki | bagels
+Йогурт | Yoghurt | yogurt
+Крекеры | Crackers | 
+Пряники | Gingerbread | pryaniki
+Кекс | Muffin | cupcake
+Хот-дог | Hot dog | 
+Хлебцы | Crispbread | rice cakes
+Морковка | Carrot | carrots
+Пицца | Pizza | 
+Лаваш | Lavash | flatbread
+Виноград | Grapes | 
+Груша | Pear | 

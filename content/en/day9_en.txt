@@ -1,0 +1,912 @@
+# English layer for content/days/day9.json (written by scripts/gen_day9.py; format: see day0_en.txt).
+
+## d9r1
+text: Name a spice
+note: A herb or a blend counts
+hint: Count spices, culinary herbs (fresh or dried: dill, basil, rosemary) and spice blends (curry powder, khmeli suneli, herbes de Provence). Salt, sugar, sauces, vinegar and flavour enhancers do not count.
+strip: spice, the, a
+reject: salt, sugar, vinegar, ketchup, mayonnaise, soy sauce, msg, monosodium glutamate, seasoning
+why: salt = it is a mineral, not a spice
+why: sugar = it is not a spice
+why: vinegar = it is a liquid condiment, not a spice
+why: ketchup = it is a sauce
+why: mayonnaise = it is a sauce
+why: soy sauce = it is a sauce
+why: msg = it is a flavour enhancer, not a spice
+why: monosodium glutamate = it is a flavour enhancer, not a spice
+why: seasoning = which one?
+golden: Europeans nicknamed it "devil's dung" (German Teufelsdreck) for its strong garlicky smell
+Чёрный перец | Black pepper | pepper, peppercorn, peppercorns
+Корица | Cinnamon | 
+Лавровый лист | Bay leaf | bay leaves, laurel
+Гвоздика | Cloves | clove
+Паприка | Paprika | 
+Куркума | Turmeric | 
+Имбирь | Ginger | 
+Кардамон | Cardamom | 
+Ваниль | Vanilla | vanillin
+Мускатный орех | Nutmeg | 
+Кориандр | Coriander | cilantro, coriander seeds
+Зира | Cumin | jeera
+Шафран | Saffron | 
+Бадьян | Star anise | 
+Хмели-сунели | Khmeli suneli | 
+Карри | Curry powder | curry
+Перец чили | Chili pepper | chilli, chili, red pepper
+Тмин | Caraway | caraway seeds
+Горчица | Mustard seeds | mustard
+Душистый перец | Allspice | jamaica pepper
+Укроп | Dill | 
+Базилик | Basil | 
+Орегано | Oregano | 
+Розмарин | Rosemary | 
+Чеснок | Garlic | garlic powder
+Тимьян | Thyme | 
+Анис | Anise | aniseed
+Кайенский перец | Cayenne pepper | cayenne
+Прованские травы | Herbes de Provence | 
+Майоран | Marjoram | 
+Сумах | Sumac | 
+Фенхель | Fennel seeds | fennel
+Хрен | Horseradish | 
+Васаби | Wasabi | 
+Мята | Mint | 
+Розовый перец | Pink pepper | pink peppercorns
+Эстрагон | Tarragon | 
+Петрушка | Parsley | 
+Гарам масала | Garam masala | 
+Уцхо-сунели | Utskho suneli | blue fenugreek
+Пажитник | Fenugreek | 
+Нигелла | Nigella | black cumin, kalonji
+Смесь пяти специй | Five-spice powder | chinese five spice, five spice
+Лемонграсс | Lemongrass | 
+Калган | Galangal | 
+Шалфей | Sage | 
+Мелисса | Lemon balm | 
+Кунжут | Sesame | sesame seeds
+Асафетида | Asafoetida | asafetida, hing
+Махлеб | Mahlab | mahaleb
+Мастика | Mastic | mastiha
+Ажгон | Ajwain | carom seeds
+Амчур | Amchur | amchoor, mango powder
+Солодка | Liquorice root | licorice, liquorice
+Бобы тонка | Tonka bean | tonka
+
+## d9r2
+text: Name a sea
+note: Any sea on Earth (or the Moon)
+hint: Count seas of the Earth, including inland and salt lakes traditionally called seas (Caspian, Dead, Aral, Galilee), and seas on the Moon (Sea of Tranquillity). Oceans, gulfs, straits and lakes not called seas (Baikal, Ladoga) do not count.
+strip: sea, the
+reject: pacific ocean, atlantic ocean, indian ocean, arctic ocean, southern ocean, lake baikal, lake ladoga, gulf of mexico, persian gulf, bay of biscay, gulf of finland, english channel, bosphorus, strait of gibraltar
+why: pacific ocean = it is an ocean
+why: atlantic ocean = it is an ocean
+why: indian ocean = it is an ocean
+why: arctic ocean = it is an ocean
+why: southern ocean = it is an ocean
+why: lake baikal = it is a lake
+why: lake ladoga = it is a lake
+why: gulf of mexico = it is a gulf
+why: persian gulf = it is a gulf
+why: bay of biscay = it is a bay
+why: gulf of finland = it is a gulf
+why: english channel = it is a strait
+why: bosphorus = it is a strait
+why: strait of gibraltar = it is a strait
+golden: in 2022 Shackleton's ship Endurance, lost in 1915, was found on its floor 3,008 metres down, still almost intact
+Чёрное море | Black Sea | 
+Средиземное море | Mediterranean Sea | mediterranean
+Балтийское море | Baltic Sea | baltic
+Красное море | Red Sea | 
+Каспийское море | Caspian Sea | caspian
+Азовское море | Sea of Azov | azov sea
+Белое море | White Sea | 
+Японское море | Sea of Japan | east sea
+Мёртвое море | Dead Sea | 
+Карибское море | Caribbean Sea | caribbean
+Баренцево море | Barents Sea | 
+Северное море | North Sea | 
+Охотское море | Sea of Okhotsk | okhotsk sea
+Берингово море | Bering Sea | 
+Эгейское море | Aegean Sea | 
+Адриатическое море | Adriatic Sea | adriatic
+Карское море | Kara Sea | 
+Море Лаптевых | Laptev Sea | 
+Восточно-Сибирское море | East Siberian Sea | 
+Чукотское море | Chukchi Sea | 
+Мраморное море | Sea of Marmara | marmara sea
+Аравийское море | Arabian Sea | 
+Жёлтое море | Yellow Sea | 
+Южно-Китайское море | South China Sea | 
+Ионическое море | Ionian Sea | 
+Аральское море | Aral Sea | 
+Саргассово море | Sargasso Sea | 
+Тирренское море | Tyrrhenian Sea | 
+Норвежское море | Norwegian Sea | 
+Лигурийское море | Ligurian Sea | 
+Восточно-Китайское море | East China Sea | 
+Коралловое море | Coral Sea | 
+Ирландское море | Irish Sea | 
+Филиппинское море | Philippine Sea | 
+Тасманово море | Tasman Sea | 
+Гренландское море | Greenland Sea | 
+Галилейское море | Sea of Galilee | lake kinneret, lake tiberias
+Андаманское море | Andaman Sea | 
+Печорское море | Pechora Sea | 
+Яванское море | Java Sea | 
+Море Уэдделла | Weddell Sea | 
+Море Росса | Ross Sea | 
+Кельтское море | Celtic Sea | 
+Балеарское море | Balearic Sea | 
+Тиморское море | Timor Sea | 
+Арафурское море | Arafura Sea | 
+Море Лабрадор | Labrador Sea | 
+Море Бофорта | Beaufort Sea | 
+Море Спокойствия | Sea of Tranquillity | mare tranquillitatis, sea of tranquility
+Море Сулавеси | Celebes Sea | sulawesi sea
+Море Сулу | Sulu Sea | 
+Море Банда | Banda Sea | 
+Море Беллинсгаузена | Bellingshausen Sea | 
+Море Амундсена | Amundsen Sea | 
+Критское море | Sea of Crete | cretan sea
+Ваттовое море | Wadden Sea | 
+Море Альборан | Alboran Sea | 
+Внутреннее Японское море | Seto Inland Sea | 
+
+## d9r3
+text: Name a palindrome word (reads the same both ways)
+note: Any language, one word
+hint: Count words of any language that read the same left to right and right to left (level, kayak, Russian shalash), including names (Anna, Hannah) and interjections (wow). Palindrome phrases ("A man, a plan, a canal: Panama") do not count: one word is needed. Words that read differently backwards (banana) do not count.
+strip: word, the, a
+reject: palindrome, banana, a man a plan a canal panama, was it a car or a cat i saw, never odd or even
+why: palindrome = the word itself is not a palindrome
+why: banana = backwards it is ananab
+why: a man a plan a canal panama = it is a phrase, one word is needed
+why: was it a car or a cat i saw = it is a phrase, one word is needed
+why: never odd or even = it is a phrase, one word is needed
+golden: Finnish for "soapstone vendor": 19 letters, the longest palindrome word in everyday use according to Guinness World Records
+Шалаш | Shalash (hut) | 
+Казак | Kazak (Cossack) | 
+Потоп | Potop (flood) | 
+Комок | Komok (lump) | 
+Кабак | Kabak (tavern) | 
+Заказ | Zakaz (order) | 
+Радар | Radar | 
+Ротор | Rotor | 
+Наган | Nagan (revolver) | 
+Довод | Dovod (argument) | 
+Топот | Topot (stamping) | 
+Доход | Dokhod (income) | 
+Анна | Anna | 
+Дед | Ded (grandpa) | 
+Поп | Pop | 
+Око | Oko (eye) | 
+Тот | Tot (that one) | 
+Шабаш | Shabash (witches' sabbath) | 
+Мадам | Madam | 
+Летел | Letel (flew) | 
+Кок | Kok (ship's cook) | 
+Шиш | Shish (fig sign) | 
+Тут | Tut (here) | 
+Ротатор | Rotator | 
+Оно | Ono (it) | 
+Ого | Ogo (wow) | 
+Ага | Aga (aha) | 
+Угу | Ugu (uh-huh) | 
+Боб | Bob | 
+Мим | Mim (mime) | 
+Пуп | Pup (navel) | 
+Алла | Alla | 
+Нежен | Nezhen (is tender) | 
+Мем | Mem (meme) | 
+Ара | Ara (macaw) | 
+Иди | Idi (go) | 
+Ада | Ada | 
+Отто | Otto | 
+Зараз | Zaraz (at once) | 
+Тартрат | Tartrat (tartrate) | 
+Репер | Reper (survey mark) | 
+Level | Level | 
+Kayak | Kayak | 
+Racecar | Racecar | 
+Noon | Noon | 
+Wow | Wow | 
+Civic | Civic | 
+Mom | Mom | 
+Dad | Dad | 
+Tenet | Tenet | 
+Refer | Refer | 
+Stats | Stats | 
+Deed | Deed | 
+Eye | Eye | 
+Redder | Redder | 
+Reviver | Reviver | 
+Deified | Deified | 
+Minim | Minim | 
+Hannah | Hannah | 
+Tattarrattat | Tattarrattat | 
+Сайппуакивикауппиас | Saippuakivikauppias | 
+
+## d9r4
+text: Name a character from a Disney or Pixar cartoon
+note: Side characters and villains count
+hint: Count characters of Disney and Pixar feature films, shorts and animated series (DuckTales, Chip 'n Dale: Rescue Rangers), including side characters and villains. Film titles without a character's name (The Lion King, Cars) and characters from other studios (Shrek, Tom and Jerry, SpongeBob) do not count.
+strip: character, the
+reject: the lion king, frozen, cars, toy story, inside out, up, monsters inc, zootopia, shrek, kung fu panda, minions, tom and jerry, bugs bunny, spongebob, cheburashka
+why: the lion king = it is a film title; name a character, e.g. Simba
+why: frozen = it is a film title; name a character, e.g. Elsa
+why: cars = it is a film title; name a character, e.g. Lightning McQueen
+why: toy story = it is a film title; name a character, e.g. Woody
+why: inside out = it is a film title; name a character, e.g. Joy
+why: up = it is a film title; name a character, e.g. Carl
+why: monsters inc = it is a film title; name a character, e.g. Mike
+why: zootopia = it is a film title; name a character, e.g. Judy Hopps
+why: shrek = it is DreamWorks
+why: kung fu panda = it is DreamWorks
+why: minions = it is Illumination
+why: tom and jerry = it is MGM and Warner Bros.
+why: bugs bunny = it is Warner Bros.
+why: spongebob = it is Nickelodeon
+why: cheburashka = it is Soyuzmultfilm
+golden: Walt Disney created him in 1927, but Universal kept the rights; in 2006 Disney traded sportscaster Al Michaels to get him back
+Микки Маус | Mickey Mouse | mickey
+Симба | Simba | 
+Эльза | Elsa | 
+Золушка | Cinderella | 
+Белоснежка | Snow White | 
+Ариэль | Ariel | the little mermaid, little mermaid
+Аладдин | Aladdin | 
+Базз Лайтер | Buzz Lightyear | buzz
+Вуди | Woody | sheriff woody
+Немо | Nemo | 
+Дональд Дак | Donald Duck | donald
+Олаф | Olaf | 
+Стич | Stitch | 
+Молния Маккуин | Lightning McQueen | mcqueen
+Анна | Anna | 
+Минни Маус | Minnie Mouse | minnie
+Гуфи | Goofy | 
+Рапунцель | Rapunzel | 
+Винни-Пух | Winnie the Pooh | pooh
+Скрудж Макдак | Scrooge McDuck | scrooge
+Плуто | Pluto | 
+Пиноккио | Pinocchio | 
+Питер Пэн | Peter Pan | 
+Моана | Moana | vaiana
+Тимон | Timon | 
+Пумба | Pumbaa | 
+Мулан | Mulan | 
+Дамбо | Dumbo | 
+Бэмби | Bambi | 
+Чип | Chip | 
+Дейл | Dale | 
+Дори | Dory | 
+Валл-И | WALL-E | 
+Джинн | Genie | 
+Жасмин | Jasmine | princess jasmine
+Белль | Belle | 
+Покахонтас | Pocahontas | 
+Майк Вазовски | Mike Wazowski | mike
+Салли | Sulley | james p sullivan, sully
+Чудовище | The Beast | beast
+Маугли | Mowgli | 
+Балу | Baloo | 
+Тарзан | Tarzan | 
+Геркулес | Hercules | 
+Скар | Scar | 
+Муфаса | Mufasa | 
+Реми | Remy | 
+Лило | Lilo | 
+Джуди Хопс | Judy Hopps | judy
+Ник Уайлд | Nick Wilde | 
+Круэлла | Cruella de Vil | cruella
+Малефисента | Maleficent | 
+Аврора | Aurora | sleeping beauty
+Динь-Динь | Tinker Bell | tinkerbell
+Капитан Крюк | Captain Hook | hook
+Мистер Исключительный | Mr. Incredible | bob parr
+Мерида | Merida | 
+Алиса | Alice | 
+Урсула | Ursula | 
+Джафар | Jafar | 
+Тиана | Tiana | 
+Бэймакс | Baymax | 
+Ральф | Wreck-It Ralph | ralph
+Радость | Joy | 
+Пятачок | Piglet | 
+Печаль | Sadness | 
+Чеширский кот | Cheshire Cat | 
+Чёрный Плащ | Darkwing Duck | 
+Билли, Вилли и Дилли | Huey, Dewey and Louie | huey dewey and louie
+Мирабель | Mirabel | 
+Мигель | Miguel | 
+Карл Фредриксен | Carl Fredricksen | carl
+Флинн Райдер | Flynn Rider | eugene
+Эдна Мод | Edna Mode | edna
+Пит | Pete | black pete
+Лука | Luca | 
+Рая | Raya | 
+Кролик Освальд | Oswald the Lucky Rabbit | oswald
+
+## d9r5
+text: Name a unit of measurement
+note: Any quantity, any era
+hint: Count units of any quantity and system: SI and non-SI, old Russian (arshin, pood), imperial (foot, pound), time and information units (hour, byte), joke units (smoot, the "parrots" of the cartoon 38 Parrots). Prefixed units (gigabyte, kilowatt) count. Quantities (length, mass, speed), currencies and instruments do not count.
+strip: unit, the, a
+reject: length, mass, weight, time, speed, temperature, volume, rouble, dollar, euro, ruler, scales, thermometer, tape measure
+why: length = it is a quantity, not a unit
+why: mass = it is a quantity, not a unit
+why: weight = it is a quantity, not a unit
+why: time = it is a quantity, not a unit
+why: speed = it is a quantity, not a unit
+why: temperature = it is a quantity, not a unit
+why: volume = it is a quantity, not a unit
+why: rouble = it is a currency
+why: dollar = it is a currency
+why: euro = it is a currency
+why: ruler = it is an instrument
+why: scales = it is an instrument
+why: thermometer = it is an instrument
+why: tape measure = it is an instrument
+golden: a unit of length equal to the height of MIT student Oliver Smoot: in 1958 the Harvard Bridge measured 364.4 smoots, and Smoot later became president of ISO
+Метр | Metre | meter
+Килограмм | Kilogram | kilo, kg
+Литр | Litre | liter
+Секунда | Second | 
+Грамм | Gram | gramme
+Сантиметр | Centimetre | centimeter, cm
+Километр | Kilometre | kilometer, km
+Градус | Degree | degree celsius, celsius
+Ватт | Watt | kilowatt
+Вольт | Volt | 
+Ампер | Ampere | amp
+Ньютон | Newton | 
+Джоуль | Joule | 
+Тонна | Tonne | ton
+Миля | Mile | 
+Дюйм | Inch | 
+Час | Hour | 
+Минута | Minute | 
+Миллиметр | Millimetre | millimeter, mm
+Паскаль | Pascal | 
+Герц | Hertz | 
+Ом | Ohm | 
+Калория | Calorie | kilocalorie, kcal
+Фут | Foot | feet
+Байт | Byte | kilobyte, megabyte, gigabyte, terabyte
+Кельвин | Kelvin | 
+Фунт | Pound | lb
+Бит | Bit | 
+Моль | Mole | 
+Гектар | Hectare | 
+Сотка | Are | sotka
+Лошадиная сила | Horsepower | 
+Световой год | Light year | light-year
+Ярд | Yard | 
+Пуд | Pood | 
+Аршин | Arshin | 
+Верста | Verst | 
+Сажень | Sazhen | 
+Вершок | Vershok | 
+Год | Year | 
+Карат | Carat | karat
+Узел | Knot | 
+Галлон | Gallon | 
+Баррель | Barrel | 
+Децибел | Decibel | db
+Фаренгейт | Fahrenheit | degree fahrenheit
+Унция | Ounce | oz
+Кандела | Candela | 
+Парсек | Parsec | 
+Морская миля | Nautical mile | 
+Атмосфера | Atmosphere | atm
+Кулон | Coulomb | 
+Рентген | Roentgen | 
+Сутки | Day | 
+Локоть | Cubit | ell
+Неделя | Week | 
+Пинта | Pint | 
+Акр | Acre | 
+Астрономическая единица | Astronomical unit | au
+Ангстрем | Angstrom | 
+Бар | Bar | 
+Фарад | Farad | 
+Тесла | Tesla | 
+Зиверт | Sievert | 
+Люмен | Lumen | 
+Люкс | Lux | 
+Радиан | Radian | 
+Электронвольт | Electronvolt | ev
+Мах | Mach | mach number
+Генри | Henry | 
+Вебер | Weber | 
+Сименс | Siemens | 
+Беккерель | Becquerel | 
+Золотник | Zolotnik | 
+Попугай | Parrot | parrots
+Грей | Gray | 
+Стоун | Stone | 
+Лига | League | 
+Фатом | Fathom | 
+Бушель | Bushel | 
+Стерадиан | Steradian | 
+Катал | Katal | 
+Смут | Smoot | 
+
+## d9r6
+text: Name a region of Russia (republic, krai, oblast, autonomous okrug)
+note: A federal subject
+hint: Count the 83 federal subjects of Russia within internationally recognised borders: republics, krais, oblasts, autonomous okrugs, the Jewish Autonomous Oblast and the federal cities Moscow and Saint Petersburg. Former names of the same region (Perm Oblast, Chita Oblast) count. Abolished okrugs (Komi-Permyak, Taymyr), parts of the country (Siberia, the Urals), Crimea, Sevastopol and occupied regions of Ukraine do not count.
+strip: oblast, krai, republic, autonomous okrug, region, the
+reject: crimea, sevastopol, donetsk oblast, luhansk oblast, zaporizhzhia oblast, kherson oblast, siberia, the urals, caucasus, abkhazia
+why: crimea = under international law it is Ukrainian territory
+why: sevastopol = under international law it is Ukrainian territory
+why: donetsk oblast = under international law it is Ukrainian territory
+why: luhansk oblast = under international law it is Ukrainian territory
+why: zaporizhzhia oblast = under international law it is Ukrainian territory
+why: kherson oblast = under international law it is Ukrainian territory
+why: siberia = it is a part of the country, not a federal subject
+why: the urals = it is a part of the country, not a federal subject
+why: caucasus = it is a part of the country, not a federal subject
+why: abkhazia = not a region of Russia
+golden: its capital Kyzyl has an obelisk marking the "Centre of Asia"
+Московская область | Moscow Oblast | moscow region
+Краснодарский край | Krasnodar Krai | kuban
+Татарстан | Tatarstan | 
+Москва | Moscow | 
+Ленинградская область | Leningrad Oblast | 
+Санкт-Петербург | Saint Petersburg | st petersburg
+Башкортостан | Bashkortostan | bashkiria
+Чечня | Chechnya | chechen republic
+Дагестан | Dagestan | 
+Якутия | Yakutia | sakha
+Свердловская область | Sverdlovsk Oblast | 
+Новосибирская область | Novosibirsk Oblast | 
+Приморский край | Primorsky Krai | primorye
+Камчатский край | Kamchatka Krai | kamchatka
+Карелия | Karelia | 
+Калининградская область | Kaliningrad Oblast | 
+Красноярский край | Krasnoyarsk Krai | 
+Ростовская область | Rostov Oblast | 
+Нижегородская область | Nizhny Novgorod Oblast | 
+Самарская область | Samara Oblast | 
+Алтайский край | Altai Krai | 
+Республика Алтай | Altai Republic | altai
+Хабаровский край | Khabarovsk Krai | 
+Сахалинская область | Sakhalin Oblast | sakhalin
+Бурятия | Buryatia | 
+Чукотский автономный округ | Chukotka | chukotka autonomous okrug
+Мурманская область | Murmansk Oblast | 
+Иркутская область | Irkutsk Oblast | 
+Тульская область | Tula Oblast | 
+Челябинская область | Chelyabinsk Oblast | 
+Ставропольский край | Stavropol Krai | 
+Пермский край | Perm Krai | 
+Воронежская область | Voronezh Oblast | 
+Волгоградская область | Volgograd Oblast | 
+Ярославская область | Yaroslavl Oblast | 
+Тверская область | Tver Oblast | 
+Владимирская область | Vladimir Oblast | 
+Калужская область | Kaluga Oblast | 
+Рязанская область | Ryazan Oblast | 
+Смоленская область | Smolensk Oblast | 
+Архангельская область | Arkhangelsk Oblast | 
+Омская область | Omsk Oblast | 
+Томская область | Tomsk Oblast | 
+Тюменская область | Tyumen Oblast | 
+Кемеровская область | Kemerovo Oblast | kuzbass
+Ханты-Мансийский автономный округ | Khanty-Mansi Autonomous Okrug | yugra, khmao
+Ямало-Ненецкий автономный округ | Yamalo-Nenets Autonomous Okrug | yamal
+Удмуртия | Udmurtia | 
+Чувашия | Chuvashia | 
+Северная Осетия | North Ossetia | alania
+Оренбургская область | Orenburg Oblast | 
+Саратовская область | Saratov Oblast | 
+Астраханская область | Astrakhan Oblast | 
+Белгородская область | Belgorod Oblast | 
+Курская область | Kursk Oblast | 
+Брянская область | Bryansk Oblast | 
+Псковская область | Pskov Oblast | 
+Новгородская область | Novgorod Oblast | 
+Вологодская область | Vologda Oblast | 
+Ивановская область | Ivanovo Oblast | 
+Костромская область | Kostroma Oblast | 
+Мордовия | Mordovia | 
+Коми | Komi Republic | komi
+Калмыкия | Kalmykia | 
+Кабардино-Балкария | Kabardino-Balkaria | 
+Ингушетия | Ingushetia | 
+Адыгея | Adygea | 
+Липецкая область | Lipetsk Oblast | 
+Тамбовская область | Tambov Oblast | 
+Орловская область | Oryol Oblast | 
+Пензенская область | Penza Oblast | 
+Ульяновская область | Ulyanovsk Oblast | 
+Кировская область | Kirov Oblast | 
+Амурская область | Amur Oblast | 
+Магаданская область | Magadan Oblast | kolyma
+Забайкальский край | Zabaykalsky Krai | transbaikalia
+Еврейская автономная область | Jewish Autonomous Oblast | 
+Марий Эл | Mari El | 
+Карачаево-Черкесия | Karachay-Cherkessia | 
+Хакасия | Khakassia | 
+Тыва | Tuva | tyva
+Курганская область | Kurgan Oblast | 
+Ненецкий автономный округ | Nenets Autonomous Okrug | 
+
+## d9r7
+text: Name something that can be square
+hint: Count things that can be square: objects (window, tile, cushion), solid things people call square (box, Rubik's Cube) and phrases with "square" (square metre, square root, square eyes). Things that are usually rectangular (door, A4 sheet) do not count.
+strip: the, a
+reject: rectangle, door, a4 sheet
+why: rectangle = it is a different shape
+why: door = doors are usually rectangular
+why: a4 sheet = it is rectangular
+golden: Japanese farmers grow them in boxes; they are picked unripe, so they are inedible, and cost up to $200
+Окно | Window | 
+Стол | Table | 
+Коробка | Box | cardboard box
+Плитка | Tile | tiles
+Шахматная доска | Chessboard | chess board
+Квадратный метр | Square metre | square meter
+Подушка | Pillow | cushion
+Салфетка | Napkin | serviette
+Клетка в тетради | Square on squared paper | grid square
+Квадратное уравнение | Quadratic equation | 
+Комната | Room | 
+Фотография | Photo | polaroid, photograph
+Квадратный корень | Square root | 
+Платок | Handkerchief | headscarf
+Чёрный квадрат | Black Square | malevich's black square
+Кубик Рубика | Rubik's Cube | rubiks cube, cube
+Квадратные скобки | Square brackets | brackets
+Площадь | Town square | plaza, square
+Картина | Painting | picture
+Шоколадка | Chocolate bar | 
+Тост | Toast | sandwich bread
+Рамка | Frame | picture frame
+Ковёр | Rug | carpet, mat
+Стикер | Sticky note | post-it, sticker
+Табуретка | Stool | 
+Скатерть | Tablecloth | 
+Тумбочка | Bedside table | nightstand
+Вафля | Waffle | wafer
+Кнопка | Button | 
+Пиксель | Pixel | 
+Дом | House | 
+Крекер | Cracker | 
+Клавиша | Key | keyboard key
+QR-код | QR code | 
+Почтовая марка | Postage stamp | stamp
+Часы | Clock | watch
+Квартал | City block | block
+Квадратный подбородок | Square jaw | square chin
+Квадратные глаза | Square eyes | 
+Рафинад | Sugar cube | sugar lump
+Плед | Blanket | throw
+Равиоли | Ravioli | 
+Дискета | Floppy disk | floppy
+Конверт пластинки | Record sleeve | album cover
+Боксёрский ринг | Boxing ring | ring
+Грядка | Garden bed | vegetable bed
+Квадрат в тетрисе | Tetris square | o tetromino
+Бумага для оригами | Origami paper | 
+Брусчатка | Paving stone | cobblestone
+Пост в инстаграме | Instagram post | instagram
+Квадратный трёхчлен | Quadratic trinomial | quadratic polynomial
+Квадратный арбуз | Square watermelon | cube watermelon
+
+## d9c1
+text: Name something you find in a kitchen
+reject: kitchen
+Холодильник | Fridge | refrigerator
+Плита | Cooker | stove, hob
+Стол | Table | kitchen table
+Раковина | Sink | 
+Микроволновка | Microwave | 
+Чайник | Kettle | 
+Посуда | Dishes | crockery
+Сковородка | Frying pan | pan
+Кастрюля | Saucepan | pot
+Нож | Knife | 
+Шкаф | Cupboard | cabinet
+Тарелка | Plate | 
+Духовка | Oven | 
+Стул | Chair | 
+Кружка | Mug | cup
+Ложка | Spoon | 
+Вилка | Fork | 
+Посудомойка | Dishwasher | 
+Мусорное ведро | Bin | rubbish bin, trash can
+Еда | Food | groceries
+Вытяжка | Extractor hood | cooker hood
+Кофемашина | Coffee machine | coffee maker
+Хлебница | Bread bin | 
+Разделочная доска | Chopping board | cutting board
+Блендер | Blender | 
+Тостер | Toaster | 
+Мультиварка | Slow cooker | multicooker
+Табуретка | Stool | 
+Полотенце | Tea towel | towel
+Губка | Sponge | 
+Окно | Window | 
+Половник | Ladle | 
+Тёрка | Grater | 
+Миксер | Mixer | 
+Соль | Salt | 
+Специи | Spices | 
+Хлеб | Bread | 
+Скатерть | Tablecloth | 
+Фартук | Apron | 
+Магниты на холодильнике | Fridge magnets | magnet
+Часы | Clock | 
+Прихватка | Oven glove | pot holder
+Сахарница | Sugar bowl | 
+Кот | Cat | 
+Мама | Mum | mom
+Тараканы | Cockroaches | cockroach
+
+## d9c2
+text: Name a music genre
+strip: genre, music, the
+reject: song, guitar
+why: song = it is not a genre
+why: guitar = it is an instrument
+Рок | Rock | 
+Поп | Pop | 
+Джаз | Jazz | 
+Хип-хоп | Hip hop | rap
+Классическая музыка | Classical music | classical
+Блюз | Blues | 
+Метал | Metal | heavy metal
+Шансон | Chanson | russian chanson
+Электронная музыка | Electronic music | electronic, edm
+Рок-н-ролл | Rock and roll | rock n roll
+Панк | Punk | punk rock
+Регги | Reggae | 
+Кантри | Country | 
+Техно | Techno | 
+Диско | Disco | 
+Фолк | Folk | folk music
+Опера | Opera | 
+R&B | R&B | rhythm and blues, rnb
+Соул | Soul | 
+Фанк | Funk | 
+Хаус | House | 
+Романс | Romance | russian romance
+Эстрада | Estrada | variety
+Кей-поп | K-pop | 
+Транс | Trance | 
+Инди | Indie | indie rock
+Авторская песня | Bard song | singer-songwriter
+Гранж | Grunge | 
+Альтернатива | Alternative | alternative rock
+Фонк | Phonk | 
+Дабстеп | Dubstep | 
+Драм-н-бейс | Drum and bass | dnb
+Эмбиент | Ambient | 
+Госпел | Gospel | 
+Ска | Ska | 
+Трэп | Trap | 
+Сальса | Salsa | latin
+Фламенко | Flamenco | 
+Танго | Tango | 
+Босса-нова | Bossa nova | 
+Вальс | Waltz | 
+Марш | March | 
+Симфоническая музыка | Symphonic music | symphony
+Lo-fi | Lo-fi | 
+Свинг | Swing | 
+Кантри-рок | Country rock | 
+Колыбельная | Lullaby | 
+
+## d9c3
+text: Name something people wish for at New Year
+reject: a wish, wish
+why: a wish = which one?
+why: wish = which one?
+Здоровье | Health | good health
+Любовь | Love | relationship
+Счастье | Happiness | 
+Деньги | Money | wealth, getting rich
+Мир | Peace | world peace
+Работа | A new job | job, work
+Путешествие | Travel | a trip
+Квартира | A flat | apartment
+Машина | A car | car
+Свадьба | Wedding | getting married
+Ребёнок | A baby | children, kids
+Похудеть | Losing weight | lose weight
+Успех | Success | 
+Удача | Luck | good luck
+Семья | Family | 
+Повышение | A promotion | pay rise, raise
+Дом | A house | home
+Мечта | A dream come true | dream
+Чтобы близкие были рядом | Loved ones nearby | loved ones
+Благополучие | Well-being | prosperity
+Переезд | Moving | moving house
+Отпуск | A holiday | vacation
+Сдать экзамены | Passing exams | exams
+Собака | A dog | pet, puppy, kitten
+Телефон | A phone | iphone
+Стабильность | Stability | 
+Спокойствие | Peace of mind | calm
+Друзья | Friends | new friends
+Бросить курить | Quitting smoking | 
+Выучить язык | Learning a language | learning english
+Ремонт | Home renovation | renovation
+Вдохновение | Inspiration | 
+Подарок | A present | presents, gift
+
+## d9c4
+text: Name a fairy tale by Pushkin
+hint: Count Pushkin's verse tales, including the fairy-tale poem Ruslan and Ludmila (its prologue "By the curved seashore" counts as it), the unfinished Tale of the She-Bear, The Bridegroom and Tsar Nikita. The Little Humpbacked Horse (Yershov) and tales by Zhukovsky and Aksakov do not count.
+strip: tale, fairy tale, the
+reject: the little humpbacked horse, the sleeping princess, the scarlet flower, eugene onegin, the captain's daughter, the bronze horseman, puss in boots
+why: the little humpbacked horse = it is by Pyotr Yershov
+why: the sleeping princess = it is by Zhukovsky
+why: the scarlet flower = it is by Aksakov
+why: eugene onegin = it is a novel in verse
+why: the captain's daughter = it is a novella
+why: the bronze horseman = it is a narrative poem
+why: puss in boots = it is by Perrault
+Сказка о рыбаке и рыбке | The Tale of the Fisherman and the Fish | the fisherman and the fish, the golden fish, goldfish
+Сказка о царе Салтане | The Tale of Tsar Saltan | tsar saltan
+Сказка о мёртвой царевне и о семи богатырях | The Tale of the Dead Princess and the Seven Knights | the dead princess, seven knights, the seven bogatyrs
+Сказка о золотом петушке | The Tale of the Golden Cockerel | the golden cockerel
+Сказка о попе и о работнике его Балде | The Tale of the Priest and of His Workman Balda | balda, the priest and his workman
+Руслан и Людмила | Ruslan and Ludmila | ruslan and lyudmila
+Сказка о медведихе | The Tale of the She-Bear | the she-bear
+Жених | The Bridegroom | 
+Царь Никита и сорок его дочерей | Tsar Nikita and His Forty Daughters | tsar nikita
+
+## d9c5
+text: Name a flower
+strip: flower, the
+reject: bouquet
+why: bouquet = which flower?
+Роза | Rose | 
+Ромашка | Daisy | chamomile
+Тюльпан | Tulip | 
+Пион | Peony | 
+Хризантема | Chrysanthemum | 
+Лилия | Lily | 
+Орхидея | Orchid | 
+Гвоздика | Carnation | 
+Подсолнух | Sunflower | 
+Ландыш | Lily of the valley | 
+Василёк | Cornflower | 
+Колокольчик | Bellflower | bluebell
+Одуванчик | Dandelion | 
+Фиалка | Violet | 
+Мак | Poppy | 
+Нарцисс | Daffodil | narcissus
+Сирень | Lilac | 
+Гладиолус | Gladiolus | 
+Астра | Aster | 
+Гербера | Gerbera | 
+Незабудка | Forget-me-not | 
+Подснежник | Snowdrop | 
+Георгин | Dahlia | 
+Ирис | Iris | 
+Мимоза | Mimosa | 
+Лотос | Lotus | 
+Лаванда | Lavender | 
+Гиацинт | Hyacinth | 
+Анютины глазки | Pansy | viola
+Магнолия | Magnolia | 
+Петуния | Petunia | 
+Гортензия | Hydrangea | 
+Герань | Geranium | pelargonium
+Жасмин | Jasmine | 
+Бархатцы | Marigold | tagetes
+Календула | Calendula | pot marigold
+Эдельвейс | Edelweiss | 
+Крокус | Crocus | 
+Азалия | Azalea | 
+Бегония | Begonia | 
+Лютик | Buttercup | 
+Кувшинка | Water lily | 
+Маргаритка | Common daisy | bellis
+Камелия | Camellia | 
+Клевер | Clover | 
+Флокс | Phlox | 
+Львиный зев | Snapdragon | 
+Цикорий | Chicory | 
+Космея | Cosmos | 
+Душистый горошек | Sweet pea | 
+
+## d9c6
+text: Name a filling for pirozhki (small pies)
+strip: filling, with, the
+reject: dough
+why: dough = it is not a filling
+Капуста | Cabbage | 
+Картошка | Potato | potatoes, mashed potato
+Мясо | Meat | mince
+Яблоки | Apple | apples
+Яйцо с луком | Egg and spring onion | egg and onion, egg, onion
+Повидло | Jam | fruit jam
+Рис с яйцом | Rice and egg | rice
+Творог | Curd cheese | cottage cheese, tvorog
+Вишня | Cherry | cherries
+Ливер | Liver | offal
+Грибы | Mushrooms | 
+Курица | Chicken | 
+Мак | Poppy seeds | poppy seed
+Ягоды | Berries | 
+Курага | Dried apricots | 
+Рыба | Fish | 
+Изюм | Raisins | 
+Черника | Blueberries | bilberries
+Сыр | Cheese | 
+Сосиска | Sausage | hot dog
+Сгущёнка | Condensed milk | 
+Брусника | Lingonberries | 
+Клубника | Strawberries | 
+Абрикос | Apricot | apricots
+Щавель | Sorrel | 
+Тыква | Pumpkin | 
+Горох | Peas | pea
+Слива | Plum | plums
+Груша | Pear | 
+Шоколад | Chocolate | 
+Морковь | Carrot | 
+Гречка | Buckwheat | 
+Шпинат | Spinach | 
+Орехи | Nuts | 
+Банан | Banana | 
+
+## d9c7
+text: Name something that can be round
+reject: circle
+why: circle = name something that is round
+Мяч | Ball | 
+Солнце | Sun | 
+Колесо | Wheel | 
+Земля | Earth | planet, the earth
+Луна | Moon | 
+Тарелка | Plate | 
+Часы | Clock | clock face
+Монета | Coin | 
+Арбуз | Watermelon | 
+Апельсин | Orange | 
+Яблоко | Apple | 
+Глобус | Globe | 
+Пицца | Pizza | 
+Воздушный шар | Balloon | 
+Кольцо | Ring | 
+Блин | Pancake | 
+Торт | Cake | 
+Пуговица | Button | 
+Колобок | Kolobok | 
+Стол | Round table | table
+Глаз | Eye | pupil
+Мандарин | Tangerine | mandarin
+Руль | Steering wheel | 
+Ёлочная игрушка | Christmas bauble | bauble
+Пончик | Doughnut | donut
+Бублик | Bagel | bublik
+Диск | CD | disc
+Обруч | Hoop | hula hoop
+Ноль | Zero | number zero
+Буква О | Letter O | 
+Иллюминатор | Porthole | 
+Голова | Head | 
+Лицо | Face | 
+Живот | Belly | tummy
+Сыр | Cheese wheel | cheese
+Кнопка | Button (push) | push button
+Крышка | Lid | 
+Таблетка | Pill | tablet
+Шайба | Puck | 
+Горошина | Pea | 
+Бусина | Bead | beads
+Круглая дата | Round-number anniversary | milestone birthday
+Жемчужина | Pearl | 
+Люк | Manhole cover | manhole
+Круглые сутки | Round the clock | 
+Круглый отличник | Straight-A student | 
+Круглая сумма | Round sum | tidy sum
+Круглый год | All year round | 
+Круглый сирота | Full orphan | 

@@ -1,0 +1,696 @@
+
+## d1r1 Назовите страну Африки  lists=240 S_TOP=0.350 (Египет) sum_raw=1.059 coverage1=1.00 scale=0.878 sum=0.930 bands=[2, 5, 18, 29] golden=Сан-Томе и Принсипи step=15 mentions=0 cand=True
+Египет                   ment=240 pos= 1.00 w=1.00 views= 34140 F=1.00 s= 30.700% step= 2
+Марокко                  ment=240 pos= 3.43 w=1.00 views= 34173 F=0.92 s= 18.100% step= 3
+ЮАР                      ment=240 pos= 3.61 w=0.92 views= 29751 F=0.88 s= 13.600% step= 4
+Эфиопия                  ment=239 pos= 7.01 w=0.86 views= 26399 F=0.73 s=  5.230% step= 6
+Нигерия                  ment=239 pos= 5.96 w=0.78 views= 22748 F=0.72 s=  5.040% step= 6
+Алжир                    ment=233 pos= 6.98 w=0.75 views= 21693 F=0.68 s=  3.710% step= 7
+Кения                    ment=240 pos= 4.88 w=0.47 views= 12927 F=0.61 s=  2.340% step= 8
+Ливия                    ment=170 pos=11.15 w=0.76 views= 21777 F=0.54 s=  1.500% step= 9
+Тунис                    ment=225 pos= 7.67 w=0.45 views= 12520 F=0.51 s=  1.200% step= 9
+Танзания                 ment=214 pos=11.10 w=0.61 views= 16688 F=0.47 s=  0.946% step=10
+Гана                     ment=238 pos= 9.85 w=0.50 views= 13735 F=0.46 s=  0.879% step=10
+Мадагаскар               ment= 67 pos=14.71 w=0.73 views= 20698 F=0.41 s=  0.631% step=10
+Судан                    ment=127 pos=13.06 w=0.58 views= 15838 F=0.39 s=  0.562% step=11
+Маврикий                 ment=  4 pos=15.96 w=0.77 views= 22201 F=0.38 s=  0.544% step=11
+ДР Конго                 ment=  0 pos=16.00 w=0.76 views= 22060 F=0.38 s=  0.533% step=11
+Буркина-Фасо             ment=  0 pos=16.00 w=0.72 views= 20514 F=0.36 s=  0.468% step=11
+Эритрея                  ment=  0 pos=16.00 w=0.67 views= 18712 F=0.34 s=  0.398% step=12
+Сомали                   ment= 22 pos=15.70 w=0.61 views= 16679 F=0.32 s=  0.346% step=12
+Ангола                   ment=119 pos=13.97 w=0.49 views= 13435 F=0.31 s=  0.344% step=12
+Сенегал                  ment=217 pos=12.06 w=0.36 views= 10523 F=0.31 s=  0.338% step=12
+Сейшелы                  ment=  0 pos=16.00 w=0.62 views= 16932 F=0.31 s=  0.333% step=12
+Кот-д'Ивуар              ment=  0 pos=16.00 w=0.61 views= 16670 F=0.31 s=  0.324% step=12
+Мали                     ment= 27 pos=15.69 w=0.56 views= 15184 F=0.29 s=  0.293% step=12
+Кабо-Верде               ment=  0 pos=16.00 w=0.57 views= 15500 F=0.29 s=  0.284% step=12
+Руанда                   ment=  4 pos=15.96 w=0.55 views= 14815 F=0.27 s=  0.265% step=12
+Уганда                   ment=135 pos=14.51 w=0.43 views= 11975 F=0.26 s=  0.249% step=13
+Республика Конго         ment= 27 pos=15.58 w=0.49 views= 13484 F=0.26 s=  0.243% step=13
+Камерун                  ment= 77 pos=14.94 w=0.43 views= 11924 F=0.25 s=  0.225% step=13
+Зимбабве                 ment= 73 pos=15.34 w=0.45 views= 12485 F=0.25 s=  0.224% step=13
+Намибия                  ment= 77 pos=15.07 w=0.43 views= 12075 F=0.25 s=  0.223% step=13
+Нигер                    ment=  0 pos=16.00 w=0.49 views= 13283 F=0.24 s=  0.216% step=13
+Мавритания               ment=  2 pos=15.96 w=0.48 views= 13064 F=0.24 s=  0.211% step=13
+Либерия                  ment=  0 pos=16.00 w=0.43 views= 12003 F=0.22 s=  0.180% step=13
+Южный Судан              ment=  0 pos=16.00 w=0.42 views= 11843 F=0.21 s=  0.176% step=13
+Бурунди                  ment=  0 pos=16.00 w=0.40 views= 11320 F=0.20 s=  0.162% step=13
+Мозамбик                 ment= 47 pos=15.47 w=0.36 views= 10583 F=0.20 s=  0.162% step=13
+Ботсвана                 ment= 14 pos=15.89 w=0.39 views= 11109 F=0.20 s=  0.161% step=13
+Экваториальная Гвинея    ment=  0 pos=16.00 w=0.39 views= 11086 F=0.19 s=  0.157% step=14
+Эсватини                 ment=  0 pos=16.00 w=0.38 views= 10944 F=0.19 s=  0.153% step=14
+Центральноафриканская Ре ment=  0 pos=16.00 w=0.36 views= 10446 F=0.18 s=  0.141% step=14
+Сьерра-Леоне             ment=  0 pos=16.00 w=0.34 views= 10123 F=0.17 s=  0.133% step=14
+Чад                      ment= 14 pos=15.88 w=0.32 views=  9771 F=0.16 s=  0.128% step=14
+Замбия                   ment= 24 pos=15.73 w=0.26 views=  8684 F=0.14 s=  0.108% step=14
+Джибути                  ment=  0 pos=16.00 w=0.26 views=  8823 F=0.13 s=  0.104% step=14  GOLDEN?
+Лесото                   ment=  0 pos=16.00 w=0.26 views=  8680 F=0.13 s=  0.101% step=14  GOLDEN?
+Того                     ment=  0 pos=16.00 w=0.24 views=  8390 F=0.12 s=  0.095% step=15  GOLDEN?
+Гвинея                   ment=  0 pos=16.00 w=0.20 views=  7910 F=0.10 s=  0.086% step=15  GOLDEN?
+Габон                    ment=  0 pos=16.00 w=0.20 views=  7803 F=0.10 s=  0.084% step=15  GOLDEN?
+Бенин                    ment=  0 pos=16.00 w=0.19 views=  7645 F=0.09 s=  0.081% step=15  GOLDEN?
+Сан-Томе и Принсипи      ment=  0 pos=16.00 w=0.14 views=  7074 F=0.07 s=  0.070% step=15  GOLDEN?
+Гамбия                   ment=  0 pos=16.00 w=0.09 views=  6352 F=0.04 s=  0.058% step=15  GOLDEN?
+Гвинея-Бисау             ment=  0 pos=16.00 w=0.05 views=  5995 F=0.03 s=  0.052% step=15  GOLDEN?
+Малави                   ment=  0 pos=16.00 w=0.00 views=  5432 F=0.00 s=  0.044% step=15  GOLDEN?
+Коморы                   ment=  0 pos=16.00 w=0.00 views=  5428 F=0.00 s=  0.044% step=15  GOLDEN?
+
+## d1r2 Назовите слово, которое пришло в русский язык из японского  lists=240 S_TOP=0.350 (Суши) sum_raw=1.378 coverage1=1.00 scale=0.675 sum=0.930 bands=[1, 11, 29, 15] golden=Иваси step=13 mentions=0 cand=False
+Суши                     ment=231 pos= 2.00 w=0.68 views=  5292 F=1.00 s= 23.600% step= 3
+Самурай                  ment=222 pos= 6.44 w=0.80 views=  8850 F=0.89 s= 11.900% step= 4
+Цунами                   ment=214 pos= 7.76 w=0.74 views=  6895 F=0.80 s=  6.450% step= 5
+Карате                   ment=182 pos= 7.80 w=0.73 views=  6473 F=0.79 s=  6.000% step= 6
+Харакири                 ment=161 pos=10.53 w=0.85 views= 10918 F=0.76 s=  4.830% step= 6
+Оригами                  ment=225 pos= 7.45 w=0.57 views=  3410 F=0.71 s=  3.460% step= 7
+Икебана                  ment=240 pos= 6.34 w=0.48 views=  2407 F=0.70 s=  3.310% step= 7
+Аниме                    ment=105 pos=14.35 w=1.00 views= 19758 F=0.69 s=  3.100% step= 7
+Кимоно                   ment=229 pos= 7.22 w=0.51 views=  2658 F=0.68 s=  2.870% step= 7
+Дзюдо                    ment=152 pos=11.71 w=0.79 views=  8411 F=0.67 s=  2.690% step= 7
+Гейша                    ment=152 pos=11.91 w=0.73 views=  6561 F=0.62 s=  1.990% step= 8
+Манга                    ment=105 pos=14.37 w=0.86 views= 11293 F=0.60 s=  1.760% step= 8
+Сакура                   ment= 63 pos=13.00 w=0.74 views=  6774 F=0.58 s=  1.530% step= 9
+Ниндзя                   ment=171 pos=12.29 w=0.69 views=  5497 F=0.58 s=  1.500% step= 9
+Саке                     ment= 88 pos=12.86 w=0.68 views=  5302 F=0.55 s=  1.240% step= 9
+Камикадзе                ment=116 pos=13.50 w=0.68 views=  5453 F=0.53 s=  1.080% step= 9
+Якудза                   ment=  0 pos=16.00 w=0.84 views= 10403 F=0.52 s=  1.040% step= 9
+Бонсай                   ment=118 pos=13.47 w=0.63 views=  4434 F=0.50 s=  0.880% step=10
+Рамен                    ment= 22 pos=15.65 w=0.77 views=  7728 F=0.49 s=  0.849% step=10
+Дзен                     ment= 22 pos=15.29 w=0.74 views=  6927 F=0.49 s=  0.840% step=10
+Сёгун                    ment= 23 pos=15.62 w=0.71 views=  6142 F=0.46 s=  0.680% step=10
+Катана                   ment=  6 pos=15.89 w=0.73 views=  6513 F=0.46 s=  0.670% step=10
+Джиу-джитсу              ment=  6 pos=15.94 w=0.72 views=  6437 F=0.45 s=  0.654% step=10
+Тофу                     ment= 12 pos=15.89 w=0.72 views=  6248 F=0.45 s=  0.644% step=10
+Сумо                     ment= 33 pos=15.20 w=0.67 views=  5144 F=0.45 s=  0.639% step=10
+Умами                    ment=  0 pos=16.00 w=0.72 views=  6222 F=0.44 s=  0.622% step=11
+Юдзу                     ment=  0 pos=16.00 w=0.70 views=  5815 F=0.43 s=  0.581% step=11
+Судоку                   ment=  4 pos=15.97 w=0.67 views=  5182 F=0.42 s=  0.522% step=11
+Васаби                   ment=  4 pos=15.96 w=0.66 views=  5032 F=0.41 s=  0.508% step=11
+Айкидо                   ment= 13 pos=15.71 w=0.62 views=  4201 F=0.40 s=  0.454% step=11
+Ронин                    ment=  8 pos=15.75 w=0.60 views=  3947 F=0.39 s=  0.422% step=11
+Дайкон                   ment=  1 pos=16.00 w=0.61 views=  3986 F=0.38 s=  0.398% step=12
+Кайдзю                   ment=  0 pos=16.00 w=0.58 views=  3656 F=0.36 s=  0.365% step=12
+Татами                   ment=135 pos=12.44 w=0.34 views=  1355 F=0.36 s=  0.355% step=12
+Караоке                  ment= 67 pos=12.88 w=0.36 views=  1483 F=0.35 s=  0.344% step=12
+Сёги                     ment=  4 pos=15.94 w=0.56 views=  3339 F=0.35 s=  0.339% step=12
+Тамагочи                 ment=  8 pos=15.85 w=0.51 views=  2693 F=0.32 s=  0.280% step=12
+Мисо                     ment=  4 pos=15.96 w=0.51 views=  2752 F=0.32 s=  0.278% step=12
+Эмодзи                   ment=  0 pos=16.00 w=0.51 views=  2685 F=0.32 s=  0.268% step=12
+Нэцкэ                    ment=  0 pos=16.00 w=0.51 views=  2655 F=0.31 s=  0.265% step=12
+Хокку                    ment=102 pos=14.12 w=0.38 views=  1576 F=0.31 s=  0.262% step=12
+Ваби-саби                ment=  4 pos=15.96 w=0.48 views=  2422 F=0.30 s=  0.244% step=13
+Сашими                   ment=  3 pos=15.82 w=0.47 views=  2253 F=0.30 s=  0.236% step=13
+Кабуки                   ment=  2 pos=15.98 w=0.46 views=  2247 F=0.29 s=  0.225% step=13
+Иваси                    ment=  0 pos=16.00 w=0.47 views=  2258 F=0.29 s=  0.225% step=13
+Кендо                    ment=  2 pos=15.98 w=0.46 views=  2231 F=0.29 s=  0.223% step=13
+Нори                     ment=  1 pos=15.99 w=0.43 views=  1917 F=0.27 s=  0.192% step=13
+Сюрикен                  ment=  0 pos=16.00 w=0.40 views=  1740 F=0.25 s=  0.173% step=13  GOLDEN?
+Пачинко                  ment=  0 pos=16.00 w=0.40 views=  1715 F=0.25 s=  0.171% step=13  GOLDEN?
+Бэнто                    ment=  0 pos=16.00 w=0.39 views=  1640 F=0.24 s=  0.163% step=13  GOLDEN?
+Кайдзен                  ment=  0 pos=16.00 w=0.38 views=  1624 F=0.24 s=  0.162% step=13  GOLDEN?
+Каваи                    ment=  0 pos=16.00 w=0.37 views=  1556 F=0.23 s=  0.155% step=14  GOLDEN?
+Футон                    ment=  0 pos=16.00 w=0.34 views=  1362 F=0.21 s=  0.136% step=14  GOLDEN?
+Темпура                  ment=  1 pos=16.00 w=0.34 views=  1348 F=0.21 s=  0.134% step=14
+Сэнсэй                   ment=  5 pos=15.95 w=0.16 views=   653 F=0.10 s=  0.066% step=15
+Цуба                     ment=  0 pos=16.00 w=0.00 views=   340 F=0.00 s=  0.034% step=15  GOLDEN?
+
+## d1r3 Назовите супергероя или супергероиню  lists=240 S_TOP=0.180 (Бэтмен) sum_raw=0.575 coverage1=1.00 scale=1.000 sum=0.575 bands=[1, 5, 19, 32] golden=Девушка-белка step=15 mentions=0 cand=True
+Человек-паук             ment=240 pos= 1.97 w=1.00 views= 20319 F=1.00 s= 18.000% step= 3
+Бэтмен                   ment=240 pos= 1.74 w=0.86 views= 12490 F=0.94 s= 12.300% step= 4
+Супермен                 ment=238 pos= 3.43 w=0.71 views=  7406 F=0.80 s=  5.520% step= 6
+Железный человек         ment=240 pos= 3.92 w=0.64 views=  5892 F=0.75 s=  4.090% step= 6
+Халк                     ment=240 pos= 6.35 w=0.60 views=  5023 F=0.64 s=  2.170% step= 8
+Капитан Америка          ment=240 pos= 6.94 w=0.63 views=  5599 F=0.64 s=  2.120% step= 8
+Чудо-женщина             ment=238 pos= 6.01 w=0.41 views=  2605 F=0.55 s=  1.310% step= 9
+Росомаха                 ment=223 pos=10.20 w=0.66 views=  6215 F=0.54 s=  1.200% step= 9
+Тор                      ment=240 pos= 7.31 w=0.35 views=  2168 F=0.48 s=  0.854% step=10
+Дэдпул                   ment=223 pos=12.49 w=0.65 views=  6073 F=0.46 s=  0.738% step=10
+Каратель                 ment=  0 pos=16.00 w=0.80 views= 10189 F=0.41 s=  0.571% step=11
+Флэш                     ment=237 pos= 9.68 w=0.31 views=  1893 F=0.38 s=  0.469% step=11
+Веном                    ment= 57 pos=14.93 w=0.65 views=  6031 F=0.37 s=  0.448% step=11
+Сорвиголова              ment= 39 pos=15.72 w=0.66 views=  6356 F=0.35 s=  0.400% step=11
+Джин Грей                ment=  0 pos=16.00 w=0.68 views=  6655 F=0.35 s=  0.393% step=12
+Доктор Стрэндж           ment= 98 pos=14.72 w=0.53 views=  4058 F=0.32 s=  0.330% step=12
+Циклоп                   ment=  0 pos=16.00 w=0.62 views=  5414 F=0.32 s=  0.328% step=12
+Хеллбой                  ment=  5 pos=15.98 w=0.60 views=  5084 F=0.31 s=  0.311% step=12
+Чёрный Плащ              ment=  0 pos=16.00 w=0.58 views=  4752 F=0.30 s=  0.292% step=12
+Алая ведьма              ment=  3 pos=15.96 w=0.57 views=  4580 F=0.30 s=  0.285% step=12
+Женщина-кошка            ment=  6 pos=15.86 w=0.56 views=  4427 F=0.29 s=  0.282% step=12
+Спаун                    ment= 23 pos=15.86 w=0.55 views=  4329 F=0.29 s=  0.277% step=12
+Призрачный гонщик        ment=  0 pos=16.00 w=0.56 views=  4392 F=0.29 s=  0.273% step=12
+Майлз Моралес            ment=  1 pos=15.98 w=0.55 views=  4337 F=0.29 s=  0.271% step=12
+Блэйд                    ment=  0 pos=16.00 w=0.55 views=  4242 F=0.28 s=  0.265% step=12
+Робин                    ment=  0 pos=16.00 w=0.52 views=  3903 F=0.27 s=  0.246% step=13
+Зелёный Фонарь           ment=123 pos=14.20 w=0.39 views=  2418 F=0.26 s=  0.233% step=13
+Существо                 ment=  0 pos=16.00 w=0.48 views=  3397 F=0.25 s=  0.218% step=13
+Мистер Фантастик         ment=  0 pos=16.00 w=0.47 views=  3199 F=0.24 s=  0.207% step=13
+Аквамен                  ment=185 pos=12.90 w=0.24 views=  1468 F=0.23 s=  0.196% step=13
+Чёрная вдова             ment=193 pos=12.34 w=0.20 views=  1255 F=0.23 s=  0.191% step=13
+Профессор Икс            ment=  0 pos=16.00 w=0.43 views=  2801 F=0.22 s=  0.184% step=13
+Вижн                     ment=  0 pos=16.00 w=0.37 views=  2300 F=0.19 s=  0.155% step=14
+Невидимая леди           ment=  0 pos=16.00 w=0.35 views=  2116 F=0.18 s=  0.144% step=14
+Человек-факел            ment=  0 pos=16.00 w=0.34 views=  2070 F=0.18 s=  0.141% step=14
+Шторм                    ment= 35 pos=15.80 w=0.32 views=  1933 F=0.17 s=  0.138% step=14
+Шазам                    ment= 12 pos=15.88 w=0.31 views=  1848 F=0.16 s=  0.131% step=14
+Сейлор Мун               ment=  0 pos=16.00 w=0.31 views=  1870 F=0.16 s=  0.129% step=14
+Звёздный Лорд            ment=  0 pos=16.00 w=0.30 views=  1827 F=0.16 s=  0.126% step=14
+Чёрная пантера           ment=  7 pos=15.96 w=0.30 views=  1803 F=0.16 s=  0.126% step=14
+Супергёрл                ment=  1 pos=16.00 w=0.30 views=  1792 F=0.15 s=  0.124% step=14
+Бэтгёрл                  ment=  0 pos=16.00 w=0.30 views=  1781 F=0.15 s=  0.123% step=14
+Зимний солдат            ment=  1 pos=16.00 w=0.29 views=  1744 F=0.15 s=  0.121% step=14
+Соколиный глаз           ment= 22 pos=15.77 w=0.22 views=  1382 F=0.12 s=  0.104% step=14
+Грут                     ment=  1 pos=15.99 w=0.24 views=  1436 F=0.12 s=  0.102% step=14
+Ракета                   ment=  0 pos=16.00 w=0.22 views=  1355 F=0.11 s=  0.097% step=15  GOLDEN?
+Гамора                   ment=  4 pos=15.97 w=0.20 views=  1252 F=0.10 s=  0.091% step=15
+Зелёная стрела           ment=  8 pos=15.93 w=0.18 views=  1184 F=0.10 s=  0.088% step=15
+Сокол                    ment=  2 pos=15.99 w=0.16 views=  1118 F=0.08 s=  0.082% step=15
+Бэтвумен                 ment=  0 pos=16.00 w=0.16 views=  1094 F=0.08 s=  0.081% step=15  GOLDEN?
+Капитан Марвел           ment= 18 pos=15.88 w=0.14 views=  1040 F=0.08 s=  0.079% step=15
+Киборг                   ment=  6 pos=15.97 w=0.15 views=  1063 F=0.08 s=  0.079% step=15
+Майор Гром               ment=  0 pos=16.00 w=0.15 views=  1055 F=0.08 s=  0.078% step=15  GOLDEN?
+Девушка-белка            ment=  0 pos=16.00 w=0.10 views=   915 F=0.05 s=  0.069% step=15  GOLDEN?
+Мистер Исключительный    ment=  0 pos=16.00 w=0.02 views=   689 F=0.01 s=  0.054% step=15  GOLDEN?
+Мисс Марвел              ment=  1 pos=16.00 w=0.00 views=   641 F=0.00 s=  0.050% step=15
+Человек-муравей          ment=  2 pos=15.98 w=0.00 views=   636 F=0.00 s=  0.050% step=15
+
+## d1r4 Назовите сыр  lists=240 S_TOP=0.180 (Пармезан) sum_raw=0.822 coverage1=1.00 scale=1.000 sum=0.822 bands=[1, 8, 25, 30] golden=Сент-Мор step=15 mentions=0 cand=True
+Пармезан                 ment=240 pos= 2.50 w=1.00 views=  4367 F=1.00 s= 18.000% step= 3
+Моцарелла                ment=240 pos= 3.82 w=0.91 views=  3133 F=0.91 s= 10.500% step= 4
+Чеддер                   ment=240 pos= 3.62 w=0.85 views=  2460 F=0.88 s=  8.930% step= 5
+Гауда                    ment=240 pos= 3.44 w=0.74 views=  1626 F=0.83 s=  6.620% step= 5
+Камамбер                 ment=228 pos= 7.25 w=0.99 views=  4129 F=0.83 s=  6.440% step= 5
+Бри                      ment=220 pos= 6.99 w=0.80 views=  2077 F=0.74 s=  3.890% step= 7
+Сулугуни                 ment=227 pos=10.38 w=0.91 views=  3093 F=0.68 s=  2.670% step= 7
+Фета                     ment=232 pos= 9.28 w=0.80 views=  2039 F=0.66 s=  2.380% step= 8
+Маасдам                  ment=193 pos=10.70 w=0.80 views=  2049 F=0.61 s=  1.790% step= 8
+Дор блю                  ment=214 pos=10.06 w=0.69 views=  1321 F=0.57 s=  1.420% step= 9
+Рокфор                   ment=149 pos=12.17 w=0.79 views=  1980 F=0.55 s=  1.280% step= 9
+Российский               ment=155 pos= 9.96 w=0.60 views=   961 F=0.53 s=  1.120% step= 9
+Горгонзола               ment= 87 pos=13.79 w=0.85 views=  2511 F=0.53 s=  1.110% step= 9
+Рикотта                  ment=116 pos=14.51 w=0.89 views=  2903 F=0.52 s=  1.080% step= 9
+Адыгейский               ment=154 pos=13.19 w=0.77 views=  1800 F=0.50 s=  0.960% step=10
+Буррата                  ment=  7 pos=15.77 w=0.92 views=  3211 F=0.49 s=  0.904% step=10
+Касу марцу               ment=  0 pos=16.00 w=0.93 views=  3350 F=0.49 s=  0.892% step=10
+Брынза                   ment= 28 pos=15.18 w=0.87 views=  2707 F=0.49 s=  0.888% step=10
+Маскарпоне               ment= 60 pos=14.74 w=0.82 views=  2197 F=0.48 s=  0.820% step=10
+Чечил                    ment= 12 pos=15.93 w=0.86 views=  2565 F=0.46 s=  0.728% step=10
+Страчателла              ment=  0 pos=16.00 w=0.85 views=  2497 F=0.45 s=  0.702% step=10
+Сливочный                ment=  0 pos=16.00 w=0.77 views=  1830 F=0.41 s=  0.545% step=11
+Творожный                ment=  2 pos=15.99 w=0.77 views=  1801 F=0.40 s=  0.539% step=11
+Эмменталь                ment=115 pos=13.98 w=0.62 views=  1050 F=0.40 s=  0.525% step=11
+Халлуми                  ment=  0 pos=16.00 w=0.75 views=  1693 F=0.39 s=  0.511% step=11
+Грюйер                   ment= 17 pos=15.73 w=0.73 views=  1543 F=0.39 s=  0.501% step=11
+Тильзитер                ment= 60 pos=15.16 w=0.68 views=  1309 F=0.39 s=  0.493% step=11
+Раклет                   ment=  0 pos=16.00 w=0.69 views=  1370 F=0.37 s=  0.430% step=11
+Пекорино                 ment= 10 pos=15.89 w=0.67 views=  1258 F=0.36 s=  0.410% step=11
+Плавленый                ment= 19 pos=15.83 w=0.64 views=  1117 F=0.34 s=  0.377% step=12
+Пошехонский              ment= 47 pos=14.78 w=0.54 views=   771 F=0.33 s=  0.347% step=12
+Гран Падано              ment=  2 pos=15.99 w=0.59 views=   919 F=0.31 s=  0.311% step=12
+Скаморца                 ment=  0 pos=16.00 w=0.54 views=   763 F=0.28 s=  0.267% step=12
+Лимбургер                ment=  3 pos=15.98 w=0.53 views=   726 F=0.28 s=  0.257% step=12
+Проволоне                ment=  4 pos=15.93 w=0.49 views=   641 F=0.26 s=  0.235% step=13
+Имеретинский             ment=  0 pos=16.00 w=0.49 views=   622 F=0.26 s=  0.226% step=13
+Мимолет                  ment=  0 pos=16.00 w=0.48 views=   603 F=0.25 s=  0.220% step=13
+Эдам                     ment= 73 pos=14.69 w=0.39 views=   426 F=0.25 s=  0.217% step=13
+Стилтон                  ment=  0 pos=16.00 w=0.43 views=   495 F=0.22 s=  0.187% step=13
+Конте                    ment=  0 pos=16.00 w=0.42 views=   491 F=0.22 s=  0.186% step=13
+Филадельфия              ment=  7 pos=15.90 w=0.41 views=   465 F=0.22 s=  0.182% step=13
+Панир                    ment=  0 pos=16.00 w=0.39 views=   434 F=0.21 s=  0.168% step=13
+Манчего                  ment=  1 pos=15.99 w=0.39 views=   427 F=0.20 s=  0.166% step=13
+Качотта                  ment=  0 pos=16.00 w=0.39 views=   425 F=0.20 s=  0.166% step=13  GOLDEN?
+Копчёный                 ment=  1 pos=16.00 w=0.37 views=   401 F=0.20 s=  0.158% step=14
+Таледжо                  ment=  0 pos=16.00 w=0.33 views=   337 F=0.17 s=  0.137% step=14  GOLDEN?
+Костромской              ment= 27 pos=15.69 w=0.30 views=   307 F=0.17 s=  0.135% step=14
+Реблошон                 ment=  0 pos=16.00 w=0.31 views=   315 F=0.16 s=  0.130% step=14  GOLDEN?
+Осетинский               ment=  0 pos=16.00 w=0.30 views=   304 F=0.16 s=  0.126% step=14  GOLDEN?
+Советский                ment=  0 pos=16.00 w=0.28 views=   286 F=0.15 s=  0.120% step=14  GOLDEN?
+Мюнстер                  ment=  0 pos=16.00 w=0.25 views=   253 F=0.13 s=  0.108% step=14  GOLDEN?
+Голландский              ment= 55 pos=14.59 w=  -  views=     - F=0.10 s=  0.090% step=15
+Бофор                    ment=  0 pos=16.00 w=0.15 views=   170 F=0.08 s=  0.078% step=15  GOLDEN?
+Валансе                  ment=  0 pos=16.00 w=0.06 views=   122 F=0.03 s=  0.060% step=15  GOLDEN?
+Хаварти                  ment=  0 pos=16.00 w=0.04 views=   112 F=0.02 s=  0.056% step=15  GOLDEN?
+Ламбер                   ment= 27 pos=15.74 w=  -  views=     - F=0.02 s=  0.056% step=15
+Козий                    ment= 25 pos=15.82 w=  -  views=     - F=0.01 s=  0.054% step=15
+Косичка                  ment=  6 pos=15.92 w=  -  views=     - F=0.01 s=  0.052% step=15
+Сыр с плесенью           ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Дружба                   ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Радамер                  ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Джугас                   ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Чанах                    ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Сент-Мор                 ment=  0 pos=16.00 w=0.00 views=    98 F=0.00 s=  0.050% step=15  GOLDEN?
+
+## d1r5 Назовите то, что бывает полосатым  lists=240 S_TOP=0.340 (Зебра) sum_raw=0.680 coverage1=1.00 scale=1.000 sum=0.680 bands=[2, 2, 4, 40] golden=Окапи step=15 mentions=0 cand=False
+Зебра                    ment=240 pos= 1.03 w=  -  views=     - F=1.00 s= 34.000% step= 2
+Тигр                     ment=240 pos= 2.28 w=  -  views=     - F=0.92 s= 19.700% step= 3
+Арбуз                    ment=237 pos= 5.16 w=  -  views=     - F=0.72 s=  5.620% step= 6
+Пчела                    ment=221 pos= 7.08 w=  -  views=     - F=0.60 s=  2.440% step= 8
+Тельняшка                ment=149 pos= 8.64 w=  -  views=     - F=0.49 s=  1.240% step= 9
+Матрас                   ment=162 pos= 8.86 w=  -  views=     - F=0.48 s=  1.120% step= 9
+Шлагбаум                 ment=141 pos=10.42 w=  -  views=     - F=0.37 s=  0.569% step=11
+Дорожная разметка        ment=161 pos=11.18 w=  -  views=     - F=0.32 s=  0.408% step=11
+Кот                      ment=119 pos=12.81 w=  -  views=     - F=0.21 s=  0.201% step=13
+Флаг                     ment=147 pos=12.83 w=  -  views=     - F=0.21 s=  0.199% step=13
+Оса                      ment=108 pos=13.30 w=  -  views=     - F=0.18 s=  0.162% step=13
+Носки                    ment=113 pos=13.63 w=  -  views=     - F=0.16 s=  0.140% step=14
+Шмель                    ment= 81 pos=13.74 w=  -  views=     - F=0.15 s=  0.134% step=14
+Шарф                     ment= 73 pos=13.81 w=  -  views=     - F=0.15 s=  0.130% step=14
+Леденец                  ment= 77 pos=14.58 w=  -  views=     - F=0.09 s=  0.093% step=15
+Полотенце                ment= 60 pos=14.76 w=  -  views=     - F=0.08 s=  0.086% step=15
+Скунс                    ment= 42 pos=14.85 w=  -  views=     - F=0.08 s=  0.083% step=15
+Пижама                   ment= 47 pos=15.13 w=  -  views=     - F=0.06 s=  0.073% step=15
+Футболка                 ment= 21 pos=15.38 w=  -  views=     - F=0.04 s=  0.066% step=15
+Жезл                     ment= 23 pos=15.45 w=  -  views=     - F=0.04 s=  0.064% step=15
+Свитер                   ment= 27 pos=15.50 w=  -  views=     - F=0.03 s=  0.062% step=15
+Рубашка                  ment= 16 pos=15.59 w=  -  views=     - F=0.03 s=  0.060% step=15
+Змея                     ment= 23 pos=15.60 w=  -  views=     - F=0.03 s=  0.059% step=15
+Пешеходный переход       ment= 18 pos=15.62 w=  -  views=     - F=0.03 s=  0.059% step=15
+Радуга                   ment= 12 pos=15.63 w=  -  views=     - F=0.02 s=  0.059% step=15
+Бурундук                 ment= 20 pos=15.71 w=  -  views=     - F=0.02 s=  0.057% step=15
+Обои                     ment= 13 pos=15.82 w=  -  views=     - F=0.01 s=  0.054% step=15
+Галстук                  ment= 10 pos=15.82 w=  -  views=     - F=0.01 s=  0.054% step=15
+Енот                     ment=  9 pos=15.86 w=  -  views=     - F=0.01 s=  0.053% step=15
+Зубная паста             ment=  8 pos=15.89 w=  -  views=     - F=0.01 s=  0.052% step=15
+Костюм                   ment=  7 pos=15.90 w=  -  views=     - F=0.01 s=  0.052% step=15
+Штаны                    ment=  4 pos=15.96 w=  -  views=     - F=0.00 s=  0.051% step=15
+Дыня                     ment=  1 pos=15.97 w=  -  views=     - F=0.00 s=  0.051% step=15
+Дорожный конус           ment=  1 pos=15.97 w=  -  views=     - F=0.00 s=  0.051% step=15
+Шатёр                    ment=  1 pos=15.97 w=  -  views=     - F=0.00 s=  0.051% step=15
+Гиена                    ment=  2 pos=15.98 w=  -  views=     - F=0.00 s=  0.050% step=15
+Жизнь                    ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Окунь                    ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Колорадский жук          ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Сало                     ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Кабачок                  ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Маяк                     ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Бекон                    ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Шапка                    ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Зонт                     ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Юпитер                   ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Агат                     ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+Окапи                    ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.050% step=15
+
+## d1r6 Назовите лауреата Нобелевской премии по литературе  lists=240 S_TOP=0.200 (Солженицын) sum_raw=1.067 coverage1=0.78 scale=0.871 sum=0.930 bands=[1, 8, 22, 50] golden=Габриэла Мистраль step=15 mentions=0 cand=True
+Солженицын               ment=222 pos= 4.90 w=0.98 views= 30512 F=1.00 s= 17.400% step= 3
+Хемингуэй                ment=204 pos= 5.82 w=0.95 views= 26430 F=0.95 s= 12.800% step= 4
+Бродский                 ment=210 pos= 7.20 w=0.98 views= 30891 F=0.91 s= 10.300% step= 4
+Пастернак                ment=201 pos= 6.82 w=0.96 views= 26653 F=0.91 s= 10.200% step= 4
+Бунин                    ment=140 pos= 8.62 w=0.97 views= 28214 F=0.85 s=  6.990% step= 5
+Шолохов                  ment=203 pos= 7.84 w=0.91 views= 20838 F=0.84 s=  6.840% step= 5
+Маркес                   ment=206 pos= 6.75 w=0.74 views=  8388 F=0.79 s=  4.830% step= 6
+Камю                     ment=177 pos=10.53 w=0.83 views= 13415 F=0.69 s=  2.740% step= 7
+Сартр                    ment=138 pos=12.27 w=0.78 views= 10820 F=0.60 s=  1.590% step= 8
+Черчилль                 ment=  4 pos=15.94 w=1.00 views= 33524 F=0.58 s=  1.430% step= 9
+Боб Дилан                ment= 66 pos=14.00 w=0.82 views= 12781 F=0.55 s=  1.190% step= 9
+Киплинг                  ment=105 pos=13.38 w=0.77 views=  9986 F=0.55 s=  1.160% step= 9
+Томас Манн               ment= 73 pos=14.28 w=0.77 views=  9774 F=0.51 s=  0.931% step=10
+Алексиевич               ment= 93 pos=13.28 w=0.67 views=  5952 F=0.50 s=  0.846% step=10
+Фолкнер                  ment= 92 pos=13.08 w=0.65 views=  5419 F=0.49 s=  0.832% step=10
+Гессе                    ment= 39 pos=15.39 w=0.78 views= 10716 F=0.48 s=  0.765% step=10
+Стейнбек                 ment= 17 pos=15.67 w=0.72 views=  7810 F=0.43 s=  0.581% step=11
+Сенкевич                 ment=  2 pos=15.96 w=0.74 views=  8496 F=0.43 s=  0.575% step=11
+Бернард Шоу              ment= 17 pos=15.64 w=0.67 views=  6023 F=0.41 s=  0.493% step=11
+Тагор                    ment= 51 pos=14.70 w=0.61 views=  4316 F=0.40 s=  0.492% step=11
+Исигуро                  ment= 78 pos=14.18 w=0.56 views=  3347 F=0.40 s=  0.468% step=11
+Бертран Рассел           ment=  1 pos=15.97 w=0.67 views=  5864 F=0.39 s=  0.448% step=11
+Беккет                   ment= 39 pos=15.27 w=0.58 views=  3635 F=0.36 s=  0.384% step=12
+Квазимодо                ment=  0 pos=16.00 w=0.59 views=  3790 F=0.34 s=  0.334% step=12
+Гамсун                   ment=  9 pos=15.77 w=0.57 views=  3441 F=0.34 s=  0.330% step=12
+Памук                    ment= 17 pos=15.78 w=0.53 views=  2842 F=0.32 s=  0.291% step=12
+Ромен Роллан             ment=  0 pos=16.00 w=0.54 views=  3030 F=0.32 s=  0.288% step=12
+Сельма Лагерлёф          ment=  6 pos=15.84 w=0.53 views=  2842 F=0.31 s=  0.286% step=12
+Токарчук                 ment= 44 pos=15.32 w=0.48 views=  2206 F=0.31 s=  0.273% step=12
+Голдинг                  ment= 12 pos=15.83 w=0.50 views=  2475 F=0.30 s=  0.262% step=12
+Андре Жид                ment=  0 pos=16.00 w=0.51 views=  2505 F=0.29 s=  0.254% step=12
+Элиот                    ment= 12 pos=15.88 w=0.50 views=  2362 F=0.29 s=  0.251% step=13
+Неруда                   ment= 35 pos=15.13 w=0.44 views=  1723 F=0.29 s=  0.242% step=13
+Голсуорси                ment=  5 pos=15.92 w=0.49 views=  2249 F=0.29 s=  0.241% step=13
+Генрих Бёлль             ment=  4 pos=15.90 w=0.48 views=  2219 F=0.28 s=  0.239% step=13
+Варгас Льоса             ment=  9 pos=15.83 w=0.47 views=  2058 F=0.28 s=  0.232% step=13
+Метерлинк                ment=  0 pos=16.00 w=0.47 views=  2092 F=0.27 s=  0.225% step=13
+Анатоль Франс            ment=  0 pos=16.00 w=0.47 views=  2091 F=0.27 s=  0.225% step=13
+Юджин О'Нил              ment=  0 pos=16.00 w=0.47 views=  2025 F=0.27 s=  0.220% step=13
+Гюнтер Грасс             ment= 12 pos=15.82 w=0.43 views=  1720 F=0.26 s=  0.206% step=13
+Краснахоркаи             ment=  0 pos=16.00 w=0.44 views=  1787 F=0.26 s=  0.203% step=13
+Кавабата                 ment=  1 pos=15.98 w=0.43 views=  1657 F=0.25 s=  0.194% step=13
+Мо Янь                   ment=  8 pos=15.90 w=0.41 views=  1510 F=0.24 s=  0.186% step=13
+Тони Моррисон            ment= 66 pos=14.50 w=0.31 views=   895 F=0.24 s=  0.182% step=13
+Сарамаго                 ment=  6 pos=15.85 w=0.39 views=  1386 F=0.23 s=  0.178% step=13
+Оэ                       ment=  7 pos=15.90 w=0.39 views=  1348 F=0.23 s=  0.172% step=13
+Кутзее                   ment=  7 pos=15.83 w=0.38 views=  1288 F=0.23 s=  0.170% step=13
+Хан Ган                  ment=  4 pos=15.94 w=0.37 views=  1199 F=0.22 s=  0.158% step=14
+Синклер Льюис            ment=  0 pos=16.00 w=0.34 views=  1066 F=0.20 s=  0.144% step=14
+Эльфрида Елинек          ment=  7 pos=15.91 w=0.33 views=   978 F=0.19 s=  0.139% step=14
+Моммзен                  ment=  0 pos=16.00 w=0.32 views=   951 F=0.19 s=  0.134% step=14
+Иво Андрич               ment=  0 pos=16.00 w=0.32 views=   947 F=0.19 s=  0.133% step=14
+Эрно                     ment=  9 pos=15.84 w=0.28 views=   767 F=0.17 s=  0.120% step=14
+Пиранделло               ment=  0 pos=16.00 w=0.28 views=   765 F=0.16 s=  0.116% step=14
+Гауптман                 ment=  0 pos=16.00 w=0.27 views=   733 F=0.16 s=  0.112% step=14
+Дорис Лессинг            ment= 11 pos=15.84 w=0.26 views=   676 F=0.16 s=  0.111% step=14
+Чеслав Милош             ment=  4 pos=15.91 w=0.26 views=   690 F=0.16 s=  0.110% step=14
+Пёрл Бак                 ment=  0 pos=16.00 w=0.27 views=   708 F=0.15 s=  0.110% step=14
+Пинтер                   ment=  9 pos=15.83 w=0.24 views=   606 F=0.14 s=  0.103% step=14
+Сол Беллоу               ment=  2 pos=15.93 w=0.24 views=   603 F=0.14 s=  0.100% step=15
+Сюлли-Прюдом             ment=  0 pos=16.00 w=0.23 views=   584 F=0.13 s=  0.097% step=15
+Канетти                  ment=  0 pos=16.00 w=0.21 views=   529 F=0.12 s=  0.091% step=15  GOLDEN?
+Элис Манро               ment=  8 pos=15.91 w=0.20 views=   490 F=0.12 s=  0.088% step=15
+Нагиб Махфуз             ment=  0 pos=16.00 w=0.20 views=   494 F=0.11 s=  0.087% step=15  GOLDEN?
+Фоссе                    ment=  7 pos=15.88 w=0.18 views=   453 F=0.11 s=  0.084% step=15
+Модиано                  ment= 44 pos=15.42 w=0.13 views=   351 F=0.10 s=  0.079% step=15
+Вислава Шимборская       ment=  5 pos=15.90 w=0.15 views=   391 F=0.09 s=  0.076% step=15
+Бьёрнсон                 ment=  0 pos=16.00 w=0.15 views=   389 F=0.09 s=  0.074% step=15  GOLDEN?
+Херта Мюллер             ment=  2 pos=15.97 w=0.12 views=   324 F=0.07 s=  0.066% step=15
+Габриэла Мистраль        ment=  0 pos=16.00 w=0.10 views=   299 F=0.06 s=  0.062% step=15  GOLDEN?
+Йейтс                    ment=  7 pos=15.94 w=0.09 views=   275 F=0.05 s=  0.060% step=15
+Найпол                   ment=  1 pos=15.98 w=0.09 views=   277 F=0.05 s=  0.059% step=15
+Дарио Фо                 ment=  0 pos=16.00 w=0.08 views=   273 F=0.05 s=  0.059% step=15  GOLDEN?
+Шеймус Хини              ment=  1 pos=15.98 w=0.08 views=   271 F=0.05 s=  0.058% step=15
+Октавио Пас              ment=  0 pos=16.00 w=0.07 views=   257 F=0.04 s=  0.056% step=15  GOLDEN?
+Гао Синцзянь             ment=  0 pos=16.00 w=0.07 views=   256 F=0.04 s=  0.056% step=15  GOLDEN?
+Транстрёмер              ment=  1 pos=16.00 w=0.07 views=   254 F=0.04 s=  0.056% step=15
+Фредерик Мистраль        ment=  0 pos=16.00 w=0.05 views=   230 F=0.03 s=  0.052% step=15  GOLDEN?
+Дерек Уолкотт            ment=  0 pos=16.00 w=0.03 views=   205 F=0.02 s=  0.048% step=15  GOLDEN?
+Патрик Уайт              ment=  0 pos=16.00 w=0.01 views=   184 F=0.01 s=  0.045% step=15  GOLDEN?
+Монтале                  ment=  0 pos=16.00 w=0.00 views=   175 F=0.00 s=  0.044% step=15  GOLDEN?
+
+## d1r7 Назовите реку России  lists=240 S_TOP=0.620 (Волга) sum_raw=1.779 coverage1=1.00 scale=0.523 sum=0.930 bands=[1, 8, 11, 69] golden=Сухона step=14 mentions=0 cand=False
+Волга                    ment=240 pos= 1.05 w=1.00 views= 26024 F=1.00 s= 32.400% step= 2
+Енисей                   ment=240 pos= 2.91 w=0.84 views= 11783 F=0.86 s= 11.900% step= 4
+Обь                      ment=240 pos= 3.27 w=0.83 views= 10803 F=0.84 s= 10.300% step= 4
+Лена                     ment=240 pos= 3.75 w=0.81 views= 10135 F=0.82 s=  8.770% step= 5
+Амур                     ment=240 pos= 5.41 w=0.78 views=  8625 F=0.75 s=  5.280% step= 6
+Дон                      ment=239 pos= 6.26 w=0.81 views= 10141 F=0.73 s=  4.830% step= 6
+Кама                     ment=237 pos= 9.46 w=0.76 views=  7783 F=0.60 s=  1.870% step= 8
+Нева                     ment=230 pos= 9.65 w=0.77 views=  7928 F=0.60 s=  1.810% step= 8
+Ока                      ment=236 pos= 9.87 w=0.78 views=  8517 F=0.59 s=  1.810% step= 8
+Иртыш                    ment=184 pos=11.73 w=0.81 views= 10075 F=0.55 s=  1.310% step= 9
+Урал                     ment=182 pos=10.41 w=0.72 views=  6188 F=0.55 s=  1.270% step= 9
+Ангара                   ment=151 pos=12.41 w=0.73 views=  6694 F=0.49 s=  0.836% step=10
+Днепр                    ment= 61 pos=15.01 w=0.85 views= 12159 F=0.46 s=  0.685% step=10
+Москва-река              ment= 83 pos=14.45 w=0.76 views=  7523 F=0.43 s=  0.559% step=11
+Печора                   ment=229 pos=11.95 w=0.52 views=  2295 F=0.40 s=  0.439% step=11
+Кубань                   ment= 94 pos=14.14 w=0.64 views=  4235 F=0.38 s=  0.402% step=11
+Северная Двина           ment=105 pos=14.67 w=0.58 views=  3090 F=0.33 s=  0.283% step=12
+Западная Двина           ment=  1 pos=15.99 w=0.66 views=  4744 F=0.33 s=  0.280% step=12
+Терек                    ment= 40 pos=15.46 w=0.62 views=  3838 F=0.33 s=  0.274% step=12
+Колыма                   ment= 71 pos=15.23 w=0.59 views=  3244 F=0.32 s=  0.257% step=12
+Тобол                    ment= 51 pos=15.48 w=0.59 views=  3218 F=0.31 s=  0.241% step=13
+Клязьма                  ment=  0 pos=16.00 w=0.62 views=  3793 F=0.31 s=  0.239% step=13
+Волхов                   ment= 28 pos=15.53 w=0.56 views=  2754 F=0.29 s=  0.213% step=13
+Белая                    ment=  8 pos=15.89 w=0.57 views=  2955 F=0.29 s=  0.205% step=13
+Десна                    ment=  0 pos=16.00 w=0.57 views=  2882 F=0.28 s=  0.197% step=13
+Яуза                     ment=  0 pos=16.00 w=0.56 views=  2826 F=0.28 s=  0.194% step=13
+Исеть                    ment=  2 pos=15.98 w=0.55 views=  2659 F=0.28 s=  0.187% step=13
+Вятка                    ment=  5 pos=15.94 w=0.54 views=  2532 F=0.27 s=  0.182% step=13
+Катунь                   ment=  3 pos=15.92 w=0.53 views=  2436 F=0.27 s=  0.178% step=13
+Ишим                     ment=  2 pos=15.99 w=0.54 views=  2494 F=0.27 s=  0.178% step=13
+Чусовая                  ment=  1 pos=16.00 w=0.54 views=  2486 F=0.27 s=  0.177% step=13
+Неглинная                ment=  0 pos=16.00 w=0.52 views=  2276 F=0.26 s=  0.167% step=13
+Томь                     ment= 22 pos=15.82 w=0.50 views=  2117 F=0.26 s=  0.165% step=13
+Сура                     ment=  2 pos=15.99 w=0.52 views=  2238 F=0.26 s=  0.165% step=13
+Хопёр                    ment=  2 pos=15.98 w=0.51 views=  2222 F=0.26 s=  0.164% step=13
+Селенга                  ment= 30 pos=15.75 w=0.49 views=  1944 F=0.25 s=  0.158% step=14
+Тура                     ment=  1 pos=15.96 w=0.48 views=  1897 F=0.24 s=  0.148% step=14
+Свирь                    ment= 21 pos=15.84 w=0.45 views=  1623 F=0.23 s=  0.136% step=14
+Индигирка                ment= 18 pos=15.83 w=0.44 views=  1498 F=0.22 s=  0.129% step=14
+Уссури                   ment=  1 pos=15.98 w=0.44 views=  1555 F=0.22 s=  0.128% step=14
+Миасс                    ment=  3 pos=15.99 w=0.44 views=  1546 F=0.22 s=  0.127% step=14
+Цна                      ment=  0 pos=16.00 w=0.43 views=  1417 F=0.21 s=  0.119% step=14
+Угра                     ment=  0 pos=16.00 w=0.42 views=  1362 F=0.21 s=  0.116% step=14
+Нижняя Тунгуска          ment=  0 pos=16.00 w=0.41 views=  1329 F=0.21 s=  0.114% step=14
+Сейм                     ment=  0 pos=16.00 w=0.41 views=  1317 F=0.21 s=  0.113% step=14
+Уфа                      ment=  1 pos=15.97 w=0.39 views=  1183 F=0.20 s=  0.106% step=14
+Чулым                    ment=  0 pos=16.00 w=0.39 views=  1192 F=0.20 s=  0.106% step=14
+Зея                      ment=  0 pos=16.00 w=0.39 views=  1164 F=0.19 s=  0.104% step=14
+Сухона                   ment=  0 pos=16.00 w=0.38 views=  1153 F=0.19 s=  0.103% step=14
+Алдан                    ment=  3 pos=15.92 w=0.38 views=  1102 F=0.19 s=  0.102% step=14
+Нарва                    ment=  0 pos=16.00 w=0.38 views=  1112 F=0.19 s=  0.101% step=14
+Ветлуга                  ment=  0 pos=16.00 w=0.38 views=  1111 F=0.19 s=  0.101% step=14
+Подкаменная Тунгуска     ment=  0 pos=16.00 w=0.37 views=  1075 F=0.19 s=  0.098% step=15
+Сунжа                    ment=  0 pos=16.00 w=0.37 views=  1069 F=0.19 s=  0.098% step=15
+Шексна                   ment=  0 pos=16.00 w=0.37 views=  1053 F=0.18 s=  0.097% step=15
+Аргунь                   ment=  1 pos=16.00 w=0.37 views=  1049 F=0.18 s=  0.097% step=15
+Вилюй                    ment= 11 pos=15.82 w=0.35 views=   946 F=0.18 s=  0.094% step=15
+Бия                      ment=  1 pos=15.99 w=0.36 views=   995 F=0.18 s=  0.093% step=15
+Мста                     ment=  0 pos=16.00 w=0.36 views=   998 F=0.18 s=  0.093% step=15
+Самара                   ment=  0 pos=16.00 w=0.34 views=   937 F=0.17 s=  0.089% step=15
+Яна                      ment= 11 pos=15.82 w=0.33 views=   852 F=0.17 s=  0.087% step=15
+Витим                    ment=  2 pos=15.99 w=0.34 views=   897 F=0.17 s=  0.087% step=15
+Протва                   ment=  0 pos=16.00 w=0.33 views=   881 F=0.17 s=  0.085% step=15
+Медведица                ment=  0 pos=16.00 w=0.33 views=   872 F=0.17 s=  0.085% step=15
+Молога                   ment=  0 pos=16.00 w=0.33 views=   870 F=0.16 s=  0.085% step=15
+Онега                    ment=  0 pos=16.00 w=0.32 views=   850 F=0.16 s=  0.083% step=15
+Шилка                    ment=  0 pos=16.00 w=0.32 views=   834 F=0.16 s=  0.082% step=15  GOLDEN?
+Миус                     ment=  0 pos=16.00 w=0.32 views=   825 F=0.16 s=  0.082% step=15  GOLDEN?
+Ловать                   ment=  0 pos=16.00 w=0.32 views=   812 F=0.16 s=  0.081% step=15  GOLDEN?
+Истра                    ment=  0 pos=16.00 w=0.30 views=   757 F=0.15 s=  0.077% step=15  GOLDEN?
+Мезень                   ment=  0 pos=16.00 w=0.30 views=   755 F=0.15 s=  0.077% step=15  GOLDEN?
+Анадырь                  ment=  1 pos=15.99 w=0.29 views=   730 F=0.15 s=  0.075% step=15
+Оленёк                   ment=  0 pos=16.00 w=0.27 views=   651 F=0.14 s=  0.069% step=15  GOLDEN?
+Таз                      ment=  0 pos=16.00 w=0.27 views=   639 F=0.13 s=  0.068% step=15  GOLDEN?
+Хатанга                  ment=  5 pos=15.92 w=0.22 views=   512 F=0.12 s=  0.059% step=15
+Тавда                    ment=  0 pos=16.00 w=0.21 views=   486 F=0.11 s=  0.056% step=15  GOLDEN?
+Унжа                     ment=  0 pos=16.00 w=0.20 views=   447 F=0.10 s=  0.053% step=15  GOLDEN?
+Иж                       ment=  0 pos=16.00 w=0.19 views=   429 F=0.10 s=  0.051% step=15  GOLDEN?
+Пинега                   ment=  0 pos=16.00 w=0.19 views=   423 F=0.09 s=  0.051% step=15  GOLDEN?
+Бурея                    ment=  0 pos=16.00 w=0.18 views=   403 F=0.09 s=  0.049% step=15  GOLDEN?
+Баргузин                 ment=  0 pos=16.00 w=0.17 views=   383 F=0.08 s=  0.048% step=15  GOLDEN?
+Пур                      ment=  0 pos=16.00 w=0.15 views=   354 F=0.08 s=  0.045% step=15  GOLDEN?
+Камчатка                 ment=  0 pos=16.00 w=0.15 views=   353 F=0.08 s=  0.045% step=15  GOLDEN?
+Вага                     ment=  0 pos=16.00 w=0.14 views=   340 F=0.07 s=  0.044% step=15  GOLDEN?
+Сал                      ment=  0 pos=16.00 w=0.14 views=   338 F=0.07 s=  0.043% step=15  GOLDEN?
+Анабар                   ment=  0 pos=16.00 w=0.11 views=   280 F=0.05 s=  0.038% step=15  GOLDEN?
+Надым                    ment=  0 pos=16.00 w=0.05 views=   216 F=0.03 s=  0.032% step=15  GOLDEN?
+Охота                    ment=  0 pos=16.00 w=0.00 views=   164 F=0.00 s=  0.026% step=15  GOLDEN?
+Сетунь                   ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.026% step=15
+
+## d1c1 Назовите то, что делают, когда не могут уснуть  lists=240 S_TOP=0.180 (Считают овец) sum_raw=0.856 coverage1=0.92 scale=1.000 sum=0.856 bands=[1, 10, 15, 0]
+Считают овец             ment=226 pos= 2.04 w=  -  views=     - F=1.00 s= 18.000% step= 3
+Читают                   ment=239 pos= 3.61 w=  -  views=     - F=0.89 s= 12.800% step= 4
+Сидят в телефоне         ment=233 pos= 5.13 w=  -  views=     - F=0.78 s=  9.230% step= 5
+Слушают музыку           ment=235 pos= 7.07 w=  -  views=     - F=0.64 s=  6.070% step= 6
+Пьют тёплое молоко       ment=163 pos= 8.52 w=  -  views=     - F=0.54 s=  4.440% step= 6
+Ворочаются               ment=158 pos= 8.54 w=  -  views=     - F=0.53 s=  4.420% step= 6
+Пьют чай                 ment=172 pos= 8.97 w=  -  views=     - F=0.50 s=  4.030% step= 6
+Смотрят сериал           ment=191 pos= 9.68 w=  -  views=     - F=0.45 s=  3.450% step= 7
+Смотрят в потолок        ment=129 pos=10.87 w=  -  views=     - F=0.37 s=  2.670% step= 7
+Встают                   ment=155 pos=11.39 w=  -  views=     - F=0.33 s=  2.380% step= 8
+Думают                   ment=128 pos=12.70 w=  -  views=     - F=0.24 s=  1.800% step= 8
+Медитируют               ment=130 pos=13.30 w=  -  views=     - F=0.19 s=  1.580% step= 9
+Считают до ста           ment= 98 pos=13.35 w=  -  views=     - F=0.19 s=  1.560% step= 9
+Молятся                  ment= 91 pos=14.32 w=  -  views=     - F=0.12 s=  1.270% step= 9
+Принимают ванну          ment= 86 pos=14.46 w=  -  views=     - F=0.11 s=  1.230% step= 9
+Проветривают комнату     ment= 64 pos=14.87 w=  -  views=     - F=0.08 s=  1.130% step= 9
+Дышат                    ment= 43 pos=14.98 w=  -  views=     - F=0.07 s=  1.100% step= 9
+Курят                    ment= 38 pos=15.18 w=  -  views=     - F=0.06 s=  1.050% step= 9
+Едят                     ment= 36 pos=15.43 w=  -  views=     - F=0.04 s=  0.997% step=10
+Пьют снотворное          ment= 30 pos=15.54 w=  -  views=     - F=0.03 s=  0.972% step=10
+Мечтают                  ment= 28 pos=15.57 w=  -  views=     - F=0.03 s=  0.965% step=10
+Лежат с закрытыми глазам ment= 10 pos=15.85 w=  -  views=     - F=0.01 s=  0.910% step=10
+Переворачивают подушку   ment=  8 pos=15.85 w=  -  views=     - F=0.01 s=  0.910% step=10
+Работают                 ment=  2 pos=15.96 w=  -  views=     - F=0.00 s=  0.889% step=10
+Занимаются спортом       ment=  1 pos=15.98 w=  -  views=     - F=0.00 s=  0.884% step=10
+Пьют алкоголь            ment=  1 pos=15.99 w=  -  views=     - F=0.00 s=  0.883% step=10
+
+## d1c2 Назовите причину, по которой опаздывают на работу  lists=240 S_TOP=0.280 (Пробки) sum_raw=0.930 coverage1=1.00 scale=1.000 sum=0.930 bands=[1, 9, 16, 0]
+Пробки                   ment=240 pos= 1.27 w=  -  views=     - F=1.00 s= 28.000% step= 2
+Проспал                  ment=213 pos= 4.43 w=  -  views=     - F=0.79 s= 12.300% step= 4
+Будильник не зазвонил    ment=225 pos= 4.48 w=  -  views=     - F=0.78 s= 12.100% step= 4
+Транспорт задержался     ment=224 pos= 4.90 w=  -  views=     - F=0.75 s= 10.900% step= 4
+Забыл что-то дома        ment=217 pos= 8.99 w=  -  views=     - F=0.48 s=  3.740% step= 7
+Застрял в лифте          ment=193 pos=10.03 w=  -  views=     - F=0.41 s=  2.860% step= 7
+Погода                   ment=185 pos=10.04 w=  -  views=     - F=0.40 s=  2.850% step= 7
+Дети                     ment=140 pos=10.63 w=  -  views=     - F=0.36 s=  2.440% step= 8
+Заболел                  ment=150 pos=11.48 w=  -  views=     - F=0.31 s=  1.960% step= 8
+Авария                   ment=124 pos=12.17 w=  -  views=     - F=0.26 s=  1.640% step= 8
+Очередь                  ment=128 pos=12.38 w=  -  views=     - F=0.25 s=  1.550% step= 9
+Потерял ключи            ment=109 pos=12.75 w=  -  views=     - F=0.22 s=  1.410% step= 9
+Метро встало             ment= 78 pos=13.43 w=  -  views=     - F=0.17 s=  1.180% step= 9
+Сломалась машина         ment= 73 pos=13.68 w=  -  views=     - F=0.16 s=  1.100% step= 9
+Ремонт дороги            ment=100 pos=13.82 w=  -  views=     - F=0.15 s=  1.060% step= 9
+Выгуливал собаку         ment= 98 pos=13.96 w=  -  views=     - F=0.14 s=  1.030% step= 9
+Кофе                     ment= 56 pos=14.93 w=  -  views=     - F=0.07 s=  0.798% step=10
+Электричка               ment= 27 pos=15.27 w=  -  views=     - F=0.05 s=  0.729% step=10
+Семейные обстоятельства  ment= 21 pos=15.40 w=  -  views=     - F=0.04 s=  0.706% step=10
+Телефон сел              ment= 35 pos=15.50 w=  -  views=     - F=0.03 s=  0.687% step=10
+Долго собирался          ment= 12 pos=15.55 w=  -  views=     - F=0.03 s=  0.677% step=10
+Искал вещи               ment= 27 pos=15.57 w=  -  views=     - F=0.03 s=  0.675% step=10
+Такси                    ment= 22 pos=15.59 w=  -  views=     - F=0.03 s=  0.671% step=10
+Лень                     ment= 33 pos=15.60 w=  -  views=     - F=0.03 s=  0.670% step=10
+Поздно лёг               ment= 13 pos=15.63 w=  -  views=     - F=0.03 s=  0.664% step=10
+Развели мосты            ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.603% step=11
+
+## d1c3 Назовите то, что есть почти в каждой ванной  lists=240 S_TOP=0.220 (Полотенце) sum_raw=0.930 coverage1=1.00 scale=1.000 sum=0.930 bands=[2, 8, 6, 17]
+Полотенце                ment=240 pos= 3.55 w=  -  views=     - F=1.00 s= 22.000% step= 3
+Мыло                     ment=240 pos= 3.84 w=  -  views=     - F=0.98 s= 19.600% step= 3
+Зеркало                  ment=240 pos= 4.85 w=  -  views=     - F=0.90 s= 12.800% step= 4
+Зубная щётка             ment=240 pos= 5.11 w=  -  views=     - F=0.87 s= 11.500% step= 4
+Шампунь                  ment=238 pos= 6.16 w=  -  views=     - F=0.79 s=  7.460% step= 5
+Раковина                 ment=197 pos= 7.15 w=  -  views=     - F=0.71 s=  4.950% step= 6
+Унитаз                   ment=166 pos= 8.64 w=  -  views=     - F=0.59 s=  2.660% step= 7
+Зубная паста             ment=193 pos= 8.82 w=  -  views=     - F=0.58 s=  2.480% step= 8
+Ванна                    ment=155 pos= 9.36 w=  -  views=     - F=0.53 s=  1.970% step= 8
+Душ                      ment=173 pos= 9.41 w=  -  views=     - F=0.53 s=  1.930% step= 8
+Кран                     ment=199 pos=10.87 w=  -  views=     - F=0.41 s=  1.060% step= 9
+Коврик                   ment=181 pos=12.41 w=  -  views=     - F=0.29 s=  0.558% step=11
+Мочалка                  ment=123 pos=12.47 w=  -  views=     - F=0.28 s=  0.544% step=11
+Гель для душа            ment=108 pos=13.18 w=  -  views=     - F=0.23 s=  0.405% step=11
+Туалетная бумага         ment=155 pos=13.54 w=  -  views=     - F=0.20 s=  0.348% step=12
+Расчёска                 ment= 81 pos=13.98 w=  -  views=     - F=0.16 s=  0.290% step=12
+Стиральная машина        ment= 99 pos=14.64 w=  -  views=     - F=0.11 s=  0.221% step=13
+Плитка                   ment= 26 pos=15.53 w=  -  views=     - F=0.04 s=  0.153% step=14
+Корзина для белья        ment= 29 pos=15.62 w=  -  views=     - F=0.03 s=  0.147% step=14
+Халат                    ment= 43 pos=15.63 w=  -  views=     - F=0.03 s=  0.146% step=14
+Фен                      ment= 31 pos=15.69 w=  -  views=     - F=0.03 s=  0.143% step=14
+Тапочки                  ment= 23 pos=15.69 w=  -  views=     - F=0.02 s=  0.143% step=14
+Порошок                  ment= 22 pos=15.73 w=  -  views=     - F=0.02 s=  0.140% step=14
+Бритва                   ment= 21 pos=15.78 w=  -  views=     - F=0.02 s=  0.138% step=14
+Ёршик                    ment= 18 pos=15.83 w=  -  views=     - F=0.01 s=  0.135% step=14
+Полка                    ment= 15 pos=15.86 w=  -  views=     - F=0.01 s=  0.133% step=14
+Крем                     ment= 16 pos=15.88 w=  -  views=     - F=0.01 s=  0.132% step=14
+Шторка                   ment=  9 pos=15.90 w=  -  views=     - F=0.01 s=  0.131% step=14
+Освежитель               ment=  8 pos=15.93 w=  -  views=     - F=0.01 s=  0.129% step=14
+Свет                     ment=  6 pos=15.94 w=  -  views=     - F=0.00 s=  0.129% step=14
+Крючок                   ment=  1 pos=15.99 w=  -  views=     - F=0.00 s=  0.126% step=14
+Мыльница                 ment=  1 pos=15.99 w=  -  views=     - F=0.00 s=  0.126% step=14
+Ватные палочки           ment=  2 pos=15.99 w=  -  views=     - F=0.00 s=  0.126% step=14
+
+## d1c4 Назовите начинку для блинов  lists=240 S_TOP=0.220 (Творог) sum_raw=0.930 coverage1=1.00 scale=1.000 sum=0.930 bands=[2, 10, 13, 0]
+Творог                   ment=240 pos= 1.28 w=  -  views=     - F=1.00 s= 22.000% step= 3
+Мясо                     ment=240 pos= 1.87 w=  -  views=     - F=0.96 s= 19.000% step= 3
+Сгущёнка                 ment=235 pos= 5.47 w=  -  views=     - F=0.72 s=  7.860% step= 5
+Икра                     ment=222 pos= 5.74 w=  -  views=     - F=0.70 s=  7.370% step= 5
+Грибы                    ment=235 pos= 6.30 w=  -  views=     - F=0.66 s=  6.430% step= 5
+Варенье                  ment=231 pos= 6.58 w=  -  views=     - F=0.64 s=  5.990% step= 6
+Сыр                      ment=230 pos= 8.90 w=  -  views=     - F=0.48 s=  3.390% step= 7
+Яблоки                   ment=222 pos=10.41 w=  -  views=     - F=0.38 s=  2.340% step= 8
+Красная рыба             ment=214 pos=11.03 w=  -  views=     - F=0.34 s=  2.010% step= 8
+Ветчина                  ment=139 pos=11.70 w=  -  views=     - F=0.29 s=  1.700% step= 8
+Мёд                      ment=151 pos=11.90 w=  -  views=     - F=0.28 s=  1.630% step= 8
+Капуста                  ment=155 pos=11.99 w=  -  views=     - F=0.27 s=  1.590% step= 8
+Шоколад                  ment=202 pos=12.35 w=  -  views=     - F=0.25 s=  1.450% step= 9
+Ягоды                    ment=117 pos=12.77 w=  -  views=     - F=0.22 s=  1.310% step= 9
+Сметана                  ment=109 pos=13.37 w=  -  views=     - F=0.18 s=  1.130% step= 9
+Банан                    ment=146 pos=13.50 w=  -  views=     - F=0.17 s=  1.100% step= 9
+Картошка                 ment= 89 pos=13.69 w=  -  views=     - F=0.16 s=  1.050% step= 9
+Яйцо с луком             ment= 79 pos=13.85 w=  -  views=     - F=0.15 s=  1.010% step= 9
+Курица                   ment=108 pos=14.32 w=  -  views=     - F=0.11 s=  0.895% step=10
+Клубника                 ment= 22 pos=15.62 w=  -  views=     - F=0.03 s=  0.650% step=10
+Печень                   ment= 33 pos=15.72 w=  -  views=     - F=0.02 s=  0.635% step=10
+Рис с яйцом              ment= 13 pos=15.78 w=  -  views=     - F=0.02 s=  0.626% step=11
+Сахар                    ment=  9 pos=15.83 w=  -  views=     - F=0.01 s=  0.619% step=11
+Сливочное масло          ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.593% step=11
+Крабовые палочки         ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.593% step=11
+
+## d1c5 Назовите что-то зелёное  lists=240 S_TOP=0.280 (Трава) sum_raw=0.930 coverage1=1.00 scale=1.000 sum=0.929 bands=[2, 6, 30, 0]
+Трава                    ment=240 pos= 1.23 w=  -  views=     - F=1.00 s= 28.000% step= 2
+Огурец                   ment=240 pos= 2.39 w=  -  views=     - F=0.92 s= 20.100% step= 3
+Листья                   ment=232 pos= 4.54 w=  -  views=     - F=0.78 s= 10.900% step= 4
+Яблоко                   ment=165 pos= 7.92 w=  -  views=     - F=0.55 s=  4.170% step= 6
+Крокодил                 ment=183 pos= 9.18 w=  -  views=     - F=0.46 s=  2.910% step= 7
+Ёлка                     ment=172 pos= 9.53 w=  -  views=     - F=0.44 s=  2.630% step= 7
+Лягушка                  ment=192 pos=10.27 w=  -  views=     - F=0.39 s=  2.130% step= 8
+Лайм                     ment=157 pos=11.22 w=  -  views=     - F=0.32 s=  1.620% step= 8
+Изумруд                  ment=154 pos=11.54 w=  -  views=     - F=0.30 s=  1.480% step= 9
+Горошек                  ment=197 pos=11.68 w=  -  views=     - F=0.29 s=  1.430% step= 9
+Брокколи                 ment= 93 pos=12.20 w=  -  views=     - F=0.26 s=  1.230% step= 9
+Кузнечик                 ment=115 pos=12.62 w=  -  views=     - F=0.23 s=  1.090% step= 9
+Киви                     ment=136 pos=12.85 w=  -  views=     - F=0.21 s=  1.020% step= 9
+Доллар                   ment= 96 pos=13.22 w=  -  views=     - F=0.19 s=  0.921% step=10
+Мох                      ment=144 pos=13.22 w=  -  views=     - F=0.19 s=  0.921% step=10
+Светофор                 ment= 93 pos=13.41 w=  -  views=     - F=0.18 s=  0.872% step=10
+Капуста                  ment=117 pos=13.52 w=  -  views=     - F=0.17 s=  0.846% step=10
+Авокадо                  ment= 68 pos=13.91 w=  -  views=     - F=0.14 s=  0.755% step=10
+Зелень                   ment= 97 pos=14.04 w=  -  views=     - F=0.13 s=  0.728% step=10
+Шпинат                   ment= 76 pos=14.09 w=  -  views=     - F=0.13 s=  0.718% step=10
+Зелёнка                  ment= 91 pos=14.16 w=  -  views=     - F=0.12 s=  0.704% step=10
+Салат                    ment= 77 pos=14.35 w=  -  views=     - F=0.11 s=  0.667% step=10
+Кактус                   ment= 80 pos=14.77 w=  -  views=     - F=0.08 s=  0.592% step=11
+Зелёный чай              ment= 37 pos=14.95 w=  -  views=     - F=0.07 s=  0.563% step=11
+Лес                      ment=  5 pos=15.81 w=  -  views=     - F=0.01 s=  0.440% step=11
+Кабачок                  ment= 14 pos=15.87 w=  -  views=     - F=0.01 s=  0.433% step=11
+Попугай                  ment=  7 pos=15.88 w=  -  views=     - F=0.01 s=  0.431% step=11
+Лук                      ment=  6 pos=15.90 w=  -  views=     - F=0.01 s=  0.429% step=11
+Ящерица                  ment=  6 pos=15.90 w=  -  views=     - F=0.01 s=  0.429% step=11
+Бутылка                  ment=  5 pos=15.94 w=  -  views=     - F=0.00 s=  0.424% step=11
+Перец                    ment=  4 pos=15.95 w=  -  views=     - F=0.00 s=  0.423% step=11
+Змея                     ment=  4 pos=15.96 w=  -  views=     - F=0.00 s=  0.422% step=11
+Гусеница                 ment=  1 pos=15.99 w=  -  views=     - F=0.00 s=  0.418% step=11
+Малахит                  ment=  1 pos=15.99 w=  -  views=     - F=0.00 s=  0.418% step=11
+Халк                     ment=  1 pos=16.00 w=  -  views=     - F=0.00 s=  0.417% step=11
+Шрек                     ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.417% step=11
+Виноград                 ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.417% step=11
+Оливки                   ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.417% step=11
+
+## d1c6 Назовите животное, которое ассоциируется с зимой  lists=240 S_TOP=0.350 (Белый медведь) sum_raw=0.971 coverage1=1.00 scale=0.957 sum=0.929 bands=[3, 2, 8, 15]
+Белый медведь            ment=226 pos= 2.43 w=  -  views=     - F=1.00 s= 33.500% step= 2
+Пингвин                  ment=238 pos= 3.61 w=  -  views=     - F=0.91 s= 18.900% step= 3
+Северный олень           ment=240 pos= 3.75 w=  -  views=     - F=0.90 s= 17.700% step= 3
+Заяц                     ment=230 pos= 5.38 w=  -  views=     - F=0.78 s=  8.050% step= 5
+Волк                     ment=240 pos= 5.42 w=  -  views=     - F=0.78 s=  7.890% step= 5
+Лиса                     ment=182 pos= 9.60 w=  -  views=     - F=0.47 s=  1.050% step= 9
+Тюлень                   ment=226 pos= 9.72 w=  -  views=     - F=0.46 s=  0.992% step=10
+Песец                    ment=169 pos= 9.76 w=  -  views=     - F=0.46 s=  0.972% step=10
+Морж                     ment=232 pos= 9.82 w=  -  views=     - F=0.46 s=  0.943% step=10
+Полярная сова            ment=194 pos=10.92 w=  -  views=     - F=0.37 s=  0.556% step=11
+Снегирь                  ment=140 pos=11.64 w=  -  views=     - F=0.32 s=  0.392% step=12
+Лось                     ment=179 pos=11.96 w=  -  views=     - F=0.30 s=  0.337% step=12
+Снежный барс             ment=111 pos=12.26 w=  -  views=     - F=0.28 s=  0.291% step=12
+Медведь                  ment= 67 pos=12.65 w=  -  views=     - F=0.25 s=  0.242% step=13
+Рысь                     ment=154 pos=13.10 w=  -  views=     - F=0.21 s=  0.194% step=13
+Горностай                ment=138 pos=13.30 w=  -  views=     - F=0.20 s=  0.177% step=13
+Белка                    ment= 81 pos=14.39 w=  -  views=     - F=0.12 s=  0.104% step=14
+Синица                   ment= 77 pos=14.73 w=  -  views=     - F=0.09 s=  0.088% step=15
+Соболь                   ment= 58 pos=14.88 w=  -  views=     - F=0.08 s=  0.082% step=15
+Ёж                       ment= 35 pos=15.50 w=  -  views=     - F=0.04 s=  0.061% step=15
+Амурский тигр            ment= 11 pos=15.75 w=  -  views=     - F=0.02 s=  0.054% step=15
+Лемминг                  ment=  9 pos=15.89 w=  -  views=     - F=0.01 s=  0.050% step=15
+Ворона                   ment=  7 pos=15.90 w=  -  views=     - F=0.01 s=  0.050% step=15
+Хаски                    ment=  6 pos=15.94 w=  -  views=     - F=0.00 s=  0.049% step=15
+Овцебык                  ment= 10 pos=15.95 w=  -  views=     - F=0.00 s=  0.049% step=15
+Лошадь                   ment=  2 pos=15.99 w=  -  views=     - F=0.00 s=  0.048% step=15
+Мамонт                   ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.048% step=15
+Як                       ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.048% step=15
+
+## d1c7 Назовите страну, в которую мечтают поехать  lists=240 S_TOP=0.180 (Италия) sum_raw=0.930 coverage1=1.00 scale=1.000 sum=0.930 bands=[1, 12, 30, 0]
+Италия                   ment=239 pos= 1.53 w=  -  views=     - F=1.00 s= 18.000% step= 3
+Япония                   ment=240 pos= 2.29 w=  -  views=     - F=0.95 s= 15.100% step= 4
+Франция                  ment=230 pos= 3.67 w=  -  views=     - F=0.85 s= 11.000% step= 4
+Испания                  ment=232 pos= 6.82 w=  -  views=     - F=0.63 s=  5.300% step= 6
+Греция                   ment=231 pos= 8.02 w=  -  views=     - F=0.55 s=  4.010% step= 6
+Исландия                 ment=154 pos=10.15 w=  -  views=     - F=0.40 s=  2.450% step= 8
+США                      ment=180 pos=10.32 w=  -  views=     - F=0.39 s=  2.360% step= 8
+Норвегия                 ment=180 pos=10.53 w=  -  views=     - F=0.38 s=  2.240% step= 8
+Швейцария                ment=187 pos=10.72 w=  -  views=     - F=0.36 s=  2.150% step= 8
+Таиланд                  ment=158 pos=10.96 w=  -  views=     - F=0.35 s=  2.030% step= 8
+Новая Зеландия           ment=129 pos=11.08 w=  -  views=     - F=0.34 s=  1.980% step= 8
+Австралия                ment=176 pos=11.74 w=  -  views=     - F=0.29 s=  1.700% step= 8
+Канада                   ment=172 pos=11.84 w=  -  views=     - F=0.29 s=  1.660% step= 8
+Египет                   ment=118 pos=12.59 w=  -  views=     - F=0.24 s=  1.390% step= 9
+Португалия               ment=149 pos=12.59 w=  -  views=     - F=0.24 s=  1.390% step= 9
+Турция                   ment=107 pos=12.90 w=  -  views=     - F=0.21 s=  1.300% step= 9
+Германия                 ment= 96 pos=13.56 w=  -  views=     - F=0.17 s=  1.110% step= 9
+Великобритания           ment= 72 pos=14.35 w=  -  views=     - F=0.11 s=  0.928% step=10
+Мальдивы                 ment= 93 pos=14.90 w=  -  views=     - F=0.08 s=  0.816% step=10
+Китай                    ment= 46 pos=14.98 w=  -  views=     - F=0.07 s=  0.801% step=10
+Индия                    ment= 61 pos=15.09 w=  -  views=     - F=0.06 s=  0.782% step=10
+Бразилия                 ment= 75 pos=15.19 w=  -  views=     - F=0.06 s=  0.764% step=10
+Перу                     ment= 34 pos=15.43 w=  -  views=     - F=0.04 s=  0.724% step=10
+Чехия                    ment= 34 pos=15.45 w=  -  views=     - F=0.04 s=  0.719% step=10
+ОАЭ                      ment= 14 pos=15.69 w=  -  views=     - F=0.02 s=  0.680% step=10
+Аргентина                ment= 17 pos=15.70 w=  -  views=     - F=0.02 s=  0.680% step=10
+Южная Корея              ment= 17 pos=15.82 w=  -  views=     - F=0.01 s=  0.661% step=10
+Кипр                     ment= 12 pos=15.82 w=  -  views=     - F=0.01 s=  0.660% step=10
+Куба                     ment=  9 pos=15.82 w=  -  views=     - F=0.01 s=  0.660% step=10
+Индонезия                ment= 21 pos=15.86 w=  -  views=     - F=0.01 s=  0.654% step=10
+Вьетнам                  ment=  9 pos=15.88 w=  -  views=     - F=0.01 s=  0.652% step=10
+Мексика                  ment= 11 pos=15.88 w=  -  views=     - F=0.01 s=  0.651% step=10
+Марокко                  ment= 12 pos=15.90 w=  -  views=     - F=0.01 s=  0.648% step=10
+Финляндия                ment=  8 pos=15.91 w=  -  views=     - F=0.01 s=  0.646% step=10
+Грузия                   ment=  9 pos=15.92 w=  -  views=     - F=0.01 s=  0.645% step=10
+Непал                    ment=  8 pos=15.92 w=  -  views=     - F=0.01 s=  0.645% step=10
+Черногория               ment=  1 pos=15.98 w=  -  views=     - F=0.00 s=  0.636% step=10
+Нидерланды               ment=  1 pos=16.00 w=  -  views=     - F=0.00 s=  0.634% step=10
+Шри-Ланка                ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.633% step=10
+Сейшелы                  ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.633% step=10
+Израиль                  ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.633% step=10
+Монголия                 ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.633% step=10
+Бутан                    ment=  0 pos=16.00 w=  -  views=     - F=0.00 s=  0.633% step=10

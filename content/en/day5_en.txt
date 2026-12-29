@@ -1,0 +1,894 @@
+# English layer for content/days/day5.json (written by scripts/gen_day5.py; format: see day0_en.txt).
+
+## d5r1
+text: Name a film or cartoon set at New Year or Christmas
+note: Any country
+hint: Count films and cartoons from any country set on or around New Year, Christmas or Christmas Eve, or where the holiday matters to the plot (The Irony of Fate, Die Hard, The Twelve Months). Winter films without the holiday (Morozko, Frozen, The Snow Queen) do not count.
+strip: film, movie, cartoon, the
+reject: morozko, jack frost (1965), the snow queen, frozen, snow maiden, harry potter
+why: morozko = a winter fairy tale, but there is no New Year or Christmas in it
+why: jack frost (1965) = a winter fairy tale, but there is no New Year or Christmas in it
+why: the snow queen = a winter fairy tale, but there is no New Year or Christmas in it
+why: frozen = a winter cartoon, but not about New Year or Christmas
+why: snow maiden = Ostrovsky's play and the 1952 cartoon are about the end of winter, not New Year
+why: harry potter = the films have Christmas scenes, but are not set at New Year or Christmas
+golden: the 1946 film became a Christmas classic after 1974, when its US copyright lapsed and local TV stations could show it for free
+Ирония судьбы, или С лёгким паром! | The Irony of Fate | the irony of fate or enjoy your bath, irony of fate
+Один дома | Home Alone | 
+Карнавальная ночь | Carnival Night | 
+Чародеи | Sorcerers | the sorcerers, charodei
+Гринч | The Grinch | how the grinch stole christmas, grinch
+Ёлки | Yolki | six degrees of celebration
+Один дома 2: Затерянный в Нью-Йорке | Home Alone 2: Lost in New York | home alone 2
+Реальная любовь | Love Actually | 
+Крепкий орешек | Die Hard | 
+Двенадцать месяцев | The Twelve Months | twelve months
+Ночь перед Рождеством | Christmas Eve | the night before christmas, evenings on a farm near dikanka
+Рождественская история | A Christmas Carol | christmas carol, scrooge
+Полярный экспресс | The Polar Express | polar express
+Эльф | Elf | 
+Кошмар перед Рождеством | The Nightmare Before Christmas | nightmare before christmas
+Зима в Простоквашино | Winter in Prostokvashino | prostokvashino
+Падал прошлогодний снег | Last Year's Snow Was Falling | 
+Щелкунчик | The Nutcracker | nutcracker
+Ну, погоди! (8-й выпуск) | Well, Just You Wait! (episode 8) | nu pogodi, well just you wait
+Санта Клаус (1994) | The Santa Clause | santa clause
+Клаус | Klaus | 
+Плохой Санта | Bad Santa | 
+Гремлины | Gremlins | 
+Отпуск по обмену | The Holiday | 
+Чудо на 34-й улице | Miracle on 34th Street | 
+Новогодние приключения Маши и Вити | New Year's Adventures of Masha and Vitya | 
+Ирония судьбы. Продолжение | The Irony of Fate 2 | irony of fate 2
+Секретная служба Санта-Клауса | Arthur Christmas | 
+Снеговик-почтовик | The Snowman Postman | snowman postman
+Дед Мороз и серый волк | Father Frost and the Grey Wolf | 
+Чук и Гек | Chuk and Gek | 
+Когда зажигаются ёлки | When the Christmas Trees Are Lit | 
+Старый Новый год | The Old New Year | 
+Серебряные коньки | Silver Skates | 
+Крепкий орешек 2 | Die Hard 2 | 
+Бэтмен возвращается | Batman Returns | 
+Дневник Бриджит Джонс | Bridget Jones's Diary | 
+Железный человек 3 | Iron Man 3 | 
+Когда Гарри встретил Салли | When Harry Met Sally... | when harry met sally
+Рождественские каникулы | National Lampoon's Christmas Vacation | christmas vacation
+Рождественская история Микки | Mickey's Christmas Carol | 
+Белое Рождество | White Christmas | 
+С широко закрытыми глазами | Eyes Wide Shut | 
+Крампус | Krampus | 
+Эта прекрасная жизнь | It's a Wonderful Life | its a wonderful life
+
+## d5r2
+text: Name a houseplant
+hint: Count plants usually kept indoors in pots, including succulents, carnivorous plants and potted citrus. Garden and wild plants (daisy, tulip, sunflower) and trees do not count.
+strip: plant, houseplant, the, a
+reject: bonsai, daisy, tulip, sunflower, dandelion, birch
+why: bonsai = it is a way of growing small trees, not a kind of plant
+why: daisy = a wild flower, not a houseplant
+why: tulip = a garden flower, not a houseplant
+why: sunflower = a field and garden plant, not a houseplant
+why: dandelion = a wild flower, not a houseplant
+why: birch = a tree that does not grow indoors
+golden: its English name honours Joel Roberts Poinsett, the first US minister to Mexico, who brought the plant to the US in the 1820s
+Кактус | Cactus | cacti
+Фикус | Ficus | rubber plant, weeping fig
+Алоэ | Aloe | aloe vera
+Орхидея | Orchid | phalaenopsis, moth orchid
+Фиалка | African violet | violet, saintpaulia
+Герань | Geranium | pelargonium
+Денежное дерево | Money tree | jade plant, crassula
+Монстера | Monstera | swiss cheese plant
+Хлорофитум | Spider plant | chlorophytum
+Тёщин язык | Snake plant | sansevieria, mother-in-law's tongue
+Традесканция | Tradescantia | inch plant, spiderwort
+Замиокулькас | ZZ plant | zamioculcas
+Спатифиллум | Peace lily | spathiphyllum
+Пальма | Palm | indoor palm
+Драцена | Dracaena | 
+Декабрист | Christmas cactus | schlumbergera
+Каланхоэ | Kalanchoe | 
+Антуриум | Anthurium | flamingo flower
+Бегония | Begonia | 
+Диффенбахия | Dieffenbachia | dumb cane
+Гибискус | Hibiscus | chinese hibiscus
+Юкка | Yucca | 
+Азалия | Azalea | 
+Бальзамин | Busy Lizzie | impatiens, balsam
+Папоротник | Fern | boston fern
+Суккулент | Succulent | succulents
+Цикламен | Cyclamen | 
+Плющ | Ivy | 
+Бамбук | Lucky bamboo | bamboo
+Амариллис | Amaryllis | hippeastrum
+Алоказия | Alocasia | elephant ear
+Калатея | Calathea | 
+Филодендрон | Philodendron | 
+Комнатный лимон | Lemon tree | lemon
+Венерина мухоловка | Venus flytrap | flytrap
+Пуансеттия | Poinsettia | christmas star
+Кливия | Clivia | 
+Маранта | Maranta | prayer plant
+Фиттония | Fittonia | nerve plant
+Пеперомия | Peperomia | 
+Эхеверия | Echeveria | 
+Хойя | Hoya | wax plant
+Сциндапсус | Pothos | devil's ivy, epipremnum
+Кротон | Croton | codiaeum
+Мандарин | Calamondin | mandarin tree
+Жасмин | Jasmine | 
+Хавортия | Haworthia | 
+Аспидистра | Aspidistra | cast-iron plant
+Аглаонема | Aglaonema | chinese evergreen
+Кофейное дерево | Coffee plant | coffee
+Авокадо | Avocado | 
+Непентес | Pitcher plant | nepenthes
+Росянка | Sundew | drosera
+Стрелиция | Bird of paradise | strelitzia
+Глоксиния | Gloxinia | 
+Гардения | Gardenia | 
+Мирт | Myrtle | 
+Лавр | Bay laurel | laurel
+Колеус | Coleus | 
+Кордилина | Cordyline | 
+Фатсия | Fatsia | 
+Араукария | Norfolk Island pine | araucaria
+Плектрантус | Swedish ivy | plectranthus
+Литопс | Lithops | living stones
+Стапелия | Stapelia | carrion flower
+Тилландсия | Tillandsia | air plant
+
+## d5r3
+text: Name a word that comes from a person's surname or first name
+note: A common word
+hint: Count common words that come from the name, surname or title of a real person or a literary character: boycott, sandwich, watt, cardigan, don juan. Surnames and brand names themselves (Mercedes), words from place names (bikini, cognac) and from names of gods (panic, echo) do not count. Hooligan counts.
+strip: word, the
+reject: bikini, cognac, champagne, jeans, mayonnaise, limousine, panic, echo, atlas, morphine, mercedes
+why: bikini = named after Bikini Atoll, not a person
+why: cognac = named after the town of Cognac, not a person
+why: champagne = named after the Champagne region, not a person
+why: jeans = named after the city of Genoa, not a person
+why: mayonnaise = named after the town of Mahón, not a person
+why: limousine = named after the Limousin region, not a person
+why: panic = from the god Pan, not a person
+why: echo = from the nymph Echo, not a person
+why: atlas = from the Titan Atlas, not a person
+why: morphine = from Morpheus, the god of dreams, not a person
+why: mercedes = a car brand, not a common word
+golden: Étienne de Silhouette, French Controller-General of Finances in 1759, was so penny-pinching that anything cheap was called à la Silhouette, including cheap black-paper profile portraits
+Сэндвич | Sandwich | 
+Бойкот | Boycott | 
+Ватт | Watt | 
+Кардиган | Cardigan | 
+Дизель | Diesel | 
+Галифе | Galife (riding breeches) | galife, galliffet
+Хулиган | Hooligan | 
+Ампер | Ampere | amp
+Вольт | Volt | 
+Рентген | Roentgen | rontgen, x-ray
+Гильотина | Guillotine | 
+Оливье | Olivier salad | olivier
+Саксофон | Saxophone | sax
+Ньютон | Newton | 
+Садизм | Sadism | sadist
+Меценат | Maecenas (patron) | maecenas
+Макинтош | Mackintosh | macintosh
+Донжуан | Don Juan | 
+Ловелас | Lovelace (womaniser) | lovelace
+Мазохизм | Masochism | masochist
+Альфонс | Alphonse (kept man) | alphonse
+Шовинизм | Chauvinism | chauvinist
+Бефстроганов | Beef Stroganoff | stroganoff
+Наполеон | Napoleon cake | napoleon
+Дальтонизм | Daltonism | daltonist
+Калашников | Kalashnikov | 
+Цезарь | Caesar salad | caesar
+Герц | Hertz | 
+Кольт | Colt | 
+Джоуль | Joule | 
+Паскаль | Pascal | 
+Ом | Ohm | 
+Марксизм | Marxism | marxist
+Кельвин | Kelvin | 
+Тесла | Tesla | 
+Пастеризация | Pasteurisation | pasteurization, pasteurised
+Браунинг | Browning | 
+Маузер | Mauser | 
+Наган | Nagant | 
+Карпаччо | Carpaccio | 
+Маргарита (пицца) | Margherita pizza | margherita
+Цеппелин | Zeppelin | 
+Ватман | Whatman paper | whatman
+Менделевий | Mendelevium | 
+Казанова | Casanova | 
+Плюшкин | Plyushkin (hoarder) | plyushkin
+Бешамель | Béchamel | bechamel
+Шрапнель | Shrapnel | 
+Реглан | Raglan | 
+Кулон | Coulomb | 
+Ленинизм | Leninism | leninist
+Дарвинизм | Darwinism | darwinist
+Стахановец | Stakhanovite | 
+Тимуровец | Timurite | 
+Кулибин | Kulibin (self-taught inventor) | kulibin
+Иуда | Judas | 
+Силуэт | Silhouette | 
+Мансарда | Mansard | mansard roof
+Френч | French jacket | french
+Фарад | Farad | 
+Эйнштейний | Einsteinium | 
+Кюрий | Curium | 
+Обломовщина | Oblomovism | 
+Донкихотство | Quixotism | quixotic, don quixote
+Фуксия | Fuchsia | 
+Магнолия | Magnolia | 
+Георгин | Dahlia (georgina) | dahlia, georgina
+Бегония | Begonia | 
+Камелия | Camellia | 
+
+## d5r4
+text: Name a cosmonaut or astronaut who has done a spacewalk
+note: Any country
+hint: Count people from any country who did at least one spacewalk, including walks on the Moon (Armstrong, Aldrin). Those who flew to space without a spacewalk (Gagarin, Tereshkova, Gherman Titov) do not count.
+strip: cosmonaut, astronaut, the
+reject: yuri gagarin, gagarin, valentina tereshkova, tereshkova, gherman titov, belka and strelka, laika, sergei korolev, elon musk
+why: yuri gagarin = he never did a spacewalk: Leonov was the first, in 1965
+why: gagarin = he never did a spacewalk: Leonov was the first, in 1965
+why: valentina tereshkova = she never did a spacewalk; the first woman to do one was Savitskaya
+why: tereshkova = she never did a spacewalk; the first woman to do one was Savitskaya
+why: gherman titov = he never did a spacewalk
+why: belka and strelka = they were dogs and never did a spacewalk
+why: laika = a dog that never did a spacewalk
+why: sergei korolev = the chief designer, he never flew to space
+why: elon musk = he has not flown to space
+golden: in 1984 he made the first untethered spacewalk, flying the MMU jet backpack
+Алексей Леонов | Alexei Leonov | leonov, alexey leonov
+Нил Армстронг | Neil Armstrong | armstrong
+Светлана Савицкая | Svetlana Savitskaya | savitskaya
+Базз Олдрин | Buzz Aldrin | aldrin, edwin aldrin
+Эдвард Уайт | Ed White | edward white
+Владимир Джанибеков | Vladimir Dzhanibekov | dzhanibekov, janibekov
+Сергей Крикалёв | Sergei Krikalev | krikalev, krikalyov
+Анатолий Соловьёв | Anatoly Solovyev | solovyev, solovyov
+Геннадий Падалка | Gennady Padalka | padalka
+Олег Кононенко | Oleg Kononenko | kononenko
+Сунита Уильямс | Sunita Williams | suni williams
+Юджин Сернан | Eugene Cernan | gene cernan, cernan
+Пегги Уитсон | Peggy Whitson | whitson
+Кэтрин Салливан | Kathryn Sullivan | 
+Майкл Коллинз | Michael Collins | 
+Алан Шепард | Alan Shepard | shepard
+Кристина Кох | Christina Koch | 
+Евгений Хрунов | Yevgeny Khrunov | khrunov
+Алексей Елисеев | Aleksei Yeliseyev | yeliseyev
+Джессика Меир | Jessica Meir | 
+Пит Конрад | Pete Conrad | 
+Крис Хэдфилд | Chris Hadfield | hadfield
+Валерий Рюмин | Valery Ryumin | ryumin
+Леонид Кизим | Leonid Kizim | kizim
+Муса Манаров | Musa Manarov | manarov
+Фёдор Юрчихин | Fyodor Yurchikhin | yurchikhin
+Олег Артемьев | Oleg Artemyev | 
+Антон Шкаплеров | Anton Shkaplerov | shkaplerov
+Владимир Ляхов | Vladimir Lyakhov | 
+Владимир Соловьёв | Vladimir Solovyov (cosmonaut) | 
+Владимир Титов | Vladimir Titov | 
+Юрий Маленченко | Yuri Malenchenko | malenchenko
+Юрий Усачёв | Yury Usachov | usachov, usachev
+Сергей Авдеев | Sergei Avdeyev | avdeyev
+Сергей Прокопьев | Sergey Prokopyev | prokopyev
+Алан Бин | Alan Bean | 
+Скотт Келли | Scott Kelly | 
+Олег Новицкий | Oleg Novitsky | novitsky
+Сергей Рыжиков | Sergey Ryzhikov | ryzhikov
+Пётр Дубров | Pyotr Dubrov | dubrov
+Михаил Корниенко | Mikhail Korniyenko | kornienko, korniyenko
+Эдгар Митчелл | Edgar Mitchell | 
+Дэвид Скотт | David Scott | 
+Джеймс Ирвин | James Irwin | 
+Джон Янг | John Young | 
+Чарльз Дьюк | Charles Duke | charlie duke
+Харрисон Шмитт | Harrison Schmitt | 
+Тома Песке | Thomas Pesquet | pesquet
+Джаред Айзекман | Jared Isaacman | isaacman
+Рассел Швейкарт | Rusty Schweickart | russell schweickart
+Брюс Маккэндлесс | Bruce McCandless | mccandless, bruce mccandless ii
+Стори Масгрейв | Story Musgrave | 
+Тим Пик | Tim Peake | 
+Лука Пармитано | Luca Parmitano | parmitano
+Александр Герст | Alexander Gerst | 
+Жан-Лу Кретьен | Jean-Loup Chrétien | chretien, jean-loup chretien
+Цзай Чжиган | Zhai Zhigang | 
+Сара Гиллис | Sarah Gillis | 
+Соити Ногути | Soichi Noguchi | noguchi
+Акихико Хосидэ | Akihiko Hoshide | hoshide
+Томас Райтер | Thomas Reiter | 
+Джерри Росс | Jerry Ross | 
+Майкл Лопес-Алегрия | Michael López-Alegría | michael lopez-alegria
+
+## d5r5
+text: Name something that can be prickly
+hint: Count anything that can be prickly, literally or figuratively: plants and animals with spines or thorns, scratchy fabrics and stubble, a prickly look, a biting wind or frost, a prickly character.
+strip: the, a
+reject: nettle, stinging nettle
+why: nettle = a nettle stings rather than pricks
+why: stinging nettle = a nettle stings rather than pricks
+golden: when threatened it inflates by swallowing water or air, and its spines stick out in all directions
+Ёж | Hedgehog | 
+Кактус | Cactus | 
+Роза | Rose | rose thorns
+Ёлка | Christmas tree | fir, spruce, pine needles
+Шиповник | Dog rose | rosehip
+Дикобраз | Porcupine | 
+Свитер | Woolly jumper | sweater, jumper
+Борода | Stubble | beard
+Колючая проволока | Barbed wire | 
+Чертополох | Thistle | 
+Репейник | Burdock | burr
+Каштан | Chestnut | horse chestnut
+Морской ёж | Sea urchin | 
+Взгляд | Look | prickly look, stare
+Ежевика | Blackberry | bramble
+Крыжовник | Gooseberry | 
+Характер | Character | prickly character, personality
+Ёрш | Ruffe | 
+Ветер | Wind | biting wind
+Шарф | Scarf | 
+Щётка | Brush | 
+Малина | Raspberry | 
+Ехидна | Echidna | 
+Ананас | Pineapple | 
+Снег | Snow | 
+Мочалка | Bath sponge | loofah
+Шип | Thorn | thorns, spike
+Акация | Acacia | 
+Боярышник | Hawthorn | 
+Человек | Person | prickly person
+Мороз | Frost | 
+Носки | Wool socks | socks
+Шишка | Pine cone | cone
+Сосна | Pine | 
+Барбарис | Barberry | 
+Облепиха | Sea buckthorn | 
+Терновник | Blackthorn | sloe
+Плед | Wool blanket | blanket
+Можжевельник | Juniper | 
+Алоэ | Aloe | 
+Верблюжья колючка | Camel thorn | 
+Ёршик | Toilet brush | bottle brush
+Дуриан | Durian | 
+Агава | Agave | 
+Сено | Hay | straw
+Опунция | Prickly pear | opuntia
+Рыба-ёж | Porcupinefish | porcupine fish, balloonfish
+Фугу | Pufferfish | fugu, puffer
+Терновый венец | Crown of thorns | 
+Колюшка | Stickleback | 
+Тенрек | Tenrec | 
+
+## d5r6
+text: Name a mountain or a mountain peak
+note: One mountain, not a range
+hint: Count single mountains, peaks and volcanoes in any country, low ones included (Mashuk, Ai-Petri), and on other planets (Olympus Mons). Mountain ranges (the Alps, the Himalayas, the Caucasus, the Urals) do not count.
+strip: mount, mountain, peak, the
+reject: alps, himalayas, caucasus, urals, ural mountains, andes, cordillera, tian shan, pamirs, carpathians, pyrenees, altai, khibiny, apennines, crimean mountains, rocky mountains, rockies, tibet
+why: alps = a mountain range, not a single mountain
+why: himalayas = a mountain range, not a single mountain
+why: caucasus = a mountain range, not a single mountain
+why: urals = a mountain range, not a single mountain
+why: ural mountains = a mountain range, not a single mountain
+why: andes = a mountain range, not a single mountain
+why: cordillera = a mountain range, not a single mountain
+why: tian shan = a mountain range, not a single mountain
+why: pamirs = a mountain range, not a single mountain
+why: carpathians = a mountain range, not a single mountain
+why: pyrenees = a mountain range, not a single mountain
+why: altai = a mountain range, not a single mountain
+why: khibiny = a mountain range, not a single mountain
+why: apennines = a mountain range, not a single mountain
+why: crimean mountains = a mountain range, not a single mountain
+why: rocky mountains = a mountain range, not a single mountain
+why: rockies = a mountain range, not a single mountain
+why: tibet = a plateau, not a single mountain
+golden: its summit is the point on Earth's surface farthest from the centre of the Earth: 2.1 km farther than Everest's, though lower above sea level
+Эверест | Everest | chomolungma, sagarmatha, qomolangma
+Эльбрус | Elbrus | 
+Килиманджаро | Kilimanjaro | 
+Фудзияма | Fuji | fujiyama, fujisan
+Казбек | Kazbek | kazbegi
+Арарат | Ararat | 
+Монблан | Mont Blanc | 
+Олимп | Olympus | 
+Везувий | Vesuvius | 
+Этна | Etna | 
+Ключевская Сопка | Klyuchevskaya Sopka | 
+Белуха | Belukha | 
+Аконкагуа | Aconcagua | 
+Маттерхорн | Matterhorn | 
+К2 | K2 | chogori, godwin-austen
+Народная | Narodnaya | 
+Денали | Denali | mckinley
+Пик Ленина | Lenin Peak | peak lenin
+Синай | Mount Sinai | sinai
+Ай-Петри | Ai-Petri | 
+Пик Коммунизма | Ismoil Somoni Peak | communism peak
+Афон | Mount Athos | athos
+Машук | Mashuk | 
+Канченджанга | Kangchenjunga | 
+Аннапурна | Annapurna | 
+Пик Победы | Jengish Chokusu | victory peak, pik pobedy
+Кайлас | Kailash | 
+Аю-Даг | Ayu-Dag | bear mountain
+Говерла | Hoverla | 
+Рашмор | Mount Rushmore | rushmore
+Лхоцзе | Lhotse | 
+Нанга-Парбат | Nanga Parbat | 
+Хан-Тенгри | Khan Tengri | 
+Бештау | Beshtau | 
+Попокатепетль | Popocatépetl | popocatepetl
+Кракатау | Krakatoa | krakatau
+Лысая гора | Bald Mountain | 
+Ушба | Ushba | 
+Мауна-Кеа | Mauna Kea | 
+Мауна-Лоа | Mauna Loa | 
+Столовая гора | Table Mountain | 
+Сахарная Голова | Sugarloaf Mountain | sugarloaf
+Арагац | Aragats | 
+Юнгфрау | Jungfrau | 
+Эйяфьядлайёкюдль | Eyjafjallajökull | eyjafjallajokull
+Шхара | Shkhara | 
+Котопахи | Cotopaxi | 
+Сент-Хеленс | Mount St. Helens | st helens, saint helens
+Айгер | Eiger | 
+Тейде | Teide | 
+Олимп (Марс) | Olympus Mons | 
+Демавенд | Damavand | 
+Чимборасо | Chimborazo | 
+Косцюшко | Kosciuszko | 
+Винсон | Vinson Massif | vinson
+Бен-Невис | Ben Nevis | 
+Цугшпитце | Zugspitze | 
+Броккен | Brocken | 
+Фавор | Mount Tabor | tabor
+Магнитная | Magnitnaya | 
+Эребус | Mount Erebus | erebus
+Ямантау | Yamantau | 
+Пунчак-Джая | Puncak Jaya | carstensz pyramid
+
+## d5r7
+text: Name a character from literature
+note: From a book, play or poem
+hint: Count characters of novels, stories, plays, poems and literary fairy tales from any country, animals included (Mumu, Winnie-the-Pooh). Folk-tale and folk-epic characters (Kolobok, Baba Yaga) and heroes known only from comics and films (Spider-Man) do not count.
+strip: character, hero, heroine, the
+reject: kolobok, baba yaga, koschei the deathless, ilya muromets, spider-man, batman, mickey mouse, shrek
+why: kolobok = a folk-tale character, not from a literary work
+why: baba yaga = a folk-tale character, not from a literary work
+why: koschei the deathless = a folk-tale character, not from a literary work
+why: ilya muromets = a hero of folk epics, not of a literary work
+why: spider-man = a comic-book and film hero, not a literary one
+why: batman = a comic-book and film hero, not a literary one
+why: mickey mouse = a cartoon character, not a literary one
+why: shrek = known from the cartoons, not the book
+golden: the only fictional character to get an obituary on the front page of The New York Times, in 1975, after the novel Curtain came out
+Шерлок Холмс | Sherlock Holmes | sherlock, holmes
+Евгений Онегин | Eugene Onegin | onegin
+Гарри Поттер | Harry Potter | 
+Родион Раскольников | Rodion Raskolnikov | raskolnikov
+Наташа Ростова | Natasha Rostova | rostova
+Татьяна Ларина | Tatyana Larina | tatiana larina, larina
+Печорин | Pechorin | 
+Анна Каренина | Anna Karenina | 
+Дон Кихот | Don Quixote | 
+Чацкий | Chatsky | 
+Остап Бендер | Ostap Bender | 
+Буратино | Buratino | 
+Обломов | Oblomov | 
+Базаров | Bazarov | 
+Маргарита | Margarita | 
+Ромео | Romeo | 
+Гамлет | Hamlet | 
+Робинзон Крузо | Robinson Crusoe | 
+Том Сойер | Tom Sawyer | 
+Д'Артаньян | d'Artagnan | dartagnan
+Маленький принц | The Little Prince | 
+Воланд | Woland | 
+Незнайка | Dunno | neznaika
+Тарас Бульба | Taras Bulba | 
+Чичиков | Chichikov | 
+Джульетта | Juliet | 
+Винни-Пух | Winnie-the-Pooh | pooh
+Алиса | Alice | alice in wonderland
+Мастер | The Master | 
+Карлсон | Karlsson-on-the-Roof | karlsson
+Хлестаков | Khlestakov | 
+Гулливер | Gulliver | 
+Квазимодо | Quasimodo | 
+Граф Монте-Кристо | The Count of Monte Cristo | edmond dantes
+Пьер Безухов | Pierre Bezukhov | 
+Андрей Болконский | Andrei Bolkonsky | 
+Мюнхгаузен | Baron Munchausen | munchausen
+Чебурашка | Cheburashka | 
+Питер Пэн | Peter Pan | 
+Маугли | Mowgli | 
+Гекльберри Финн | Huckleberry Finn | huck finn
+Пеппи Длинныйчулок | Pippi Longstocking | pippi
+Доктор Ватсон | Dr Watson | watson
+Фродо | Frodo | frodo baggins
+Эркюль Пуаро | Hercule Poirot | poirot
+Дориан Грей | Dorian Gray | 
+Капитан Немо | Captain Nemo | 
+Ассоль | Assol | 
+Фауст | Faust | 
+Мэри Поппинс | Mary Poppins | 
+Гермиона Грейнджер | Hermione Granger | hermione
+Дракула | Dracula | 
+Чиполлино | Cipollino | 
+Мисс Марпл | Miss Marple | 
+Эсмеральда | Esmeralda | 
+Гэндальф | Gandalf | 
+Джейн Эйр | Jane Eyre | 
+Скарлетт О'Хара | Scarlett O'Hara | 
+Василий Тёркин | Vasily Tyorkin | 
+Мцыри | Mtsyri | 
+Соня Мармеладова | Sonya Marmeladova | 
+Князь Мышкин | Prince Myshkin | 
+Шариков | Sharikov | 
+Профессор Преображенский | Professor Preobrazhensky | 
+Плюшкин | Plyushkin | 
+Муму | Mumu | 
+Франкенштейн | Frankenstein | victor frankenstein
+Жан Вальжан | Jean Valjean | 
+Гаврош | Gavroche | 
+Бильбо | Bilbo | bilbo baggins
+Элизабет Беннет | Elizabeth Bennet | 
+Мистер Дарси | Mr Darcy | 
+Джей Гэтсби | Jay Gatsby | gatsby
+Катерина Кабанова | Katerina Kabanova | 
+Акакий Акакиевич | Akaky Akakievich | 
+Мефистофель | Mephistopheles | 
+Ленский | Lensky | 
+Тарзан | Tarzan | 
+Сирано де Бержерак | Cyrano de Bergerac | cyrano
+Холден Колфилд | Holden Caulfield | 
+
+## d5c1
+text: Name something people do during the New Year holidays
+Спят | Sleep | sleeping, sleep in
+Едят | Eat | eating, overeat, eat leftovers
+Смотрят фильмы | Watch films | watch tv, tv, films, movies
+Ходят в гости | Visit people | visiting, visit relatives
+Гуляют | Go for walks | walks, walking
+Катаются на лыжах | Ski | skiing
+Пьют | Drink | drinking
+Отдыхают | Rest | relax, do nothing
+Катаются на коньках | Ice skate | skating, ice skating
+Катаются на санках | Go sledging | sledging, sledding, tobogganing
+Путешествуют | Travel | go on holiday, trip
+Запускают фейерверки | Set off fireworks | fireworks
+Дарят подарки | Give presents | presents, gifts, open presents
+Встречаются с друзьями | See friends | friends
+Играют в настольные игры | Play board games | board games, cards
+Лепят снеговика | Build a snowman | snowman
+Играют в снежки | Have snowball fights | snowballs
+Наряжают ёлку | Decorate the tree | christmas tree
+Читают | Read | reading, books
+Поздравляют | Send greetings | call relatives, congratulate
+Готовят | Cook | cooking
+Убираются | Tidy up | cleaning
+Работают | Work | working
+Ходят в кино | Go to the cinema | cinema
+Загадывают желания | Make wishes | make a wish
+Танцуют | Dance | dancing
+Поют караоке | Sing karaoke | karaoke, sing
+Ходят в баню | Go to the banya | sauna, banya
+Толстеют | Put on weight | gain weight
+Играют в компьютерные игры | Play video games | video games, gaming
+Ходят на ёлку | Go to a New Year show | children's party
+Ходят в театр | Go to the theatre | theatre, theater, ballet
+Едут на дачу | Go to the dacha | dacha
+Болеют | Get ill | fall ill
+Лечат похмелье | Nurse a hangover | hangover
+Моют посуду | Wash up | washing up, dishes
+Сидят в телефоне | Scroll on the phone | phone, social media
+Ходят в музеи | Go to museums | museum
+Гадают | Tell fortunes | fortune telling
+Ходят в церковь | Go to church | church, christmas mass
+Колядуют | Go carolling | carolling, caroling
+Худеют | Go on a diet | diet
+
+## d5c2
+text: Name a bird
+strip: bird, the
+reject: bat, pterodactyl, phoenix, firebird
+why: bat = a mammal, not a bird
+why: pterodactyl = a flying reptile, not a bird
+why: phoenix = a mythical bird
+why: firebird = a fairy-tale bird
+Воробей | Sparrow | 
+Голубь | Pigeon | dove
+Ворона | Crow | 
+Синица | Tit | titmouse, great tit
+Орёл | Eagle | 
+Снегирь | Bullfinch | 
+Попугай | Parrot | budgie, cockatoo, macaw
+Ласточка | Swallow | 
+Соловей | Nightingale | 
+Сова | Owl | 
+Пингвин | Penguin | 
+Аист | Stork | 
+Лебедь | Swan | 
+Страус | Ostrich | 
+Дятел | Woodpecker | 
+Курица | Chicken | hen, rooster, cockerel
+Сорока | Magpie | 
+Чайка | Seagull | gull
+Утка | Duck | 
+Журавль | Crane | 
+Павлин | Peacock | 
+Фламинго | Flamingo | 
+Колибри | Hummingbird | 
+Кукушка | Cuckoo | 
+Грач | Rook | 
+Скворец | Starling | 
+Сокол | Falcon | 
+Ястреб | Hawk | 
+Гусь | Goose | 
+Индюк | Turkey | 
+Ворон | Raven | 
+Цапля | Heron | 
+Филин | Eagle owl | 
+Галка | Jackdaw | 
+Тукан | Toucan | 
+Пеликан | Pelican | 
+Канарейка | Canary | 
+Жаворонок | Lark | skylark
+Глухарь | Capercaillie | 
+Тетерев | Black grouse | 
+Альбатрос | Albatross | 
+Кондор | Condor | 
+Свиристель | Waxwing | 
+Киви | Kiwi | 
+Клёст | Crossbill | 
+Зяблик | Chaffinch | 
+Иволга | Oriole | 
+Беркут | Golden eagle | 
+Додо | Dodo | 
+Казуар | Cassowary | 
+
+## d5c3
+text: Name a New Year or Christmas song
+hint: Count New Year and Christmas songs from any country, including songs from New Year films and cartoons.
+strip: song, the
+reject: national anthem, anthem, happy birthday
+why: national anthem = it plays at midnight, but it is an anthem, not a New Year song
+why: anthem = it plays at midnight, but it is an anthem, not a New Year song
+why: happy birthday = a birthday song
+В лесу родилась ёлочка | A Little Fir Tree Was Born in the Forest | v lesu rodilas yolochka, little fir tree
+Маленькой ёлочке холодно зимой | The Little Fir Tree Is Cold in Winter | malenkoy yolochke
+Jingle Bells | Jingle Bells | 
+Last Christmas | Last Christmas | 
+Новогодняя (Дискотека Авария) | New Year's Song (Diskoteka Avariya) | novy god k nam mchitsya
+Три белых коня | Three White Horses | 
+Пять минут | Five Minutes | 
+Happy New Year (ABBA) | Happy New Year (ABBA) | happy new year, abba
+All I Want for Christmas Is You | All I Want for Christmas Is You | mariah carey
+Расскажи, Снегурочка, где была | Tell Me, Snow Maiden, Where Have You Been | tell me snow maiden
+Кабы не было зимы | If There Were No Winter | 
+Снег кружится | Snow Is Swirling | 
+Потолок ледяной | Icy Ceiling | 
+Снежинка (Чародеи) | Snowflake (Sorcerers) | snowflake
+Песенка о хорошем настроении | Song About a Good Mood | 
+Тихая ночь | Silent Night | 
+Jingle Bell Rock | Jingle Bell Rock | 
+Звенит январская вьюга | The January Blizzard Rings | 
+Let It Snow | Let It Snow! Let It Snow! Let It Snow! | let it snow
+White Christmas | White Christmas | 
+We Wish You a Merry Christmas | We Wish You a Merry Christmas | 
+Голубой иней | Blue Frost | 
+Feliz Navidad | Feliz Navidad | 
+Мне нравится, что вы больны не мной | I Like That You Are Not Lovesick for Me | 
+Щедрик | Shchedryk | carol of the bells
+Ой, снег-снежок | Oh, Snow, Little Snow | 
+Merry Christmas Everyone | Merry Christmas Everyone | 
+Santa Claus Is Coming to Town | Santa Claus Is Coming to Town | 
+Если у меня нет тёти | If You Have No Aunt | 
+Rockin' Around the Christmas Tree | Rockin' Around the Christmas Tree | 
+Do They Know It's Christmas? | Do They Know It's Christmas? | 
+Happy Xmas (War Is Over) | Happy Xmas (War Is Over) | happy xmas
+It's Beginning to Look a Lot Like Christmas | It's Beginning to Look a Lot Like Christmas | 
+Santa Baby | Santa Baby | 
+Mistletoe | Mistletoe | 
+
+## d5c4
+text: Name something people fry in a pan
+strip: fried, the
+reject: soup, borscht
+why: soup = it is boiled, not fried
+why: borscht = it is boiled, not fried
+Яичница | Fried eggs | eggs, egg
+Картошка | Potatoes | fried potatoes, potato, chips
+Блины | Pancakes | blini, crepes
+Котлеты | Cutlets | rissoles, patties
+Мясо | Meat | 
+Сырники | Syrniki | cottage cheese pancakes
+Рыба | Fish | 
+Оладьи | Fritters | oladyi, drop scones
+Грибы | Mushrooms | 
+Лук | Onions | onion
+Курица | Chicken | 
+Омлет | Omelette | omelet
+Гренки | Fried bread | toast, french toast
+Колбаса | Sausage | salami
+Сосиски | Frankfurters | hot dogs, wieners
+Пельмени | Pelmeni | dumplings
+Кабачки | Courgettes | zucchini
+Баклажаны | Aubergines | eggplant
+Бекон | Bacon | 
+Стейк | Steak | 
+Драники | Potato pancakes | draniki, latkes
+Семечки | Sunflower seeds | seeds
+Пирожки | Pirozhki | pies
+Чебуреки | Chebureki | 
+Отбивные | Chops | pork chops
+Панкейки | American pancakes | pancake stack
+Сало | Salo | pork fat, cracklings
+Печень | Liver | 
+Шницель | Schnitzel | 
+Морковь | Carrots | carrot
+Креветки | Prawns | shrimp
+Вареники | Vareniki | pierogi
+Перец | Peppers | pepper
+Макароны | Pasta | macaroni
+Фрикадельки | Meatballs | 
+Сыр | Cheese | halloumi
+Помидоры | Tomatoes | tomato
+Капуста | Cabbage | 
+Орехи | Nuts | 
+Наггетсы | Nuggets | chicken nuggets
+Кальмары | Squid | calamari
+Лапша | Noodles | stir-fry
+Тофу | Tofu | 
+
+## d5c5
+text: Name a famous monument or sculpture
+hint: Count monuments, memorials, statues and sculptures from any country and era. Buildings and structures (the Eiffel Tower, the Colosseum, the pyramids) do not count.
+strip: monument, statue, sculpture, the
+reject: eiffel tower, colosseum, kremlin, great pyramid, leaning tower of pisa, big ben
+why: eiffel tower = a building or structure, not a monument or sculpture
+why: colosseum = a building or structure, not a monument or sculpture
+why: kremlin = a building or structure, not a monument or sculpture
+why: great pyramid = a building or structure, not a monument or sculpture
+why: leaning tower of pisa = a building or structure, not a monument or sculpture
+why: big ben = a building or structure, not a monument or sculpture
+Медный всадник | The Bronze Horseman | bronze horseman
+Статуя Свободы | Statue of Liberty | 
+Родина-мать зовёт! | The Motherland Calls | motherland calls, motherland
+Давид | David | michelangelo's david
+Мыслитель | The Thinker | thinker
+Венера Милосская | Venus de Milo | 
+Рабочий и колхозница | Worker and Kolkhoz Woman | 
+Христос-Искупитель | Christ the Redeemer | 
+Памятник Минину и Пожарскому | Monument to Minin and Pozharsky | minin and pozharsky
+Сфинкс | Great Sphinx | sphinx
+Памятник Пушкину | Pushkin Monument | pushkin statue
+Памятник Ленину | Lenin statue | lenin monument
+Писающий мальчик | Manneken Pis | 
+Русалочка | The Little Mermaid statue | little mermaid
+Моаи | Moai | easter island statues
+Ника Самофракийская | Winged Victory of Samothrace | 
+Дискобол | Discobolus | discus thrower
+Колосс Родосский | Colossus of Rhodes | 
+Гора Рашмор | Mount Rushmore | rushmore
+Памятник Петру I в Москве | Peter the Great Statue (Moscow) | 
+Памятник Гагарину | Gagarin Monument | 
+Укротители коней | The Horse Tamers | anichkov bridge horses
+Терракотовая армия | Terracotta Army | 
+Могила Неизвестного Солдата | Tomb of the Unknown Soldier | 
+Памятник Хатико | Hachikō statue | hachiko
+Воин-освободитель | Soviet Soldier Memorial (Treptower Park) | treptower park
+Пьета | Pietà | pieta
+Памятник Юрию Долгорукому | Yuri Dolgoruky Monument | 
+Аполлон Бельведерский | Apollo Belvedere | 
+Лаокоон | Laocoön | laocoon
+Памятник Чижику-Пыжику | Chizhik-Pyzhik | 
+Атланты | Atlantes of the Hermitage | atlantes
+Бюст Нефертити | Nefertiti Bust | nefertiti
+Атакующий бык | Charging Bull | wall street bull
+Большой Будда | Great Buddha | buddha statue
+Алёша | Alyosha | 
+Памятник Жукову | Zhukov Monument | 
+Тысячелетие России | Millennium of Russia | 
+Моисей | Moses (Michelangelo) | moses
+Бременские музыканты | Town Musicians of Bremen | 
+Памятник Маяковскому | Mayakovsky Monument | 
+Памятник Гоголю | Gogol Monument | 
+Ангел Севера | Angel of the North | 
+Венера Виллендорфская | Venus of Willendorf | 
+Мерлион | Merlion | 
+
+## d5c6
+text: Name something that melts
+hint: Count literal and figurative senses: snow and ice melt, food melts in the mouth, money and hope melt away, a heart melts.
+reject: water
+why: water = water is what you get after something melts
+Снег | Snow | 
+Лёд | Ice | 
+Мороженое | Ice cream | 
+Шоколад | Chocolate | 
+Сосулька | Icicle | icicles
+Масло | Butter | 
+Снеговик | Snowman | 
+Сердце | Heart | 
+Ледник | Glacier | glaciers, ice caps
+Свеча | Candle | 
+Сыр | Cheese | 
+Деньги | Money | salary, savings
+Снежинка | Snowflake | 
+Айсберг | Iceberg | 
+Сугроб | Snowdrift | 
+Конфета | Sweet | candy
+Человек | Person | girl
+Надежда | Hope | 
+Леденец | Lollipop | boiled sweet
+Воск | Wax | 
+Вечная мерзлота | Permafrost | 
+Иней | Frost | hoarfrost
+Силы | Strength | energy
+Запасы | Supplies | stocks
+Мясо | Meat | tender meat
+Ледяная скульптура | Ice sculpture | 
+Туман | Mist | fog
+Холодец | Aspic | kholodets
+Желе | Jelly | 
+Глазурь | Icing | glaze
+Звук | Sound | 
+Дым | Smoke | 
+Каток | Ice rink | rink
+Зефир | Marshmallow | 
+
+## d5c7
+text: Name something people hang on a wall
+reject: wall
+Картина | Painting | picture, art
+Фотография | Photo | photograph, photos
+Часы | Clock | 
+Ковёр | Rug | carpet
+Зеркало | Mirror | 
+Полка | Shelf | shelves
+Календарь | Calendar | 
+Постер | Poster | 
+Телевизор | TV | television
+Гирлянда | Fairy lights | garland
+Обои | Wallpaper | 
+Вешалка | Coat hook | hook, hooks
+Диплом | Diploma | certificate, certificates
+Карта | Map | world map
+Икона | Icon | 
+Бра | Wall lamp | sconce, lamp
+Портрет | Portrait | 
+Шкафчик | Wall cabinet | cupboard
+Кондиционер | Air conditioner | 
+Полотенце | Towel | 
+Рога | Antlers | 
+Ружьё | Rifle | gun
+Венок | Wreath | christmas wreath
+Ловец снов | Dreamcatcher | 
+Ключница | Key holder | key rack
+Доска | Board | noticeboard, whiteboard
+Детские рисунки | Children's drawings | drawing
+Гитара | Guitar | 
+Гобелен | Tapestry | 
+Панно | Wall panel | 
+Тарелки | Decorative plates | plates
+Медали | Medals | 
+Расписание | Timetable | schedule
+Мишень | Dartboard | darts
+Кашпо | Hanging planter | planter
+Флаг | Flag | 
+Велосипед | Bicycle | bike
+Термометр | Thermometer | 
+Барометр | Barometer | 
+Рождественский носок | Christmas stocking | stocking
+Сабля | Sabre | sword
+Маска | Mask | 
+Объявление | Notice | 

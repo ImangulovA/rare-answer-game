@@ -1,0 +1,945 @@
+# English layer for content/days/day10.json (written by scripts/gen_day10.py; format: see day0_en.txt).
+
+## d10r1
+text: Name a salad
+note: A dish, not the leaves
+hint: Count salads as dishes of any cuisine, by their name (Mimosa, Waldorf) or main ingredient (crab, potato). Salad leaves as plants (iceberg, rocket, lettuce), soups (okroshka) and starters that are not salads do not count.
+strip: salad, the
+reject: iceberg, rocket, arugula, lettuce, romaine, okroshka, kholodets
+why: iceberg = a lettuce variety, not a dish
+why: rocket = a salad leaf, not a dish
+why: arugula = a salad leaf, not a dish
+why: lettuce = a salad leaf, not a dish
+why: romaine = a lettuce variety, not a dish
+why: okroshka = it is a cold soup
+why: kholodets = a cold starter, not a salad
+golden: first served in 1896 at a charity ball at the Waldorf hotel in New York; the recipe is credited to the maître d' Oscar Tschirky, not to a chef
+Оливье | Olivier salad | russian salad, olivier
+Цезарь | Caesar salad | caesar
+Селёдка под шубой | Herring under a fur coat | shuba, dressed herring
+Греческий | Greek salad | horiatiki
+Мимоза | Mimosa salad | mimosa
+Винегрет | Vinegret | vinaigrette salad, beetroot salad
+Крабовый | Crab stick salad | crab salad
+Овощной | Vegetable salad | cucumber and tomato salad, summer salad
+Капрезе | Caprese salad | caprese, insalata caprese
+Витаминный | Vitamin salad | cabbage salad, cabbage and carrot salad
+Нисуаз | Niçoise salad | nicoise, salade nicoise
+Фруктовый | Fruit salad | 
+Гранатовый браслет | Pomegranate bracelet salad | pomegranate bracelet
+Морковь по-корейски | Korean carrot salad | korean carrots, morkovcha
+Свекольный | Beetroot and garlic salad | beet salad
+Коул слоу | Coleslaw | cole slaw
+Курица с ананасами | Chicken and pineapple salad | 
+Подсолнух | Sunflower salad | 
+Морская капуста | Seaweed salad | kelp salad
+Картофельный | Potato salad | 
+Еврейский | Jewish salad | cheese and garlic salad
+Шопский | Shopska salad | shopska
+Табуле | Tabbouleh | tabouli
+Обжорка | Obzhorka salad | 
+Тбилиси | Tbilisi salad | 
+Красное море | Red Sea salad | 
+Мужской каприз | Man's Whim salad | 
+Нежность | Tenderness salad | 
+Лесная поляна | Forest Glade salad | mushroom glade
+Фунчоза | Glass noodle salad | funchoza
+Гнездо глухаря | Capercaillie's Nest salad | 
+Ташкент | Tashkent salad | 
+Чафан | Chafan salad | 
+Ачичук | Achichuk | shakarob
+Деревенский | Country salad | village salad
+Яичный | Egg salad | 
+Салат с тунцом | Tuna salad | 
+Чука | Chuka salad | wakame salad
+Уолдорф | Waldorf salad | waldorf
+Кобб | Cobb salad | cobb
+Фаттуш | Fattoush | 
+Панцанелла | Panzanella | 
+Пастуший | Shepherd's salad | coban salatasi
+Сом там | Som tam | papaya salad, green papaya salad
+Гадо-гадо | Gado-gado | 
+Ларб | Larb | laab
+
+## d10r2
+text: Name a country or territory of Oceania
+note: Australia and the Pacific islands
+hint: Count the 14 sovereign states of Oceania and its territories: dependent and associated ones (Guam, Cook Islands, Niue, New Caledonia, French Polynesia, Tokelau) and parts of other countries that lie in Oceania (Hawaii, Easter Island, Western New Guinea), as in Wikipedia "List of Oceanian countries by population". Asian countries (Indonesia, Philippines, Japan) and Australian states (Tasmania) do not count on their own.
+strip: country, territory, state, island, islands, the
+reject: tasmania, indonesia, philippines, japan, madagascar, maldives, sri lanka, east timor, timor leste, antarctica, oceania
+why: tasmania = a state of Australia: Australia counts
+why: indonesia = an Asian country; only Western New Guinea counts as Oceania
+why: philippines = an Asian country
+why: japan = an Asian country
+why: madagascar = an African country
+why: maldives = an Asian country in the Indian Ocean
+why: sri lanka = an Asian country
+why: east timor = it is counted as Southeast Asia
+why: timor leste = it is counted as Southeast Asia
+why: antarctica = a separate continent
+why: oceania = name a country or territory
+golden: its island Kiritimati runs on UTC+14 and is one of the first places on Earth to see the New Year
+Австралия | Australia | 
+Новая Зеландия | New Zealand | 
+Фиджи | Fiji | 
+Папуа-Новая Гвинея | Papua New Guinea | png, papua, new guinea
+Самоа | Samoa | western samoa
+Гавайи | Hawaii | hawaiian islands
+Тонга | Tonga | 
+Французская Полинезия | French Polynesia | tahiti
+Палау | Palau | 
+Науру | Nauru | 
+Вануату | Vanuatu | 
+Соломоновы Острова | Solomon Islands | solomons
+Тувалу | Tuvalu | 
+Кирибати | Kiribati | 
+Маршалловы Острова | Marshall Islands | marshalls
+Микронезия | Micronesia | federated states of micronesia
+Новая Каледония | New Caledonia | 
+Гуам | Guam | 
+Острова Кука | Cook Islands | 
+Остров Пасхи | Easter Island | rapa nui
+Американское Самоа | American Samoa | 
+Северные Марианские Острова | Northern Mariana Islands | mariana islands
+Ниуэ | Niue | 
+Западная Новая Гвинея | Western New Guinea | west papua
+Токелау | Tokelau | 
+Острова Питкэрн | Pitcairn Islands | pitcairn
+Уоллис и Футуна | Wallis and Futuna | 
+Остров Норфолк | Norfolk Island | norfolk
+
+## d10r3
+text: Name a film that won the Oscar for Best Picture
+note: The top award, any year
+hint: Count only Best Picture winners from 1929 to the 98th ceremony (2026, One Battle After Another); list in Wikipedia "Academy Award for Best Picture". Nominees that lost (Avatar, Pulp Fiction, La La Land) and films with Oscars in other categories do not count. A franchise without a part does not count when only one part won.
+strip: film, movie, the
+reject: avatar, pulp fiction, the shawshank redemption, shawshank redemption, the green mile, la la land, citizen kane, joker, barbie, goodfellas, taxi driver, saving private ryan, star wars, the godfather part iii, the lord of the rings, lord of the rings, interstellar, the matrix, fight club
+why: avatar = it lost to The Hurt Locker
+why: pulp fiction = it lost to Forrest Gump
+why: the shawshank redemption = it lost to Forrest Gump
+why: shawshank redemption = it lost to Forrest Gump
+why: the green mile = it lost to American Beauty
+why: la la land = it was announced by mistake in 2017; Moonlight won
+why: citizen kane = it lost to How Green Was My Valley
+why: joker = it lost to Parasite
+why: barbie = it lost to Oppenheimer
+why: goodfellas = it lost to Dances with Wolves
+why: taxi driver = it lost to Rocky
+why: saving private ryan = it lost to Shakespeare in Love
+why: star wars = it lost to Annie Hall
+why: the godfather part iii = it lost to Dances with Wolves
+why: the lord of the rings = which part? Only The Return of the King won Best Picture
+why: lord of the rings = which part? Only The Return of the King won Best Picture
+why: interstellar = it was not nominated for Best Picture
+why: the matrix = it was not nominated for Best Picture
+why: fight club = it was not nominated for Best Picture
+golden: the only X-rated film (adults only) ever to win the Oscar for Best Picture
+Титаник | Titanic | 
+Форрест Гамп | Forrest Gump | 
+Властелин колец: Возвращение короля | The Lord of the Rings: The Return of the King | return of the king
+Крёстный отец | The Godfather | godfather
+Оппенгеймер | Oppenheimer | 
+Гладиатор | Gladiator | 
+Паразиты | Parasite | 
+Список Шиндлера | Schindler's List | 
+Миллионер из трущоб | Slumdog Millionaire | 
+Зелёная книга | Green Book | 
+Молчание ягнят | The Silence of the Lambs | silence of the lambs
+Пролетая над гнездом кукушки | One Flew Over the Cuckoo's Nest | cuckoo's nest
+Форма воды | The Shape of Water | shape of water
+Человек дождя | Rain Man | 
+Храброе сердце | Braveheart | 
+Игры разума | A Beautiful Mind | beautiful mind
+Унесённые ветром | Gone with the Wind | 
+Красота по-американски | American Beauty | 
+Отступники | The Departed | departed
+Король говорит! | The King's Speech | king's speech
+Старикам тут не место | No Country for Old Men | 
+Всё везде и сразу | Everything Everywhere All at Once | everything everywhere
+Анора | Anora | 
+Битва за битвой | One Battle After Another | 
+Чикаго | Chicago | 
+Касабланка | Casablanca | 
+Бен-Гур | Ben-Hur | ben hur
+Артист | The Artist | 
+Крёстный отец 2 | The Godfather Part II | godfather 2, godfather part 2
+Малышка на миллион | Million Dollar Baby | 
+Амадей | Amadeus | 
+Бёрдмэн | Birdman | 
+Звуки музыки | The Sound of Music | sound of music
+Лунный свет | Moonlight | 
+12 лет рабства | 12 Years a Slave | twelve years a slave
+Повелитель бури | The Hurt Locker | hurt locker
+Операция «Арго» | Argo | 
+Танцующий с волками | Dances with Wolves | 
+Рокки | Rocky | 
+Взвод | Platoon | 
+Вестсайдская история | West Side Story | 
+Влюблённый Шекспир | Shakespeare in Love | 
+Английский пациент | The English Patient | english patient
+Ганди | Gandhi | 
+Последний император | The Last Emperor | last emperor
+Моя прекрасная леди | My Fair Lady | 
+Лоуренс Аравийский | Lawrence of Arabia | 
+Земля кочевников | Nomadland | 
+В центре внимания | Spotlight | 
+CODA: Ребёнок глухих родителей | CODA | 
+Непрощённый | Unforgiven | 
+Столкновение | Crash | 
+Крамер против Крамера | Kramer vs. Kramer | kramer versus kramer
+Охотник на оленей | The Deer Hunter | deer hunter
+Мост через реку Квай | The Bridge on the River Kwai | bridge on the river kwai
+Энни Холл | Annie Hall | 
+Афера | The Sting | sting
+Полуночный ковбой | Midnight Cowboy | 
+Из Африки | Out of Africa | 
+Шофёр мисс Дэйзи | Driving Miss Daisy | 
+На Западном фронте без перемен (1930) | All Quiet on the Western Front (1930) | all quiet on the western front
+Французский связной | The French Connection | french connection
+Вокруг света за 80 дней | Around the World in 80 Days | 
+Квартира | The Apartment | apartment
+Всё о Еве | All About Eve | 
+Крылья | Wings | 
+Огненные колесницы | Chariots of Fire | 
+Язык нежности | Terms of Endearment | 
+Обыкновенные люди | Ordinary People | 
+Оливер! | Oliver! | oliver
+Душной южной ночью | In the Heat of the Night | 
+Ребекка | Rebecca | 
+Это случилось однажды ночью | It Happened One Night | 
+В порту | On the Waterfront | 
+Марти | Marty | 
+Американец в Париже | An American in Paris | 
+Жижи | Gigi | 
+Гамлет (1948) | Hamlet (1948) | hamlet
+Паттон | Patton | 
+Том Джонс | Tom Jones | 
+
+## d10r4
+text: Name an abbreviation (Russian or foreign)
+note: A word made of first letters or syllables
+hint: Count abbreviations in any language: initialisms (USSR, FBI), acronyms (NASA, NATO), syllabic abbreviations (kolkhoz, Komsomol) and words that began as acronyms (laser, radar). Written shortenings (etc., i.e., cm, kg) do not count.
+strip: abbreviation, acronym, the
+reject: abbreviation, acronym, etc, i.e., e.g.
+why: abbreviation = name a specific abbreviation
+why: acronym = name a specific abbreviation
+why: etc = a written shortening, not an abbreviation
+why: i.e. = a written shortening, not an abbreviation
+why: e.g. = a written shortening, not an abbreviation
+golden: it is an acronym too: Light Amplification by Stimulated Emission of Radiation
+СССР | USSR | cccp, soviet union
+США | USA | us, united states
+ООН | UN | united nations
+НАТО | NATO | 
+ВУЗ | VUZ (higher education institution) | vuz
+МГУ | MSU (Moscow State University) | msu, mgu
+ГИБДД | GIBDD (traffic police) | gibdd
+ЖКХ | ZhKKh (housing and utilities) | zhkkh
+ФСБ | FSB | 
+КГБ | KGB | 
+МВД | MVD (Interior Ministry) | mvd
+РФ | RF (Russian Federation) | rf
+ЕГЭ | EGE (Unified State Exam) | ege
+ЗАГС | ZAGS (registry office) | zags
+ДНК | DNA | 
+СПИД | AIDS | 
+МЧС | MChS (Emergencies Ministry) | mchs, emercom
+ГАИ | GAI (traffic police) | gai
+НЛО | UFO | 
+ДТП | DTP (road accident) | dtp
+МКАД | MKAD (Moscow Ring Road) | mkad
+ГОСТ | GOST | 
+НИИ | NII (research institute) | nii
+ВИЧ | HIV | 
+ОМОН | OMON | 
+РЖД | RZhD (Russian Railways) | rzhd
+ГУМ | GUM | 
+КВН | KVN | 
+ООО | OOO (limited company) | ooo, llc
+ВВП | GDP | 
+NASA | NASA | 
+ФБР | FBI | 
+ЧП | ChP (emergency) | chp
+ПТУ | PTU (vocational school) | ptu
+ВДНХ | VDNKh | vdnkh
+СМИ | SMI (mass media) | mass media
+СМС | SMS | 
+ЦУМ | TsUM | tsum
+ЦРУ | CIA | 
+ЮНЕСКО | UNESCO | 
+ФИФА | FIFA | 
+ИП | IP (sole trader) | ip
+НДС | VAT | 
+ПК | PC | 
+IT | IT | 
+ВОЗ | WHO (World Health Organization) | world health organization
+ЕС | EU | european union
+НКВД | NKVD | 
+Колхоз | Kolkhoz | 
+ИНН | INN (taxpayer number) | inn
+СНИЛС | SNILS | 
+ЭВМ | EVM (computer) | evm
+USB | USB | 
+ВВС | VVS (air force) | vvs
+ГУЛАГ | Gulag | 
+КамАЗ | KAMAZ | 
+ВАЗ | VAZ | 
+ЛОР | ENT doctor | lor
+БОМЖ | BOMZh (homeless) | bomzh
+ЮНИСЕФ | UNICEF | 
+УЕФА | UEFA | 
+ВМФ | VMF (navy) | vmf
+ОМС | OMS (health insurance) | oms
+ВЧК | Cheka | vecheka
+НЭП | NEP | 
+ТАСС | TASS | 
+БАМ | BAM (Baikal-Amur Mainline) | bam
+Комсомол | Komsomol | 
+ОПЕК | OPEC | 
+МОК | IOC | 
+ПВО | PVO (air defence) | pvo
+ЗИЛ | ZIL | 
+МХАТ | MKhAT (Moscow Art Theatre) | mkhat
+ЖЭК | ZhEK (housing office) | zhek
+Лазер | Laser | 
+CEO | CEO | 
+ОК | OK | okay
+Завхоз | Zavkhoz (caretaker) | zavkhoz
+Спецназ | Spetsnaz | 
+Радар | Radar | 
+ДОСААФ | DOSAAF | 
+ASAP | ASAP | 
+
+## d10r5
+text: Name a god or goddess of ancient Greece
+hint: Count the Olympians, Titans, primordial gods (Chaos, Gaia, Uranus), minor deities (Muses, Moirai, winds, Pan) and deified heroes (Heracles, Asclepius). Greek epithets count (Pluto = Hades, Bacchus = Dionysus). Roman names (Jupiter, Venus, Mars), gods of other pantheons, mortal heroes (Achilles, Odysseus) and monsters (Medusa, Minotaur) do not count.
+strip: god, goddess, the
+reject: jupiter, venus, mars, neptune, mercury, minerva, diana, cupid, amor, saturn, vulcan, ceres, vesta, juno, aurora, hercules, odin, thor, ra, perun, achilles, odysseus, perseus, theseus, medusa, minotaur
+why: jupiter = the Roman name for Zeus
+why: venus = the Roman name for Aphrodite
+why: mars = the Roman name for Ares
+why: neptune = the Roman name for Poseidon
+why: mercury = the Roman name for Hermes
+why: minerva = the Roman name for Athena
+why: diana = the Roman name for Artemis
+why: cupid = the Roman name for Eros
+why: amor = the Roman name for Eros
+why: saturn = the Roman name for Cronus
+why: vulcan = the Roman name for Hephaestus
+why: ceres = the Roman name for Demeter
+why: vesta = the Roman name for Hestia
+why: juno = the Roman name for Hera
+why: aurora = the Roman name for Eos
+why: hercules = the Roman name for Heracles
+why: odin = a Norse god
+why: thor = a Norse god
+why: ra = an Egyptian god
+why: perun = a Slavic god
+why: achilles = a mortal hero, not a god
+why: odysseus = a mortal hero, not a god
+why: perseus = a mortal hero, not a god
+why: theseus = a mortal hero, not a god
+why: medusa = a gorgon, not a goddess
+why: minotaur = a monster, not a god
+golden: the goddess of the rainbow; the element iridium is named after her because its salts come in many colours
+Зевс | Zeus | 
+Афина | Athena | pallas athena, athene
+Аполлон | Apollo | 
+Посейдон | Poseidon | 
+Афродита | Aphrodite | 
+Гера | Hera | 
+Аид | Hades | pluto, plouton
+Арес | Ares | 
+Гермес | Hermes | 
+Артемида | Artemis | 
+Дионис | Dionysus | dionysos, bacchus
+Гефест | Hephaestus | hephaistos
+Деметра | Demeter | 
+Эрос | Eros | 
+Ника | Nike | 
+Кронос | Cronus | kronos
+Гея | Gaia | gaea
+Персефона | Persephone | kore
+Гестия | Hestia | 
+Уран | Uranus | ouranos
+Гелиос | Helios | 
+Прометей | Prometheus | 
+Геракл | Heracles | herakles
+Пан | Pan | 
+Морфей | Morpheus | 
+Атлас | Atlas | 
+Фемида | Themis | 
+Рея | Rhea | 
+Селена | Selene | 
+Немезида | Nemesis | 
+Эос | Eos | 
+Танатос | Thanatos | 
+Гипнос | Hypnos | 
+Хаос | Chaos | 
+Геката | Hecate | 
+Асклепий | Asclepius | 
+Ирида | Iris | 
+Эрида | Eris | 
+Мнемосина | Mnemosyne | 
+Тюхе | Tyche | 
+Гименей | Hymenaeus | hymen
+Океан | Oceanus | 
+Тритон | Triton | 
+Геба | Hebe | 
+Тартар | Tartarus | 
+Никта | Nyx | 
+Эол | Aeolus | 
+Зефир | Zephyrus | zephyr
+Клио | Clio | 
+Мельпомена | Melpomene | 
+Терпсихора | Terpsichore | 
+Эреб | Erebus | 
+Нерей | Nereus | 
+Протей | Proteus | 
+Борей | Boreas | 
+Каллиопа | Calliope | 
+Талия | Thalia | 
+Мойры | Moirai | fates
+Гиперион | Hyperion | 
+Приап | Priapus | 
+Эрато | Erato | 
+Евтерпа | Euterpe | 
+Урания | Urania | 
+Полигимния | Polyhymnia | 
+Метида | Metis | 
+Эпиметей | Epimetheus | 
+Плутос | Plutus | ploutos
+Хариты | Charites | graces
+
+## d10r6
+text: Name something that can be golden
+note: Literally or figuratively
+hint: Count anything that can be golden literally (ring, ingot, domes) or figuratively (golden autumn, golden mean, golden age, heart of gold), and names of awards and places with "golden" (Ballon d'Or, Golden Gate). The word "gold" itself does not count.
+strip: golden, gold, the, a
+reject: gold, golden
+why: gold = name something that can be golden, not the metal itself
+why: golden = name a thing or a phenomenon
+golden: Maurizio Cattelan's 18-carat gold toilet was stolen in 2019 from Blenheim Palace, Churchill's birthplace
+Кольцо | Ring | gold ring, wedding ring
+Медаль | Medal | gold medal
+Рыбка | Goldfish | golden fish
+Осень | Autumn | fall, golden autumn
+Середина | Middle | golden mean, happy medium
+Руки | Hands | golden hands, skilled hands
+Свадьба | Wedding anniversary | golden wedding, golden anniversary
+Цепочка | Chain | gold chain
+Серьги | Earrings | 
+Сердце | Heart | heart of gold
+Ключик | Key | golden key
+Монета | Coin | gold coin
+Слиток | Ingot | gold bar, bullion
+Зуб | Tooth | gold tooth
+Часы | Watch | 
+Украшения | Jewellery | jewelry
+Век | Age | golden age
+Солнце | Sun | 
+Корона | Crown | 
+Волосы | Hair | golden hair
+Листья | Leaves | foliage
+Песок | Sand | 
+Кубок | Cup | trophy
+Мяч | Ballon d'Or | golden ball
+Купола | Domes | dome, golden domes
+Яйцо | Egg | golden egg
+Глобус | Golden Globe | globe
+Пшеница | Wheat | ears of wheat
+Закат | Sunset | sunrise
+Телец | Golden calf | calf
+Молодёжь | Youth | gilded youth, golden youth
+Сечение | Golden ratio | golden section
+Ворота | Gate | golden gate
+Петушок | Cockerel | golden cockerel
+Золотое кольцо России | Golden Ring of Russia | golden ring
+Руно | Golden Fleece | fleece
+Правило | Rule | golden rule
+Орда | Golden Horde | horde
+Ретривер | Golden retriever | retriever
+Голос | Voice | golden voice
+Мёд | Honey | 
+Дети | Child | children, golden child
+Рог | Golden Horn | horn
+Яблоко | Apple | golden apple
+Пальмовая ветвь | Palme d'Or | palm d'or
+Граммофон | Golden Gramophone | gramophone
+Диск | Gold record | gold disc, record
+Мальчик | Golden boy | boy
+Запас | Gold reserve | reserves
+Лихорадка | Gold rush | 
+Карта | Card | gold card
+Нить | Thread | golden thread, gilding
+Рама | Frame | picture frame
+Унитаз | Toilet | golden toilet, gold toilet
+Маска | Golden Mask | mask
+Малина | Golden Raspberry | razzie
+Гол | Golden goal | 
+Парашют | Golden parachute | parachute
+Бутса | Golden Boot | boot
+Будда | Buddha | golden buddha
+Храм | Temple | golden temple
+Час | Golden hour | 
+Медведь | Golden Bear | bear
+
+## d10r7
+text: Name a Shakespeare character
+note: From Shakespeare's plays
+hint: Count characters from any Shakespeare play, including historical figures from the histories and Roman tragedies (Richard III, Julius Caesar, Cleopatra) and unnamed roles (the Nurse, the Fool, the three witches, the Ghost of Hamlet's father). Characters of other authors and whole families (Montague, Capulet) do not count.
+strip: character, the
+reject: shakespeare, don quixote, faust, don juan, cyrano, richard the lionheart, montague, capulet
+why: shakespeare = the author, not a character
+why: don quixote = a character of Cervantes
+why: faust = a character of Goethe
+why: don juan = not a Shakespeare character
+why: cyrano = a character of Rostand
+why: richard the lionheart = not in Shakespeare; Richard II and Richard III are
+why: montague = a family; name a character
+why: capulet = a family; name a character
+golden: the fairy queen of A Midsummer Night's Dream; Uranus's largest moon is named after her, and nearly all moons of Uranus bear names of Shakespeare characters
+Гамлет | Hamlet | prince of denmark
+Ромео | Romeo | 
+Джульетта | Juliet | 
+Отелло | Othello | 
+Король Лир | King Lear | lear
+Макбет | Macbeth | 
+Дездемона | Desdemona | 
+Офелия | Ophelia | 
+Леди Макбет | Lady Macbeth | 
+Яго | Iago | 
+Меркуцио | Mercutio | 
+Тибальт | Tybalt | 
+Шейлок | Shylock | 
+Йорик | Yorick | poor yorick
+Юлий Цезарь | Julius Caesar | caesar
+Ричард III | Richard III | richard the third
+Фальстаф | Falstaff | sir john falstaff
+Полоний | Polonius | 
+Горацио | Horatio | 
+Брут | Brutus | 
+Клавдий | Claudius | 
+Гертруда | Gertrude | 
+Лаэрт | Laertes | 
+Клеопатра | Cleopatra | 
+Марк Антоний | Mark Antony | antony
+Корделия | Cordelia | 
+Петруччо | Petruchio | 
+Катарина | Katherina | kate, katherine
+Ведьмы | The Three Witches | witches, weird sisters
+Призрак отца Гамлета | Ghost of Hamlet's father | ghost
+Просперо | Prospero | 
+Розенкранц | Rosencrantz | 
+Гильденстерн | Guildenstern | 
+Кормилица | The Nurse | nurse
+Шут | The Fool | fool
+Калибан | Caliban | 
+Ариэль | Ariel | 
+Миранда | Miranda | 
+Оберон | Oberon | 
+Титания | Titania | 
+Пак | Puck | robin goodfellow
+Брат Лоренцо | Friar Laurence | friar lawrence
+Порция | Portia | 
+Антонио | Antonio | 
+Бенедикт | Benedick | 
+Беатриче | Beatrice | 
+Виола | Viola | 
+Генрих V | Henry V | henry the fifth
+Мальволио | Malvolio | 
+Оливия | Olivia | 
+Розалинда | Rosalind | 
+Генрих VIII | Henry VIII | henry the eighth
+Кассио | Cassio | 
+Гонерилья | Goneril | 
+Регана | Regan | 
+Эмилия | Emilia | 
+Тимон Афинский | Timon of Athens | timon
+Кориолан | Coriolanus | 
+Тит Андроник | Titus Andronicus | 
+Банко | Banquo | 
+Макдуф | Macduff | 
+Перикл | Pericles | 
+Троил | Troilus | 
+Крессида | Cressida | 
+Фортинбрас | Fortinbras | 
+Основа | Bottom | nick bottom
+Гермиона | Hermione | 
+Ричард II | Richard II | richard the second
+Жак | Jaques | 
+Пердита | Perdita | 
+
+## d10c1
+text: Name something that can be cold
+strip: the, a
+reject: cold
+why: cold = name something that can be cold
+Лёд | Ice | icicle
+Снег | Snow | 
+Мороженое | Ice cream | 
+Зима | Winter | 
+Вода | Water | 
+Холодильник | Fridge | refrigerator, freezer
+Руки | Hands | 
+Ветер | Wind | 
+Погода | Weather | frost
+Пиво | Beer | 
+Напитки | Drinks | cold drinks, lemonade, iced tea
+Ноги | Feet | legs
+Нос | Nose | 
+Душ | Shower | cold shower
+Окрошка | Okroshka | 
+Холодец | Kholodets | aspic, meat jelly
+Сердце | Heart | 
+Взгляд | Look | gaze, cold stare
+Человек | Person | cold person
+Камень | Stone | 
+Металл | Metal | iron
+Ночь | Night | 
+Война | War | cold war
+Север | The North | north
+Антарктида | Antarctica | arctic, north pole, south pole
+Оружие | Bladed weapon | cold steel
+Космос | Space | outer space
+Суп | Soup | cold soup, gazpacho
+Море | Sea | river, lake
+Квас | Kvass | 
+Батарея | Radiator | 
+Компресс | Compress | cold compress
+Пол | Floor | 
+Утро | Morning | 
+Подъезд | Stairwell | flat, house
+Цвет | Colour | color, cool colour
+Кофе | Coffee | tea, cold coffee
+Сибирь | Siberia | 
+Осень | Autumn | fall
+Луна | Moon | 
+Свет | Light | cool light
+Голова | Head | cool head
+Расчёт | Calculation | cold calculation
+Закуски | Starters | cold starters, appetizers
+Стекло | Glass | window
+Звонок | Call | cold call
+Ложка | Spoon | 
+Кровь | Blood | cold blood
+Лягушка | Frog | fish, snake
+Плитка | Tiles | tile
+Постель | Bed | sheets
+Арбуз | Watermelon | 
+
+## d10c2
+text: Name a character from The Master and Margarita
+hint: Count any character of Bulgakov's novel, including those of the Master's novel about Pilate (Yeshua, Levi Matvei, Judas) and animals (Behemoth the cat, Banga the dog).
+strip: character, the
+reject: bulgakov, sharikov, preobrazhensky
+why: bulgakov = the author, not a character
+why: sharikov = a character of Heart of a Dog
+why: preobrazhensky = a character of Heart of a Dog
+Воланд | Woland | satan, the devil
+Маргарита | Margarita | 
+Мастер | The Master | master
+Кот Бегемот | Behemoth | behemoth the cat, the cat
+Коровьев | Koroviev | fagot, korovyev
+Азазелло | Azazello | 
+Понтий Пилат | Pontius Pilate | pilate
+Иешуа Га-Ноцри | Yeshua Ha-Notsri | yeshua
+Берлиоз | Berlioz | mikhail berlioz
+Иван Бездомный | Ivan Bezdomny | bezdomny, ivan homeless
+Гелла | Hella | gella
+Аннушка | Annushka | 
+Левий Матвей | Levi Matvei | matthew levi
+Наташа | Natasha | 
+Степан Лиходеев | Stepan Likhodeyev | likhodeev, styopa
+Варенуха | Varenukha | 
+Никанор Иванович Босой | Nikanor Ivanovich Bosoy | bosoy
+Фрида | Frieda | frida
+Римский | Rimsky | 
+Жорж Бенгальский | George Bengalsky | bengalsky
+Абадонна | Abaddon | abadonna
+Иуда | Judas | judas of kerioth
+Афраний | Aphranius | afranius
+Каифа | Caiaphas | 
+Алоизий Могарыч | Aloisy Mogarych | mogarych
+Латунский | Latunsky | 
+Профессор Стравинский | Professor Stravinsky | stravinsky
+Николай Иванович | Nikolai Ivanovich | the hog
+Банга | Banga | 
+Марк Крысобой | Mark Ratslayer | ratslayer
+Андрей Фокич Соков | Andrei Sokov | sokov, the barman
+Поплавский | Poplavsky | 
+Рюхин | Ryukhin | 
+Прохор Петрович | Prokhor Petrovich | the empty suit
+Семплеяров | Sempleyarov | 
+Барон Майгель | Baron Meigel | meigel
+Низа | Niza | 
+Архибальд Архибальдович | Archibald Archibaldovich | 
+Дунчиль | Dunchil | 
+
+## d10c3
+text: Name something you find in a toolbox
+strip: the, a
+reject: tools
+why: tools = name a specific tool or item
+Молоток | Hammer | 
+Отвёртка | Screwdriver | 
+Плоскогубцы | Pliers | 
+Гвозди | Nails | nail
+Гаечный ключ | Spanner | wrench, adjustable spanner
+Шурупы | Screws | screw
+Изолента | Electrical tape | insulating tape
+Рулетка | Tape measure | 
+Пила | Saw | hacksaw
+Болты | Bolts | bolt
+Кусачки | Wire cutters | cutters
+Гайки | Nuts | nut
+Дрель | Drill | 
+Шуруповёрт | Cordless screwdriver | drill driver
+Клещи | Pincers | 
+Напильник | File | 
+Уровень | Spirit level | level
+Скотч | Sticky tape | scotch tape, duct tape
+Шестигранник | Allen key | hex key
+Нож | Utility knife | knife, stanley knife
+Свёрла | Drill bits | drill bit
+Наждачная бумага | Sandpaper | 
+Клей | Glue | superglue
+Карандаш | Pencil | 
+Стамеска | Chisel | 
+Шило | Awl | 
+Перчатки | Gloves | 
+Дюбели | Wall plugs | rawlplugs, anchors
+Киянка | Mallet | 
+Паяльник | Soldering iron | 
+Фонарик | Torch | flashlight
+Гвоздодёр | Crowbar | pry bar, nail puller
+Биты | Screwdriver bits | bits
+Ножницы по металлу | Tin snips | scissors
+Зубило | Cold chisel | 
+Индикаторная отвёртка | Voltage tester screwdriver | voltage tester
+Шайбы | Washers | washer
+Хомуты | Cable ties | zip ties, hose clamps
+Проволока | Wire | 
+Тряпка | Rag | 
+WD-40 | WD-40 | 
+Тиски | Vice | vise
+Струбцина | Clamp | g-clamp
+Мультиметр | Multimeter | tester
+Угольник | Set square | try square
+Штангенциркуль | Calipers | vernier caliper
+Кисточка | Paintbrush | brush
+Пинцет | Tweezers | 
+Герметик | Sealant | 
+
+## d10c4
+text: Name something you must get done before New Year
+Купить подарки | Buy presents | presents, gifts, buy gifts
+Нарядить ёлку | Decorate the tree | christmas tree, put up the tree
+Убраться | Clean the house | cleaning, spring cleaning
+Раздать долги | Pay off debts | debts
+Доделать работу | Finish work | close projects, submit the report, work, finish things
+Купить продукты | Buy groceries | groceries, food shopping
+Приготовить салаты | Make salads | olivier salad, salads
+Купить ёлку | Buy a tree | buy a christmas tree
+Похудеть | Lose weight | 
+Подстричься | Get a haircut | haircut, hairdresser
+Помириться | Make up with someone | forgive, apologise
+Выбросить старое | Throw out old things | declutter, throw out junk
+Поздравить близких | Wish loved ones a happy new year | call family, greet
+Украсить дом | Decorate the house | fairy lights, garlands
+Купить наряд | Buy an outfit | new dress, dress
+Сделать маникюр | Get a manicure | manicure, nails
+Встретиться с друзьями | See friends | meet friends
+Сделать ремонт | Finish the renovation | renovation, repairs
+Подвести итоги года | Sum up the year | year in review
+Корпоратив | Office party | christmas party
+Сдать сессию | Pass exams | exams
+Написать письмо Деду Морозу | Write to Father Frost | letter to santa, write to santa
+Купить мандарины | Buy tangerines | tangerines, mandarins
+Купить шампанское | Buy champagne | champagne
+Получить премию | Get the bonus | bonus, salary
+Помыть окна | Wash the windows | windows
+Заплатить по счетам | Pay the bills | bills
+Исполнить обещания | Keep promises | make a dream come true, promises
+Составить планы на год | Make plans for next year | plans, plans for the year
+Отправить открытки | Send cards | cards, new year cards
+Прочитать книгу | Finish a book | read a book
+Выспаться | Get some sleep | rest
+Сходить в баню | Go to the banya | bathhouse, sauna
+Испечь пирог | Bake a pie | bake a cake, cake
+Влюбиться | Fall in love | get married, find love
+Сходить к врачу | See a doctor | doctor
+Вернуть книги в библиотеку | Return library books | 
+Купить календарь | Buy a calendar | calendar
+
+## d10c5
+text: Name a song from a Soviet cartoon
+note: Title or a line
+hint: Count songs from Soviet animated films (Cheburashka, The Bremen Town Musicians, Winnie-the-Pooh, Prostokvashino, The Flying Ship, Leopold the Cat and others), by title or a recognisable line. Songs from live-action films and TV films do not count.
+strip: song, the
+reject: the beautiful far away, winged swing, little red riding hood's song, island of bad luck, song about bears
+why: the beautiful far away = a song from the TV film Guest from the Future, not a cartoon
+why: winged swing = a song from the TV film The Adventures of Electronic, not a cartoon
+why: little red riding hood's song = a song from a live-action TV film, not a cartoon
+why: island of bad luck = a song from the film The Diamond Arm
+why: song about bears = a song from the film Kidnapping, Caucasian Style
+Песенка крокодила Гены | Crocodile Gena's Song | birthday song, let them run clumsily
+Голубой вагон | The Blue Train Car | blue carriage, blue wagon
+Чунга-Чанга | Chunga-Changa | 
+Ничего на свете лучше нету | Nothing Is Better in the World | song of the friends, bremen town musicians song
+Улыбка | A Smile | the smile, little raccoon song
+Кто ходит в гости по утрам | Who Goes Visiting in the Morning | winnie the pooh song
+Песенка Мамонтёнка | The Baby Mammoth's Song | a mother for the baby mammoth
+Антошка | Antoshka | 
+Песня Водяного | The Water Spirit's Song | i am the vodyanoy
+Луч солнца золотого | A Ray of Golden Sun | troubadour's song
+Если добрый ты | If You Are Kind | leopold the cat's song
+Облака | Clouds | white-maned horses
+Кабы не было зимы | If There Were No Winter | 
+Песенка Чебурашки | Cheburashka's Song | 
+Вот оно какое наше лето | That's What Our Summer Is Like | song about summer
+Колыбельная медведицы | The She-Bear's Lullaby | umka's lullaby
+В траве сидел кузнечик | A Grasshopper Sat in the Grass | grasshopper song
+Я на солнышке лежу | I'm Lying in the Sun | the lion cub and the turtle song
+Песенка Шапокляк | Shapoklyak's Song | 
+Куда идём мы с Пятачком | Where Are Piglet and I Going | 
+Неприятность эту мы переживём | We'll Get Over This Trouble | 
+Мы к вам заехали на час | We Dropped In for an Hour | robbers' song
+Ох, рано встаёт охрана | Oh, the Guards Get Up Early | guards' song
+Я гениальный сыщик | I Am a Brilliant Detective | detective's song
+Если с другом вышел в путь | If You Set Out with a Friend | song about friendship
+Пластилиновая ворона | The Plasticine Crow | 
+Говорят, мы бяки-буки | They Say We're Bogeymen | the chieftainess's song
+Песня Бабок-Ёжек | The Baba Yagas' Song | 
+Мы бандито гангстерито | We Are Bandito Gangsterito | 
+Как вы яхту назовёте | Whatever You Name Your Yacht | captain vrungel's song
+Песня Полкана | Polkan's Song | 
+
+## d10c6
+text: Name something people bake at home
+strip: the, a
+reject: baking, pastry goods
+why: baking = name a specific baked item
+why: pastry goods = name a specific baked item
+Пирог | Pie | pies
+Пирожки | Pirozhki | little pies, hand pies
+Блины | Blini | pancakes, crepes
+Торт | Cake | 
+Печенье | Biscuits | cookies
+Хлеб | Bread | 
+Кекс | Muffins | cupcakes, loaf cake
+Булочки | Buns | rolls
+Шарлотка | Sharlotka | apple sponge cake
+Пицца | Pizza | 
+Оладьи | Oladyi | fritters, small pancakes
+Ватрушки | Vatrushki | curd tarts
+Пряники | Gingerbread | gingerbread cookies
+Наполеон | Napoleon cake | napoleon, mille-feuille
+Медовик | Honey cake | medovik
+Кулич | Kulich | easter bread
+Запеканка | Bake | cottage cheese bake, casserole
+Сырники | Syrniki | 
+Чизкейк | Cheesecake | 
+Картошка | Potatoes | baked potatoes, jacket potatoes
+Хачапури | Khachapuri | 
+Вафли | Waffles | 
+Брауни | Brownies | 
+Пирожные | Pastries | pastry
+Рулет | Swiss roll | roll cake
+Безе | Meringues | meringue
+Лепёшки | Flatbreads | flatbread
+Кулебяка | Kulebyaka | coulibiac
+Яблоки | Apples | baked apples
+Расстегаи | Rasstegai | 
+Курник | Kurnik | 
+Эклеры | Eclairs | 
+Круассаны | Croissants | 
+Сочники | Sochniki | 
+Штрудель | Strudel | 
+Багет | Baguette | 
+Тарт | Tart | 
+Киш | Quiche | quiche lorraine
+Лаваш | Lavash | 
+Самса | Samsa | 
+Эчпочмак | Echpochmak | 
+Пахлава | Baklava | 
+
+## d10c7
+text: Name a footballer
+note: Men's or women's football
+hint: Count men's and women's footballers of any country and era, including goalkeepers and managers who played. Players of other sports (ice hockey player Ovechkin) do not count. "Ronaldo" without a first name counts as Cristiano Ronaldo.
+strip: footballer, soccer player, the
+reject: ovechkin, malkin, michael jordan
+why: ovechkin = an ice hockey player
+why: malkin = an ice hockey player
+why: michael jordan = a basketball player
+Месси | Messi | lionel messi
+Криштиану Роналду | Cristiano Ronaldo | ronaldo, cristiano
+Пеле | Pelé | pele
+Марадона | Maradona | diego maradona
+Аршавин | Arshavin | andrey arshavin
+Акинфеев | Akinfeev | igor akinfeev
+Лев Яшин | Lev Yashin | yashin
+Дзюба | Dzyuba | artem dzyuba
+Мбаппе | Mbappé | mbappe, kylian mbappe
+Неймар | Neymar | 
+Холанд | Haaland | erling haaland
+Бекхэм | Beckham | david beckham
+Зидан | Zidane | zinedine zidane
+Роналдиньо | Ronaldinho | 
+Роналдо Назарио | Ronaldo Nazário | ronaldo nazario, r9, brazilian ronaldo
+Левандовский | Lewandowski | robert lewandowski
+Ламин Ямаль | Lamine Yamal | yamal
+Головин | Golovin | 
+Шевченко | Shevchenko | andriy shevchenko
+Бензема | Benzema | karim benzema
+Салах | Salah | mohamed salah
+Модрич | Modrić | modric, luka modric
+Ибрагимович | Ibrahimović | ibrahimovic, zlatan
+Смолов | Smolov | 
+Кержаков | Kerzhakov | 
+Блохин | Blokhin | oleg blokhin
+Анри | Henry | thierry henry
+Буффон | Buffon | gianluigi buffon
+Руни | Rooney | wayne rooney
+Кака | Kaká | kaka
+Роберто Карлос | Roberto Carlos | 
+Беккенбауэр | Beckenbauer | franz beckenbauer
+Кройф | Cruyff | johan cruyff
+Иньеста | Iniesta | andres iniesta
+Платини | Platini | michel platini
+Тотти | Totti | francesco totti
+Дель Пьеро | Del Piero | alessandro del piero
+Касильяс | Casillas | iker casillas
+Хави | Xavi | 
+Джеррард | Gerrard | steven gerrard
+Кейн | Kane | harry kane
+Беллингем | Bellingham | jude bellingham
+Винисиус | Vinícius Júnior | vinicius, vinicius junior
+Стрельцов | Streltsov | eduard streltsov
+Черышев | Cheryshev | 
+Суарес | Suárez | suarez, luis suarez
+Лампард | Lampard | frank lampard
+Бэйл | Bale | gareth bale
+Гризманн | Griezmann | antoine griezmann
+Де Брёйне | De Bruyne | kevin de bruyne
+Мюллер | Müller | muller, thomas muller
+Нойер | Neuer | manuel neuer
+Мостовой | Mostovoi | 
+Карпин | Karpin | 
+Жирков | Zhirkov | 
+Павлюченко | Pavlyuchenko | 
+Агуэро | Agüero | aguero
+Погба | Pogba | paul pogba
+Мальдини | Maldini | paolo maldini
+Пирло | Pirlo | andrea pirlo
+Баджо | Baggio | roberto baggio
+Озил | Özil | ozil, mesut ozil
+Ван Бастен | Van Basten | marco van basten
+Алекс Морган | Alex Morgan | 
+Марта Виейра да Силва | Marta | marta vieira da silva
+Эйсебио | Eusébio | eusebio
+Пушкаш | Puskás | puskas, ferenc puskas
+Гарринча | Garrincha | 
+Ди Стефано | Di Stéfano | di stefano, alfredo di stefano
+Меган Рапино | Megan Rapinoe | rapinoe

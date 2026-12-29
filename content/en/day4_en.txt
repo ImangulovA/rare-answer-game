@@ -1,0 +1,954 @@
+# English layer for content/days/day4.json (written by scripts/gen_day4.py; format: see day0_en.txt).
+
+## d4r1
+text: Name a potato dish
+note: Potato is the main ingredient
+hint: Count dishes of any cuisine where potato is the main ingredient: mash, potato pancakes, fries, crisps, bakes, potato dumplings and pies, gnocchi. Dishes where potato is just one of many ingredients (Olivier salad, borscht) and the potato itself do not count.
+strip: dish, the, a
+reject: olivier salad, vinegret, borscht, okroshka, potato, potatoes
+why: olivier salad = potato is only one of the ingredients
+why: vinegret = potato is only one of the ingredients
+why: borscht = potato is not the main thing in it
+why: okroshka = potato is not the main thing in it
+why: potato = name a dish, not the potato itself
+why: potatoes = name a dish, not the potato itself
+golden: a Swiss potato cake; the border between German- and French-speaking Switzerland is jokingly called the Röstigraben, the "rösti ditch"
+Пюре | Mashed potatoes | mash, mashed potato, potato puree
+Жареная картошка | Fried potatoes | pan-fried potatoes, sauteed potatoes
+Драники | Potato pancakes | draniki, latkes, deruny
+Картофель фри | French fries | fries, chips
+Чипсы | Crisps | potato chips, potato crisps
+Варёная картошка | Boiled potatoes | boiled potato
+Печёная картошка | Baked potato | baked potatoes, jacket potato
+Картошка по-деревенски | Potato wedges | wedges, country-style potatoes
+Тушёная картошка | Stewed potatoes | potato stew
+Картофельная запеканка | Potato bake | potato casserole
+Вареники с картошкой | Potato vareniki | vareniki, pierogi, potato pierogi
+Картошка в мундире | Potatoes boiled in their skins | potatoes in their jackets
+Пирожки с картошкой | Potato pirozhki | pirozhki, potato pies
+Зразы | Zrazy | potato zrazy
+Картофельный салат | Potato salad | 
+Ньокки | Gnocchi | 
+Картофельный суп | Potato soup | 
+Жаркое | Pot roast with potatoes | zharkoye
+Картошка с грибами | Potatoes with mushrooms | 
+Бабка | Potato babka | babka, potato kugel, kugel
+Хашбраун | Hash browns | hash brown
+Картошка на костре | Campfire potatoes | potatoes baked in a campfire
+Картофель айдахо | Idaho potatoes | 
+Клёцки | Potato dumplings | kloesse, klosse
+Колдуны | Kolduny | 
+Картофельные котлеты | Potato cutlets | potato patties
+Картофельный пирог | Potato pie | 
+Картофель соломка | Shoestring potatoes | potato sticks, matchstick potatoes
+Картофельные крокеты | Potato croquettes | croquettes
+Фаршированный картофель | Stuffed potatoes | twice-baked potatoes
+Картофельный гратен | Gratin dauphinois | potato gratin, dauphinoise
+Испанская тортилья | Spanish omelette | tortilla de patatas, spanish tortilla
+Пастуший пирог | Shepherd's pie | cottage pie
+Цеппелины | Cepelinai | zeppelins, didzkukuliai
+Пататас бравас | Patatas bravas | 
+Рёшти | Rösti | rosti, roesti
+Тартифлет | Tartiflette | 
+Самоса | Samosa | 
+Колканнон | Colcannon | 
+Картофель Анна | Pommes Anna | potatoes anna
+Алу гоби | Aloo gobi | 
+Картофельные пончики | Potato doughnuts | spudnuts
+
+## d4r2
+text: Name a country with a star on its flag
+note: A star of any shape
+hint: Count present-day states, including partly recognised ones (Kosovo), whose flag has a star of any shape: five-pointed, six-pointed (the Star of David on Israel's), many-pointed (Malaysia, Azerbaijan, Jordan), including inside a coat of arms on the flag (Ethiopia, Slovenia). A sun (Japan, Kazakhstan, Argentina, Taiwan) is not a star. Former states (USSR, Yugoslavia) and unions (EU) do not count.
+strip: country, flag, the
+reject: japan, kazakhstan, kyrgyzstan, taiwan, argentina, uruguay, nepal, russia, european union, ussr, soviet union, yugoslavia
+why: japan = the flag has a disc (the sun), not a star
+why: kazakhstan = the flag has a sun and an eagle, no star
+why: kyrgyzstan = the flag has a sun, no star
+why: taiwan = the flag has a sun, not a star
+why: argentina = the flag has a sun, not a star
+why: uruguay = the flag has a sun, not a star
+why: nepal = the flag has a moon and a sun, no star
+why: russia = the Russian flag has no star
+why: european union = it is a union of countries, not a country
+why: ussr = it no longer exists; only present-day states count
+why: soviet union = it no longer exists; only present-day states count
+why: yugoslavia = it no longer exists; only present-day states count
+golden: its flag has nine stars, one for each of its nine islands, yet the name Tuvalu means "eight standing together"
+США | USA | united states, united states of america, america, us
+Китай | China | prc, people's republic of china
+Израиль | Israel | 
+Турция | Turkey | turkiye
+Вьетнам | Vietnam | viet nam
+Северная Корея | North Korea | dprk
+Бразилия | Brazil | 
+Австралия | Australia | 
+Куба | Cuba | 
+Пакистан | Pakistan | 
+Азербайджан | Azerbaijan | 
+Чили | Chile | 
+Новая Зеландия | New Zealand | 
+Алжир | Algeria | 
+Марокко | Morocco | 
+Сомали | Somalia | 
+Гана | Ghana | 
+Узбекистан | Uzbekistan | 
+Туркмения | Turkmenistan | 
+Таджикистан | Tajikistan | 
+Малайзия | Malaysia | 
+Сингапур | Singapore | 
+Тунис | Tunisia | 
+Сирия | Syria | 
+Венесуэла | Venezuela | 
+Филиппины | Philippines | 
+Ливия | Libya | 
+Панама | Panama | 
+Эфиопия | Ethiopia | 
+Либерия | Liberia | 
+Босния и Герцеговина | Bosnia and Herzegovina | bosnia
+Иордания | Jordan | 
+Мьянма | Myanmar | burma
+Камерун | Cameroon | 
+Ангола | Angola | 
+Мозамбик | Mozambique | 
+Косово | Kosovo | 
+Гондурас | Honduras | 
+Того | Togo | 
+Сенегал | Senegal | 
+ДР Конго | DR Congo | democratic republic of the congo, drc, congo-kinshasa
+Зимбабве | Zimbabwe | 
+Мавритания | Mauritania | 
+Словения | Slovenia | 
+Папуа-Новая Гвинея | Papua New Guinea | png
+Буркина-Фасо | Burkina Faso | 
+Парагвай | Paraguay | 
+Восточный Тимор | Timor-Leste | east timor
+Гвинея-Бисау | Guinea-Bissau | 
+Джибути | Djibouti | 
+Южный Судан | South Sudan | 
+Бурунди | Burundi | 
+ЦАР | Central African Republic | car
+Суринам | Suriname | surinam
+Кабо-Верде | Cape Verde | cabo verde
+Сан-Томе и Принсипи | São Tomé and Príncipe | sao tome and principe, sao tome
+Экваториальная Гвинея | Equatorial Guinea | 
+Коморы | Comoros | 
+Самоа | Samoa | 
+Соломоновы Острова | Solomon Islands | 
+Маршалловы Острова | Marshall Islands | 
+Микронезия | Micronesia | federated states of micronesia
+Тувалу | Tuvalu | 
+Науру | Nauru | 
+Гренада | Grenada | 
+Доминика | Dominica | 
+Сент-Китс и Невис | Saint Kitts and Nevis | st kitts and nevis, st kitts
+
+## d4r3
+text: Name something that can be transparent
+hint: Count anything that can be transparent or see-through, literally (glass, water, jellyfish, net curtains) or in a set figurative phrase (transparent elections). Things that reflect light or block it (mirror, foil, milk) do not count.
+strip: the, a
+reject: mirror, foil, milk, invisible man
+why: mirror = it reflects light rather than letting it through
+why: foil = it does not let light through
+why: milk = it is opaque
+why: invisible man = invisible and transparent are not the same
+golden: the skin on its belly is see-through: you can watch its heart and other organs
+Стекло | Glass | 
+Вода | Water | 
+Окно | Window | 
+Лёд | Ice | icicle
+Воздух | Air | 
+Плёнка | Cling film | plastic wrap, plastic film, film
+Пакет | Plastic bag | cellophane, bag
+Бутылка | Bottle | plastic bottle
+Стакан | Drinking glass | tumbler
+Очки | Glasses | spectacles, eyeglasses
+Медуза | Jellyfish | 
+Тюль | Net curtain | tulle, sheer curtain
+Алмаз | Diamond | 
+Пластик | Clear plastic | perspex, plexiglass, acrylic
+Ткань | Sheer fabric | chiffon, organza, voile, veil
+Хрусталь | Crystal | rock crystal
+Линза | Lens | contact lens, contact lenses
+Аквариум | Aquarium | fish tank
+Скотч | Sticky tape | sellotape, scotch tape, tape
+Слеза | Tear | tears
+Капля | Drop | dewdrop, dew
+Мыльный пузырь | Soap bubble | bubble
+Призрак | Ghost | 
+Водка | Vodka | spirit, alcohol
+Желе | Jelly | 
+Лак | Clear varnish | clear nail polish, varnish
+Озеро | Lake | 
+Колготки | Tights | pantyhose, nylons
+Мёд | Honey | 
+Масло | Oil | sunflower oil
+Глаз | Eye | cornea, lens of the eye
+Намёк | Hint | broad hint
+Небо | Sky | 
+Море | Sea | 
+Ручей | Stream | brook, spring
+Крылья насекомых | Insect wings | dragonfly wings
+Дверь | Glass door | door
+Гель | Gel | 
+Клей | Glue | 
+Яичный белок | Egg white | 
+Витрина | Shop window | display window
+Лампочка | Light bulb | bulb
+Экран | Screen | screen protector
+Чехол | Phone case | clear case
+Ваза | Vase | 
+Зонт | Umbrella | clear umbrella
+Душевая кабина | Shower screen | shower cabin
+Кварц | Quartz | 
+Креветка | Shrimp | prawn
+Калька | Tracing paper | 
+Бульон | Clear broth | consomme
+Теплица | Greenhouse | 
+Обёртка | Wrapper | 
+Эпоксидная смола | Epoxy resin | resin, epoxy
+Янтарь | Amber | 
+Мыло | Glycerin soap | soap
+Выборы | Elections | transparent elections
+Мост | Glass bridge | skywalk
+Слюда | Mica | 
+Стеклянная лягушка | Glass frog | 
+Ледяная рыба | Icefish | crocodile icefish
+Аэрогель | Aerogel | 
+Стеклянная бабочка | Glasswing butterfly | greta oto, glasswing
+
+## d4r4
+text: Name a pen name of a writer or poet
+note: Any country
+hint: Count literary pen names of writers and poets of any country (Gorky, Mark Twain, George Orwell, Voltaire), including collective ones (Kozma Prutkov) and second pen names of famous authors (Robert Galbraith for Rowling, Richard Bachman for Stephen King). The surname of the pen name alone is enough. Real names (Pushkin, Tolstoy, Nabokov, Rowling) do not count.
+strip: pen name, pseudonym, writer, poet, the
+reject: pushkin, tolstoy, lermontov, nabokov, rowling, stephen king, agatha christie
+why: pushkin = it is his real name
+why: tolstoy = it is his real name
+why: lermontov = it is his real name
+why: nabokov = it is his real name; his pen name was V. Sirin
+why: rowling = it is her real name; her pen name is Robert Galbraith
+why: stephen king = it is his real name; his pen name is Richard Bachman
+why: agatha christie = it is her real (married) name; her pen name was Mary Westmacott
+golden: the pen name joins his wife's first name, Kira, and his mother's maiden name; he kept his real name (Igor Mozheyko) secret until 1982
+Максим Горький | Maxim Gorky | gorky
+Марк Твен | Mark Twain | twain
+Анна Ахматова | Anna Akhmatova | akhmatova
+Джордж Оруэлл | George Orwell | orwell
+Андрей Белый | Andrei Bely | andrey bely
+Льюис Кэрролл | Lewis Carroll | carroll
+О. Генри | O. Henry | o henry
+Вольтер | Voltaire | 
+Саша Чёрный | Sasha Chorny | sasha cherny
+Демьян Бедный | Demyan Bedny | 
+Мольер | Molière | moliere
+Жорж Санд | George Sand | 
+Козьма Прутков | Kozma Prutkov | 
+Борис Акунин | Boris Akunin | akunin
+Стендаль | Stendhal | 
+Тэффи | Teffi | taffy
+Игорь Северянин | Igor Severyanin | severyanin
+Даниил Хармс | Daniil Kharms | kharms
+Аркадий Гайдар | Arkady Gaidar | gaidar
+Корней Чуковский | Korney Chukovsky | chukovsky, korney chukovsky
+Велимир Хлебников | Velimir Khlebnikov | khlebnikov
+Илья Ильф | Ilya Ilf | ilf
+Александр Грин | Alexander Grin | grin
+Дарья Донцова | Darya Dontsova | dontsova
+Эдуард Лимонов | Eduard Limonov | limonov
+Александра Маринина | Alexandra Marinina | marinina
+Фёдор Сологуб | Fyodor Sologub | sologub
+Эдуард Багрицкий | Eduard Bagritsky | bagritsky
+Макс Фрай | Max Frei | max fry
+Евгений Петров | Yevgeny Petrov | evgeny petrov
+Андрей Платонов | Andrei Platonov | platonov
+Михаил Светлов | Mikhail Svetlov | svetlov
+Анатоль Франс | Anatole France | 
+Шолом-Алейхем | Sholem Aleichem | 
+Джордж Элиот | George Eliot | 
+Пабло Неруда | Pablo Neruda | neruda
+Вениамин Каверин | Veniamin Kaverin | kaverin
+Роберт Гэлбрейт | Robert Galbraith | galbraith
+Кир Булычёв | Kir Bulychev | bulychev
+Владимир Сирин | Vladimir Sirin | sirin
+Ричард Бахман | Richard Bachman | bachman
+Новалис | Novalis | 
+Лемони Сникет | Lemony Snicket | 
+Доктор Сьюз | Dr. Seuss | doctor seuss
+Джон Ле Карре | John le Carré | le carre
+Борис Полевой | Boris Polevoy | 
+Эмиль Ажар | Émile Ajar | emile ajar
+Ромен Гари | Romain Gary | 
+Мацуо Басё | Matsuo Bashō | basho, matsuo basho
+Юкио Мисима | Yukio Mishima | mishima
+Габриэла Мистраль | Gabriela Mistral | 
+Черубина де Габриак | Cherubina de Gabriak | 
+Ирина Одоевцева | Irina Odoevtseva | 
+Мэри Уэстмакотт | Mary Westmacott | 
+Банана Ёсимото | Banana Yoshimoto | 
+Каррер Белл | Currer Bell | ellis bell, acton bell
+Барон Брамбеус | Baron Brambeus | 
+
+## d4r5
+text: Name a lake in Russia
+hint: Count natural lakes wholly or partly in Russia, salt lakes included (Elton, Baskunchak). The Caspian Sea counts: geographically it is an endorheic lake and part of its shore is Russian. Reservoirs, seas and lakes of other countries (Issyk-Kul, Sevan, Ritsa) do not count.
+strip: lake, the
+reject: issyk kul, sevan, ritsa, khovsgol, aral sea, saimaa, sea of azov, lake vostok, rybinsk reservoir
+why: issyk kul = it is a lake in Kyrgyzstan
+why: sevan = it is a lake in Armenia
+why: ritsa = it is a lake in Abkhazia
+why: khovsgol = it is a lake in Mongolia
+why: aral sea = it lies in Kazakhstan and Uzbekistan
+why: saimaa = it is a lake in Finland
+why: sea of azov = it is a sea, not a lake
+why: lake vostok = it is under the ice of Antarctica, although Russian scientists discovered it
+why: rybinsk reservoir = it is a reservoir, not a lake
+golden: this lake in Nizhny Novgorod Oblast is tied to the legend of the invisible city of Kitezh, which sank beneath the water
+Байкал | Baikal | lake baikal
+Ладожское озеро | Lake Ladoga | ladoga
+Онежское озеро | Lake Onega | onega
+Селигер | Seliger | 
+Ильмень | Ilmen | 
+Чудское озеро | Lake Peipus | peipus, chudskoye
+Телецкое озеро | Lake Teletskoye | teletskoye
+Плещеево озеро | Lake Pleshcheyevo | pleshcheyevo
+Белое озеро | Beloye Lake | beloye
+Эльтон | Elton | lake elton
+Баскунчак | Baskunchak | 
+Каспийское море | Caspian Sea | caspian
+Ханка | Khanka | lake khanka
+Валдайское озеро | Lake Valdayskoye | valdai
+Псковское озеро | Lake Pskov | 
+Неро | Nero | lake nero
+Таймыр | Taymyr | lake taymyr
+Тургояк | Turgoyak | 
+Сенеж | Senezh | 
+Кабан | Kaban | lake kaban
+Чаны | Chany | lake chany
+Кенозеро | Kenozero | 
+Галичское озеро | Lake Galichskoye | galich lake
+Чухломское озеро | Lake Chukhloma | chukhloma lake
+Зюраткуль | Zyuratkul | 
+Увильды | Uvildy | 
+Банное | Bannoye | 
+Абрау | Abrau | lake abrau
+Имандра | Imandra | 
+Шарташ | Shartash | 
+Ая | Aya | lake aya
+Светлояр | Svetloyar | 
+Аслыкуль | Aslykul | 
+Ловозеро | Lovozero | 
+Сегозеро | Segozero | 
+Выгозеро | Vygozero | 
+Водлозеро | Vodlozero | 
+Кубенское озеро | Lake Kubenskoye | kubenskoye
+Шира | Shira | lake shira
+Манжерок | Manzherok | 
+Голубое озеро | Blue Lake | tserik-kol
+Гусиное озеро | Gusinoye Lake | gusinoye
+Кроноцкое озеро | Kronotskoye Lake | 
+Курильское озеро | Kurile Lake | 
+Лабынкыр | Labynkyr | 
+Кезенойам | Kezenoyam | 
+Лача | Lacha | 
+Кенон | Kenon | 
+Арахлей | Arakhley | 
+Яровое | Yarovoye | 
+Кулундинское озеро | Lake Kulunda | kulunda
+Лама | Lama | lake lama
+Воже | Vozhe | 
+Пяозеро | Pyaozero | 
+Топозеро | Topozero | 
+Пясино | Pyasino | 
+Хантайское озеро | Lake Khantayskoye | 
+Котокель | Kotokel | 
+
+## d4r6
+text: Name an opera or a ballet
+note: Any era
+hint: Count operas and ballets of any era and country, including rock operas (Jesus Christ Superstar, Juno and Avos) and one-act ballets (Boléro). Musicals (Cats, The Phantom of the Opera, Notre-Dame de Paris), operettas (Die Fledermaus) and cantatas (Carmina Burana) do not count.
+strip: opera, ballet, the
+reject: cats, the phantom of the opera, phantom of the opera, notre dame de paris, die fledermaus, carmina burana, the four seasons
+why: cats = it is a musical
+why: the phantom of the opera = it is a musical
+why: phantom of the opera = it is a musical
+why: notre dame de paris = it is a musical
+why: die fledermaus = it is an operetta
+why: carmina burana = it is a cantata
+why: the four seasons = it is a set of concertos
+golden: Tchaikovsky's last opera; it premiered on 18 December 1892 at the Mariinsky Theatre on a double bill with The Nutcracker
+Лебединое озеро | Swan Lake | 
+Щелкунчик | The Nutcracker | nutcracker
+Кармен | Carmen | carmen suite
+Евгений Онегин | Eugene Onegin | 
+Спящая красавица | The Sleeping Beauty | sleeping beauty
+Жизель | Giselle | 
+Травиата | La traviata | traviata
+Аида | Aida | 
+Пиковая дама | The Queen of Spades | queen of spades, pique dame
+Борис Годунов | Boris Godunov | 
+Князь Игорь | Prince Igor | 
+Ромео и Джульетта | Romeo and Juliet | 
+Спартак | Spartacus | 
+Волшебная флейта | The Magic Flute | magic flute
+Севильский цирюльник | The Barber of Seville | barber of seville
+Риголетто | Rigoletto | 
+Женитьба Фигаро | The Marriage of Figaro | marriage of figaro, le nozze di figaro
+Иван Сусанин | Ivan Susanin | a life for the tsar
+Руслан и Людмила | Ruslan and Lyudmila | 
+Мадам Баттерфляй | Madama Butterfly | madame butterfly
+Дон Жуан | Don Giovanni | don juan
+Тоска | Tosca | 
+Богема | La bohème | la boheme, boheme
+Турандот | Turandot | 
+Золушка | Cinderella | 
+Баядерка | La Bayadère | la bayadere, bayadere
+Юнона и Авось | Juno and Avos | 
+Дон Кихот | Don Quixote | 
+Снегурочка | The Snow Maiden | snow maiden, snegurochka
+Садко | Sadko | 
+Болеро | Boléro | bolero
+Жар-птица | The Firebird | firebird
+Весна священная | The Rite of Spring | rite of spring
+Иисус Христос -- суперзвезда | Jesus Christ Superstar | 
+Хованщина | Khovanshchina | 
+Петрушка | Petrushka | 
+Отелло | Otello | othello
+Фауст | Faust | 
+Кольцо нибелунга | The Ring of the Nibelung | ring cycle, der ring des nibelungen
+Валькирия | Die Walküre | the valkyrie, die walkure
+Коппелия | Coppélia | coppelia
+Корсар | Le Corsaire | the corsair
+Бахчисарайский фонтан | The Fountain of Bakhchisarai | 
+Каменный цветок | The Stone Flower | 
+Анна Каренина | Anna Karenina | 
+Порги и Бесс | Porgy and Bess | 
+Тристан и Изольда | Tristan und Isolde | tristan and isolde
+Набукко | Nabucco | 
+Орфей и Эвридика | Orfeo ed Euridice | orpheus and eurydice
+Царская невеста | The Tsar's Bride | 
+Сказка о царе Салтане | The Tale of Tsar Saltan | 
+Золотой петушок | The Golden Cockerel | 
+Иоланта | Iolanta | 
+Любовь к трём апельсинам | The Love for Three Oranges | 
+Леди Макбет Мценского уезда | Lady Macbeth of the Mtsensk District | lady macbeth of mtsensk
+Лоэнгрин | Lohengrin | 
+Летучий голландец | The Flying Dutchman | flying dutchman
+Паяцы | Pagliacci | 
+Сильфида | La Sylphide | 
+Шопениана | Chopiniana | les sylphides
+Раймонда | Raymonda | 
+Эсмеральда | La Esmeralda | 
+Норма | Norma | 
+Трубадур | Il trovatore | 
+Война и мир | War and Peace | 
+Демон | The Demon | 
+Сельская честь | Cavalleria rusticana | 
+Лючия ди Ламмермур | Lucia di Lammermoor | 
+Любовный напиток | L'elisir d'amore | the elixir of love
+Саломея | Salome | 
+Пахита | Paquita | 
+Тщетная предосторожность | La Fille mal gardée | la fille mal gardee
+Пламя Парижа | The Flames of Paris | 
+Легенда о любви | The Legend of Love | 
+Кавалер розы | Der Rosenkavalier | 
+Дидона и Эней | Dido and Aeneas | 
+Воццек | Wozzeck | 
+
+## d4r7
+text: Name a chemical element heavier than iron (atomic number above 26)
+note: From cobalt (27) to oganesson (118)
+hint: Count chemical elements with atomic numbers 27 (cobalt) to 118 (oganesson), 92 in all. An element symbol (Au, Pb) counts as the element. Elements with number 26 or lower (iron, titanium, aluminium, oxygen) and alloys (steel, bronze) do not count.
+strip: element, chemical element, the
+reject: iron, manganese, chromium, titanium, calcium, potassium, aluminium, aluminum, magnesium, sodium, oxygen, nitrogen, carbon, lithium, helium, hydrogen, sulfur, silicon, chlorine, steel, bronze, brass
+why: iron = atomic number 26; it must be above 26
+why: manganese = atomic number 25
+why: chromium = atomic number 24
+why: titanium = atomic number 22
+why: calcium = atomic number 20
+why: potassium = atomic number 19
+why: aluminium = atomic number 13
+why: aluminum = atomic number 13
+why: magnesium = atomic number 12
+why: sodium = atomic number 11
+why: oxygen = atomic number 8
+why: nitrogen = atomic number 7
+why: carbon = atomic number 6
+why: lithium = atomic number 3
+why: helium = atomic number 2
+why: hydrogen = atomic number 1
+why: sulfur = atomic number 16
+why: silicon = atomic number 14
+why: chlorine = atomic number 17
+why: steel = it is an alloy, not an element
+why: bronze = it is an alloy, not an element
+why: brass = it is an alloy, not an element
+golden: named after the Swedish village of Ytterby, which also gave its name to three more elements: yttrium, terbium and erbium
+Золото | Gold | 
+Серебро | Silver | 
+Уран | Uranium | 
+Свинец | Lead | 
+Платина | Platinum | 
+Ртуть | Mercury | 
+Медь | Copper | 
+Цинк | Zinc | 
+Олово | Tin | 
+Плутоний | Plutonium | 
+Йод | Iodine | 
+Радий | Radium | 
+Вольфрам | Tungsten | wolfram
+Никель | Nickel | 
+Кобальт | Cobalt | 
+Барий | Barium | 
+Полоний | Polonium | 
+Стронций | Strontium | 
+Мышьяк | Arsenic | 
+Бром | Bromine | 
+Радон | Radon | 
+Висмут | Bismuth | 
+Селен | Selenium | 
+Криптон | Krypton | 
+Ксенон | Xenon | 
+Цезий | Caesium | cesium
+Палладий | Palladium | 
+Менделевий | Mendelevium | 
+Иридий | Iridium | 
+Осмий | Osmium | 
+Молибден | Molybdenum | 
+Цирконий | Zirconium | 
+Рубидий | Rubidium | 
+Родий | Rhodium | 
+Ниобий | Niobium | 
+Неодим | Neodymium | 
+Тантал | Tantalum | 
+Галлий | Gallium | 
+Германий | Germanium | 
+Кадмий | Cadmium | 
+Сурьма | Antimony | stibium
+Торий | Thorium | 
+Иттрий | Yttrium | 
+Рутений | Ruthenium | 
+Гадолиний | Gadolinium | 
+Лантан | Lanthanum | 
+Церий | Cerium | 
+Европий | Europium | 
+Рений | Rhenium | 
+Таллий | Thallium | 
+Индий | Indium | 
+Теллур | Tellurium | 
+Технеций | Technetium | 
+Франций | Francium | 
+Нептуний | Neptunium | 
+Америций | Americium | 
+Кюрий | Curium | 
+Иттербий | Ytterbium | 
+Самарий | Samarium | 
+Прометий | Promethium | 
+Актиний | Actinium | 
+Калифорний | Californium | 
+Эйнштейний | Einsteinium | 
+Нобелий | Nobelium | 
+Дубний | Dubnium | 
+Московий | Moscovium | 
+Тербий | Terbium | 
+Эрбий | Erbium | 
+Празеодим | Praseodymium | 
+Диспрозий | Dysprosium | 
+Гафний | Hafnium | 
+Берклий | Berkelium | 
+Фермий | Fermium | 
+Флеровий | Flerovium | 
+Оганесон | Oganesson | 
+Астат | Astatine | 
+Гольмий | Holmium | 
+Тулий | Thulium | 
+Лютеций | Lutetium | 
+Протактиний | Protactinium | 
+Лоуренсий | Lawrencium | 
+Резерфордий | Rutherfordium | 
+Сиборгий | Seaborgium | 
+Борий | Bohrium | 
+Хассий | Hassium | 
+Мейтнерий | Meitnerium | 
+Дармштадтий | Darmstadtium | 
+Рентгений | Roentgenium | 
+Коперниций | Copernicium | 
+Нихоний | Nihonium | 
+Ливерморий | Livermorium | 
+Теннессин | Tennessine | 
+
+## d4c1
+text: Name a household appliance
+hint: Count electrical appliances for the home, large or small: fridge, washing machine, vacuum cleaner, kettle, hair dryer, TV, computer. Furniture, non-electric kitchenware and wiring (socket, lamp) do not count.
+strip: appliance, the, a
+reject: socket, lamp
+why: socket = it is wiring, not an appliance
+why: lamp = it is a light, not an appliance
+Холодильник | Fridge | refrigerator
+Стиральная машина | Washing machine | washer
+Пылесос | Vacuum cleaner | vacuum, hoover
+Микроволновка | Microwave | microwave oven
+Чайник | Kettle | electric kettle
+Утюг | Iron | clothes iron
+Телевизор | TV | television, telly
+Посудомоечная машина | Dishwasher | 
+Плита | Cooker | stove, hob
+Фен | Hair dryer | hairdryer
+Мультиварка | Multicooker | slow cooker, instant pot
+Блендер | Blender | 
+Миксер | Mixer | hand mixer
+Кофемашина | Coffee machine | coffee maker
+Тостер | Toaster | 
+Духовка | Oven | 
+Кондиционер | Air conditioner | air conditioning
+Робот-пылесос | Robot vacuum | roomba
+Обогреватель | Heater | fan heater, space heater
+Вентилятор | Fan | 
+Мясорубка | Meat grinder | mincer
+Сушильная машина | Tumble dryer | dryer
+Хлебопечка | Bread maker | bread machine
+Кухонный комбайн | Food processor | 
+Морозильник | Freezer | 
+Вытяжка | Cooker hood | extractor hood, range hood
+Соковыжималка | Juicer | 
+Аэрогриль | Air fryer | 
+Бойлер | Water heater | boiler
+Швейная машинка | Sewing machine | 
+Компьютер | Computer | laptop
+Увлажнитель воздуха | Humidifier | 
+Электрогриль | Electric grill | grill
+Вафельница | Waffle maker | waffle iron
+Электробритва | Electric shaver | shaver
+Плойка | Curling iron | curling tongs
+Пароварка | Steamer | food steamer
+Отпариватель | Garment steamer | clothes steamer
+Кофемолка | Coffee grinder | 
+Йогуртница | Yogurt maker | 
+
+## d4c2
+text: Name a famous painting
+note: The title of the painting
+hint: Count titles of famous paintings and drawings of any era. A painter's name instead of a painting does not count.
+strip: painting, the
+reject: van gogh, aivazovsky, shishkin
+why: van gogh = that is a painter; name a painting
+why: aivazovsky = that is a painter; name a painting
+why: shishkin = that is a painter; name a painting
+Мона Лиза | Mona Lisa | la gioconda, la joconde
+Чёрный квадрат | Black Square | 
+Утро в сосновом лесу | Morning in a Pine Forest | three bears
+Девятый вал | The Ninth Wave | ninth wave
+Звёздная ночь | The Starry Night | starry night
+Крик | The Scream | scream
+Тайная вечеря | The Last Supper | last supper
+Богатыри | Bogatyrs | the three bogatyrs, three warriors
+Иван Грозный убивает своего сына | Ivan the Terrible and His Son Ivan | ivan the terrible killing his son
+Бурлаки на Волге | Barge Haulers on the Volga | barge haulers, the volga boatmen
+Грачи прилетели | The Rooks Have Come Back | the rooks have returned
+Последний день Помпеи | The Last Day of Pompeii | 
+Сикстинская мадонна | Sistine Madonna | 
+Рождение Венеры | The Birth of Venus | birth of venus
+Девочка с персиками | Girl with Peaches | 
+Постоянство памяти | The Persistence of Memory | melting clocks
+Девушка с жемчужной серёжкой | Girl with a Pearl Earring | 
+Сотворение Адама | The Creation of Adam | creation of adam
+Подсолнухи | Sunflowers | 
+Охотники на привале | Hunters at Rest | 
+Алёнушка | Alyonushka | 
+Опять двойка | Bad Marks Again | another bad mark
+Боярыня Морозова | Boyarina Morozova | 
+Утро стрелецкой казни | The Morning of the Streltsy Execution | 
+Явление Христа народу | The Appearance of Christ Before the People | 
+Неизвестная | Portrait of an Unknown Woman | unknown woman
+Ночной дозор | The Night Watch | night watch
+Герника | Guernica | 
+Поцелуй | The Kiss | 
+Иван-царевич на Сером волке | Ivan Tsarevich Riding the Grey Wolf | 
+Купание красного коня | Bathing of a Red Horse | 
+Демон сидящий | The Demon Seated | demon seated
+Кувшинки | Water Lilies | 
+Большая волна в Канагаве | The Great Wave off Kanagawa | the great wave
+Девочка на шаре | Girl on a Ball | 
+Сад земных наслаждений | The Garden of Earthly Delights | 
+Американская готика | American Gothic | 
+Свобода, ведущая народ | Liberty Leading the People | 
+Над вечным покоем | Above Eternal Peace | 
+Лунная ночь на Днепре | Moonlit Night on the Dnieper | 
+Золотая осень | Golden Autumn | 
+Рожь | Rye | 
+Возвращение блудного сына | The Return of the Prodigal Son | 
+Дама с горностаем | Lady with an Ermine | 
+Витрувианский человек | Vitruvian Man | 
+Сын человеческий | The Son of Man | 
+Впечатление. Восходящее солнце | Impression, Sunrise | 
+Всадница | The Horsewoman | 
+Портрет Пушкина | Portrait of Pushkin | 
+Менины | Las Meninas | 
+Завтрак на траве | Le Déjeuner sur l'herbe | luncheon on the grass
+Мадонна Литта | Madonna Litta | 
+
+## d4c3
+text: Name something people put in a salad
+reject: salad
+why: salad = name something that goes into a salad
+Огурец | Cucumber | 
+Помидор | Tomato | 
+Майонез | Mayonnaise | mayo
+Лук | Onion | spring onion, green onion
+Масло | Oil | olive oil, sunflower oil
+Зелень | Herbs | dill, parsley, coriander
+Капуста | Cabbage | 
+Морковь | Carrot | 
+Яйцо | Egg | 
+Сметана | Sour cream | smetana
+Картошка | Potato | 
+Колбаса | Sausage | boiled sausage
+Перец | Pepper | bell pepper, black pepper
+Соль | Salt | 
+Сыр | Cheese | 
+Горошек | Peas | green peas
+Курица | Chicken | 
+Кукуруза | Sweetcorn | corn
+Листья салата | Lettuce | iceberg
+Редис | Radish | 
+Крабовые палочки | Crab sticks | 
+Свёкла | Beetroot | beet
+Оливки | Olives | 
+Сухарики | Croutons | 
+Авокадо | Avocado | 
+Тунец | Tuna | 
+Фасоль | Beans | 
+Креветки | Prawns | shrimp
+Ветчина | Ham | 
+Сельдь | Herring | 
+Фета | Feta | brynza
+Орехи | Nuts | walnuts
+Чеснок | Garlic | 
+Лимонный сок | Lemon juice | lemon
+Рукола | Rocket | arugula
+Яблоко | Apple | 
+Грибы | Mushrooms | 
+Мясо | Meat | beef
+Заправка | Dressing | sauce
+Уксус | Vinegar | 
+Шпинат | Spinach | 
+Моцарелла | Mozzarella | 
+Пармезан | Parmesan | 
+Горчица | Mustard | 
+Кунжут | Sesame seeds | sesame
+Рис | Rice | 
+Ананас | Pineapple | 
+Бекон | Bacon | 
+Гранат | Pomegranate | 
+Чернослив | Prunes | 
+Изюм | Raisins | 
+Анчоусы | Anchovies | 
+
+## d4c4
+text: Name something people do at work when they are bored
+Сидят в телефоне | Scroll on the phone | phone, on the phone, smartphone
+Пьют кофе | Drink coffee | coffee, tea, drink tea
+Болтают с коллегами | Chat with colleagues | chat, talk
+Сидят в соцсетях | Browse social media | social media, instagram
+Играют | Play games | games
+Спят | Sleep | nap, doze
+Смотрят видео | Watch videos | youtube, videos
+Едят | Eat | snack, have a snack
+Курят | Smoke | smoke break
+Смотрят в окно | Look out of the window | stare out of the window
+Сплетничают | Gossip | 
+Листают новости | Read the news | news
+Рисуют | Doodle | draw, doodles
+Ищут новую работу | Look for a new job | job hunting
+Читают | Read | books
+Смотрят на часы | Watch the clock | wait for the end of the day
+Покупают онлайн | Shop online | online shopping, shopping
+Раскладывают пасьянс | Play solitaire | solitaire, minesweeper
+Смотрят сериалы | Watch series | tv series, binge-watch
+Переписываются | Text friends | texting, messaging
+Делают вид, что работают | Pretend to work | look busy
+Слушают музыку | Listen to music | music
+Гуляют по офису | Wander around the office | walk around
+Зевают | Yawn | 
+Мечтают | Daydream | dream
+Планируют отпуск | Plan a holiday | plan a vacation, holiday
+Смотрят мемы | Look at memes | memes
+Убирают на столе | Tidy the desk | tidy up
+Работают | Work | 
+Звонят друзьям | Call friends | phone friends
+Ходят в туалет | Go to the toilet | bathroom break
+Крутятся на стуле | Spin on the chair | spin in the chair
+Решают кроссворды | Do crosswords | crossword, sudoku
+Учатся | Study | online courses
+Медитируют | Meditate | 
+Делают зарядку | Stretch | exercise, warm up
+Флиртуют | Flirt | 
+
+## d4c5
+text: Name a Russian folk tale
+hint: Count Russian folk tales, including well-known retellings (Afanasyev, Tolstoy, Bulatov). Literary tales by named authors (Pushkin, Yershov, Aksakov, Perrault) and byliny do not count.
+strip: tale, fairy tale, folk tale, the
+reject: the tale of the fisherman and the fish, the humpbacked horse, the scarlet flower, cinderella, the story of the three bears, goldilocks, ilya muromets
+why: the tale of the fisherman and the fish = it is a tale by Pushkin
+why: the humpbacked horse = it is a tale by Yershov
+why: the scarlet flower = it is a tale by Aksakov
+why: cinderella = it is a tale by Perrault
+why: the story of the three bears = it is Leo Tolstoy's retelling of an English story
+why: goldilocks = it is an English tale
+why: ilya muromets = it is a bylina, not a fairy tale
+Колобок | Kolobok | the gingerbread man, the bun
+Репка | The Turnip | turnip, the giant turnip
+Теремок | Teremok | the little house
+Курочка Ряба | Ryaba the Hen | the speckled hen
+Маша и медведь | Masha and the Bear | 
+Морозко | Morozko | father frost
+Царевна-лягушка | The Frog Princess | frog princess
+Гуси-лебеди | The Magic Swan Geese | swan geese
+По щучьему велению | At the Pike's Command | emelya, by the pike's will
+Сестрица Алёнушка и братец Иванушка | Sister Alyonushka and Brother Ivanushka | 
+Волк и семеро козлят | The Wolf and the Seven Little Kids | the wolf and the seven kids
+Лиса и журавль | The Fox and the Crane | 
+Заюшкина избушка | The Hare's Hut | the fox and the hare
+Каша из топора | Axe Porridge | stone soup
+Снегурочка | The Snow Maiden | snegurochka
+Лисичка-сестричка и серый волк | The Fox and the Wolf | 
+Кот, петух и лиса | The Cat, the Rooster and the Fox | 
+Крошечка-Хаврошечка | Little Havroshechka | khavroshechka
+Финист Ясный Сокол | Finist the Falcon | the feather of finist the falcon
+Иван-царевич и серый волк | Ivan Tsarevich and the Grey Wolf | 
+Сивка-бурка | Sivka-Burka | 
+Петушок, золотой гребешок | The Cockerel with the Golden Comb | 
+Василиса Прекрасная | Vasilisa the Beautiful | 
+Кощей Бессмертный | Koschei the Deathless | 
+Мальчик с пальчик | Little Thumb | tom thumb
+Летучий корабль | The Flying Ship | 
+Молодильные яблоки | The Rejuvenating Apples | apples of youth
+Марья Моревна | Marya Morevna | 
+Пойди туда, не знаю куда | Go I Know Not Whither | 
+Иван, крестьянский сын, и чудо-юдо | Ivan the Peasant's Son and the Monster | 
+Вершки и корешки | Tops and Bottoms | the peasant and the bear
+Жихарка | Zhikharka | 
+Никита Кожемяка | Nikita the Tanner | 
+Лисичка со скалочкой | The Fox and the Rolling Pin | 
+Зимовье зверей | The Animals' Winter Quarters | 
+Бобовое зёрнышко | The Bean Seed | 
+Журавль и цапля | The Crane and the Heron | 
+Семь Симеонов | The Seven Simeons | 
+
+## d4c6
+text: Name something that can be sweet
+reject: salt, lemon
+why: salt = it is salty
+why: lemon = it is sour
+Конфета | Sweets | candy, sweet, bonbons
+Сахар | Sugar | 
+Торт | Cake | 
+Мёд | Honey | 
+Шоколад | Chocolate | 
+Мороженое | Ice cream | 
+Пирожное | Pastry | pastries
+Варенье | Jam | 
+Фрукты | Fruit | 
+Арбуз | Watermelon | 
+Сгущёнка | Condensed milk | 
+Банан | Banana | 
+Печенье | Biscuits | cookies
+Компот | Kompot | juice
+Чай | Tea | sweet tea
+Жизнь | Life | the sweet life, dolce vita
+Сон | Sleep | sweet dreams
+Поцелуй | Kiss | 
+Виноград | Grapes | 
+Клубника | Strawberries | strawberry
+Пирог | Pie | 
+Сахарная вата | Candyfloss | cotton candy
+Газировка | Fizzy drink | soda, cola, lemonade
+Любовь | Love | 
+Дыня | Melon | 
+Зефир | Marshmallow | zefir
+Мармелад | Jelly sweets | gummies
+Карамель | Caramel | lollipop, boiled sweet
+Месть | Revenge | sweet revenge
+Парочка | Couple | sweet couple
+Финики | Dates | 
+Хурма | Persimmon | 
+Груша | Pear | 
+Халва | Halva | 
+Сироп | Syrup | 
+Вино | Wine | dessert wine
+Голос | Voice | sweet voice
+Слова | Words | sweet talk
+Кофе | Coffee | 
+Морковь | Carrot | 
+Малыш | Baby | sweetie
+Сладкий перец | Sweet pepper | bell pepper
+Пастила | Pastila | 
+Свёкла | Beetroot | beet
+Кукуруза | Sweetcorn | corn
+
+## d4c7
+text: Name a famous actor or actress
+note: Film, theatre or TV
+strip: actor, actress, the
+Леонардо Ди Каприо | Leonardo DiCaprio | dicaprio
+Джонни Депп | Johnny Depp | depp
+Брэд Питт | Brad Pitt | pitt
+Анджелина Джоли | Angelina Jolie | jolie
+Константин Хабенский | Konstantin Khabensky | khabensky
+Том Круз | Tom Cruise | cruise
+Джеки Чан | Jackie Chan | 
+Сергей Безруков | Sergey Bezrukov | bezrukov
+Юрий Никулин | Yuri Nikulin | nikulin
+Андрей Миронов | Andrei Mironov | 
+Мэрилин Монро | Marilyn Monroe | monroe
+Джулия Робертс | Julia Roberts | 
+Чарли Чаплин | Charlie Chaplin | chaplin
+Арнольд Шварценеггер | Arnold Schwarzenegger | schwarzenegger, arnie
+Скарлетт Йоханссон | Scarlett Johansson | 
+Данила Козловский | Danila Kozlovsky | kozlovsky
+Александр Петров | Alexander Petrov | 
+Киану Ривз | Keanu Reeves | keanu
+Том Хэнкс | Tom Hanks | hanks
+Олег Меньшиков | Oleg Menshikov | menshikov
+Владимир Машков | Vladimir Mashkov | mashkov
+Сильвестр Сталлоне | Sylvester Stallone | stallone
+Аль Пачино | Al Pacino | pacino
+Роберт Де Ниро | Robert De Niro | de niro
+Джим Керри | Jim Carrey | 
+Мерил Стрип | Meryl Streep | 
+Одри Хепбёрн | Audrey Hepburn | 
+Райан Гослинг | Ryan Gosling | gosling
+Эмма Уотсон | Emma Watson | 
+Евгений Леонов | Yevgeny Leonov | leonov
+Фаина Раневская | Faina Ranevskaya | ranevskaya
+Уилл Смит | Will Smith | 
+Джордж Клуни | George Clooney | clooney
+Бенедикт Камбербэтч | Benedict Cumberbatch | cumberbatch
+Дэниел Рэдклифф | Daniel Radcliffe | 
+Николь Кидман | Nicole Kidman | 
+Хью Джекман | Hugh Jackman | 
+Олег Янковский | Oleg Yankovsky | yankovsky
+Любовь Орлова | Lyubov Orlova | 
+Людмила Гурченко | Lyudmila Gurchenko | gurchenko
+Сергей Бодров | Sergei Bodrov | bodrov
+Владимир Высоцкий | Vladimir Vysotsky | vysotsky
+Джейсон Стэйтем | Jason Statham | statham
+Ален Делон | Alain Delon | 
+Пьер Ришар | Pierre Richard | 
+Георгий Вицин | Georgy Vitsin | vitsin
+Олег Табаков | Oleg Tabakov | tabakov
+Анатолий Папанов | Anatoly Papanov | papanov
+Морган Фриман | Morgan Freeman | 
+Дуэйн Джонсон | Dwayne Johnson | the rock
+Иннокентий Смоктуновский | Innokenty Smoktunovsky | smoktunovsky
+Нонна Мордюкова | Nonna Mordyukova | mordyukova
+Чулпан Хаматова | Chulpan Khamatova | khamatova
+Светлана Ходченкова | Svetlana Khodchenkova | khodchenkova
+Леонид Куравлёв | Leonid Kuravlyov | kuravlyov
+Луи де Фюнес | Louis de Funès | de funes, louis de funes
+Марго Робби | Margot Robbie | 
+Тимоти Шаламе | Timothée Chalamet | timothee chalamet, chalamet
+Шон Коннери | Sean Connery | 
+Кристиан Бейл | Christian Bale | 
+Энтони Хопкинс | Anthony Hopkins | 
+Зендея | Zendaya | 

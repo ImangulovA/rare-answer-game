@@ -1,0 +1,815 @@
+# English layer for content/days/day1.json (DESIGN § 3.5; Amal 2026-12-20: shared shares, same list for both languages).
+# Merged by scripts/add_en.py. Per prompt:
+#   text: / note: / hint: / golden: (English "why" of the golden answer)
+#   strip: extra English service words (added to the shared strip list)
+#   reject: extra English reject entries (added to the shared reject list)
+#   why: <reject entry> = <English reason>
+#   auto: translit  -> answers without a line get English display = transliteration
+#   Answer line: <Russian canonical> | <English display> | <extra English aliases, comma separated>
+# Every answer also gets its transliteration and (for plural: yes prompts) singular/plural forms as aliases; such automatic
+# aliases are dropped silently when they collide with another answer.
+
+## d1r1
+text: Name a landlocked country
+note: The Caspian counts as a lake
+strip: country, state, the, republic of
+reject: russia, iran, sudan, congo, bosnia and herzegovina, bosnia, slovenia, jordan, iraq, georgia, south ossetia, kosovo, transnistria, pridnestrovie
+why: south ossetia = disputed territory
+why: kosovo = disputed territory
+why: transnistria = disputed territory
+why: pridnestrovie = disputed territory
+golden: entirely surrounded by a single country, South Africa
+Швейцария | Switzerland |
+Казахстан | Kazakhstan | kazakstan
+Монголия | Mongolia |
+Австрия | Austria |
+Беларусь | Belarus | byelorussia, belorussia, belarussia
+Чехия | Czechia | czech republic, czechoslovakia
+Венгрия | Hungary |
+Афганистан | Afghanistan |
+Узбекистан | Uzbekistan |
+Словакия | Slovakia |
+Боливия | Bolivia |
+Люксембург | Luxembourg | luxemburg
+Ватикан | Vatican City | vatican, holy see
+Армения | Armenia |
+Лихтенштейн | Liechtenstein |
+Андорра | Andorra |
+Сан-Марино | San Marino |
+Парагвай | Paraguay |
+Непал | Nepal |
+Таджикистан | Tajikistan |
+Кыргызстан | Kyrgyzstan | kirghizia, kirgizia, kirgizstan
+Молдова | Moldova | moldavia
+Сербия | Serbia |
+Азербайджан | Azerbaijan |
+Туркменистан | Turkmenistan | turkmenia
+Эфиопия | Ethiopia |
+Мали | Mali |
+Чад | Chad |
+Северная Македония | North Macedonia | macedonia
+Нигер | Niger |
+Уганда | Uganda |
+Лаос | Laos |
+Замбия | Zambia |
+Зимбабве | Zimbabwe |
+Ботсвана | Botswana |
+Центральноафриканская Республика | Central African Republic | car
+Бутан | Bhutan |
+Руанда | Rwanda |
+Буркина-Фасо | Burkina Faso | burkina
+Бурунди | Burundi |
+Малави | Malawi |
+Южный Судан | South Sudan |
+Лесото | Lesotho |
+Эсватини | Eswatini | swaziland
+
+## d1r2
+text: Name a Russian city starting with K
+strip: city, town, of
+reject: kishinev, chisinau, kalinin, konigsberg, koenigsberg, krakow, cracow, cairo, kiev, kyiv, kharkiv, kharkov, kherson, kramatorsk, kostiantynivka, kurakhove, kupiansk, kadiivka, kakhovka, kreminna, krasnyi luch, krasnodon, krasnoperekopsk, kamianka dniprovska
+golden: a town of about 20,000 on the Volga in Mari El; some scholars think it inspired Vasyuki in the satirical novel The Twelve Chairs, and since 1995 it has hosted the Benderiada festival
+auto: translit
+Королёв | Korolyov | korolev
+Комсомольск-на-Амуре | Komsomolsk-on-Amur | komsomolsk na amure
+Камень-на-Оби | Kamen-na-Obi |
+Калач-на-Дону | Kalach-na-Donu |
+Красное Село | Krasnoye Selo | krasnoe selo
+Киселёвск | Kiselyovsk | kiselevsk
+Костерёво | Kosteryovo | kosterevo
+Кремёнки | Kremyonki | kremenki
+Кедровый | Kedrovy | kedrovyy, kedrovyi
+Кронштадт | Kronstadt | kronshtadt
+
+## d1r3
+text: Name a Moscow Metro station
+note: Not counting the MCC and MCD lines
+strip: station, metro, the
+reject: luzhniki, ploshchad gagarina, gagarin square, zorge, andronovka, ugreshskaya, likhobory, baltiyskaya, nevsky prospekt, avtovo, gostiny dvor
+golden: a station on the Nekrasovskaya line in south-east Moscow, opened on 3 June 2019
+auto: translit
+Площадь Революции | Ploshchad Revolyutsii | revolution square, ploschad revolyutsii
+Охотный Ряд | Okhotny Ryad | okhotniy ryad, ohotny ryad
+Парк культуры | Park Kultury | park of culture, gorky park
+Китай-город | Kitay-gorod | kitai gorod, china town
+Чистые пруды | Chistye Prudy | chistiye prudy, clean ponds
+Библиотека имени Ленина | Biblioteka imeni Lenina | lenin library, biblioteka lenina
+Воробьёвы горы | Vorobyovy Gory | sparrow hills, vorobievy gory
+Красные Ворота | Krasnye Vorota | red gate, krasniye vorota
+Кузнецкий Мост | Kuznetsky Most | kuznetskiy most
+Александровский сад | Aleksandrovsky Sad | alexandrovsky sad, alexander garden
+Проспект Мира | Prospekt Mira | prospect mira
+Тёплый Стан | Tyoply Stan | teply stan, teplyi stan
+Москва-Сити | Moskva-City | moscow city
+Деловой центр | Delovoy Tsentr | business centre, business center
+Улица 1905 года | Ulitsa 1905 Goda | 1905 goda
+Цветной бульвар | Tsvetnoy Bulvar | tsvetnoi bulvar
+Ленинский проспект | Leninsky Prospekt | leninskiy prospekt
+Юго-Западная | Yugo-Zapadnaya | yugo zapadnaya, south western
+Проспект Вернадского | Prospekt Vernadskogo |
+Ботанический сад | Botanichesky Sad | botanical garden, botanicheskiy sad
+Парк Победы | Park Pobedy | victory park
+Филёвский парк | Filyovsky Park | filevsky park
+Славянский бульвар | Slavyansky Bulvar | slavyanskiy bulvar
+Октябрьское Поле | Oktyabrskoye Pole | oktyabrskoe pole
+Речной вокзал | Rechnoy Vokzal | river station
+Водный стадион | Vodny Stadion | vodniy stadion
+ЦСКА | CSKA | tsska
+Площадь Ильича | Ploshchad Ilyicha | ilyich square
+Шоссе Энтузиастов | Shosse Entuziastov |
+Крестьянская Застава | Krestyanskaya Zastava |
+Сретенский бульвар | Sretensky Bulvar |
+Петровско-Разумовская | Petrovsko-Razumovskaya |
+Нахимовский проспект | Nakhimovsky Prospekt |
+Новые Черёмушки | Novye Cheryomushki | noviye cheremushki
+Улица Академика Янгеля | Ulitsa Akademika Yangelya | akademika yangelya
+Улица Дмитриевского | Ulitsa Dmitriyevskogo | dmitrievskogo
+Улица Старокачаловская | Ulitsa Starokachalovskaya | starokachalovskaya
+Улица Скобелевская | Ulitsa Skobelevskaya | skobelevskaya
+Улица Горчакова | Ulitsa Gorchakova | gorchakova
+Бульвар Дмитрия Донского | Bulvar Dmitriya Donskogo |
+Бульвар Адмирала Ушакова | Bulvar Admirala Ushakova |
+Бульвар Рокоссовского | Bulvar Rokossovskogo |
+Бульвар Генерала Карбышева | Bulvar Generala Karbysheva |
+Аэропорт Внуково | Aeroport Vnukovo | vnukovo airport, vnukovo
+Аэропорт | Aeroport | airport
+Преображенская площадь | Preobrazhenskaya Ploshchad |
+Филатов Луг | Filatov Lug |
+Пятницкое шоссе | Pyatnitskoye Shosse |
+Новоясеневская | Novoyasenevskaya |
+Волгоградский проспект | Volgogradsky Prospekt |
+Рязанский проспект | Ryazansky Prospekt |
+Лермонтовский проспект | Lermontovsky Prospekt |
+Мичуринский проспект | Michurinsky Prospekt |
+Ломоносовский проспект | Lomonosovsky Prospekt |
+Боровское шоссе | Borovskoye Shosse |
+Верхние Лихоборы | Verkhniye Likhobory |
+Марьина Роща | Maryina Roshcha | marina roshcha
+Петровский парк | Petrovsky Park |
+Народное ополчение | Narodnoye Opolcheniye |
+Кленовый бульвар | Klenovy Bulvar |
+Нагатинский Затон | Nagatinsky Zaton |
+Битцевский парк | Bittsevsky Park |
+Бунинская аллея | Buninskaya Alleya |
+Университет дружбы народов | Universitet Druzhby Narodov |
+Генерала Тюленева | Generala Tyuleneva |
+ЗИЛ | ZIL |
+Университет | Universitet | university
+ВДНХ | VDNKh | vdnh, vdnkh, vvc
+Спортивная | Sportivnaya |
+Динамо | Dynamo | dinamo
+Спартак | Spartak |
+Физтех | Fiztekh |
+Электрозаводская | Elektrozavodskaya | electrozavodskaya
+
+## d1r4
+text: Name a musical instrument
+reject: note, notes, sheet music, microphone, mic, speaker, amplifier, amp, metronome, tuning fork, bow, pick, plectrum, voice, music stand, record player, gramophone
+why: microphone = sound equipment, not an instrument
+why: mic = sound equipment, not an instrument
+why: speaker = sound equipment, not an instrument
+why: amplifier = sound equipment, not an instrument
+why: amp = sound equipment, not an instrument
+why: metronome = a musician's accessory, not an instrument
+why: tuning fork = a musician's accessory, not an instrument
+why: bow = a musician's accessory, not an instrument
+why: pick = a musician's accessory, not an instrument
+why: plectrum = a musician's accessory, not an instrument
+why: voice = we do not count the voice as an instrument
+golden: one of the first electronic instruments: Leon Theremin invented it in 1920, and it is played without being touched
+hint: Accept any musical instrument: folk, electronic, percussion, noise. Do not accept the voice, sheet music, accessories (bow, pick, metronome, tuning fork) or sound equipment (microphone, speaker, amplifier, record player, gramophone).
+plural: yes
+Гитара | Guitar | acoustic guitar, classical guitar, spanish guitar
+Пианино | Piano | pianoforte, upright piano
+Скрипка | Violin | fiddle
+Барабан | Drum | drums, drum kit, drum set
+Балалайка | Balalaika |
+Флейта | Flute |
+Баян | Bayan | button accordion
+Труба | Trumpet |
+Саксофон | Saxophone | sax
+Арфа | Harp |
+Рояль | Grand piano |
+Аккордеон | Accordion |
+Виолончель | Cello | violoncello
+Синтезатор | Synthesizer | synth, keyboard, keyboards
+Гармонь | Garmon | squeezebox, russian accordion
+Бубен | Tambourine |
+Контрабас | Double bass | upright bass, contrabass
+Электрогитара | Electric guitar |
+Укулеле | Ukulele | uke
+Губная гармошка | Harmonica | mouth organ
+Треугольник | Triangle |
+Ксилофон | Xylophone |
+Орган | Organ | pipe organ
+Дудка | Pipe | fife
+Тромбон | Trombone |
+Кларнет | Clarinet |
+Бас-гитара | Bass guitar | bass, electric bass
+Гусли | Gusli | psaltery
+Ложки | Spoons | wooden spoons
+Литавры | Timpani | kettledrum, kettledrums
+Маракасы | Maracas | maraca
+Варган | Jew's harp | jaw harp, mouth harp
+Валторна | French horn | horn
+Альт | Viola |
+Туба | Tuba |
+Гобой | Oboe |
+Домра | Domra |
+Фагот | Bassoon |
+Тарелки | Cymbals | cymbal
+Металлофон | Metallophone | glockenspiel
+Мандолина | Mandolin |
+Банджо | Banjo |
+Кастаньеты | Castanets |
+Волынка | Bagpipes | bagpipe
+Ситар | Sitar |
+Джембе | Djembe |
+Свирель | Svirel | shepherd's pipe
+Колокольчик | Bell | small bell, handbell
+Блокфлейта | Recorder |
+Клавесин | Harpsichord |
+Флейта Пана | Pan flute | panpipes, pan pipes
+Окарина | Ocarina |
+Колокол | Church bell | church bells
+Терменвокс | Theremin |
+Гонг | Gong |
+Диджериду | Didgeridoo |
+Калимба | Kalimba | thumb piano, mbira
+Домбра | Dombra |
+Дудук | Duduk |
+Трещотка | Rattle | ratchet
+Ханг | Handpan | hang drum, hang
+Казу | Kazoo |
+Мелодика | Melodica |
+Цитра | Zither |
+Тамбурин | Tambourin |
+Жалейка | Zhaleika |
+Рожок | Horn pipe | rozhok
+Цимбалы | Cimbalom | hammered dulcimer, dulcimer
+Вувузела | Vuvuzela |
+Челеста | Celesta |
+Вибрафон | Vibraphone | vibes
+Маримба | Marimba |
+Корнет | Cornet |
+Кото | Koto |
+Сямисэн | Shamisen |
+Глюкофон | Tongue drum | steel tongue drum, glucophone
+Морин хуур | Morin khuur | horsehead fiddle
+Фисгармония | Harmonium | reed organ
+Курай | Kurai |
+Комуз | Komuz |
+Зурна | Zurna |
+Саз | Saz | baglama
+Кобыз | Kobyz |
+Флюгельгорн | Flugelhorn |
+
+## d1r5
+text: Name a character from a Soviet cartoon
+strip: cartoon, character, the
+reject: luntik, kikoriki, smeshariki, krash, masha and the bear, fixiki, mickey mouse, tigger, barboskiny, kid e cats
+hint: Characters of animated films made in the USSR (1917-1991). Soviet adaptations of foreign books count (Winnie-the-Pooh, Karlsson, Mowgli). English translations and transliterations of Russian names count.
+golden: a little horse made of balls, the hero of a 1971 Soviet cartoon
+Чебурашка | Cheburashka |
+Крокодил Гена | Gena the Crocodile | gena, crocodile gena, crocodile
+Волк | The Wolf (Nu, pogodi!) | wolf, nu pogodi wolf
+Винни-Пух | Winnie-the-Pooh | winnie the pooh, pooh, vinni pukh
+Кот Матроскин | Matroskin the Cat | matroskin
+Карлсон | Karlsson-on-the-Roof | karlsson, carlson, karlson
+Заяц | The Hare (Nu, pogodi!) | hare, rabbit from nu pogodi
+Кот Леопольд | Leopold the Cat | leopold
+Старуха Шапокляк | Old Lady Shapoklyak | shapoklyak
+Почтальон Печкин | Postman Pechkin | pechkin
+Пятачок | Piglet | pyatachok
+Пёс Шарик | Sharik the Dog | sharik
+Ёжик | Hedgehog in the Fog | hedgehog, yozhik
+Дядя Фёдор | Uncle Fyodor | uncle fedor
+Домовёнок Кузя | Kuzya the House Elf | kuzya, domovyonok kuzya
+Буратино | Buratino | pinocchio
+Попугай Кеша | Kesha the Parrot | kesha
+Умка | Umka | umka the polar bear cub
+Поросёнок Фунтик | Funtik the Piglet | funtik
+Трубадур | The Troubadour (Bremen Town Musicians) | troubadour
+Маугли | Mowgli |
+Ослик Иа | Eeyore | eeyore the donkey, ia
+Котёнок Гав | A Kitten Called Woof | kitten woof, woof
+Капитан Врунгель | Captain Vrungel | vrungel
+Алиса Селезнёва | Alisa Selezneva | alice selezneva, alisa
+Мамонтёнок | Baby Mammoth | little mammoth, mammoth calf
+Незнайка | Dunno | neznayka, neznaika
+Удав | Boa Constrictor (38 Parrots) | boa, boa constrictor
+Крошка Енот | Little Raccoon | raccoon, kroshka enot
+Бобик | Bobik |
+Мартышка | Monkey (38 Parrots) | monkey from 38 parrots
+Попугай | Parrot (38 Parrots) | parrot
+Малыш | Smidge (Karlsson's friend) | malysh, little brother
+Бонифаций | Boniface the Lion | boniface, bonifatsy
+Баба Яга | Baba Yaga |
+Медвежонок | Bear Cub | little bear
+Слонёнок | Baby Elephant | little elephant
+Фрекен Бок | Freken Bok | miss bock, frau bock
+Пёс | The Dog (Once Upon a Dog) | dog, old dog
+Кот Базилио | Basilio the Cat | basilio
+Громозека | Gromozeka |
+Сова | Owl |
+Кролик | Rabbit |
+Лиса Алиса | Alice the Fox | alisa the fox, fox alice
+Мальвина | Malvina |
+Карабас-Барабас | Karabas-Barabas | karabas, karabas barabas
+Багира | Bagheera |
+Балу | Baloo |
+Шерхан | Shere Khan | sher khan
+Принцесса | The Princess (Bremen Town Musicians) | princess
+Чиполлино | Cipollino | chipollino
+Доктор Айболит | Doctor Aybolit | aybolit, aibolit, doctor dolittle
+Капитошка | Kapitoshka |
+Вовка | Vovka in a Faraway Kingdom | vovka
+Каа | Kaa |
+Птица Говорун | Govorun the Bird | govorun
+Атаманша | Atamansha (robber chief) | atamansha
+Барон Мюнхгаузен | Baron Munchausen | munchausen, baron munchhausen
+Мойдодыр | Moydodyr | moidodyr
+Паровозик из Ромашкова | The Little Engine from Romashkovo | little engine, steam engine from romashkovo
+Пластилиновая ворона | The Plasticine Crow | plasticine crow, crow
+Доктор Ливси | Doctor Livesey | livesey, dr livesey
+Конёк-Горбунок | The Humpbacked Horse | humpbacked horse, little humpbacked horse
+Львёнок | Lion Cub (Lion Cub and Turtle) | lion cub
+Обезьянки | Monkeys (Watch Out, Monkeys!) | monkeys, little monkeys
+Двое из ларца | Two from the Chest | two from the box
+Пьеро | Pierrot | piero
+Черепаха Тортилла | Tortilla the Turtle | tortilla
+Акела | Akela |
+Муха-Цокотуха | Tsokotukha the Fly | tsokotukha, the buzzing fly
+Артемон | Artemon |
+Дуремар | Duremar |
+Табаки | Tabaqui | tabaki
+Весельчак У | Veselchak U |
+Осёл | Donkey (Bremen Town Musicians) | donkey
+Сыщик | The Detective (Bremen Town Musicians) | detective
+Винтик и Шпунтик | Vintik and Shpuntik | vintik, shpuntik
+Знайка | Znayka | znaika, know it all
+Бармалей | Barmaley | barmalei
+Пингвинёнок Лоло | Lolo the Penguin | lolo
+Галчонок Хватайка | Khvatayka the Jackdaw | khvatayka
+Телёнок Гаврюша | Gavryusha the Calf | gavryusha
+Джон Сильвер | Long John Silver | john silver, silver
+Дед Мороз | Ded Moroz | father frost, grandfather frost
+Снеговик-почтовик | The Snowman Postman | snowman postman, snowman
+Черепаха | Turtle (Lion Cub and Turtle) | turtle, tortoise
+Водяной | Vodyanoy (Flying Ship) | vodyanoy, water sprite
+Дюймовочка | Thumbelina |
+Герда | Gerda |
+Снежная королева | The Snow Queen | snow queen
+Бегемот | Hippo | hippopotamus
+Барбос | Barbos |
+Мужик из «Падал прошлогодний снег» | The Peasant (Last Year's Snow Was Falling) | peasant, muzhik
+Лошарик | Losharik |
+Фукс | Fuchs (Captain Vrungel) | fuchs, fuks
+Лом | Lom (Captain Vrungel) | lom
+Синьор Помидор | Signor Tomato | senor tomato, signore pomodoro
+Тараканище | The Monster Cockroach | cockroach, tarakanishche
+Билли Бонс | Billy Bones |
+Каштанка | Kashtanka |
+Царевна-лягушка | The Frog Princess | frog princess
+Снегурочка | Snegurochka | snow maiden
+Серая Шейка | Grey Neck | gray neck
+Гадкий утёнок | The Ugly Duckling | ugly duckling
+Кот в сапогах | Puss in Boots |
+Нафаня | Nafanya |
+Король | The King (Bremen Town Musicians) | king
+Федора | Fedora (Fedora's Grief) | fedora
+Джим Хокинс | Jim Hawkins | jim
+Кай | Kai | kay
+Капитан Смоллетт | Captain Smollett | smollett
+Сквайр Трелони | Squire Trelawney | trelawney
+Бен Ганн | Ben Gunn |
+
+## d1r6
+text: Name a dish with beetroot in it
+strip: dish, the
+reject: green borscht, sorrel soup, shchi, cabbage soup, okroshka, solyanka, rassolnik, olivier salad, olivier, korean carrots
+hint: The dish must contain beetroot (root or leaves). Green (sorrel) borscht is usually made without beetroot: do not accept it unless the player clearly names a version with beetroot. Answers in English, in transliteration and in other languages count.
+golden: a Georgian starter: beetroot (or spinach, cabbage, herbs) with a walnut dressing; phkhali comes in more than two hundred versions
+plural: yes
+Борщ | Borscht | borsch, borshch, red borscht, ukrainian borscht, beet soup, beetroot soup
+Винегрет | Vinegret salad | vinegret, vinaigrette, vinaigrette salad
+Селёдка под шубой | Herring under a fur coat | dressed herring, shuba, herring under fur coat
+Свекольник | Svekolnik (cold beet soup) | svekolnik, cold beet soup
+Салат из свёклы с чесноком | Beetroot salad with garlic | beet salad, beetroot salad, beet and garlic salad
+Холодник | Cold borscht | chlodnik, kholodnik
+Варёная свёкла | Boiled beetroot | boiled beets, beetroot, beets, beet
+Свёкла с черносливом | Beetroot with prunes | beet and prune salad
+Маринованная свёкла | Pickled beetroot | pickled beets
+Свекольные котлеты | Beetroot patties | beet patties, beet cutlets
+Ботвинья | Botvinya |
+Свёкла по-корейски | Korean-style beetroot | korean beets
+Хрен со свёклой | Horseradish with beetroot | horseradish, chrain, cwikla
+Салат «Гранатовый браслет» | Pomegranate Bracelet salad | pomegranate bracelet
+Печёная свёкла | Roasted beetroot | roast beets, roasted beets, baked beetroot
+Свекольная икра | Beetroot caviar | beet caviar, beet spread
+Салат «Щётка» | Brush salad | shchetka
+Свекольные чипсы | Beetroot crisps | beet chips, beetroot chips
+Салат со свёклой и козьим сыром | Beetroot and goat cheese salad | beet and goat cheese salad, beet and feta
+Пхали | Phkhali | pkhali, mkhali
+Карпаччо из свёклы | Beetroot carpaccio | beet carpaccio
+Свекольный смузи | Beetroot smoothie | beet juice, beetroot juice
+Свекольные оладьи | Beetroot fritters | beet fritters, beet pancakes
+Салат «Любовница» | Mistress salad | lyubovnitsa
+Свекольный хумус | Beetroot hummus | beet hummus, pink hummus
+Росолье | Rosolje | rosolli, rossolye
+Бургер со свёклой | Burger with beetroot | aussie burger, australian burger, burger with the lot
+Свекольный пирог | Beetroot pie | beet pie
+Шоколадный торт со свёклой | Chocolate beetroot cake | beetroot brownie, beet brownie, chocolate beet cake
+Бифштекс Линдстрём | Biff à la Lindström | lindstrom, biff lindstrom
+Селёдочный салат | Herring salad | sillsallad, rosolli herring salad
+Таратута | Taratuta |
+Бурячинка | Buryachynka |
+Верещака | Vereshchaka |
+Шалтибарщай | Šaltibarščiai | saltibarsciai, shaltibarshchai, lithuanian cold beet soup, pink soup
+
+## d1r7
+text: Name a TV quiz or game show
+note: Any country
+strip: show, game show, quiz, tv show, the
+reject: the voice, voice, dom 2, battle of the psychics, lets get married, comedy club, minute of fame, x factor, britains got talent, big brother, strictly come dancing
+hint: Any country, any language. Accept the original title, an English title and a transliteration of the Russian one.
+golden: from 1 October 1999 to 27 January 2001 this was the title of the Russian version of Who Wants to Be a Millionaire? on NTV, hosted by Dmitry Dibrov
+Поле чудес | Pole Chudes (Field of Miracles) | field of miracles, pole chudes
+Что? Где? Когда? | What? Where? When? | chto gde kogda, what where when
+Кто хочет стать миллионером? | Who Wants to Be a Millionaire? | wwtbam
+Своя игра | Svoya Igra (Own Game) | svoya igra, own game
+Угадай мелодию | Ugaday Melodiyu (Guess the Melody) | guess the melody, name that tune
+Сто к одному | Sto k Odnomu (100 to 1) | 100 to 1, one hundred to one, sto k odnomu
+Слабое звено | The Weakest Link | slaboye zveno
+Брейн-ринг | Brain Ring | brainring
+Форт Боярд | Fort Boyard |
+Звёздный час | Zvyozdny Chas (Finest Hour) | zvezdny chas, star hour, finest hour
+КВН | KVN | club of the funny and inventive
+Умницы и умники | Umnitsy i Umniki | clever boys and girls
+Счастливый случай | Schastlivy Sluchay (Lucky Chance) | lucky chance, schastlivy sluchai
+Самый умный | Samy Umny (The Smartest) | the smartest, samyy umnyy
+Устами младенца | Ustami Mladentsa (Out of the Mouths of Babes) | out of the mouths of babes
+Jeopardy! | Jeopardy! |
+Русская рулетка | Russian Roulette |
+Колесо истории | Koleso Istorii (Wheel of History) | wheel of history
+Пойми меня | Poymi Menya (Understand Me) | understand me
+Алчность | Greed (Alchnost) | alchnost
+А ну-ка, девушки! | A nu-ka, devushki! | come on girls
+Где логика? | Gde Logika? (Where's the Logic?) | wheres the logic, gde logika
+Десять миллионов | Ten Million | 10 million, desyat millionov
+Один против всех | One Against All | odin protiv vsekh, one versus all
+Миллионер. Горячее кресло | Millionaire: Hot Seat | hot seat, millionaire hot seat
+Такси | Taxi (game show) | taxi, cash cab
+А ну-ка, парни! | A nu-ka, parni! | come on boys
+Жестокие игры | Zhestokie Igry (Cruel Games) | cruel games
+Замок Такэси | Takeshi's Castle | takeshis castle
+Зов джунглей | Zov Dzhungley (Call of the Jungle) | call of the jungle
+Интуиция | Intuitsiya (Intuition) | intuition
+Колесо фортуны | Wheel of Fortune |
+Family Feud | Family Feud |
+Любовь с первого взгляда | Love at First Sight |
+Большие гонки | Bolshie Gonki (Big Race) | intervilles, jeux sans frontieres, its a knockout
+О, счастливчик! | O, Schastlivchik! (Oh, Lucky Man!) | oh lucky man, o schastlivchik, schastlivchik
+Gladiators | Gladiators |
+The Chase | The Chase |
+Deal or No Deal | Deal or No Deal |
+Кто возьмёт миллион? | Kto Vozmyot Million? | kto vozmet million
+Народ против | Narod Protiv (The People Versus) | narod protiv
+Я знаю всё! | Ya Znayu Vsyo! (I Know Everything!) | i know everything
+Дело было вечером | Delo Bylo Vecherom |
+Куб | The Cube (Kub) | the cube, cube
+L-клуб | L-Club | l club
+The Price Is Right | The Price Is Right |
+50 блондинок | 50 Blondes | fifty blondes
+Кто хочет стать Максимом Галкиным? | Who Wants to Be Maxim Galkin? |
+Блеф-клуб | Bluff Club | blef klub
+Золотая лихорадка | Zolotaya Likhoradka (Gold Rush) | gold rush
+Сокровища императора | Sokrovishcha Imperatora (Emperor's Treasures) | emperors treasures
+Вечер весёлых вопросов | Vecher Vesyolykh Voprosov | evening of funny questions
+Mastermind | Mastermind |
+Robot Wars | Robot Wars |
+Безумно красивые | Bezumno Krasivye |
+Дуаль | Dual (Dual') | dual
+Успеть до полуночи | Uspet do Polunochi (Before Midnight) | before midnight
+Детские шалости | Detskie Shalosti (Child's Play) | childs play
+Pointless | Pointless |
+Countdown | Countdown |
+University Challenge | University Challenge |
+Only Connect | Only Connect |
+QI | QI |
+Kaun Banega Crorepati | Kaun Banega Crorepati | kbc
+The Million Pound Drop | The Million Pound Drop |
+Антимония | Antimoniya |
+
+## d1c1
+text: Name something people hang on a Christmas tree
+strip: christmas, xmas, tree, new year, the
+reject: presents, present, gifts, gift, socks, stocking, stockings, snow, needles, tree stand, stand
+plural: yes
+Шары | Baubles | balls, christmas balls, glass balls, ornament balls
+Игрушки | Ornaments | toys, christmas ornaments, decorations, christmas decorations
+Гирлянда | Fairy lights | lights, string lights, garland, christmas lights
+Мишура | Tinsel |
+Звезда | Star | star on top
+Дождик | Tinsel rain | rain, icicle tinsel, lametta
+Конфеты | Sweets | candies, candy, chocolates
+Верхушка | Tree topper | topper, spire
+Сосульки | Icicles |
+Снежинки | Snowflakes |
+Шишки | Pine cones | cones
+Бусы | Beads | bead garland
+Мандарины | Tangerines | mandarins, clementines
+Ангел | Angel |
+Колокольчики | Bells | jingle bells
+Пряники | Gingerbread | gingerbread men, gingerbread cookies
+Серпантин | Paper streamers | streamers
+Банты | Bows | ribbons
+Флажки | Flags | bunting
+Цепочки | Paper chains | chains
+Леденцы | Candy canes | lollipops
+Дед Мороз | Father Christmas (Ded Moroz) | santa, santa claus, father frost, ded moroz
+Снеговик | Snowman |
+Птички | Birds |
+Орехи | Walnuts | nuts, gilded nuts
+Яблоки | Apples |
+Свечи | Candles |
+Фигурки | Figurines |
+Снегурочка | Snow Maiden | snegurochka
+Сердечки | Hearts |
+Фонарики | Lanterns |
+Хлопушки | Crackers | christmas crackers, party poppers
+Вата | Cotton wool | cotton snow
+Записки с желаниями | Wish notes | wishes, notes
+Фотографии | Photos | photographs, pictures
+
+## d1c2
+text: Name a nursery school food many kids hated
+strip: the
+reject: chocolate, ice cream, cake, pizza, crisps, chips
+plural: yes
+Манная каша | Semolina porridge | semolina, semolina with lumps
+Пенка на молоке | Skin on hot milk | milk skin, skin on milk, skin on cocoa
+Варёный лук | Boiled onion | onion, onion in soup, onions
+Молочный суп | Milk soup | milk soup with noodles, milk noodles
+Рыба | Fish | boiled fish, fish cakes, fishcakes, pollock
+Печень | Liver | stewed liver
+Тушёная капуста | Stewed cabbage | cabbage, boiled cabbage
+Овсянка | Porridge | oatmeal, oats, porridge oats
+Запеканка | Cottage cheese bake | bake, casserole, zapekanka
+Рыбный суп | Fish soup | ukha
+Кисель | Kissel | kisel, fruit jelly drink
+Перловка | Pearl barley | barley porridge, pearl barley porridge
+Каша | Kasha | porridge of any kind, kasha porridge
+Пшённая каша | Millet porridge | millet
+Рассольник | Rassolnik (pickle soup) | pickle soup, rassolnik
+Свёкла | Beetroot | beets, boiled beetroot
+Гороховый суп | Pea soup | split pea soup
+Щи | Shchi (cabbage soup) | cabbage soup, shchi
+Кабачковая икра | Squash caviar | courgette caviar, zucchini caviar, courgettes, zucchini
+Компот из сухофруктов | Dried fruit compote | compote, kompot, dried fruit
+Омлет | Omelette | omelet
+Варёная морковь | Boiled carrots | carrots, carrot, stewed carrots
+Творог | Cottage cheese | tvorog, quark, curd
+Винегрет | Vinegret salad | vinegret, beet salad
+Борщ | Borscht | borsch, borshch
+Рыбий жир | Cod liver oil | fish oil
+Ячневая каша | Barley grits porridge | barley grits
+Рисовая каша | Rice porridge | rice pudding
+Ленивые голубцы | Lazy cabbage rolls | cabbage rolls
+Кефир | Kefir |
+Суп | Soup |
+Пюре | Mashed potatoes | mash, mashed potato, lumpy mash
+Холодец | Aspic | kholodets, meat jelly
+Тефтели | Meatballs |
+Гуляш | Goulash |
+Котлеты | Cutlets | patties, rissoles
+Гречка | Buckwheat | buckwheat porridge
+Ряженка | Ryazhenka (baked milk kefir) | ryazhenka, baked milk
+Макароны | Pasta | macaroni, noodles
+
+## d1c3
+text: Name something people keep in a car's glovebox
+strip: the
+reject: spare wheel, spare tyre, spare tire, jack, fire extinguisher, warning triangle, tow rope, petrol can, jerry can
+plural: yes
+Документы | Car documents | documents, papers, paperwork
+Салфетки | Napkins | wet wipes, wipes, tissues
+Права | Driving licence | driver's license, drivers license, license, licence
+Фонарик | Torch | flashlight
+Зарядка | Phone charger | charger, cable, charging cable
+Перчатки | Gloves |
+Аптечка | First aid kit | first aid
+Солнцезащитные очки | Sunglasses | glasses, shades
+Техпаспорт | Registration certificate | registration, logbook, v5c, vehicle registration
+Страховка | Insurance | insurance papers, insurance policy
+Деньги | Money | cash, coins, change
+Сигареты | Cigarettes | cigs
+Жвачка | Chewing gum | gum
+Карта | Road map | map, maps, road atlas, atlas
+Зажигалка | Lighter |
+Ручка | Pen |
+Тряпка | Cloth | rag, microfibre cloth, microfiber cloth
+Конфеты | Sweets | mints, candy
+Чеки | Receipts | receipt
+Инструменты | Tools | screwdriver, spanner
+Паспорт | Passport |
+Таблетки | Pills | medicine, painkillers, tablets
+Мусор | Rubbish | trash, junk, wrappers
+Инструкция | Owner's manual | manual, car manual, handbook
+Кошелёк | Wallet | purse
+Ключи | Spare keys | keys
+Предохранители | Fuses | spare fuses
+Блокнот | Notebook | notepad
+Антисептик | Hand sanitiser | hand sanitizer, sanitiser, sanitizer
+Презервативы | Condoms |
+Сервисная книжка | Service book | service history
+Нож | Knife | pocket knife
+Лампочки | Spare bulbs | bulbs, light bulbs
+Скребок | Ice scraper | scraper
+Освежитель воздуха | Air freshener | freshener
+Шоколадка | Chocolate bar | chocolate
+Вода | Water | bottle of water, water bottle
+Маски | Face masks | masks, mask
+Помада | Lipstick | lip balm
+Травмат | Gun | pistol, rubber bullet gun
+
+## d1c4
+text: Name a job kids dream of
+strip: the, a, an
+reject: princess, superhero, fairy, wizard, mum, mom, spider man, spiderman
+plural: yes
+Космонавт | Astronaut | cosmonaut
+Врач | Doctor | physician
+Пожарный | Firefighter | fireman
+Полицейский | Police officer | policeman, police, cop
+Учитель | Teacher |
+Лётчик | Pilot | airline pilot
+Певица | Singer | pop star
+Актриса | Actor | actress
+Ветеринар | Vet | veterinarian
+Балерина | Ballerina | ballet dancer
+Футболист | Footballer | football player, soccer player
+Продавец | Shop assistant | cashier, shopkeeper, seller
+Водитель | Driver | bus driver, truck driver, lorry driver
+Военный | Soldier | military, army
+Моряк | Sailor | sea captain, captain
+Блогер | Blogger | youtuber, influencer
+Модель | Model |
+Стюардесса | Flight attendant | stewardess, air hostess
+Художник | Artist | painter
+Повар | Chef | cook
+Строитель | Builder |
+Президент | President |
+Парикмахер | Hairdresser | barber
+Спортсмен | Athlete | sportsman
+Учёный | Scientist |
+Машинист | Train driver | engine driver
+Программист | Programmer | software engineer, developer, coder
+Юрист | Lawyer | attorney
+Следователь | Detective | investigator
+Бизнесмен | Businessman | entrepreneur
+Музыкант | Musician |
+Археолог | Archaeologist | archeologist
+Хоккеист | Hockey player | ice hockey player
+Дизайнер | Designer | fashion designer
+Журналист | Journalist |
+Писатель | Writer | author
+Таможенник | Customs officer |
+Геолог | Geologist |
+Дрессировщик | Animal trainer | lion tamer
+Клоун | Clown |
+
+## d1c5
+text: Name something people lose most often
+strip: the, my
+reject: time, conscience, patience, nerves, memory, hope, health, temper, mind
+plural: yes
+Ключи | Keys | key, house keys, car keys
+Телефон | Phone | mobile, mobile phone, smartphone, cell phone
+Перчатки | Gloves | glove
+Зонт | Umbrella |
+Носки | Socks | sock, odd socks
+Очки | Glasses | sunglasses, spectacles
+Кошелёк | Wallet | purse
+Наушники | Earphones | headphones, earbuds, airpods
+Пульт | Remote | tv remote, remote control
+Паспорт | Passport |
+Ручка | Pen |
+Деньги | Money | cash
+Шапка | Hat | beanie
+Варежки | Mittens |
+Резинка для волос | Hair tie | hair band, hairband, scrunchie, hair bobble
+Документы | Documents | papers
+Зажигалка | Lighter |
+Банковская карта | Bank card | card, credit card, debit card
+Серёжки | Earrings | earring
+Зарядка | Charger | phone charger
+Кольцо | Ring |
+Проездной | Travel card | bus pass, oyster card, metro card
+Шарф | Scarf |
+Флешка | USB stick | flash drive, usb drive, memory stick
+Заколка | Hair clip | hairpin, bobby pin, hair grip
+Сумка | Bag | handbag
+Пропуск | Pass | id badge, badge, work pass
+Карандаш | Pencil |
+Помада | Lipstick | lip balm
+Билет | Ticket |
+Ластик | Rubber | eraser
+Крышка от ручки | Pen cap | pen lid
+Чек | Receipt |
+Носовой платок | Handkerchief | hanky, tissue
+
+## d1c6
+text: Name something people forget to pack for a holiday
+strip: the, my, a
+reject: work, problems, worries, boss
+plural: yes
+Зарядка | Phone charger | charger
+Зубная щётка | Toothbrush |
+Солнцезащитный крем | Sunscreen | sun cream, suncream, sunblock, spf
+Купальник | Swimsuit | swimming costume, bikini, swimwear
+Паспорт | Passport |
+Лекарства | Medicine | medication, pills, first aid kit
+Тапочки | Slippers |
+Солнечные очки | Sunglasses | glasses, shades
+Зубная паста | Toothpaste |
+Плавки | Swimming trunks | trunks, swim shorts
+Шлёпанцы | Flip-flops | sandals, sliders
+Документы | Documents | papers
+Билеты | Tickets | ticket, boarding pass
+Наушники | Headphones | earphones, earbuds
+Головной убор | Hat | cap, sun hat, panama
+Деньги | Cash | money
+Расчёска | Hairbrush | comb, brush
+Нижнее бельё | Underwear | pants, knickers, underpants
+Переходник для розетки | Plug adapter | adapter, adaptor, travel adapter
+Полотенце | Towel | beach towel
+Носки | Socks |
+Бритва | Razor | shaver
+Дезодорант | Deodorant |
+Шампунь | Shampoo |
+Фен | Hairdryer | hair dryer
+Банковская карта | Bank card | card, credit card, debit card
+Косметичка | Make-up bag | makeup, make up, cosmetics
+Пауэрбанк | Power bank | portable charger
+Ключи | Keys |
+Зонт | Umbrella |
+Фотоаппарат | Camera |
+Страховка | Travel insurance | insurance
+Средство от комаров | Insect repellent | mosquito repellent, bug spray, repellent
+Книга | Book |
+Контактные линзы | Contact lenses | contacts, lenses
+
+## d1c7
+text: Name an app people open every day
+strip: app, the
+reject: internet, smartphone, iphone, android
+Telegram | Telegram |
+WhatsApp | WhatsApp | whats app
+ВКонтакте | VK (VKontakte) | v kontakte
+YouTube | YouTube | you tube
+Сбербанк Онлайн | Sberbank Online | sber online
+Т-Банк | T-Bank (Tinkoff) | t bank, tbank
+Банк | Banking app | bank, bank app, mobile banking, online banking
+Instagram | Instagram | ig
+TikTok | TikTok | tik tok
+Wildberries | Wildberries |
+Яндекс | Yandex |
+Max | Max (messenger) | max messenger
+Ozon | Ozon |
+Почта | Email | mail, e mail, outlook
+Погода | Weather |
+Будильник | Alarm clock | alarm, clock
+Госуслуги | Gosuslugi (state services) | gosuslugi, government services, state services
+ChatGPT | ChatGPT | openai
+Яндекс Карты | Yandex Maps |
+Яндекс Go | Yandex Go | yandex taxi, taxi, uber
+Яндекс Музыка | Yandex Music |
+Google | Google |
+Браузер | Browser | firefox, web browser
+Одноклассники | Odnoklassniki | ok ru
+Avito | Avito |
+Duolingo | Duolingo |
+Альфа-Банк | Alfa-Bank | alfa bank
+Viber | Viber |
+Сообщения | Messages | texts, text messages, imessage
+Камера | Camera |
+ВТБ | VTB | vtb online
+2ГИС | 2GIS | 2 gis
+Кинопоиск | Kinopoisk |
+Дзен | Dzen (Yandex Zen) | zen, yandex zen
+Заметки | Notes |
+Pinterest | Pinterest |
+Mail.ru | Mail.ru | mailru
+Калькулятор | Calculator |
+Discord | Discord |
+Spotify | Spotify |
+Календарь | Calendar |
+Самокат | Samokat (grocery delivery) | samokat
+Шагомер | Step counter | pedometer, health, steps
+Галерея | Gallery | photos, photo gallery
+Twitter | Twitter (X) | x twitter
+Facebook | Facebook | fb
+Пятёрочка | Pyaterochka (grocery chain) | pyaterochka
+Netflix | Netflix |
+Телефон | Phone | calls, contacts

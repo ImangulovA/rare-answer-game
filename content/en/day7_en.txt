@@ -1,0 +1,903 @@
+# English layer for content/days/day7.json (written by scripts/gen_day7.py; format: see day0_en.txt).
+
+## d7r1
+text: Name a constellation
+note: One of the 88
+hint: Count only the 88 constellations of the International Astronomical Union, zodiac ones included (Aries, Ophiuchus). Asterisms (the Big Dipper, Orion's Belt), single stars (Polaris, Sirius), clusters (the Pleiades) and the Milky Way do not count.
+strip: constellation, the
+reject: big dipper, plough, little dipper, milky way, pleiades, north star, polaris, sirius, orion's belt
+why: big dipper = it is an asterism, part of Ursa Major
+why: plough = it is an asterism, part of Ursa Major
+why: little dipper = it is an asterism, part of Ursa Minor
+why: milky way = it is our galaxy, not a constellation
+why: pleiades = it is a star cluster in Taurus
+why: north star = it is a star in Ursa Minor
+why: polaris = it is a star in Ursa Minor
+why: sirius = it is a star in Canis Major
+why: orion's belt = it is an asterism, part of Orion
+golden: the faintest constellation in the sky; Lacaille named it after Table Mountain above Cape Town, near his observatory
+Большая Медведица | Ursa Major | great bear
+Орион | Orion | 
+Малая Медведица | Ursa Minor | little bear, lesser bear
+Кассиопея | Cassiopeia | 
+Лев | Leo | 
+Скорпион | Scorpius | scorpio, scorpion
+Лебедь | Cygnus | swan
+Андромеда | Andromeda | 
+Близнецы | Gemini | twins
+Дева | Virgo | 
+Овен | Aries | 
+Телец | Taurus | 
+Рак | Cancer | 
+Весы | Libra | 
+Стрелец | Sagittarius | 
+Козерог | Capricornus | capricorn
+Водолей | Aquarius | 
+Рыбы | Pisces | 
+Южный Крест | Crux | southern cross
+Пегас | Pegasus | 
+Дракон | Draco | dragon
+Персей | Perseus | 
+Геркулес | Hercules | 
+Лира | Lyra | lyre
+Змееносец | Ophiuchus | serpent bearer
+Большой Пёс | Canis Major | great dog
+Орёл | Aquila | eagle
+Малый Пёс | Canis Minor | little dog, lesser dog
+Цефей | Cepheus | 
+Волопас | Boötes | bootes, herdsman
+Возничий | Auriga | charioteer
+Феникс | Phoenix | 
+Гончие Псы | Canes Venatici | hunting dogs
+Северная Корона | Corona Borealis | northern crown
+Дельфин | Delphinus | dolphin
+Гидра | Hydra | 
+Кит | Cetus | whale
+Единорог | Monoceros | unicorn
+Центавр | Centaurus | centaur
+Южная Корона | Corona Australis | southern crown
+Заяц | Lepus | hare
+Голубь | Columba | dove
+Ворон | Corvus | crow
+Волк | Lupus | wolf
+Жираф | Camelopardalis | giraffe
+Рысь | Lynx | 
+Лисичка | Vulpecula | little fox
+Ящерица | Lacerta | lizard
+Хамелеон | Chamaeleon | chameleon
+Павлин | Pavo | peacock
+Тукан | Tucana | toucan
+Журавль | Grus | crane
+Змея | Serpens | serpent
+Райская Птица | Apus | bird of paradise
+Летучая Рыба | Volans | flying fish
+Золотая Рыба | Dorado | swordfish
+Южная Рыба | Piscis Austrinus | southern fish
+Муха | Musca | fly
+Стрела | Sagitta | arrow
+Треугольник | Triangulum | triangle
+Малый Лев | Leo Minor | lesser lion, little lion
+Южный Треугольник | Triangulum Australe | southern triangle
+Волосы Вероники | Coma Berenices | berenice's hair
+Эридан | Eridanus | 
+Киль | Carina | keel
+Чаша | Crater | cup
+Часы | Horologium | clock
+Микроскоп | Microscopium | microscope
+Телескоп | Telescopium | telescope
+Паруса | Vela | sails
+Индеец | Indus | indian
+Щит | Scutum | shield
+Насос | Antlia | air pump
+Печь | Fornax | furnace
+Скульптор | Sculptor | 
+Корма | Puppis | stern
+Жертвенник | Ara | altar
+Резец | Caelum | chisel
+Живописец | Pictor | painter's easel, easel
+Компас | Pyxis | mariner's compass
+Наугольник | Norma | carpenter's square
+Циркуль | Circinus | pair of compasses
+Октант | Octans | octant
+Сетка | Reticulum | reticle
+Секстант | Sextans | sextant
+Малый Конь | Equuleus | little horse
+Южная Гидра | Hydrus | lesser water snake
+Столовая Гора | Mensa | table mountain
+
+## d7r2
+text: Name a country in the Americas (North, Central, South or the Caribbean)
+note: An independent state
+hint: Count the 35 independent states of North, Central and South America and the Caribbean. Dependent territories (Greenland, Puerto Rico, French Guiana, Aruba, Bermuda) and US states do not count.
+strip: country, state, the
+reject: greenland, puerto rico, french guiana, martinique, guadeloupe, aruba, curacao, bermuda, cayman islands, falkland islands, alaska, hawaii, guinea
+why: greenland = an autonomous territory within the Kingdom of Denmark, not an independent country
+why: puerto rico = a US territory, not an independent country
+why: french guiana = an overseas region of France
+why: martinique = an overseas region of France
+why: guadeloupe = an overseas region of France
+why: aruba = part of the Kingdom of the Netherlands
+why: curacao = part of the Kingdom of the Netherlands
+why: bermuda = a British overseas territory
+why: cayman islands = a British overseas territory
+why: falkland islands = a British overseas territory
+why: alaska = a US state
+why: hawaii = a US state
+why: guinea = a country in Africa; the one in the Americas is Guyana
+golden: the only independent country outside Europe where Dutch is the main language of government, business, media and education
+США | United States | usa, us, united states of america, america
+Канада | Canada | 
+Мексика | Mexico | 
+Бразилия | Brazil | 
+Аргентина | Argentina | 
+Куба | Cuba | 
+Чили | Chile | 
+Колумбия | Colombia | 
+Перу | Peru | 
+Венесуэла | Venezuela | 
+Ямайка | Jamaica | 
+Боливия | Bolivia | 
+Уругвай | Uruguay | 
+Эквадор | Ecuador | 
+Парагвай | Paraguay | 
+Панама | Panama | 
+Доминиканская Республика | Dominican Republic | 
+Гаити | Haiti | 
+Коста-Рика | Costa Rica | 
+Гондурас | Honduras | 
+Гватемала | Guatemala | 
+Никарагуа | Nicaragua | 
+Сальвадор | El Salvador | salvador
+Багамы | Bahamas | the bahamas
+Барбадос | Barbados | 
+Тринидад и Тобаго | Trinidad and Tobago | trinidad
+Гайана | Guyana | 
+Белиз | Belize | 
+Суринам | Suriname | surinam
+Гренада | Grenada | 
+Доминика | Dominica | 
+Сент-Люсия | Saint Lucia | st lucia
+Антигуа и Барбуда | Antigua and Barbuda | antigua
+Сент-Винсент и Гренадины | Saint Vincent and the Grenadines | st vincent
+Сент-Китс и Невис | Saint Kitts and Nevis | st kitts, saint kitts
+
+## d7r3
+text: Name a pastry or dessert with a city, country or region in its name
+hint: Count pastries and desserts whose name contains a city, country, region or island (Black Forest cake, Belgian waffles, Baked Alaska, Bakewell tart). Names after a person (Napoleon, Sacher, Pavlova) and desserts with no place in the name do not count.
+strip: dessert, pastry, the
+reject: napoleon, sachertorte, pavlova, charlotte, victoria sponge, peach melba, tarte tatin, cheesecake, waffles, tiramisu
+why: napoleon = named after a person, not a place
+why: sachertorte = named after Franz Sacher
+why: pavlova = named after the ballerina Anna Pavlova
+why: charlotte = no place in the name
+why: victoria sponge = named after Queen Victoria
+why: peach melba = named after the singer Nellie Melba
+why: tarte tatin = named after the Tatin sisters
+why: cheesecake = which place? New York, Basque, Japanese
+why: waffles = which place? Belgian, Viennese, Brussels
+why: tiramisu = no place in the name
+golden: the ring pastry was created to commemorate the Paris-Brest-Paris bicycle race and resembles a bicycle wheel
+Киевский торт | Kyiv cake | kiev cake, kyiv, kiev
+Торт «Прага» | Prague cake | praga cake, prague
+Венские вафли | Viennese waffles | viennese waffle
+Бельгийские вафли | Belgian waffles | belgian waffle
+Нью-йоркский чизкейк | New York cheesecake | new york
+Тульский пряник | Tula gingerbread | tula pryanik
+Шварцвальдский торт | Black Forest cake | black forest gateau, black forest
+Ленинградский торт | Leningrad cake | 
+Московская плюшка | Moscow bun | 
+Торт «Аляска» | Baked Alaska | alaska
+Датское печенье | Danish butter cookies | danish cookies
+Швейцарский рулет | Swiss roll | 
+Венский штрудель | Viennese strudel | vienna strudel
+Венское печенье | Viennese biscuits | viennese whirls
+Баскский чизкейк | Basque cheesecake | san sebastian cheesecake
+Берлинер | Berliner | berliner doughnut
+Неаполитанские вафли | Neapolitan wafers | 
+Английский кекс | English fruitcake | english cake
+Бакинская пахлава | Baku baklava | 
+Турецкий лукум | Turkish delight | 
+Белёвская пастила | Belyov pastila | 
+Датская булочка | Danish pastry | danish
+Брюссельские вафли | Brussels waffles | 
+Китайское печенье с предсказаниями | Chinese fortune cookie | fortune cookie
+Линцский торт | Linzer torte | linzer
+Пари-Брест | Paris-Brest | paris brest
+Коломенская пастила | Kolomna pastila | 
+Льежские вафли | Liège waffles | liege waffles
+Гонконгские вафли | Hong Kong egg waffles | egg waffles
+Вяземский пряник | Vyazma gingerbread | 
+Японский чизкейк | Japanese cheesecake | 
+Шотландское песочное печенье | Scottish shortbread | 
+Дрезденский штоллен | Dresden stollen | 
+Генуэзский бисквит | Genoise | genoese sponge
+Каталанский крем | Crema catalana | catalan cream
+Сицилийские канноли | Sicilian cannoli | 
+Тирольский пирог | Tyrolean cake | 
+Бостонский кремовый пирог | Boston cream pie | 
+Городецкий пряник | Gorodets gingerbread | 
+Нюрнбергский пряник | Nuremberg gingerbread | nuremberg lebkuchen
+Неаполитанское мороженое | Neapolitan ice cream | 
+Флорентийское печенье | Florentines | florentine biscuits
+Голландские вафли | Dutch stroopwafels | stroopwafels
+Португальский тарт | Portuguese custard tart | portuguese tart
+Пирог «Миссисипи» | Mississippi mud pie | 
+Архангельские козули | Arkhangelsk kozuli | 
+Кёнигсбергский марципан | Königsberg marzipan | konigsberg marzipan
+Любекский марципан | Lübeck marzipan | lubeck marzipan
+Бретонский пирог | Far Breton | breton cake
+Итонская мешанина | Eton mess | 
+Пирог с лаймом Ки-Уэст | Key lime pie | 
+Бейквелл-тарт | Bakewell tart | 
+Экклз-кекс | Eccles cake | 
+Мадейрский кекс | Madeira cake | 
+Банбери-кекс | Banbury cake | 
+Голландский бэби | Dutch baby | 
+
+## d7r4
+text: Name a video game
+note: Computer, console or phone
+hint: Count video games and game series for computers, consoles, phones or arcades, handheld electronic games included. Board and card games without a computer, consoles and game stores do not count.
+strip: game, video game, the
+reject: chess, playstation, xbox, nintendo, steam
+why: chess = a board game; video games count
+why: playstation = a console, not a game
+why: xbox = a console, not a game
+why: nintendo = a company and consoles, not a game
+why: steam = a game store, not a game
+golden: a video game from 1962; players hunched over the computer's switches so much that homemade gamepads were built for it
+Minecraft | Minecraft | 
+Тетрис | Tetris | 
+GTA | Grand Theft Auto | gta v
+Dota 2 | Dota 2 | 
+Counter-Strike | Counter-Strike | cs, csgo
+Super Mario | Super Mario | mario, super mario bros.
+The Sims | The Sims | sims
+World of Warcraft | World of Warcraft | wow
+World of Tanks | World of Tanks | wot
+Fortnite | Fortnite | 
+Pac-Man | Pac-Man | pacman
+Ведьмак | The Witcher | witcher, witcher 3
+Герои меча и магии | Heroes of Might and Magic | heroes
+Танчики | Battle City | tank 1990
+Сапёр | Minesweeper | 
+Косынка | Microsoft Solitaire | solitaire, klondike
+Angry Birds | Angry Birds | 
+Call of Duty | Call of Duty | cod
+S.T.A.L.K.E.R. | S.T.A.L.K.E.R. | stalker
+FIFA | FIFA | ea fc
+Half-Life | Half-Life | 
+Doom | Doom | 
+Mortal Kombat | Mortal Kombat | 
+Pokémon | Pokémon | pokemon
+Need for Speed | Need for Speed | nfs
+Diablo | Diablo | 
+StarCraft | StarCraft | 
+Civilization | Civilization | sid meier's civilization, civ
+The Legend of Zelda | The Legend of Zelda | zelda
+Sonic the Hedgehog | Sonic the Hedgehog | sonic
+Skyrim | Skyrim | the elder scrolls v
+Assassin's Creed | Assassin's Creed | 
+Roblox | Roblox | 
+Fallout | Fallout | 
+Cyberpunk 2077 | Cyberpunk 2077 | cyberpunk
+League of Legends | League of Legends | lol
+Brawl Stars | Brawl Stars | 
+PUBG | PUBG | playerunknown's battlegrounds
+Among Us | Among Us | 
+Red Dead Redemption | Red Dead Redemption | rdr
+Prince of Persia | Prince of Persia | 
+Street Fighter | Street Fighter | 
+Clash of Clans | Clash of Clans | 
+Battlefield | Battlefield | 
+Tomb Raider | Tomb Raider | lara croft
+Ну, погоди! (Электроника) | Nu, Pogodi! (Elektronika) | nu pogodi
+Atomic Heart | Atomic Heart | 
+Космические рейнджеры | Space Rangers | 
+Terraria | Terraria | 
+Dark Souls | Dark Souls | 
+Elden Ring | Elden Ring | 
+Max Payne | Max Payne | 
+Resident Evil | Resident Evil | 
+Genshin Impact | Genshin Impact | genshin
+Subway Surfers | Subway Surfers | 
+Plants vs. Zombies | Plants vs. Zombies | plants vs zombies
+The Last of Us | The Last of Us | 
+God of War | God of War | 
+Portal | Portal | 
+Undertale | Undertale | 
+Stardew Valley | Stardew Valley | 
+Hollow Knight | Hollow Knight | 
+Baldur's Gate | Baldur's Gate | 
+Hearthstone | Hearthstone | 
+Worms | Worms | 
+Age of Empires | Age of Empires | 
+Silent Hill | Silent Hill | 
+Hitman | Hitman | 
+Detroit: Become Human | Detroit: Become Human | 
+Pong | Pong | 
+Candy Crush | Candy Crush | 
+Mafia | Mafia | 
+Command & Conquer | Command & Conquer | command and conquer
+Halo | Halo | 
+Space Invaders | Space Invaders | 
+Flappy Bird | Flappy Bird | 
+Disco Elysium | Disco Elysium | 
+Kingdom Come: Deliverance | Kingdom Come: Deliverance | 
+Мор (Утопия) | Pathologic | 
+Outer Wilds | Outer Wilds | 
+Lemmings | Lemmings | 
+Myst | Myst | 
+Katamari Damacy | Katamari Damacy | katamari
+Spacewar! | Spacewar! | 
+
+## d7r5
+text: Name a word that came from an Indigenous language of the Americas
+note: A common word, not a place name
+hint: Count common words of English or Russian that came (often via Spanish, Portuguese or English) from Indigenous languages of the Americas: Nahuatl, Quechua, Taíno, Tupi, Algonquian, Inuit. Place names (Canada, Chicago) and words of European origin do not count.
+strip: word, the
+reject: ketchup, corn, indian, canada, mexico, chicago, mississippi, oklahoma
+why: ketchup = commonly traced to Chinese
+why: corn = an old Germanic word; maize came from Taíno
+why: indian = a European name, from the belief that they had reached India
+why: canada = a place name; name a word
+why: mexico = a place name; name a word
+why: chicago = a place name; name a word
+why: mississippi = a place name; name a word
+why: oklahoma = a place name; name a word
+golden: Spanish barbacoa goes back to Taíno, the language of the native people of the Caribbean islands
+Шоколад | Chocolate | 
+Томат | Tomato | 
+Какао | Cocoa | cacao
+Каноэ | Canoe | 
+Ураган | Hurricane | 
+Вигвам | Wigwam | 
+Тотем | Totem | 
+Томагавк | Tomahawk | 
+Мокасины | Moccasin | moccasins
+Авокадо | Avocado | 
+Каяк | Kayak | 
+Иглу | Igloo | 
+Ягуар | Jaguar | 
+Пума | Puma | cougar
+Лама | Llama | 
+Кондор | Condor | 
+Табак | Tobacco | 
+Койот | Coyote | 
+Ананас | Pineapple | ananas
+Альпака | Alpaca | 
+Гамак | Hammock | 
+Каучук | Caoutchouc | rubber
+Чили | Chili | chilli, chile
+Батат | Sweet potato | batata, potato
+Игуана | Iguana | 
+Пиранья | Piranha | 
+Капибара | Capybara | 
+Типи | Tipi | teepee, tepee
+Тукан | Toucan | 
+Кока | Coca | 
+Киноа | Quinoa | 
+Скунс | Skunk | 
+Опоссум | Opossum | possum
+Кайман | Caiman | cayman
+Каннибал | Cannibal | 
+Тапир | Tapir | 
+Кешью | Cashew | 
+Папайя | Papaya | 
+Маис | Maize | 
+Мате | Mate | yerba mate
+Гуакамоле | Guacamole | 
+Пончо | Poncho | 
+Хинин | Quinine | 
+Маниока | Manioc | cassava
+Тапиока | Tapioca | 
+Маракуйя | Maracuja | passion fruit
+Гуава | Guava | 
+Пампасы | Pampas | pampa
+Викунья | Vicuña | vicuna
+Карибу | Caribou | 
+Скво | Squaw | 
+Анорак | Anorak | 
+Гуарана | Guarana | 
+Саванна | Savanna | savannah
+Барбекю | Barbecue | barbeque, bbq
+Гуано | Guano | 
+Оцелот | Ocelot | 
+Агути | Agouti | 
+Мескаль | Mezcal | mescal
+Пеммикан | Pemmican | 
+Вендиго | Wendigo | windigo
+Чипотле | Chipotle | 
+Гуанако | Guanaco | 
+Вампум | Wampum | 
+Касик | Cacique | 
+Сахем | Sachem | 
+Тобогган | Toboggan | 
+Пау-вау | Powwow | pow wow
+
+## d7r6
+text: Name a chess player
+note: Surname or full name
+hint: Count real chess players of any era and country known from competitive play. Fictional characters (Beth Harmon) and chess engines do not count.
+strip: chess player, grandmaster, the
+reject: beth harmon, deep blue, stockfish
+why: beth harmon = a fictional heroine of The Queen's Gambit
+why: deep blue = a chess computer, not a person
+why: stockfish = a chess engine, not a person
+golden: the first women's world chess champion (1927-1944); masters she defeated were said to be members of the "Vera Menchik Club"
+Каспаров | Kasparov | garry kasparov, gary kasparov
+Карлсен | Carlsen | magnus carlsen
+Карпов | Karpov | anatoly karpov
+Фишер | Fischer | bobby fischer
+Таль | Tal | mikhail tal
+Алехин | Alekhine | alexander alekhine
+Ботвинник | Botvinnik | mikhail botvinnik
+Крамник | Kramnik | vladimir kramnik
+Капабланка | Capablanca | jose raul capablanca
+Ананд | Anand | viswanathan anand, vishy anand
+Непомнящий | Nepomniachtchi | ian nepomniachtchi, nepo
+Спасский | Spassky | boris spassky
+Петросян | Petrosian | tigran petrosian
+Корчной | Korchnoi | viktor korchnoi
+Смыслов | Smyslov | vasily smyslov
+Ласкер | Lasker | emanuel lasker
+Карякин | Karjakin | sergey karjakin
+Морфи | Morphy | paul morphy
+Полгар | Polgár | judit polgar, susan polgar, polgar
+Стейниц | Steinitz | wilhelm steinitz
+Чигорин | Chigorin | mikhail chigorin
+Гукеш | Gukesh | gukesh dommaraju, dommaraju gukesh
+Накамура | Nakamura | hikaru nakamura, hikaru
+Каруана | Caruana | fabiano caruana
+Дин Лижэнь | Ding Liren | ding
+Грищук | Grischuk | alexander grischuk
+Ароньян | Aronian | levon aronian
+Костенюк | Kosteniuk | alexandra kosteniuk
+Топалов | Topalov | veselin topalov
+Иванчук | Ivanchuk | vasyl ivanchuk
+Нимцович | Nimzowitsch | aron nimzowitsch
+Андерсен | Anderssen | adolf anderssen
+Эйве | Euwe | max euwe
+Свидлер | Svidler | peter svidler
+Гаприндашвили | Gaprindashvili | nona gaprindashvili
+Фирузджа | Firouzja | alireza firouzja
+Рети | Réti | richard reti
+Тарраш | Tarrasch | siegbert tarrasch
+Филидор | Philidor | francois andre philidor
+Широв | Shirov | alexei shirov
+Морозевич | Morozevich | alexander morozevich
+Бронштейн | Bronstein | david bronstein
+Керес | Keres | paul keres
+Чибурданидзе | Chiburdanidze | maia chiburdanidze
+Гельфанд | Gelfand | boris gelfand
+Ху Ифань | Hou Yifan | hou
+Горячкина | Goryachkina | aleksandra goryachkina
+Гунина | Gunina | valentina gunina
+Абдусатторов | Abdusattorov | nodirbek abdusattorov
+Дубов | Dubov | daniil dubov
+Рубинштейн | Rubinstein | akiba rubinstein
+Тайманов | Taimanov | mark taimanov
+Лагно | Lagno | kateryna lagno
+Касымджанов | Kasimdzhanov | rustam kasimdzhanov
+Пономарёв | Ponomariov | ruslan ponomariov
+Халифман | Khalifman | alexander khalifman
+Котов | Kotov | alexander kotov
+Флор | Flohr | salo flohr
+Авербах | Averbakh | yuri averbakh
+Геллер | Geller | efim geller
+Белявский | Beliavsky | alexander beliavsky
+Ларсен | Larsen | bent larsen
+Найдорф | Najdorf | miguel najdorf
+Полугаевский | Polugaevsky | lev polugaevsky
+Шипов | Shipov | sergey shipov
+Менчик | Vera Menchik | menchik
+
+## d7r7
+text: Name something that can be star-shaped
+hint: Count objects, plants, animals and symbols that can be star-shaped: a tree-topper star, a starfish, orders and badges, biscuits, star anise, a shuriken. The word "star" itself and the Sun do not count.
+strip: the, a
+reject: star, sun
+why: star = name a thing that has the shape of a star
+why: sun = the Sun is a star, but shaped like a ball
+golden: the major source of shikimic acid, used to synthesise the flu drug Tamiflu
+Звезда на ёлку | Christmas tree star | tree topper, star on the tree
+Морская звезда | Starfish | sea star
+Орден | Order | military order, decoration
+Кремлёвская звезда | Kremlin star | kremlin stars, ruby stars
+Печенье | Biscuit | cookie
+Снежинка | Snowflake | 
+Погоны | Shoulder boards | epaulettes
+Пряник | Gingerbread | 
+Макароны «звёздочки» | Star pasta | stelline, pastina
+Значок шерифа | Sheriff's badge | sheriff star
+Пентаграмма | Pentagram | 
+Формочка для печенья | Cookie cutter | 
+Медаль | Medal | 
+Октябрятская звёздочка | Little Octobrists badge | octobrist star
+Значок | Badge | pin
+Звезда Давида | Star of David | 
+Звезда Героя | Hero's Gold Star | gold star
+Карамбола | Carambola | star fruit, starfruit
+Звезда на Аллее славы | Hollywood Walk of Fame star | walk of fame
+Гирлянда | Fairy lights | garland
+Мармелад | Jelly sweets | gummies
+Наклейка | Sticker | glow-in-the-dark stars
+Серьги | Earrings | 
+Фейерверк | Firework | fireworks
+Цветок | Flower | 
+Сюрикен | Shuriken | ninja star, throwing star
+Кулон | Pendant | 
+Логотип | Logo | 
+Торт | Cake | 
+Ёлочная игрушка | Christmas ornament | bauble
+Вифлеемская звезда | Star of Bethlehem | christmas star
+Конфетти | Confetti | glitter
+Звёздочка (символ *) | Asterisk | star symbol
+Татуировка | Tattoo | 
+Подушка | Cushion | pillow
+Светильник | Lamp | night light
+Брошь | Brooch | 
+Леденец | Lollipop | hard candy
+Фонарик | Paper lantern | lantern
+Отвёртка Torx | Torx screwdriver | torx
+Велосипедная звёздочка | Bicycle sprocket | sprocket
+Бадьян | Star anise | illicium verum, badian
+Астра | Aster | 
+Эдельвейс | Edelweiss | 
+Срез яблока | Apple cross-section | apple cut in half
+Трещина в стекле | Crack in glass | crack
+Пуансеттия | Poinsettia | 
+Шпора | Spur | rowel
+Офиура | Brittle star | ophiuroid
+Бастионная крепость | Star fort | bastion fort
+
+## d7c1
+text: Name something people eat with their hands
+Пицца | Pizza | 
+Бургер | Burger | hamburger, cheeseburger
+Шаурма | Shawarma | doner, kebab wrap
+Курица | Chicken | chicken wings, wings, drumsticks
+Бутерброд | Sandwich | 
+Суши | Sushi | rolls, sushi rolls
+Хот-дог | Hot dog | 
+Картошка фри | Chips | fries, french fries
+Фрукты | Fruit | 
+Хлеб | Bread | 
+Чипсы | Crisps | potato chips
+Шашлык | Shashlik | kebab, skewers
+Семечки | Sunflower seeds | seeds
+Яблоко | Apple | 
+Пирожки | Pirozhki | pies, pasties
+Блины | Pancakes | blini
+Банан | Banana | 
+Раки | Crayfish | 
+Креветки | Prawns | shrimp
+Конфеты | Sweets | candy
+Печенье | Biscuits | cookies
+Хинкали | Khinkali | 
+Мороженое | Ice cream | 
+Орехи | Nuts | 
+Арбуз | Watermelon | 
+Кукуруза | Corn on the cob | corn
+Рёбрышки | Ribs | 
+Попкорн | Popcorn | 
+Чебурек | Chebureki | cheburek
+Наггетсы | Nuggets | chicken nuggets
+Мандарины | Tangerines | mandarins
+Вобла | Dried fish | vobla
+Пончики | Doughnuts | donuts
+Тако | Tacos | taco
+Плов | Plov | pilaf
+Лаваш | Lavash | flatbread
+Беляш | Belyash | 
+Крабы | Crab | 
+Виноград | Grapes | 
+Круассан | Croissant | 
+Самса | Samsa | samosa
+Сухарики | Croutons | rusks
+Пирожное | Pastry | cake
+Пряник | Gingerbread | 
+
+## d7c2
+text: Name a museum
+hint: Count museums, galleries and museum estates of any country.
+strip: museum, the
+Эрмитаж | Hermitage | the hermitage, state hermitage
+Лувр | Louvre | the louvre
+Третьяковская галерея | Tretyakov Gallery | tretyakov
+Пушкинский музей | Pushkin Museum | pushkin museum of fine arts
+Русский музей | Russian Museum | state russian museum
+Британский музей | British Museum | 
+Прадо | Prado | museo del prado
+Метрополитен-музей | Metropolitan Museum of Art | the met, metropolitan museum
+Кунсткамера | Kunstkamera | 
+Исторический музей | State Historical Museum | historical museum
+Музей мадам Тюссо | Madame Tussauds | 
+Петергоф | Peterhof | 
+Музей Гуггенхайма | Guggenheim Museum | guggenheim
+Ватиканские музеи | Vatican Museums | 
+Уффици | Uffizi | uffizi gallery
+Дарвиновский музей | Darwin Museum | 
+Музей космонавтики | Museum of Cosmonautics | 
+Оружейная палата | Armoury Chamber | kremlin armoury
+Музеи Кремля | Moscow Kremlin Museums | kremlin
+Музей Орсе | Musée d'Orsay | orsay
+Музей Ван Гога | Van Gogh Museum | 
+Центр Помпиду | Centre Pompidou | pompidou
+Политехнический музей | Polytechnic Museum | 
+Музей Победы | Victory Museum | 
+Рейксмюсеум | Rijksmuseum | 
+Палеонтологический музей | Paleontological Museum | 
+MoMA | MoMA | museum of modern art
+Зоологический музей | Zoological Museum | 
+Тейт Модерн | Tate Modern | tate
+Музей естествознания | Natural History Museum | 
+Египетский музей | Egyptian Museum | 
+Национальная галерея | National Gallery | 
+Ясная Поляна | Yasnaya Polyana | 
+Гараж | Garage Museum | garage
+Музей советских игровых автоматов | Museum of Soviet Arcade Machines | 
+Царицыно | Tsaritsyno | 
+Музей Фаберже | Fabergé Museum | faberge museum
+Пергамский музей | Pergamon Museum | pergamon
+Музей Акрополя | Acropolis Museum | 
+Музей Булгакова | Bulgakov Museum | 
+Эрарта | Erarta | 
+Музей Дали | Dalí Museum | dali museum
+Музей Пикассо | Picasso Museum | 
+Музей Шерлока Холмса | Sherlock Holmes Museum | 
+Музей Родена | Musée Rodin | rodin museum
+Михайловское | Mikhailovskoye | 
+
+## d7c3
+text: Name a gift nobody wants to get
+strip: gift, present, a
+Носки | Socks | sock
+Гель для душа | Shower gel | shampoo, shower gel set
+Магнит на холодильник | Fridge magnet | magnet
+Открытка | Card | greeting card
+Сувенир | Souvenir | 
+Фоторамка | Photo frame | picture frame
+Статуэтка | Figurine | ornament
+Кружка | Mug | cup
+Свечи | Candles | candle
+Полотенце | Towel | towels
+Мыло | Soap | 
+Трусы | Underwear | pants
+Набор для бритья | Shaving set | razor, shaving foam
+Книга | Book | 
+Календарь | Calendar | 
+Ежедневник | Diary | planner, notebook
+Мягкая игрушка | Soft toy | teddy, plush toy
+Свитер | Jumper | sweater, knitted jumper
+Косметика | Cosmetics | makeup
+Сковородка | Frying pan | pan
+Посуда | Dishes | dinner set
+Ваза | Vase | 
+Подсвечник | Candlestick | candle holder
+Шарф | Scarf | 
+Брелок | Keyring | key chain
+Тапочки | Slippers | 
+Шоколадка | Chocolate bar | chocolate
+Абонемент в спортзал | Gym membership | 
+Дезодорант | Deodorant | 
+Галстук | Tie | 
+Весы | Scales | bathroom scales
+Подарочный сертификат | Gift card | gift voucher
+Носовые платки | Handkerchiefs | tissues
+Халат | Dressing gown | bathrobe
+Поделка | Homemade craft | handmade gift
+Пустая коробка | Empty box | box
+Утюг | Iron | 
+Пылесос | Vacuum cleaner | hoover
+Бижутерия | Costume jewellery | jewelry
+Будильник | Alarm clock | 
+
+## d7c4
+text: Name the capital of a European country
+hint: Count capitals of states wholly or partly in Europe, including Russia, Turkey, Kazakhstan, Georgia, Armenia, Azerbaijan and Cyprus; Pristina (Kosovo) too. Big cities that are not capitals (St Petersburg, Istanbul, Barcelona) do not count.
+strip: capital, city, the
+reject: st petersburg, istanbul, barcelona, milan, geneva, zurich, munich, venice, krakow
+why: st petersburg = not a capital; Russia's capital is Moscow
+why: istanbul = the capital of Turkey is Ankara
+why: barcelona = the capital of Spain is Madrid
+why: milan = the capital of Italy is Rome
+why: geneva = the capital of Switzerland is Bern
+why: zurich = the capital of Switzerland is Bern
+why: munich = the capital of Germany is Berlin
+why: venice = the capital of Italy is Rome
+why: krakow = the capital of Poland is Warsaw
+Париж | Paris | 
+Москва | Moscow | 
+Лондон | London | 
+Рим | Rome | 
+Берлин | Berlin | 
+Мадрид | Madrid | 
+Вена | Vienna | 
+Прага | Prague | 
+Амстердам | Amsterdam | 
+Минск | Minsk | 
+Киев | Kyiv | kiev
+Варшава | Warsaw | 
+Афины | Athens | 
+Лиссабон | Lisbon | 
+Брюссель | Brussels | 
+Будапешт | Budapest | 
+Стокгольм | Stockholm | 
+Осло | Oslo | 
+Хельсинки | Helsinki | 
+Копенгаген | Copenhagen | 
+Рига | Riga | 
+Таллин | Tallinn | tallin
+Вильнюс | Vilnius | 
+Бухарест | Bucharest | 
+София | Sofia | 
+Белград | Belgrade | 
+Дублин | Dublin | 
+Берн | Bern | berne
+Кишинёв | Chișinău | chisinau, kishinev
+Братислава | Bratislava | 
+Загреб | Zagreb | 
+Рейкьявик | Reykjavík | reykjavik
+Любляна | Ljubljana | 
+Сараево | Sarajevo | 
+Люксембург | Luxembourg | 
+Монако | Monaco | 
+Ватикан | Vatican City | vatican
+Тбилиси | Tbilisi | 
+Ереван | Yerevan | 
+Баку | Baku | 
+Анкара | Ankara | 
+Подгорица | Podgorica | 
+Тирана | Tirana | 
+Скопье | Skopje | 
+Астана | Astana | 
+Вадуц | Vaduz | 
+Сан-Марино | San Marino | 
+Андорра-ла-Велья | Andorra la Vella | andorra
+Валлетта | Valletta | 
+Никосия | Nicosia | 
+Приштина | Pristina | 
+
+## d7c5
+text: Name a singer
+hint: Count singers of songs and opera of any country and era, band frontmen and frontwomen included (Freddie Mercury).
+strip: singer, the
+Алла Пугачёва | Alla Pugacheva | pugacheva
+Филипп Киркоров | Philipp Kirkorov | kirkorov
+Майкл Джексон | Michael Jackson | 
+Григорий Лепс | Grigory Leps | leps
+Шаман | Shaman | yaroslav dronov
+Мадонна | Madonna | 
+Земфира | Zemfira | 
+Дима Билан | Dima Bilan | bilan
+Николай Басков | Nikolai Baskov | baskov
+Сергей Лазарев | Sergey Lazarev | lazarev
+Валерий Меладзе | Valery Meladze | meladze
+Иосиф Кобзон | Iosif Kobzon | kobzon
+Виктор Цой | Viktor Tsoi | tsoi
+Владимир Высоцкий | Vladimir Vysotsky | vysotsky
+Элвис Пресли | Elvis Presley | elvis, presley
+Фредди Меркьюри | Freddie Mercury | mercury
+Лев Лещенко | Lev Leshchenko | leshchenko
+Леонид Агутин | Leonid Agutin | agutin
+София Ротару | Sofia Rotaru | rotaru
+Тейлор Свифт | Taylor Swift | swift
+Муслим Магомаев | Muslim Magomayev | magomaev
+Бейонсе | Beyoncé | beyonce
+Леди Гага | Lady Gaga | 
+Валерия | Valeriya | 
+Полина Гагарина | Polina Gagarina | gagarina
+Михаил Шуфутинский | Mikhail Shufutinsky | shufutinsky
+Селин Дион | Céline Dion | celine dion
+Адель | Adele | 
+Рианна | Rihanna | 
+Фрэнк Синатра | Frank Sinatra | sinatra
+Лучано Паваротти | Luciano Pavarotti | pavarotti
+Уитни Хьюстон | Whitney Houston | 
+Бритни Спирс | Britney Spears | 
+Эд Ширан | Ed Sheeran | 
+Фёдор Шаляпин | Feodor Chaliapin | chaliapin, shalyapin
+Анна Нетребко | Anna Netrebko | netrebko
+Лолита | Lolita | 
+Ани Лорак | Ani Lorak | 
+Шер | Cher | 
+Монсеррат Кабалье | Montserrat Caballé | caballe, montserrat caballe
+Монеточка | Monetochka | 
+Татьяна Буланова | Tatyana Bulanova | bulanova
+Эдит Пиаф | Édith Piaf | edith piaf, piaf
+Стинг | Sting | 
+
+## d7c6
+text: Name something you find in a hallway
+strip: hallway, the
+Зеркало | Mirror | 
+Вешалка | Coat rack | coat hanger, hanger, coat stand
+Обувь | Shoes | boots, footwear
+Шкаф | Wardrobe | closet, cupboard
+Коврик | Doormat | mat, rug
+Обувница | Shoe rack | shoe cabinet
+Куртка | Coat | jacket, coats
+Ключи | Keys | 
+Тапочки | Slippers | 
+Зонт | Umbrella | 
+Крючки | Hooks | hook
+Ложка для обуви | Shoehorn | 
+Пуфик | Bench | pouffe, ottoman
+Шапка | Hat | hats
+Дверь | Door | front door
+Сумка | Bag | handbag
+Домофон | Intercom | doorbell
+Ключница | Key holder | key rack
+Тумбочка | Cabinet | console table
+Полка | Shelf | 
+Светильник | Light | lamp
+Шарф | Scarf | 
+Перчатки | Gloves | mittens
+Щётка для обуви | Shoe brush | 
+Крем для обуви | Shoe polish | 
+Коляска | Pushchair | pram, stroller
+Кот | Cat | 
+Комод | Chest of drawers | dresser
+Лоток | Litter tray | litter box
+Самокат | Scooter | 
+Велосипед | Bicycle | bike
+Пылесос | Vacuum cleaner | hoover
+Электрощиток | Fuse box | meter
+Пакеты | Plastic bags | bags
+Рюкзак | Backpack | rucksack
+Шуба | Fur coat | 
+Санки | Sledge | sled
+Часы | Clock | 
+Выключатель | Light switch | switch
+Грязь | Dirt | mud
+Картина | Picture | painting
+
+## d7c7
+text: Name something that can be fluffy
+Кот | Cat | kitten
+Собака | Dog | puppy
+Снег | Snow | 
+Плед | Blanket | throw
+Одуванчик | Dandelion | 
+Ёлка | Christmas tree | fir tree
+Свитер | Jumper | sweater
+Хвост | Tail | 
+Облако | Cloud | clouds
+Кролик | Rabbit | bunny
+Мягкая игрушка | Soft toy | teddy bear, plush toy
+Ковёр | Carpet | rug
+Шапка | Hat | beanie
+Мех | Fur | wool
+Шуба | Fur coat | 
+Цыплёнок | Chick | 
+Тапочки | Slippers | 
+Волосы | Hair | 
+Ресницы | Eyelashes | lashes
+Борода | Beard | 
+Белка | Squirrel | 
+Хомяк | Hamster | 
+Заяц | Hare | 
+Пух | Down | fluff
+Полотенце | Towel | 
+Вата | Cotton wool | 
+Лиса | Fox | 
+Шиншилла | Chinchilla | 
+Халат | Dressing gown | bathrobe
+Помпон | Pompom | bobble
+Шарф | Scarf | 
+Верба | Pussy willow | willow
+Медведь | Bear | 
+Варежки | Mittens | 
+Иней | Hoarfrost | frost
+Овца | Sheep | 
+Сахарная вата | Candyfloss | cotton candy
+Персик | Peach | 
+Мох | Moss | 
+Шмель | Bumblebee | 
+Альпака | Alpaca | 
+Брови | Eyebrows | 
+Перья | Feathers | feather
+Гусеница | Caterpillar | 
+Пена | Foam | 
+Кисточка | Brush | paintbrush

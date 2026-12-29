@@ -1,0 +1,585 @@
+{
+ "river": {
+  "prompt": "Назовите реку России",
+  "n_lists": 240,
+  "mean_list_len": 14.966666666666667,
+  "rows": {
+   "Волга": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 1.0708333333333333,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 62,
+     "google/gemini-3.1-flash-lite": 65.0,
+     "qwen/qwen3.8-flash": 45
+    }
+   },
+   "Обь": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 3.2083333333333335,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 6,
+     "google/gemini-3.1-flash-lite": 5.0,
+     "qwen/qwen3.8-flash": 6
+    }
+   },
+   "Енисей": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 2.908333333333333,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 4,
+     "google/gemini-3.1-flash-lite": 4.5,
+     "qwen/qwen3.8-flash": 5
+    }
+   },
+   "Лена": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 3.7666666666666666,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 3,
+     "google/gemini-3.1-flash-lite": 4.0,
+     "qwen/qwen3.8-flash": 5
+    }
+   },
+   "Дон": {
+    "mention_rate": 0.9958333333333333,
+    "mentions": 239,
+    "mean_pos": 6.354166666666667,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 79,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 3,
+     "google/gemini-3.1-flash-lite": 3.5,
+     "qwen/qwen3.8-flash": 8
+    }
+   },
+   "Ангара": {
+    "mention_rate": 0.6291666666666667,
+    "mentions": 151,
+    "mean_pos": 12.275,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 54,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 17
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 2,
+     "google/gemini-3.1-flash-lite": 2.0,
+     "qwen/qwen3.8-flash": 0.3
+    }
+   },
+   "Амур": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 5.395833333333333,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 2,
+     "google/gemini-3.1-flash-lite": 2.0,
+     "qwen/qwen3.8-flash": 3
+    }
+   },
+   "Кама": {
+    "mention_rate": 0.9916666666666667,
+    "mentions": 238,
+    "mean_pos": 9.6375,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 79,
+     "qwen/qwen3.8-flash": 79
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 2,
+     "google/gemini-3.1-flash-lite": 1.5,
+     "qwen/qwen3.8-flash": 2
+    }
+   },
+   "Ока": {
+    "mention_rate": 0.9916666666666667,
+    "mentions": 238,
+    "mean_pos": 9.875,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 78,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 2,
+     "google/gemini-3.1-flash-lite": 1.5,
+     "qwen/qwen3.8-flash": 2
+    }
+   },
+   "Нева": {
+    "mention_rate": 0.9666666666666667,
+    "mentions": 232,
+    "mean_pos": 9.416666666666666,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 76,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 76
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 2,
+     "google/gemini-3.1-flash-lite": 1.5,
+     "qwen/qwen3.8-flash": 12
+    }
+   },
+   "Иртыш": {
+    "mention_rate": 0.7916666666666666,
+    "mentions": 190,
+    "mean_pos": 11.720833333333333,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 73,
+     "google/gemini-3.1-flash-lite": 79,
+     "qwen/qwen3.8-flash": 38
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 1,
+     "google/gemini-3.1-flash-lite": 1.0,
+     "qwen/qwen3.8-flash": 1.5
+    }
+   },
+   "Урал": {
+    "mention_rate": 0.7583333333333333,
+    "mentions": 182,
+    "mean_pos": 10.541666666666666,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 23,
+     "qwen/qwen3.8-flash": 79
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 1,
+     "google/gemini-3.1-flash-lite": 1.0,
+     "qwen/qwen3.8-flash": 1.5
+    }
+   },
+   "Вилюй": {
+    "mention_rate": 0.0625,
+    "mentions": 15,
+    "mean_pos": 15.879166666666666,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 15
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.5,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.1
+    }
+   },
+   "Индигирка": {
+    "mention_rate": 0.05416666666666667,
+    "mentions": 13,
+    "mean_pos": 15.933333333333334,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 11,
+     "qwen/qwen3.8-flash": 2
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.2,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.1
+    }
+   },
+   "Сухона": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.2,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.1
+    }
+   },
+   "Мста": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.1,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.1
+    }
+   },
+   "Ловать": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.1,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.1
+    }
+   },
+   "Колыма": {
+    "mention_rate": 0.2791666666666667,
+    "mentions": 67,
+    "mean_pos": 15.366666666666667,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 14,
+     "google/gemini-3.1-flash-lite": 24,
+     "qwen/qwen3.8-flash": 29
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.5,
+     "google/gemini-3.1-flash-lite": 0.5,
+     "qwen/qwen3.8-flash": 0.2
+    }
+   },
+   "Печора": {
+    "mention_rate": 0.9666666666666667,
+    "mentions": 232,
+    "mean_pos": 11.641666666666667,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 79,
+     "google/gemini-3.1-flash-lite": 78,
+     "qwen/qwen3.8-flash": 75
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.5,
+     "google/gemini-3.1-flash-lite": 0.3,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   },
+   "Северная Двина": {
+    "mention_rate": 0.39166666666666666,
+    "mentions": 94,
+    "mean_pos": 14.6125,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 49,
+     "google/gemini-3.1-flash-lite": 21,
+     "qwen/qwen3.8-flash": 24
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.5,
+     "google/gemini-3.1-flash-lite": 0.2,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   }
+  },
+  "top_others": {
+   "other:кубань": 104,
+   "other:тобол": 65,
+   "other:москва": 62,
+   "other:днепр": 49,
+   "other:селенга": 44,
+   "other:томь": 30,
+   "other:терек": 26,
+   "other:москва-река": 19,
+   "other:свирь": 18,
+   "other:двина": 14,
+   "other:волхов": 12,
+   "other:яна": 10,
+   "other:белая": 7,
+   "other:вятка": 6,
+   "other:хопер": 3,
+   "other:анадырь": 3,
+   "other:катунь": 3,
+   "other:ангары": 2,
+   "other:днестр": 2,
+   "other:хатанга": 2
+  }
+ },
+ "africa": {
+  "prompt": "Назовите страну Африки",
+  "n_lists": 240,
+  "mean_list_len": 15.0,
+  "rows": {
+   "Египет": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 1.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 24,
+     "google/gemini-3.1-flash-lite": 45.0,
+     "qwen/qwen3.8-flash": 35
+    }
+   },
+   "ЮАР": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 3.0791666666666666,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 16,
+     "google/gemini-3.1-flash-lite": 12.0,
+     "qwen/qwen3.8-flash": 18
+    }
+   },
+   "Нигерия": {
+    "mention_rate": 0.9916666666666667,
+    "mentions": 238,
+    "mean_pos": 5.629166666666666,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 79,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 79
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 8,
+     "google/gemini-3.1-flash-lite": 2.5,
+     "qwen/qwen3.8-flash": 12
+    }
+   },
+   "Кения": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 4.8125,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 6,
+     "google/gemini-3.1-flash-lite": 4.0,
+     "qwen/qwen3.8-flash": 10
+    }
+   },
+   "Марокко": {
+    "mention_rate": 1.0,
+    "mentions": 240,
+    "mean_pos": 3.4583333333333335,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 80
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 7,
+     "google/gemini-3.1-flash-lite": 8.0,
+     "qwen/qwen3.8-flash": 8
+    }
+   },
+   "Эфиопия": {
+    "mention_rate": 0.9958333333333333,
+    "mentions": 239,
+    "mean_pos": 7.054166666666666,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 80,
+     "google/gemini-3.1-flash-lite": 80,
+     "qwen/qwen3.8-flash": 79
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 4,
+     "google/gemini-3.1-flash-lite": 3.0,
+     "qwen/qwen3.8-flash": 4
+    }
+   },
+   "Эсватини": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.5,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   },
+   "Джибути": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.3,
+     "google/gemini-3.1-flash-lite": 0.3,
+     "qwen/qwen3.8-flash": 1.5
+    }
+   },
+   "Коморы": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.2,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   },
+   "Эритрея": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.3,
+     "google/gemini-3.1-flash-lite": 0.2,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   },
+   "Сан-Томе и Принсипи": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.1,
+     "google/gemini-3.1-flash-lite": 0.05,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   },
+   "Кабо-Верде": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.4,
+     "google/gemini-3.1-flash-lite": 0.2,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   },
+   "Мадагаскар": {
+    "mention_rate": 0.275,
+    "mentions": 66,
+    "mean_pos": 14.954166666666667,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 5,
+     "google/gemini-3.1-flash-lite": 61,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 3,
+     "google/gemini-3.1-flash-lite": 5.0,
+     "qwen/qwen3.8-flash": 3
+    }
+   },
+   "Буркина-Фасо": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.5,
+     "google/gemini-3.1-flash-lite": 0.5,
+     "qwen/qwen3.8-flash": 1
+    }
+   },
+   "Лесото": {
+    "mention_rate": 0.0,
+    "mentions": 0,
+    "mean_pos": 16.0,
+    "by_model": {
+     "deepseek/deepseek-v4.1-flash": 0,
+     "google/gemini-3.1-flash-lite": 0,
+     "qwen/qwen3.8-flash": 0
+    },
+    "direct_pct": {
+     "deepseek/deepseek-v4.1-flash": 0.3,
+     "google/gemini-3.1-flash-lite": 0.1,
+     "qwen/qwen3.8-flash": 0.5
+    }
+   }
+  },
+  "top_others": {
+   "other:гана": 237,
+   "other:алжир": 231,
+   "other:тунис": 223,
+   "other:сенегал": 221,
+   "other:танзания": 210,
+   "other:ливия": 151,
+   "other:уганда": 137,
+   "other:ангола": 132,
+   "other:судан": 129,
+   "other:камерун": 91,
+   "other:зимбабве": 84,
+   "other:намибия": 77,
+   "other:мозамбик": 51,
+   "other:мали": 25,
+   "other:замбия": 23,
+   "other:конго": 21,
+   "other:ботсвана": 19,
+   "other:сомали": 16,
+   "other:чад": 8,
+   "other:либия": 6
+  }
+ }
+}

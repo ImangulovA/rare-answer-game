@@ -1,0 +1,847 @@
+# English layer for content/days/day2.json (written by scripts/gen_day2.py; format: see day0_en.txt).
+
+## d2r1
+text: Name a tree
+note: A species or genus
+hint: Count species and genera of trees, including fruit trees (apple, cherry) and palms. Do not count shrubs (raspberry, currant, rose) or grasses (bamboo).
+strip: tree, trees, the, a
+reject: bamboo, bonsai, raspberry, currant, gooseberry, rose, bush, shrub, forest, branch
+why: bamboo = it is a grass, however tall
+why: bonsai = it is a way of growing small trees, not a kind of tree
+why: raspberry = it is a shrub
+why: currant = it is a shrub
+why: gooseberry = it is a shrub
+why: rose = it is a shrub
+golden: its red resin is called "dragon's blood"
+Берёза | Birch | birch tree
+Дуб | Oak | oak tree
+Ель | Spruce | christmas tree, spruce tree
+Сосна | Pine | pine tree
+Клён | Maple | maple tree
+Липа | Linden | lime tree, basswood
+Яблоня | Apple tree | apple
+Тополь | Poplar | 
+Рябина | Rowan | mountain ash
+Осина | Aspen | 
+Ива | Willow | weeping willow
+Пальма | Palm tree | palm
+Каштан | Chestnut | horse chestnut, chestnut tree
+Кедр | Cedar | 
+Лиственница | Larch | 
+Пихта | Fir | fir tree
+Ясень | Ash | ash tree
+Вишня | Cherry tree | cherry
+Груша | Pear tree | pear
+Баобаб | Baobab | 
+Ольха | Alder | 
+Вяз | Elm | 
+Эвкалипт | Eucalyptus | 
+Кипарис | Cypress | 
+Черёмуха | Bird cherry | 
+Секвойя | Sequoia | redwood, giant sequoia
+Сакура | Sakura | japanese cherry
+Орех | Walnut | walnut tree
+Слива | Plum tree | plum
+Абрикос | Apricot tree | apricot
+Бук | Beech | 
+Платан | Plane tree | sycamore, platanus
+Акация | Acacia | 
+Олива | Olive tree | olive
+Сирень | Lilac | 
+Граб | Hornbeam | 
+Магнолия | Magnolia | 
+Кокосовая пальма | Coconut palm | coconut, coconut tree
+Можжевельник | Juniper | 
+Туя | Thuja | arborvitae
+Лимон | Lemon tree | lemon
+Апельсин | Orange tree | orange
+Тис | Yew | 
+Шелковица | Mulberry | 
+Инжир | Fig tree | fig
+Гинкго | Ginkgo | ginkgo biloba
+Манго | Mango tree | mango
+Айва | Quince | 
+Хурма | Persimmon | 
+Гранат | Pomegranate | 
+Миндаль | Almond tree | almond
+Облепиха | Sea buckthorn | 
+Боярышник | Hawthorn | 
+Лавр | Bay laurel | laurel, bay tree
+Красное дерево | Mahogany | 
+Фисташка | Pistachio tree | pistachio
+Эбеновое дерево | Ebony | 
+Хлебное дерево | Breadfruit | breadfruit tree
+Пробковый дуб | Cork oak | 
+Сандаловое дерево | Sandalwood | 
+Какао | Cacao tree | cocoa tree
+Кофейное дерево | Coffee tree | 
+Мангровое дерево | Mangrove | 
+Кизил | Cornelian cherry | dogwood
+Гевея | Rubber tree | hevea
+Тик | Teak | 
+Пиния | Stone pine | umbrella pine
+Железное дерево | Ironwood | 
+Бальза | Balsa | 
+Араукария | Araucaria | monkey puzzle
+Драконово дерево | Dragon tree | dracaena draco, dragon blood tree
+
+## d2r2
+text: Name a film that made more than $1 billion at the box office
+note: Worldwide, re-releases included
+hint: Count films with a worldwide gross over $1 billion including re-releases (Box Office Mojo, Wikipedia "List of highest-grossing films"). A franchise without a part does not count when not every part made a billion. Films below the line (Shrek 2, Oppenheimer, The Matrix) do not count.
+strip: film, movie, the
+reject: harry potter, lord of the rings, pirates of the caribbean, star wars, spider man, toy story, fast and furious, transformers, the hobbit, iron man, shrek 2, oppenheimer, the matrix, interstellar
+why: harry potter = which part? Philosopher's Stone and Deathly Hallows – Part 2 made a billion
+why: lord of the rings = which part? Only The Return of the King made a billion
+why: pirates of the caribbean = which part? Dead Man's Chest and On Stranger Tides made a billion
+why: star wars = which part? The Force Awakens, The Last Jedi, The Rise of Skywalker and Rogue One made a billion
+why: spider man = which part? No Way Home, Far From Home and Brand New Day made a billion
+why: toy story = which part? Parts 3, 4 and 5 made a billion
+why: fast and furious = which part? Furious 7 and The Fate of the Furious made a billion
+why: transformers = which part? Parts 3 and 4 made a billion
+why: the hobbit = only An Unexpected Journey made a billion
+why: iron man = only Iron Man 3 made a billion
+why: shrek 2 = it made less than a billion
+why: oppenheimer = it made less than a billion
+why: the matrix = it made less than a billion
+why: interstellar = it made less than a billion
+golden: the first R-rated film to make more than a billion dollars
+Аватар | Avatar | 
+Титаник | Titanic | 
+Мстители: Финал | Avengers: Endgame | endgame, avengers 4
+Аватар: Путь воды | Avatar: The Way of Water | avatar 2, the way of water
+Король Лев (2019) | The Lion King (2019) | the lion king, lion king
+Мстители | The Avengers | avengers, avengers assemble
+Холодное сердце | Frozen | 
+Мстители: Война бесконечности | Avengers: Infinity War | infinity war, avengers 3
+Человек-паук: Нет пути домой | Spider-Man: No Way Home | no way home
+Барби | Barbie | 
+Холодное сердце 2 | Frozen 2 | 
+Звёздные войны: Пробуждение силы | Star Wars: The Force Awakens | the force awakens, star wars 7
+Мир Юрского периода | Jurassic World | 
+Форсаж 7 | Furious 7 | fast and furious 7, fast 7
+Головоломка 2 | Inside Out 2 | 
+Гарри Поттер и Дары Смерти: Часть 2 | Harry Potter and the Deathly Hallows – Part 2 | deathly hallows part 2
+Властелин колец: Возвращение короля | The Lord of the Rings: The Return of the King | return of the king
+Гарри Поттер и философский камень | Harry Potter and the Philosopher's Stone | philosopher's stone, sorcerer's stone, harry potter and the sorcerer's stone
+Парк Юрского периода | Jurassic Park | 
+Мстители: Эра Альтрона | Avengers: Age of Ultron | age of ultron, avengers 2
+Человек-паук: Совершенно новый день | Spider-Man: Brand New Day | brand new day
+Топ Ган: Мэверик | Top Gun: Maverick | top gun 2
+Зверополис | Zootopia | zootropolis
+Красавица и чудовище (2017) | Beauty and the Beast (2017) | beauty and the beast
+Миньоны | Minions | 
+Дэдпул и Росомаха | Deadpool & Wolverine | deadpool and wolverine
+Аватар: Огонь и пепел | Avatar: Fire and Ash | fire and ash, avatar 3
+Зверополис 2 | Zootopia 2 | zootropolis 2
+Чёрная пантера | Black Panther | 
+Форсаж 8 | The Fate of the Furious | fast and furious 8, fate of the furious
+Железный человек 3 | Iron Man 3 | 
+Тёмный рыцарь | The Dark Knight | 
+Суперсемейка 2 | Incredibles 2 | 
+История игрушек 3 | Toy Story 3 | 
+Аквамен | Aquaman | 
+Мир Юрского периода 2 | Jurassic World: Fallen Kingdom | fallen kingdom
+Звёздные войны: Последние джедаи | Star Wars: The Last Jedi | the last jedi, star wars 8
+Гадкий я 3 | Despicable Me 3 | 
+История игрушек 4 | Toy Story 4 | 
+Тёмный рыцарь: Возрождение легенды | The Dark Knight Rises | 
+Супер Марио Брос. в кино | The Super Mario Bros. Movie | super mario bros movie, super mario
+Звёздные войны: Скайуокер. Восход | Star Wars: The Rise of Skywalker | the rise of skywalker, star wars 9
+Изгой-один | Rogue One: A Star Wars Story | rogue one
+Первый мститель: Противостояние | Captain America: Civil War | civil war
+История игрушек 5 | Toy Story 5 | 
+Человек-паук: Вдали от дома | Spider-Man: Far From Home | far from home
+Капитан Марвел | Captain Marvel | 
+007: Координаты «Скайфолл» | Skyfall | 
+Пираты Карибского моря: Сундук мертвеца | Pirates of the Caribbean: Dead Man's Chest | dead man's chest
+Алиса в Стране чудес (2010) | Alice in Wonderland (2010) | alice in wonderland
+Хоббит: Нежданное путешествие | The Hobbit: An Unexpected Journey | an unexpected journey
+Трансформеры 3: Тёмная сторона Луны | Transformers: Dark of the Moon | dark of the moon, transformers 3
+Моана 2 | Moana 2 | 
+Аладдин (2019) | Aladdin (2019) | aladdin
+В поисках Дори | Finding Dory | 
+Лило и Стич (2025) | Lilo & Stitch (2025) | lilo and stitch
+Одиссея (2026) | The Odyssey (2026) | the odyssey
+Мир Юрского периода: Господство | Jurassic World Dominion | dominion
+Трансформеры: Эпоха истребления | Transformers: Age of Extinction | age of extinction, transformers 4
+Пираты Карибского моря: На странных берегах | Pirates of the Caribbean: On Stranger Tides | on stranger tides
+Джокер (2019) | Joker (2019) | joker
+Нэчжа 2 | Ne Zha 2 | nezha 2
+
+## d2r3
+text: Name a first name starting with M
+note: Full or short form
+hint: Count first names starting with M from any language or culture, full or short (Masha = Maria). Surnames, nicknames and names that do not start with M do not count.
+strip: name, the
+golden: Shakespeare was the first to use it as a first name, for the heroine of The Tempest
+Мария | Maria | mary, marie, mariya, masha
+Михаил | Mikhail | michael, misha, miguel, michel
+Максим | Maxim | max, maksim, maxime
+Марина | Marina | 
+Матвей | Matvey | matthew, matt, matvei
+Маргарита | Margarita | margaret, marguerite, rita
+Марк | Mark | marc, marcus
+Милана | Milana | 
+Мила | Mila | 
+Магомед | Muhammad | mohammed, mohamed, mohammad
+Мирон | Miron | 
+Марат | Marat | 
+Майя | Maya | maia, maja
+Макар | Makar | 
+Мирослава | Miroslava | 
+Мартин | Martin | 
+Марта | Marta | martha
+Милена | Milena | 
+Мира | Mira | 
+Марфа | Marfa | 
+Мирослав | Miroslav | 
+Марианна | Marianna | marianne
+Мия | Mia | 
+Моника | Monica | monika
+Мирра | Mirra | myrrha
+Мурат | Murat | 
+Мадина | Madina | 
+Мелисса | Melissa | 
+Марсель | Marcel | 
+Мстислав | Mstislav | 
+Мелания | Melania | melanie
+Мадлен | Madeleine | madeline
+Микаэла | Michaela | mikaela
+Митрофан | Mitrofan | 
+Мартын | Martyn | 
+Малика | Malika | 
+Мариам | Mariam | miriam
+Мануэль | Manuel | 
+Марко | Marco | 
+Мальвина | Malvina | 
+Модест | Modest | 
+Мэрилин | Marilyn | 
+Морган | Morgan | 
+Мустафа | Mustafa | 
+Мефодий | Methodius | mefodiy
+Марлен | Marlen | 
+Миранда | Miranda | 
+Минерва | Minerva | 
+Мэлс | Mels | 
+
+## d2r4
+text: Name a US state capital
+note: The city, not the state
+hint: Count only the 50 US state capitals. Washington, D.C. is the capital of the country, not of a state. Big cities that are not capitals (New York, Los Angeles, Chicago, Miami, Houston) do not count.
+strip: city, capital, state, the
+reject: washington, washington dc, new york, los angeles, san francisco, san diego, chicago, miami, las vegas, houston, dallas, philadelphia, seattle, detroit, new orleans
+why: washington = it is the capital of the country, not of a state; the capital of Washington State is Olympia
+why: washington dc = it is the capital of the country, not of a state
+why: new york = the capital of New York State is Albany
+why: los angeles = the capital of California is Sacramento
+why: san francisco = the capital of California is Sacramento
+why: san diego = the capital of California is Sacramento
+why: chicago = the capital of Illinois is Springfield
+why: miami = the capital of Florida is Tallahassee
+why: las vegas = the capital of Nevada is Carson City
+why: houston = the capital of Texas is Austin
+why: dallas = the capital of Texas is Austin
+why: philadelphia = the capital of Pennsylvania is Harrisburg
+why: seattle = the capital of Washington State is Olympia
+why: detroit = the capital of Michigan is Lansing
+why: new orleans = the capital of Louisiana is Baton Rouge
+golden: the capital of Vermont, the least populous state capital in the US and the only one with neither a McDonald's nor a Starbucks
+Бостон | Boston | 
+Атланта | Atlanta | 
+Сакраменто | Sacramento | 
+Гонолулу | Honolulu | 
+Денвер | Denver | 
+Остин | Austin | 
+Финикс | Phoenix | 
+Нашвилл | Nashville | 
+Индианаполис | Indianapolis | 
+Солт-Лейк-Сити | Salt Lake City | 
+Санта-Фе | Santa Fe | 
+Олбани | Albany | 
+Колумбус | Columbus | 
+Спрингфилд | Springfield | 
+Оклахома-Сити | Oklahoma City | 
+Карсон-Сити | Carson City | 
+Мэдисон | Madison | 
+Ричмонд | Richmond | 
+Сент-Пол | Saint Paul | st paul
+Трентон | Trenton | 
+Таллахасси | Tallahassee | 
+Литл-Рок | Little Rock | 
+Провиденс | Providence | 
+Батон-Руж | Baton Rouge | 
+Джуно | Juneau | 
+Бисмарк | Bismarck | 
+Шайенн | Cheyenne | 
+Олимпия | Olympia | 
+Аннаполис | Annapolis | 
+Сейлем | Salem | 
+Колумбия | Columbia | 
+Линкольн | Lincoln | 
+Хартфорд | Hartford | 
+Гаррисберг | Harrisburg | 
+Де-Мойн | Des Moines | 
+Лансинг | Lansing | 
+Роли | Raleigh | 
+Чарлстон | Charleston | 
+Монтгомери | Montgomery | 
+Конкорд | Concord | 
+Топика | Topeka | 
+Франкфорт | Frankfort | 
+Джефферсон-Сити | Jefferson City | 
+Бойсе | Boise | 
+Хелена | Helena | 
+Довер | Dover | 
+Джэксон | Jackson | 
+Огаста | Augusta | 
+Пирр | Pierre | 
+Монтпилиер | Montpelier | 
+
+## d2r5
+text: Name a sport played with a ball
+hint: Count sports and games played with a ball (football, tennis, golf, water polo, dodgeball). Where it is a puck, a stone, a shuttlecock or a bowling or billiard ball (ice hockey, curling, badminton, bowling, pool), it does not count.
+strip: sport, game, the
+reject: billiards, pool, bowling, curling, ice hockey, badminton, petanque, paintball
+why: billiards = it is played with balls of a different kind: the prompt means a ball game
+why: pool = it is played with balls of a different kind: the prompt means a ball game
+why: bowling = a bowling ball, not a game ball
+why: curling = it uses a stone
+why: ice hockey = it uses a puck; bandy counts
+why: badminton = it uses a shuttlecock
+why: petanque = it uses metal boules
+why: paintball = players shoot paint pellets
+golden: the ball is woven from rattan and kicked over a net; in English it is called "kick volleyball"
+Футбол | Football | soccer, association football
+Баскетбол | Basketball | 
+Волейбол | Volleyball | 
+Теннис | Tennis | 
+Гандбол | Handball | 
+Настольный теннис | Table tennis | ping pong
+Регби | Rugby | rugby union, rugby league
+Бейсбол | Baseball | 
+Американский футбол | American football | gridiron
+Гольф | Golf | 
+Водное поло | Water polo | 
+Пляжный волейбол | Beach volleyball | 
+Хоккей с мячом | Bandy | 
+Хоккей на траве | Field hockey | 
+Крикет | Cricket | 
+Лапта | Lapta | 
+Вышибалы | Dodgeball | 
+Мини-футбол | Futsal | indoor football
+Сквош | Squash | 
+Пляжный футбол | Beach soccer | beach football
+Пионербол | Pioneerball | 
+Падел | Padel | 
+Поло | Polo | 
+Художественная гимнастика | Rhythmic gymnastics | 
+Софтбол | Softball | 
+Лакросс | Lacrosse | 
+Флорбол | Floorball | 
+Австралийский футбол | Australian rules football | aussie rules
+Хёрлинг | Hurling | 
+Пиклбол | Pickleball | 
+Гэльский футбол | Gaelic football | 
+Нетбол | Netball | 
+Пелота | Pelota | basque pelota
+Бочча | Boccia | 
+Пляжный теннис | Beach tennis | 
+Голбол | Goalball | 
+Квиддич | Quidditch | quadball
+Корфбол | Korfball | 
+Фистбол | Fistball | 
+Кикбол | Kickball | 
+Сепактакрау | Sepak takraw | kick volleyball
+
+## d2r6
+text: Name a painter
+note: Any country, any era
+hint: Count painters and graphic artists of any country and era, including illustrators and street artists (Banksy). Sculptors and architects only (Rodin) do not count.
+strip: painter, artist, the
+reject: rodin
+why: rodin = a sculptor, not a painter
+golden: legend says he fell in love with the actress Margarita and covered the square in front of her house with flowers; the story became the song "A Million Scarlet Roses"
+Ван Гог | Van Gogh | vincent van gogh
+Леонардо да Винчи | Leonardo da Vinci | da vinci, leonardo
+Пикассо | Picasso | pablo picasso
+Айвазовский | Aivazovsky | ivan aivazovsky, ayvazovsky
+Шишкин | Shishkin | ivan shishkin
+Малевич | Malevich | kazimir malevich
+Репин | Repin | ilya repin
+Дали | Dalí | salvador dali
+Моне | Monet | claude monet
+Микеланджело | Michelangelo | 
+Рафаэль | Raphael | raffaello
+Рембрандт | Rembrandt | 
+Левитан | Levitan | isaac levitan
+Васнецов | Vasnetsov | viktor vasnetsov
+Мунк | Munch | edvard munch
+Кандинский | Kandinsky | wassily kandinsky
+Серов | Serov | valentin serov
+Шагал | Chagall | marc chagall
+Фрида Кало | Frida Kahlo | kahlo
+Энди Уорхол | Andy Warhol | warhol
+Бэнкси | Banksy | 
+Суриков | Surikov | 
+Брюллов | Bryullov | brullov, karl bryullov
+Ренуар | Renoir | 
+Врубель | Vrubel | 
+Климт | Klimt | gustav klimt
+Рерих | Roerich | nicholas roerich
+Куинджи | Kuindzhi | 
+Дега | Degas | 
+Гоген | Gauguin | 
+Матисс | Matisse | 
+Боттичелли | Botticelli | 
+Босх | Bosch | hieronymus bosch
+Мане | Manet | 
+Сезанн | Cézanne | 
+Модильяни | Modigliani | 
+Караваджо | Caravaggio | 
+Рубенс | Rubens | 
+Саврасов | Savrasov | 
+Перов | Perov | 
+Кустодиев | Kustodiev | 
+Крамской | Kramskoy | 
+Брейгель | Bruegel | brueghel, breughel
+Дюрер | Dürer | 
+Вермеер | Vermeer | 
+Гойя | Goya | 
+Тициан | Titian | 
+Магритт | Magritte | 
+Поллок | Pollock | jackson pollock
+Верещагин | Vereshchagin | 
+Петров-Водкин | Petrov-Vodkin | 
+Поленов | Polenov | 
+Глазунов | Glazunov | ilya glazunov
+Никас Сафронов | Nikas Safronov | 
+Веласкес | Velázquez | 
+Эль Греко | El Greco | 
+Тулуз-Лотрек | Toulouse-Lautrec | 
+Нестеров | Nesterov | 
+Хокусай | Hokusai | 
+Альфонс Муха | Alphonse Mucha | mucha
+Мондриан | Mondrian | 
+Тёрнер | Turner | william turner
+Шиле | Schiele | egon schiele
+Дейнека | Deineka | 
+Серебрякова | Serebriakova | 
+Гончарова | Goncharova | 
+Билибин | Bilibin | 
+Фрэнсис Бэкон | Francis Bacon | bacon
+Хоппер | Hopper | edward hopper
+Боб Росс | Bob Ross | 
+Филонов | Filonov | 
+Баския | Basquiat | 
+Ротко | Rothko | 
+Пиросмани | Pirosmani | niko pirosmani
+Сарьян | Saryan | 
+
+## d2r7
+text: Name something with wings that is not a bird
+hint: Count anything with wings, literal or figurative, except birds: insects, bats, planes, windmills, angels, dragons, the wings of the nose, a wing of a building or a car, winged statues. Birds (crow, penguin, chicken) do not count.
+strip: the, a
+reject: bird, birds, crow, pigeon, sparrow, eagle, chicken, penguin, ostrich, parrot, swan, duck, seagull, phoenix, firebird
+why: bird = it is a bird
+why: birds = it is a bird
+why: crow = it is a bird
+why: pigeon = it is a bird
+why: sparrow = it is a bird
+why: eagle = it is a bird
+why: chicken = it is a bird
+why: penguin = it is a bird
+why: ostrich = it is a bird
+why: parrot = it is a bird
+why: swan = it is a bird
+why: duck = it is a bird
+why: seagull = it is a bird
+why: phoenix = it is a bird
+why: firebird = it is a bird
+golden: the winged statue of the goddess of victory was found in 1863 and has stood in the Louvre since 1884
+Самолёт | Airplane | aeroplane, plane, aircraft
+Бабочка | Butterfly | 
+Летучая мышь | Bat | 
+Муха | Fly | 
+Пчела | Bee | 
+Ангел | Angel | 
+Стрекоза | Dragonfly | 
+Дракон | Dragon | 
+Мельница | Windmill | mill
+Комар | Mosquito | 
+Оса | Wasp | 
+Божья коровка | Ladybird | ladybug
+Жук | Beetle | 
+Пегас | Pegasus | 
+Машина | Car | automobile
+Вертолёт | Helicopter | 
+Шмель | Bumblebee | 
+Фея | Fairy | 
+Мотылёк | Moth | 
+Купидон | Cupid | eros, amor
+Дельтаплан | Hang glider | 
+Планер | Glider | 
+Нос | Nose | wings of the nose
+Майский жук | Cockchafer | may bug
+Птеродактиль | Pterodactyl | pterosaur
+Здание | Building | wing of a building
+Саранча | Locust | 
+Кузнечик | Grasshopper | 
+Икар | Icarus | 
+Прокладка | Sanitary pad | pads with wings
+Бумажный самолётик | Paper plane | paper airplane
+Таракан | Cockroach | 
+Муравей | Ant | flying ant
+Светлячок | Firefly | 
+Грифон | Griffin | gryphon
+Демон | Demon | 
+Летучая рыба | Flying fish | 
+Ветряк | Wind turbine | 
+Red Bull | Red Bull | 
+Херувим | Cherub | seraph
+Гаргулья | Gargoyle | 
+Космический шаттл | Space Shuttle | shuttle
+Дедал | Daedalus | 
+Гарпия | Harpy | 
+Ника | Nike | nike goddess
+Цикада | Cicada | 
+Богомол | Mantis | praying mantis
+Болид Формулы-1 | Formula One car | rear wing
+Политическая партия | Political party | left wing, right wing
+Термит | Termite | 
+Ника Самофракийская | Winged Victory of Samothrace | nike of samothrace
+
+## d2c1
+text: Name something you might find under the sofa
+reject: sofa, couch
+Пыль | Dust | 
+Носки | Socks | sock
+Игрушки | Toys | toy
+Кот | Cat | 
+Монетки | Coins | coin, money
+Пульт | Remote | remote control, tv remote
+Мусор | Rubbish | trash, garbage
+Тапочки | Slippers | slipper
+Крошки | Crumbs | 
+Фантики | Sweet wrappers | wrappers, candy wrappers
+Ручка | Pen | 
+Мяч | Ball | 
+Телефон | Phone | 
+Лего | Lego | lego bricks
+Шерсть | Pet hair | fur, hair
+Резинка для волос | Hair tie | hair band, scrunchie
+Ключи | Keys | 
+Паутина | Cobweb | spider web
+Еда | Food | 
+Монстр | Monster | 
+Кольцо | Ring | 
+Конфета | Sweet | candy
+Наушники | Headphones | earphones
+Собака | Dog | 
+Коробки | Boxes | box, storage box
+Обувь | Shoes | 
+Паук | Spider | 
+Заколка | Hair clip | 
+Карандаш | Pencil | 
+Зарядка | Charger | 
+Бумажка | Scrap of paper | paper
+Печенье | Biscuit | cookie
+Таракан | Cockroach | 
+Мышь | Mouse | 
+Батарейка | Battery | 
+Книга | Book | 
+Деталь пазла | Jigsaw piece | puzzle piece
+Провод | Cable | wire
+Ребёнок | Child | kid, children
+Бабайка | Bogeyman | boogeyman
+Клад | Treasure | 
+Пробка | Bottle cap | cork
+Чек | Receipt | 
+Колпачок | Pen cap | 
+
+## d2c2
+text: Name a book people study at school
+hint: Count works of literature studied in literature lessons in Russia or other countries.
+strip: book, novel, the
+reject: textbook
+why: textbook = a work of literature is meant
+Война и мир | War and Peace | 
+Преступление и наказание | Crime and Punishment | 
+Евгений Онегин | Eugene Onegin | 
+Мёртвые души | Dead Souls | 
+Капитанская дочка | The Captain's Daughter | 
+Отцы и дети | Fathers and Sons | 
+Горе от ума | Woe from Wit | 
+Герой нашего времени | A Hero of Our Time | 
+Мастер и Маргарита | The Master and Margarita | 
+Тарас Бульба | Taras Bulba | 
+Муму | Mumu | 
+Ревизор | The Government Inspector | the inspector general
+Гроза | The Storm | 
+Слово о полку Игореве | The Tale of Igor's Campaign | 
+Обломов | Oblomov | 
+Собачье сердце | Heart of a Dog | 
+Тихий Дон | And Quiet Flows the Don | quiet flows the don
+Недоросль | The Minor | 
+Бедная Лиза | Poor Liza | 
+Шинель | The Overcoat | 
+Вишнёвый сад | The Cherry Orchard | 
+Мцыри | Mtsyri | 
+Дубровский | Dubrovsky | 
+Ромео и Джульетта | Romeo and Juliet | 
+Кому на Руси жить хорошо | Who Is Happy in Russia? | 
+Каштанка | Kashtanka | 
+Кавказский пленник | The Prisoner of the Caucasus | 
+Судьба человека | The Fate of a Man | 
+Алые паруса | Scarlet Sails | 
+Анна Каренина | Anna Karenina | 
+Гамлет | Hamlet | 
+Робинзон Крузо | Robinson Crusoe | 
+Станционный смотритель | The Stationmaster | 
+Василий Тёркин | Vasily Tyorkin | 
+Идиот | The Idiot | 
+Детство | Childhood | 
+Левша | The Left-Hander | lefty
+Повести Белкина | The Tales of Belkin | 
+Что делать? | What Is to Be Done? | 
+Сказка о рыбаке и рыбке | The Tale of the Fisherman and the Fish | 
+Уроки французского | French Lessons | 
+Убить пересмешника | To Kill a Mockingbird | 
+Букварь | Primer | abc book
+Тёмные аллеи | Dark Avenues | 
+После бала | After the Ball | 
+Записки охотника | A Sportsman's Sketches | 
+Борис Годунов | Boris Godunov | 
+Тимур и его команда | Timur and His Squad | 
+Над пропастью во ржи | The Catcher in the Rye | 
+1984 | Nineteen Eighty-Four | 1984
+Великий Гэтсби | The Great Gatsby | 
+Повелитель мух | Lord of the Flies | 
+О мышах и людях | Of Mice and Men | 
+Котлован | The Foundation Pit | 
+
+## d2c3
+text: Name something that can be soft
+Подушка | Pillow | cushion
+Игрушка | Soft toy | toy, plush toy, teddy, teddy bear
+Хлеб | Bread | 
+Диван | Sofa | couch
+Кот | Cat | kitten
+Кровать | Bed | mattress
+Одеяло | Blanket | duvet
+Масло | Butter | 
+Пух | Down | fluff
+Мех | Fur | wool
+Облако | Cloud | 
+Вата | Cotton wool | cotton
+Зефир | Marshmallow | zefir
+Сыр | Cheese | 
+Свитер | Sweater | jumper
+Кресло | Armchair | 
+Пластилин | Plasticine | play doh, playdough
+Мягкий знак | Soft sign | 
+Снег | Snow | 
+Полотенце | Towel | 
+Кожа | Skin | 
+Ковёр | Carpet | rug
+Характер | Character | personality, person
+Мебель | Upholstered furniture | soft furnishings
+Тесто | Dough | 
+Шарф | Scarf | 
+Тапочки | Slippers | 
+Ткань | Fabric | cloth
+Волосы | Hair | 
+Мороженое | Ice cream | 
+Глина | Clay | 
+Песок | Sand | 
+Трава | Grass | 
+Губы | Lips | 
+Голос | Voice | 
+Свет | Light | 
+Туалетная бумага | Toilet paper | toilet roll
+Мох | Moss | 
+Климат | Climate | winter
+Сердце | Heart | 
+Яйцо всмятку | Soft-boiled egg | egg
+Персик | Peach | 
+Щёки | Cheeks | 
+Посадка | Landing | soft landing
+Банан | Banana | 
+Авокадо | Avocado | 
+Вода | Water | soft water
+Карандаш | Pencil | 
+Мягкая сила | Soft power | 
+
+## d2c4
+text: Name a composer
+hint: Count anyone who composed music: composers of any era and genre, songwriters, film composers (Hans Zimmer), rock and jazz musicians who wrote their own music. Only performers who never composed do not count.
+strip: composer, the
+Чайковский | Tchaikovsky | pyotr tchaikovsky, peter tchaikovsky
+Моцарт | Mozart | wolfgang amadeus mozart
+Бетховен | Beethoven | ludwig van beethoven
+Бах | Bach | johann sebastian bach
+Шопен | Chopin | frederic chopin
+Вивальди | Vivaldi | antonio vivaldi
+Рахманинов | Rachmaninoff | rachmaninov, sergei rachmaninoff
+Глинка | Glinka | mikhail glinka
+Шостакович | Shostakovich | 
+Римский-Корсаков | Rimsky-Korsakov | 
+Прокофьев | Prokofiev | 
+Штраус | Strauss | johann strauss
+Мусоргский | Mussorgsky | 
+Верди | Verdi | 
+Вагнер | Wagner | 
+Ханс Циммер | Hans Zimmer | zimmer
+Гайдн | Haydn | 
+Шуберт | Schubert | 
+Лист | Liszt | franz liszt
+Стравинский | Stravinsky | 
+Бородин | Borodin | 
+Григ | Grieg | edvard grieg
+Паганини | Paganini | 
+Эннио Морриконе | Ennio Morricone | morricone
+Дунаевский | Dunayevsky | 
+Пахмутова | Pakhmutova | 
+Игорь Крутой | Igor Krutoy | krutoy
+Сальери | Salieri | 
+Свиридов | Sviridov | 
+Хачатурян | Khachaturian | 
+Шуман | Schumann | 
+Брамс | Brahms | 
+Гендель | Handel | 
+Дебюсси | Debussy | 
+Скрябин | Scriabin | 
+Людовико Эйнауди | Ludovico Einaudi | einaudi
+Раймонд Паулс | Raimonds Pauls | pauls
+Шнитке | Schnittke | 
+Россини | Rossini | 
+Пуччини | Puccini | 
+Бизе | Bizet | 
+Равель | Ravel | 
+Мендельсон | Mendelssohn | 
+Джон Уильямс | John Williams | 
+Гершвин | Gershwin | 
+Эдуард Артемьев | Eduard Artemyev | artemyev
+Таривердиев | Tariverdiev | 
+Сен-Санс | Saint-Saëns | saint saens
+Глюк | Gluck | 
+Сати | Satie | erik satie
+Глазунов | Glazunov | 
+Филип Гласс | Philip Glass | 
+Арво Пярт | Arvo Pärt | arvo part
+Губайдулина | Gubaidulina | 
+Алябьев | Alyabyev | 
+Сергей Курёхин | Sergey Kuryokhin | kuryokhin, kurekhin
+
+## d2c5
+text: Name something people eat with tea
+reject: tea, water
+Печенье | Biscuits | cookies, biscuit, cookie
+Конфеты | Sweets | candy, chocolates
+Варенье | Jam | 
+Торт | Cake | 
+Пирог | Pie | pies
+Шоколад | Chocolate | 
+Баранки | Bagels | sushki, bubliki
+Пряники | Gingerbread | pryaniki
+Мёд | Honey | 
+Бутерброд | Sandwich | 
+Пирожное | Pastry | pastries
+Сахар | Sugar | 
+Булочка | Bun | roll
+Лимон | Lemon | 
+Вафли | Waffles | wafers
+Зефир | Marshmallow | zefir
+Блины | Pancakes | blini
+Кекс | Muffin | cupcake
+Мармелад | Jelly sweets | fruit jellies
+Сгущёнка | Condensed milk | 
+Сухари | Rusks | 
+Пастила | Pastila | 
+Халва | Halva | 
+Крекеры | Crackers | 
+Сыр | Cheese | 
+Тост | Toast | 
+Круассан | Croissant | 
+Сырники | Syrniki | 
+Хлеб | Bread | 
+Сухофрукты | Dried fruit | dried apricots
+Орехи | Nuts | 
+Сконы | Scones | 
+Чак-чак | Chak-chak | 
+Пахлава | Baklava | 
+Рахат-лукум | Turkish delight | 
+Эклер | Eclair | 
+Финики | Dates | 
+Яблоко | Apple | 
+Козинак | Kozinaki | 
+
+## d2c6
+text: Name something people put off until later
+Уборка | Cleaning | tidying, housework
+Спорт | Exercise | sport, gym, workout
+Поход к врачу | Going to the doctor | doctor, dentist
+Диета | Diet | losing weight
+Работа | Work | tasks
+Домашнее задание | Homework | 
+Ремонт | Repairs | renovation, home repairs
+Учёба | Studying | study
+Мытьё посуды | Washing up | dishes, washing the dishes
+Стирка | Laundry | washing
+Звонок | Phone call | calling mum, calls
+Сон | Sleep | going to bed
+Отпуск | Holiday | vacation
+Дети | Having children | kids
+Жизнь | Life | 
+Мечты | Dreams | dream
+Изучение языка | Learning a language | learning english
+Новая жизнь | A new life | starting over, from monday
+Свадьба | Wedding | 
+Сбережения | Saving money | savings, money
+Счета | Paying bills | bills
+Чтение | Reading | books
+Серьёзный разговор | A serious talk | difficult conversation, conversation
+Бросить курить | Quitting smoking | stop smoking
+Путешествие | Travel | trip
+Вынести мусор | Taking out the rubbish | taking out the trash, rubbish, trash
+Документы | Paperwork | documents
+Решения | Decisions | decision
+Встреча с друзьями | Seeing friends | friends
+Стрижка | Haircut | hairdresser
+Глажка | Ironing | 
+Налоги | Taxes | tax return
+Покупки | Shopping | 
+Письма | Answering emails | email, emails
+Экзамены | Exams | exam
+Дедлайн | Deadline | 
+Хобби | Hobby | 
+Будильник | Alarm | snooze
+Признание в любви | Saying i love you | confession of love
+
+## d2c7
+text: Name a winter sport
+strip: sport, the
+Лыжи | Skiing | cross-country skiing, ski
+Хоккей | Ice hockey | hockey
+Фигурное катание | Figure skating | 
+Биатлон | Biathlon | 
+Сноуборд | Snowboarding | snowboard
+Коньки | Speed skating | skating, ice skating
+Горные лыжи | Alpine skiing | downhill skiing
+Бобслей | Bobsleigh | bobsled
+Керлинг | Curling | 
+Санный спорт | Luge | sledging, sledding
+Прыжки с трамплина | Ski jumping | 
+Шорт-трек | Short track | 
+Скелетон | Skeleton | 
+Фристайл | Freestyle skiing | 
+Снежки | Snowball fight | snowballs
+Хоккей с мячом | Bandy | 
+Лыжное двоеборье | Nordic combined | 
+Моржевание | Winter swimming | ice swimming
+Подлёдная рыбалка | Ice fishing | 
+Ски-альпинизм | Ski mountaineering | 
+Ездовой спорт | Sled dog racing | dog sledding
+Тюбинг | Tubing | snow tubing
+Сноукайтинг | Snowkiting | 
+Ледолазание | Ice climbing | 

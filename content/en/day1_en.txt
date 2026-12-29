@@ -1,0 +1,752 @@
+# English layer for content/days/day1.json (format: see day0_en.txt).
+
+## d1r1
+text: Name an African country
+strip: country, state, the, republic of
+reject: western sahara, sahrawi arab democratic republic, sadr, somaliland, africa, sahara
+why: western sahara = disputed territory
+why: sahrawi arab democratic republic = disputed territory
+why: sadr = disputed territory
+why: somaliland = disputed territory
+golden: on the island of Principe in 1919, Arthur Eddington's expedition observed a solar eclipse and obtained confirmation of the theory of relativity
+Египет | Egypt |
+ЮАР | South Africa | republic of south africa
+Кения | Kenya |
+Марокко | Morocco |
+Нигерия | Nigeria |
+Эфиопия | Ethiopia | abyssinia
+Танзания | Tanzania |
+Тунис | Tunisia |
+Алжир | Algeria |
+Мадагаскар | Madagascar |
+Ливия | Libya |
+Сомали | Somalia |
+Сенегал | Senegal |
+Гана | Ghana |
+Камерун | Cameroon |
+Республика Конго | Republic of the Congo | congo brazzaville, congo-brazzaville, congo
+Зимбабве | Zimbabwe | rhodesia
+Ангола | Angola |
+Судан | Sudan |
+Уганда | Uganda |
+Мали | Mali |
+Чад | Chad |
+Нигер | Niger |
+Намибия | Namibia |
+Сейшелы | Seychelles | the seychelles
+Замбия | Zambia |
+Мозамбик | Mozambique |
+Ботсвана | Botswana |
+Кот-д'Ивуар | Ivory Coast | cote d'ivoire, cote divoire, côte d'ivoire
+Гвинея | Guinea | guinea conakry
+ДР Конго | DR Congo | democratic republic of the congo, drc, dr congo, congo kinshasa, congo-kinshasa, zaire
+Руанда | Rwanda |
+Маврикий | Mauritius |
+Габон | Gabon |
+Либерия | Liberia |
+Того | Togo |
+Бенин | Benin | dahomey
+Сьерра-Леоне | Sierra Leone |
+Буркина-Фасо | Burkina Faso | burkina
+Мавритания | Mauritania |
+Эритрея | Eritrea |
+Южный Судан | South Sudan |
+Малави | Malawi |
+Бурунди | Burundi |
+Центральноафриканская Республика | Central African Republic | car
+Гамбия | The Gambia | gambia
+Джибути | Djibouti |
+Лесото | Lesotho |
+Гвинея-Бисау | Guinea-Bissau | guinea bissau
+Экваториальная Гвинея | Equatorial Guinea |
+Кабо-Верде | Cape Verde | cabo verde, cape verde islands
+Эсватини | Eswatini | swaziland
+Коморы | Comoros | the comoros, comoro islands
+Сан-Томе и Принсипи | Sao Tome and Principe | sao tome, são tomé and príncipe
+
+## d1r2
+text: Name a word that came into Russian from Japanese
+note: Any word of Japanese origin used in Russian
+hint: Count words of Japanese origin used in Russian (sushi, tsunami, karate, anime, etc.) in any form. Do not count "rolls": the word is English.
+strip: word, the
+reject: rolls, roll, sushi roll, poke, ketchup, tea
+why: rolls = the word is English
+why: roll = the word is English
+golden: in the USSR this fish was sold in tins as "iwashi herring", although it is a Far Eastern sardine; the name comes from the Japanese 鰯 "sardine"
+Суши | Sushi |
+Самурай | Samurai |
+Карате | Karate |
+Цунами | Tsunami |
+Аниме | Anime |
+Ниндзя | Ninja |
+Гейша | Geisha |
+Кимоно | Kimono |
+Сакура | Sakura | cherry blossom, cherry blossoms
+Камикадзе | Kamikaze |
+Харакири | Harakiri | seppuku, hara-kiri, hara kiri
+Оригами | Origami |
+Манга | Manga |
+Дзюдо | Judo |
+Караоке | Karaoke |
+Судоку | Sudoku |
+Васаби | Wasabi |
+Сумо | Sumo |
+Тамагочи | Tamagotchi | tamagochi
+Саке | Sake | saki
+Хокку | Haiku | hokku
+Сашими | Sashimi |
+Рамен | Ramen |
+Икебана | Ikebana |
+Бонсай | Bonsai |
+Татами | Tatami |
+Айкидо | Aikido |
+Сэнсэй | Sensei |
+Сёгун | Shogun |
+Якудза | Yakuza |
+Катана | Katana |
+Джиу-джитсу | Jujutsu | jiu-jitsu, jiu jitsu, ju-jitsu, jujitsu, jiujitsu
+Мисо | Miso |
+Эмодзи | Emoji |
+Дзен | Zen |
+Темпура | Tempura |
+Кабуки | Kabuki |
+Тофу | Tofu |
+Нори | Nori |
+Сюрикен | Shuriken | throwing star
+Каваи | Kawaii | kawai
+Кендо | Kendo |
+Ронин | Ronin |
+Умами | Umami |
+Бэнто | Bento | bento box
+Футон | Futon |
+Нэцкэ | Netsuke |
+Иваси | Iwashi | ivasi, iwashi herring, ivasi herring
+Дайкон | Daikon |
+Цуба | Tsuba |
+Кайдзю | Kaiju |
+Кайдзен | Kaizen |
+Сёги | Shogi |
+Пачинко | Pachinko |
+Юдзу | Yuzu |
+Ваби-саби | Wabi-sabi | wabi sabi
+
+## d1r3
+text: Name a superhero or superheroine
+note: From any universe
+hint: Count superheroes and superheroines from any universe (Marvel, DC, anime, Russian comics and films), including antiheroes such as Venom and Deadpool. Do not count villains (Joker, Thanos).
+strip: superhero, superheroine, hero, heroine, the
+reject: joker, thanos, lex luthor, harry potter
+golden: a Marvel heroine (Squirrel Girl): in her very first comic she beat Doctor Doom, and later she defeated Thanos too
+Человек-паук | Spider-Man | spiderman, spider man, peter parker
+Бэтмен | Batman | bruce wayne
+Супермен | Superman | clark kent
+Железный человек | Iron Man | ironman, tony stark
+Халк | Hulk | the hulk, bruce banner
+Капитан Америка | Captain America | steve rogers, cap
+Тор | Thor |
+Чудо-женщина | Wonder Woman | diana prince
+Росомаха | Wolverine | logan
+Флэш | The Flash | flash
+Дэдпул | Deadpool |
+Аквамен | Aquaman |
+Чёрная вдова | Black Widow |
+Чёрная пантера | Black Panther |
+Доктор Стрэндж | Doctor Strange | dr strange, dr. strange
+Женщина-кошка | Catwoman | cat woman
+Человек-муравей | Ant-Man | antman, ant man
+Капитан Марвел | Captain Marvel | carol danvers
+Алая ведьма | Scarlet Witch | wanda maximoff
+Чёрный Плащ | Darkwing Duck | black cloak
+Зелёный Фонарь | Green Lantern |
+Робин | Robin |
+Соколиный глаз | Hawkeye | hawk-eye, hawk eye
+Сорвиголова | Daredevil |
+Майор Гром | Major Grom | major thunder, thunder
+Грут | Groot |
+Супергёрл | Supergirl | super girl
+Веном | Venom |
+Хеллбой | Hellboy |
+Сейлор Мун | Sailor Moon |
+Шазам | Shazam | captain marvel dc
+Циклоп | Cyclops |
+Шторм | Storm | ororo munroe
+Зелёная стрела | Green Arrow |
+Сокол | Falcon | the falcon
+Вижн | Vision | the vision
+Звёздный Лорд | Star-Lord | star lord, starlord
+Каратель | The Punisher | punisher
+Блэйд | Blade |
+Призрачный гонщик | Ghost Rider |
+Мисс Марвел | Ms. Marvel | ms marvel, miss marvel, kamala khan
+Джин Грей | Jean Grey | phoenix
+Профессор Икс | Professor X | professor xavier, charles xavier
+Зимний солдат | Winter Soldier | the winter soldier, bucky barnes
+Человек-факел | Human Torch | the human torch, johnny storm
+Ракета | Rocket Raccoon | rocket
+Гамора | Gamora |
+Киборг | Cyborg |
+Спаун | Spawn |
+Майлз Моралес | Miles Morales |
+Мистер Исключительный | Mr. Incredible | mr incredible, mister incredible
+Бэтгёрл | Batgirl | bat girl
+Мистер Фантастик | Mr. Fantastic | mr fantastic, mister fantastic, reed richards
+Невидимая леди | Invisible Woman | invisible girl, sue storm
+Существо | The Thing | thing, ben grimm
+Бэтвумен | Batwoman | bat woman
+Девушка-белка | Squirrel Girl | squirrel-girl, doreen green
+
+## d1r4
+text: Name a cheese
+note: A variety or type
+hint: Count varieties and types of cheese (mozzarella, processed, goat, blue cheese), including Soviet and Russian names (Rossiysky, Poshekhonsky, Druzhba).
+strip: cheese, type of, kind of, the
+reject: cottage cheese, syrniki, sour cream, butter, tofu
+golden: a French goat's cheese with a rye straw run through it: the straw holds the cheese's shape and ventilates it
+Моцарелла | Mozzarella | mozarella
+Пармезан | Parmesan | parmigiano, parmigiano reggiano, parmigiano-reggiano
+Российский | Rossiysky | russian cheese, rossiiskiy
+Гауда | Gouda |
+Чеддер | Cheddar |
+Камамбер | Camembert |
+Бри | Brie |
+Дор блю | Dorblu | dor blue, danablu, dolce blue
+Фета | Feta |
+Сулугуни | Suluguni |
+Маасдам | Maasdam | maasdamer, leerdammer
+Рокфор | Roquefort |
+Брынза | Brynza | bryndza
+Адыгейский | Adyghe cheese | adygei, adyghe, adygea cheese, adygeysky
+Голландский | Dutch cheese | dutch
+Эдам | Edam |
+Горгонзола | Gorgonzola |
+Рикотта | Ricotta |
+Маскарпоне | Mascarpone |
+Плавленый | Processed cheese | processed, cream cheese spread, cheese spread, american cheese, plavlenyi
+Сыр с плесенью | Blue cheese | mold cheese, mould cheese, moldy cheese, mouldy cheese, bleu cheese
+Тильзитер | Tilsiter | tilsit, tilsit cheese
+Костромской | Kostromskoy | kostroma cheese, kostromskoi
+Сливочный | Creamy cheese | cream cheese, smetannyi, slivochnyi
+Косичка | Braided cheese | string cheese, kosichka
+Пошехонский | Poshekhonsky | poshekhonskiy, poshekhonskoi
+Советский | Sovetsky | soviet cheese, sovetskiy
+Ламбер | Lamber | lambert
+Творожный | Curd cheese | creamy curd cheese, quark
+Филадельфия | Philadelphia | philly, philadelphia cream cheese
+Эмменталь | Emmental | emmentaler, swiss, swiss cheese
+Козий | Goat cheese | goat's cheese, goats cheese, chevre
+Чечил | Chechil | string cheese chechil
+Буррата | Burrata |
+Халлуми | Halloumi | haloumi, halloumy
+Пекорино | Pecorino | pecorino romano
+Грюйер | Gruyere | gruyère
+Копчёный | Smoked cheese | smoked
+Дружба | Druzhba | friendship cheese
+Радамер | Rademer | radamer
+Гран Падано | Grana Padano | gran padano
+Манчего | Manchego |
+Раклет | Raclette |
+Имеретинский | Imeretian cheese | imeretian, imeruli
+Качотта | Cacciotta | caciotta, kachotta
+Страчателла | Stracciatella | stracchino
+Скаморца | Scamorza | scamorza affumicata
+Проволоне | Provolone |
+Стилтон | Stilton |
+Джугас | Jugas | dzhugas
+Панир | Paneer | panir
+Осетинский | Ossetian cheese | ossetian
+Таледжо | Taleggio |
+Конте | Comte | comté
+Мюнстер | Munster | muenster
+Лимбургер | Limburger |
+Хаварти | Havarti |
+Чанах | Chanakh | chanakh cheese
+Мимолет | Mimolette |
+Реблошон | Reblochon |
+Бофор | Beaufort |
+Валансе | Valencay | valençay
+Сент-Мор | Sainte-Maure | sainte maure, saint-maure, sainte-maure de touraine
+Касу марцу | Casu Marzu | casu martzu, maggot cheese
+
+## d1r5
+text: Name something that can be striped
+hint: Count anything that can have a striped colouring or pattern: animals, clothes, objects, food. Count "life" (life is striped: a black stripe and a white one).
+golden: it has zebra-like stripes on its legs, and the okapi's closest relative is the giraffe
+Зебра | Zebra |
+Тигр | Tiger |
+Тельняшка | Telnyashka | sailor shirt, striped sailor shirt, breton shirt, breton top, sailor's striped shirt
+Полотенце | Towel | towels, striped towel
+Дорожная разметка | Road markings | road marking, markings, road, lane markings
+Арбуз | Watermelon |
+Пешеходный переход | Zebra crossing | crosswalk, pedestrian crossing, pedestrian crosswalk
+Кот | Cat | striped cat, tabby, tabby cat, kitten
+Оса | Wasp |
+Матрас | Mattress |
+Жизнь | Life | black stripe, white stripe, zebra of life
+Пчела | Bee | honeybee, honey bee
+Бурундук | Chipmunk |
+Носки | Socks | sock
+Шлагбаум | Barrier gate | boom barrier, level crossing barrier, railway barrier, gate barrier, barrier
+Футболка | T-shirt | tshirt, t shirt, tee, shirt
+Скунс | Skunk |
+Шарф | Scarf |
+Флаг | Flag |
+Рубашка | Shirt |
+Окунь | Perch |
+Колорадский жук | Colorado beetle | colorado potato beetle
+Енот | Raccoon | racoon
+Шмель | Bumblebee | bumble bee
+Сало | Salo | bacon fat, pork fat, streaky lard
+Обои | Wallpaper |
+Пижама | Pyjamas | pajamas, pyjama, pajama
+Свитер | Sweater | jumper, pullover
+Штаны | Trousers | pants, slacks
+Костюм | Suit |
+Галстук | Tie | necktie
+Дыня | Melon |
+Кабачок | Zucchini | courgette, marrow
+Змея | Snake |
+Маяк | Lighthouse |
+Леденец | Candy cane | lollipop, peppermint stick
+Радуга | Rainbow |
+Бекон | Bacon |
+Шапка | Hat | beanie, cap
+Зонт | Umbrella | brolly
+Зубная паста | Toothpaste | striped toothpaste
+Жезл | Traffic baton | police baton, police wand, traffic wand, baton
+Гиена | Hyena | striped hyena
+Юпитер | Jupiter |
+Дорожный конус | Traffic cone | road cone, cone
+Шатёр | Tent | marquee, circus tent
+Агат | Agate |
+Окапи | Okapi |
+
+## d1r6
+text: Name a Nobel Prize laureate in Literature
+hint: Count only Nobel Prize in Literature laureates (1901-2025), including those who declined (Sartre) and those whom the authorities forced to decline (Pasternak). Leo Tolstoy did not receive the prize.
+strip: writer, poet, author, novelist, laureate, nobel
+reject: leo tolstoy, lev tolstoy, tolstoy, chekhov, anton chekhov, nabokov, vladimir nabokov, dostoevsky, dostoyevsky, fyodor dostoevsky, gorky, maxim gorky, murakami, haruki murakami, coelho, paulo coelho, akhmatova, anna akhmatova, pushkin, alexander pushkin
+why: leo tolstoy = nominated but never received the prize
+why: lev tolstoy = nominated but never received the prize
+why: tolstoy = nominated but never received the prize
+golden: a Chilean poet, 1945 laureate; she took her pen name in honour of the Provençal poet Frédéric Mistral, who also won the Nobel Prize, in 1904
+Бунин | Ivan Bunin | bunin
+Пастернак | Boris Pasternak | pasternak
+Шолохов | Mikhail Sholokhov | sholokhov
+Солженицын | Aleksandr Solzhenitsyn | solzhenitsyn, alexander solzhenitsyn, solzhenitzin
+Бродский | Joseph Brodsky | brodsky, iosif brodsky, joseph brodski
+Хемингуэй | Ernest Hemingway | hemingway
+Алексиевич | Svetlana Alexievich | alexievich, alexiyevich, aleksievich, svetlana aleksievich
+Маркес | Gabriel Garcia Marquez | marquez, garcia marquez, gabo, gabriel garcía márquez
+Камю | Albert Camus | camus
+Киплинг | Rudyard Kipling | kipling
+Фолкнер | William Faulkner | faulkner
+Стейнбек | John Steinbeck | steinbeck
+Томас Манн | Thomas Mann | mann
+Бернард Шоу | George Bernard Shaw | bernard shaw, shaw, g.b. shaw, gb shaw
+Исигуро | Kazuo Ishiguro | ishiguro
+Боб Дилан | Bob Dylan | dylan
+Гессе | Hermann Hesse | hesse
+Сартр | Jean-Paul Sartre | sartre, jean paul sartre
+Тагор | Rabindranath Tagore | tagore
+Неруда | Pablo Neruda | neruda
+Памук | Orhan Pamuk | pamuk
+Черчилль | Winston Churchill | churchill
+Элиот | T. S. Eliot | eliot, ts eliot, t.s. eliot, thomas stearns eliot
+Гамсун | Knut Hamsun | hamsun
+Беккет | Samuel Beckett | beckett
+Голдинг | William Golding | golding
+Голсуорси | John Galsworthy | galsworthy
+Токарчук | Olga Tokarczuk | tokarczuk
+Йейтс | W. B. Yeats | yeats, wb yeats, w.b. yeats, william butler yeats
+Метерлинк | Maurice Maeterlinck | maeterlinck
+Кавабата | Yasunari Kawabata | kawabata
+Сенкевич | Henryk Sienkiewicz | sienkiewicz
+Ромен Роллан | Romain Rolland | rolland
+Хан Ган | Han Kang | hankang
+Пиранделло | Luigi Pirandello | pirandello
+Эрно | Annie Ernaux | ernaux
+Фоссе | Jon Fosse | fosse
+Оэ | Kenzaburo Oe | oe, kenzaburō ōe
+Мо Янь | Mo Yan |
+Синклер Льюис | Sinclair Lewis |
+Юджин О'Нил | Eugene O'Neill | oneill, o'neill
+Пёрл Бак | Pearl S. Buck | pearl buck, buck
+Андре Жид | Andre Gide | gide, andré gide
+Анатоль Франс | Anatole France |
+Бертран Рассел | Bertrand Russell | russell
+Сарамаго | Jose Saramago | saramago, josé saramago
+Гюнтер Грасс | Gunter Grass | grass, günter grass, guenter grass
+Кутзее | J. M. Coetzee | coetzee, jm coetzee, j.m. coetzee, john maxwell coetzee
+Пинтер | Harold Pinter | pinter
+Дорис Лессинг | Doris Lessing | lessing
+Варгас Льоса | Mario Vargas Llosa | vargas llosa, llosa
+Генрих Бёлль | Heinrich Boll | boll, böll, heinrich böll, heinrich boell
+Тони Моррисон | Toni Morrison | morrison
+Сельма Лагерлёф | Selma Lagerlof | lagerlof, selma lagerlöf, lagerlöf
+Моммзен | Theodor Mommsen | mommsen
+Гауптман | Gerhart Hauptmann | hauptmann
+Габриэла Мистраль | Gabriela Mistral |
+Чеслав Милош | Czeslaw Milosz | milosz, czesław miłosz
+Вислава Шимборская | Wislawa Szymborska | szymborska, wisława szymborska
+Иво Андрич | Ivo Andric | andric, ivo andrić
+Октавио Пас | Octavio Paz | paz
+Нагиб Махфуз | Naguib Mahfouz | mahfouz, najib mahfuz
+Квазимодо | Salvatore Quasimodo | quasimodo
+Элис Манро | Alice Munro | munro
+Модиано | Patrick Modiano | modiano
+Сол Беллоу | Saul Bellow | bellow
+Найпол | V. S. Naipaul | naipaul, vs naipaul, v.s. naipaul
+Бьёрнсон | Bjornstjerne Bjornson | bjornson, björnson, bjørnstjerne bjørnson
+Сюлли-Прюдом | Sully Prudhomme | prudhomme, sully-prudhomme
+Херта Мюллер | Herta Muller | muller, müller, herta müller
+Транстрёмер | Tomas Transtromer | transtromer, tranströmer, tomas tranströmer
+Канетти | Elias Canetti | canetti
+Шеймус Хини | Seamus Heaney | heaney
+Дарио Фо | Dario Fo |
+Эльфрида Елинек | Elfriede Jelinek | jelinek
+Краснахоркаи | Laszlo Krasznahorkai | krasznahorkai, lászló krasznahorkai
+Гао Синцзянь | Gao Xingjian |
+Дерек Уолкотт | Derek Walcott | walcott
+Монтале | Eugenio Montale | montale
+Фредерик Мистраль | Frederic Mistral | frédéric mistral
+Патрик Уайт | Patrick White |
+
+## d1r7
+text: Name a river in Russia
+strip: river, the, r
+reject: amazon, nile, danube, mississippi, thames, baikal, lake baikal, ladoga, lake ladoga
+golden: in spring, backed up by the Vologda and Lezha rivers, it flows backwards into Lake Kubenskoye; at Veliky Ustyug it joins the Yug to form the Northern Dvina
+Волга | Volga |
+Обь | Ob | the ob, ob river
+Енисей | Yenisei | yenisey, yenisej
+Лена | Lena |
+Дон | Don |
+Амур | Amur |
+Ока | Oka |
+Нева | Neva |
+Кама | Kama |
+Иртыш | Irtysh |
+Ангара | Angara |
+Москва-река | Moskva River | moskva, moscow river
+Урал | Ural | ural river
+Северная Двина | Northern Dvina | dvina, north dvina, severnaya dvina, northern dvina river
+Колыма | Kolyma |
+Печора | Pechora |
+Кубань | Kuban |
+Днепр | Dnieper | dnepr, dnipro
+Волхов | Volkhov |
+Тобол | Tobol |
+Томь | Tom |
+Катунь | Katun |
+Терек | Terek |
+Вятка | Vyatka |
+Белая | Belaya | white river, belaya river, agidel, ağıdel
+Чусовая | Chusovaya |
+Онега | Onega |
+Клязьма | Klyazma |
+Яуза | Yauza |
+Селенга | Selenga | selenge
+Ишим | Ishim |
+Яна | Yana |
+Индигирка | Indigirka |
+Вилюй | Vilyuy | vilyui, viliui
+Алдан | Aldan |
+Витим | Vitim |
+Бия | Biya |
+Свирь | Svir |
+Западная Двина | Western Dvina | daugava, west dvina, zapadnaya dvina
+Десна | Desna |
+Хопёр | Khopyor | khoper, hopyor, hoper
+Сура | Sura |
+Самара | Samara |
+Уфа | Ufa |
+Зея | Zeya |
+Уссури | Ussuri |
+Камчатка | Kamchatka |
+Исеть | Iset |
+Нижняя Тунгуска | Lower Tunguska | nizhnyaya tunguska
+Подкаменная Тунгуска | Stony Tunguska | podkamennaya tunguska
+Неглинная | Neglinnaya | neglinka
+Ветлуга | Vetluga |
+Мезень | Mezen |
+Нарва | Narva |
+Сейм | Seym | seim
+Медведица | Medveditsa |
+Унжа | Unzha |
+Истра | Istra |
+Угра | Ugra |
+Шексна | Sheksna |
+Чулым | Chulym |
+Тура | Tura |
+Хатанга | Khatanga |
+Баргузин | Barguzin |
+Шилка | Shilka |
+Аргунь | Argun |
+Бурея | Bureya |
+Анадырь | Anadyr |
+Охота | Okhota |
+Миасс | Miass |
+Сухона | Sukhona |
+Мста | Msta |
+Молога | Mologa |
+Цна | Tsna |
+Таз | Taz |
+Надым | Nadym |
+Оленёк | Olenyok | olenek
+Пинега | Pinega |
+Сунжа | Sunzha |
+Иж | Izh |
+Ловать | Lovat |
+Протва | Protva |
+Тавда | Tavda |
+Пур | Pur |
+Анабар | Anabar |
+Вага | Vaga |
+Сал | Sal |
+Миус | Mius |
+Сетунь | Setun |
+
+## d1c1
+text: Name something people do when they can't fall asleep
+Считают овец | Count sheep | counting sheep, sheep, count sheeps
+Считают до ста | Count to a hundred | count to 100, count to a thousand
+Смотрят в потолок | Stare at the ceiling | look at the ceiling, staring at the ceiling, ceiling
+Молятся | Pray | praying, prayer
+Сидят в телефоне | Scroll on their phone | scrolling on phone, use phone, look at phone, phone, scroll social media, social media
+Читают | Read | reading, read a book, book
+Пьют тёплое молоко | Drink warm milk | warm milk, milk, drinking warm milk
+Ворочаются | Toss and turn | tossing and turning, toss and turn, roll around, turn over
+Пьют снотворное | Take sleeping pills | sleeping pills, melatonin, take melatonin, sleeping tablets, valerian
+Смотрят сериал | Watch TV | watch a series, tv, television, watch a show, netflix, watch a movie
+Слушают музыку | Listen to music | music, white noise, podcast, listen to a podcast
+Едят | Eat | have a snack, snack, go to the fridge, raid the fridge
+Пьют чай | Drink tea | tea, chamomile tea, herbal tea
+Медитируют | Meditate | meditation, meditating
+Думают | Think | overthink, overthinking, thinking, ruminate
+Дышат | Breathing exercises | breathe, deep breathing, breathing, breathwork
+Проветривают комнату | Air out the room | open a window, open the window, ventilate, ventilate the room, fresh air
+Принимают ванну | Take a bath | bath, shower, take a shower, warm bath, hot bath
+Лежат с закрытыми глазами | Lie with eyes closed | close eyes, close their eyes, lie there, lie in bed, eyes closed
+Переворачивают подушку | Flip the pillow | flip pillow, turn the pillow, fluff the pillow, adjust pillow, pillow
+Мечтают | Daydream | dream, fantasize, fantasise, daydreaming
+Встают | Get up | walk around, pace, go for a walk, walk, get out of bed, stand up
+Работают | Work | working
+Курят | Smoke | smoking, cigarette, smoke a cigarette
+Пьют алкоголь | Drink alcohol | alcohol, drink wine, wine, have a drink, drink, whiskey, brandy
+Занимаются спортом | Exercise | work out, workout, do exercise, push-ups, pushups, yoga
+
+## d1c2
+text: Name a reason people are late for work
+strip: reason, the
+Проспал | Overslept | oversleep, slept in, sleep in, overslept again, sleeping in
+Пробки | Traffic | traffic jam, traffic jams, stuck in traffic, congestion, heavy traffic
+Будильник не зазвонил | Alarm didn't ring | alarm did not go off, alarm didn't go off, alarm failure, alarm clock, didn't hear the alarm, no alarm, alarm
+Транспорт задержался | Delayed bus | bus delayed, bus was late, late bus, bus, public transport, transport delays
+Метро встало | Subway breakdown | subway delay, metro down, metro delays, subway, metro, tube delays, tube, underground
+Электричка | Commuter train | train delay, delayed train, train cancelled, train canceled, train, train late
+Погода | Weather | snow, rain, ice, bad weather, storm, snowfall
+Долго собирался | Took too long to get ready | getting ready, took long to get ready, slow morning, getting dressed, makeup
+Сломалась машина | Car broke down | car trouble, car breakdown, car wouldn't start, car didn't start, flat tire, flat tyre, breakdown
+Авария | Accident | car accident, crash, car crash, road accident
+Дети | Kids | children, school run, dropping off kids, child, kid, daycare, nursery
+Забыл что-то дома | Forgot something at home | forgot keys, forgot phone, went back home, forgot wallet, forgot my phone
+Поздно лёг | Went to bed late | stayed up late, late night, up late, didn't sleep well, insomnia, bad sleep
+Лень | Laziness | lazy, didn't want to go, didn't feel like it, lazy morning
+Заболел | Got sick | sick, ill, illness, felt unwell, doctor, doctor's appointment, feeling sick
+Застрял в лифте | Stuck in the elevator | elevator, lift, stuck in the lift, elevator broke down, lift broke down
+Потерял ключи | Lost keys | lost my keys, lost the keys, keys, can't find keys
+Семейные обстоятельства | Family reasons | family, family emergency, family issues, personal reasons
+Выгуливал собаку | Walking the dog | dog, walked the dog, dog walk, pet, cat, pet issues
+Искал вещи | Looking for things | couldn't find things, lost something, can't find clothes, searching for stuff, couldn't find clothes
+Такси | Taxi | cab, taxi was late, taxi delayed, uber, ride share
+Ремонт дороги | Road works | roadworks, road construction, road closure, road closed, construction, detour
+Телефон сел | Phone died | dead phone, phone battery died, phone dead, phone out of battery, phone battery
+Кофе | Coffee | coffee line, coffee queue, stopped for coffee, breakfast, coffee run
+Развели мосты | Bridges raised | bridges up, drawbridges, drawbridge, bridges opened, bridges
+Очередь | Queue | line, long queue, waiting in line, waiting in queue
+
+## d1c3
+text: Name something found in almost every bathroom
+Зубная щётка | Toothbrush | tooth brush, toothbrushes
+Мыло | Soap | hand soap, liquid soap, bar of soap
+Полотенце | Towel | towels, bath towel
+Зеркало | Mirror |
+Шампунь | Shampoo |
+Зубная паста | Toothpaste | tooth paste
+Ванна | Bathtub | bath, tub, bath tub
+Душ | Shower | shower head, showerhead
+Мочалка | Loofah | sponge, washcloth, bath sponge, scrubber, loofa
+Раковина | Sink | washbasin, wash basin, basin
+Гель для душа | Shower gel | body wash, bodywash
+Кран | Faucet | tap, taps, mixer tap, faucets
+Унитаз | Toilet | loo, toilet bowl, wc
+Стиральная машина | Washing machine | washer, washing machines
+Туалетная бумага | Toilet paper | toilet roll, loo roll, tp
+Коврик | Bath mat | mat, rug, bathmat, bath rug
+Корзина для белья | Laundry basket | laundry hamper, hamper, dirty laundry, laundry bin
+Расчёска | Hairbrush | comb, brush, hair brush
+Бритва | Razor | shaver, shaving razor
+Фен | Hair dryer | hairdryer, blow dryer, hair drier, blow-dryer
+Крем | Cream | lotion, moisturizer, moisturiser, body lotion, face cream
+Шторка | Shower curtain | curtain
+Плитка | Tiles | tile, bathroom tiles
+Полка | Shelf | shelves, cabinet, bathroom cabinet, shelving
+Халат | Bathrobe | robe, dressing gown
+Крючок | Hook | towel hook, hooks, hanger, towel rail, towel rack
+Порошок | Washing powder | detergent, laundry detergent, laundry powder, washing detergent
+Мыльница | Soap dish | soap holder, soap tray
+Ватные палочки | Cotton buds | q-tips, qtips, cotton swabs, cotton swab, q tips
+Освежитель | Air freshener | freshener, room freshener, air freshner
+Ёршик | Toilet brush | bowl brush, toilet scrubber
+Свет | Light | lamp, bulb, light bulb, lighting
+Тапочки | Slippers | slipper, flip flops
+
+## d1c4
+text: Name a pancake filling
+strip: filling, the, with, pancakes with
+Творог | Cottage cheese | curd, curd cheese, quark, farmer's cheese, ricotta, with cottage cheese
+Мясо | Meat | minced meat, ground meat, mince, ground beef, beef, meat filling
+Сгущёнка | Condensed milk | sweetened condensed milk, condensed
+Варенье | Jam | jelly, preserves, fruit jam, marmalade, jam or jelly
+Икра | Caviar | red caviar, black caviar, roe, fish roe
+Мёд | Honey |
+Сметана | Sour cream | smetana, soured cream, creme fraiche
+Красная рыба | Salmon | red fish, smoked salmon, trout, lox
+Сыр | Cheese |
+Ветчина | Ham | ham and cheese
+Курица | Chicken | chicken filling
+Грибы | Mushrooms | mushroom
+Шоколад | Chocolate | nutella, chocolate spread, chocolate sauce, hazelnut spread
+Сливочное масло | Butter |
+Печень | Liver | chicken liver, liver filling
+Яблоки | Apples | apple, apple filling, stewed apples, apple and cinnamon
+Капуста | Cabbage | sauerkraut
+Банан | Banana | bananas
+Ягоды | Berries | berry, fruit, fruits, blueberries, raspberries
+Клубника | Strawberry | strawberries
+Яйцо с луком | Egg and onion | egg and green onion, eggs and onion, egg, eggs, egg and scallion
+Картошка | Potato | potatoes, mashed potato, mashed potatoes
+Сахар | Sugar | sugar and lemon, lemon and sugar
+Рис с яйцом | Rice and egg | rice, egg and rice, rice with egg
+Крабовые палочки | Crab sticks | imitation crab, surimi, crab, crab meat, crabsticks
+
+## d1c5
+text: Name something green
+Трава | Grass | lawn, turf
+Огурец | Cucumber | cucumbers, pickle, gherkin
+Лайм | Lime | limes
+Капуста | Cabbage | cabbages
+Ёлка | Christmas tree | fir tree, fir, spruce, pine, pine tree, evergreen, xmas tree, tree
+Листья | Leaves | leaf, foliage
+Лягушка | Frog | toad, tree frog
+Яблоко | Apple | green apple
+Крокодил | Crocodile | crocodile gena, alligator, croc
+Светофор | Traffic light | green light, go signal, stoplight, traffic lights
+Доллар | Dollar | money, dollars, dollar bill, us dollar, cash
+Горошек | Peas | green peas, pea, green pea
+Зелень | Herbs | greens, dill, parsley, fresh herbs, coriander, cilantro
+Лук | Green onion | scallion, spring onion, scallions, chives
+Киви | Kiwi | kiwi fruit, kiwifruit
+Авокадо | Avocado |
+Кузнечик | Grasshopper | cricket
+Салат | Lettuce | salad, salad leaves
+Лес | Forest | woods, woodland, jungle
+Изумруд | Emerald |
+Кабачок | Zucchini | courgette, marrow
+Кактус | Cactus | cacti
+Зелёнка | Brilliant green | zelenka, antiseptic, antiseptic green
+Брокколи | Broccoli |
+Мох | Moss |
+Шрек | Shrek |
+Халк | Hulk | the hulk, incredible hulk
+Перец | Green pepper | pepper, bell pepper, capsicum, green bell pepper
+Виноград | Grapes | grape, green grapes
+Гусеница | Caterpillar |
+Ящерица | Lizard | gecko, iguana
+Зелёный чай | Green tea | matcha
+Малахит | Malachite |
+Оливки | Olives | olive
+Попугай | Parrot | budgie, budgerigar, parakeet
+Змея | Snake | green snake, serpent
+Бутылка | Bottle | glass bottle, green bottle, wine bottle
+Шпинат | Spinach |
+
+## d1c6
+text: Name an animal associated with winter
+strip: animal, the
+reject: snowman, santa claus, santa, father frost, ded moroz
+Белый медведь | Polar bear | white bear, polar bears, umka
+Пингвин | Penguin | penguins
+Заяц | Hare | rabbit, snow hare, snowshoe hare, arctic hare, white hare, bunny
+Северный олень | Reindeer | caribou, deer, rudolph, reindeers, rein deer
+Снегирь | Bullfinch | bullfinches, bull finch
+Медведь | Brown bear | bear, grizzly, bears, hibernating bear
+Волк | Wolf | wolves, grey wolf, gray wolf
+Песец | Arctic fox | polar fox, white fox
+Лиса | Fox | red fox, foxes
+Белка | Squirrel |
+Морж | Walrus |
+Синица | Tit | great tit, titmouse, chickadee, blue tit
+Полярная сова | Snowy owl | arctic owl, polar owl, owl, white owl
+Тюлень | Seal | seals
+Снежный барс | Snow leopard | irbis, leopard, snow panther
+Хаски | Husky | sled dog, sled dogs, siberian husky, dog, huskies, malamute
+Лось | Moose | elk
+Лошадь | Horse | troika, horses
+Амурский тигр | Siberian tiger | amur tiger, tiger, siberian tigers
+Рысь | Lynx | bobcat
+Горностай | Ermine | stoat, weasel
+Ёж | Hedgehog | hedgehogs
+Мамонт | Mammoth | woolly mammoth, wooly mammoth
+Ворона | Crow | raven, hooded crow, crows
+Соболь | Sable | marten
+Овцебык | Musk ox | muskox, musk-ox
+Як | Yak |
+Лемминг | Lemming |
+
+## d1c7
+text: Name a country people dream of visiting
+strip: country, the
+Япония | Japan |
+Италия | Italy |
+Франция | France | paris
+США | USA | united states, us, america, united states of america, the us, the states, new york
+Таиланд | Thailand |
+Мальдивы | Maldives | the maldives
+Испания | Spain |
+Китай | China |
+Греция | Greece |
+Великобритания | United Kingdom | uk, britain, great britain, england, london, gb
+Турция | Turkey | turkiye, türkiye
+ОАЭ | UAE | united arab emirates, emirates, dubai, the uae
+Индонезия | Indonesia | bali
+Египет | Egypt |
+Индия | India |
+Австралия | Australia |
+Южная Корея | South Korea | korea, republic of korea
+Канада | Canada |
+Германия | Germany |
+Швейцария | Switzerland |
+Грузия | Georgia | georgia country
+Норвегия | Norway |
+Исландия | Iceland |
+Куба | Cuba |
+Бразилия | Brazil |
+Вьетнам | Vietnam | viet nam
+Мексика | Mexico |
+Новая Зеландия | New Zealand |
+Португалия | Portugal |
+Чехия | Czechia | czech republic, czech
+Черногория | Montenegro |
+Нидерланды | Netherlands | holland, the netherlands
+Шри-Ланка | Sri Lanka |
+Кипр | Cyprus |
+Сейшелы | Seychelles | the seychelles
+Финляндия | Finland |
+Перу | Peru |
+Аргентина | Argentina |
+Израиль | Israel |
+Марокко | Morocco |
+Непал | Nepal |
+Монголия | Mongolia |
+Бутан | Bhutan |

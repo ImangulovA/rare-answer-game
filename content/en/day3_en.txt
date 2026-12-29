@@ -1,0 +1,960 @@
+# English layer for content/days/day3.json (written by scripts/gen_day3.py; format: see day0_en.txt).
+
+## d3r1
+text: Name a tropical fruit
+note: It grows in the tropics
+hint: Count fruits that grow in the tropics (the Wikipedia list "Tropical fruit"), and citrus fruits. Temperate and subtropical fruits (apple, pear, grapes, kiwi, persimmon, pomegranate, fig, feijoa) do not count.
+strip: fruit, the, a
+reject: kiwi, kiwifruit, persimmon, pomegranate, fig, feijoa, apple, pear, grapes, peach, watermelon
+why: kiwi = kiwi is native to China and grows in temperate and subtropical climates, not in the tropics
+why: kiwifruit = kiwi is native to China and grows in temperate and subtropical climates, not in the tropics
+why: persimmon = it grows in the subtropics, not in the tropics
+why: pomegranate = it grows in the subtropics, not in the tropics
+why: fig = it grows in the subtropics, not in the tropics
+why: feijoa = it grows in the subtropics, not in the tropics
+why: apple = a temperate-climate fruit
+why: pear = a temperate-climate fruit
+why: grapes = it grows in temperate and subtropical climates
+why: peach = it grows in temperate and subtropical climates
+why: watermelon = a melon, not counted as a tropical fruit
+golden: its protein miraculin makes sour food taste sweet for a while: after it a lemon tastes sweet
+Банан | Banana | bananas
+Ананас | Pineapple | 
+Манго | Mango | 
+Кокос | Coconut | 
+Маракуйя | Passion fruit | maracuja, passionfruit
+Папайя | Papaya | pawpaw
+Апельсин | Orange | 
+Авокадо | Avocado | alligator pear
+Личи | Lychee | litchi, lichee
+Питахайя | Dragon fruit | pitaya, pitahaya
+Гуава | Guava | 
+Помело | Pomelo | pummelo
+Лайм | Lime | 
+Грейпфрут | Grapefruit | 
+Мандарин | Mandarin | tangerine
+Лимон | Lemon | 
+Финик | Date | dates
+Рамбутан | Rambutan | 
+Дуриан | Durian | 
+Мангостин | Mangosteen | 
+Карамбола | Star fruit | carambola, starfruit
+Джекфрут | Jackfruit | 
+Лонган | Longan | dragon's eye
+Тамаринд | Tamarind | 
+Кумкват | Kumquat | 
+Плантан | Plantain | 
+Свити | Sweetie | oroblanco
+Асаи | Açaí | acai
+Салак | Salak | snake fruit
+Саподилла | Sapodilla | chikoo, chico
+Гуанабана | Soursop | graviola, guanabana
+Черимойя | Cherimoya | chirimoya
+Аннона | Sugar apple | sweetsop, custard apple, annona
+Хлебное дерево | Breadfruit | 
+Ачерола | Acerola | barbados cherry
+Какао | Cacao pod | cocoa, cacao
+Мамей | Mamey sapote | mamey
+Лангсат | Langsat | longkong
+Чемпедак | Chempedak | 
+Пулазан | Pulasan | 
+Акки | Ackee | akee
+Джаботикаба | Jabuticaba | 
+Купуасу | Cupuaçu | cupuacu
+Канистель | Canistel | eggfruit
+Чёрная сапота | Black sapote | chocolate pudding fruit
+Восковое яблоко | Wax apple | rose apple, malay apple, java apple
+Питанга | Pitanga | surinam cherry, suriname cherry
+Лукума | Lúcuma | lucuma
+Абиу | Abiu | 
+Гранадилла | Granadilla | sweet granadilla
+Кешью-яблоко | Cashew apple | cashew
+Чудо-ягода | Miracle fruit | miracle berry, synsepalum dulcificum
+
+## d3r2
+text: Name a Harry Potter character (books or films)
+note: People, creatures, ghosts
+hint: Count characters of the seven Harry Potter books and eight films, including animals, ghosts and characters only mentioned (the house founders, Newt Scamander as a textbook author). Actors, the author and characters from other franchises do not count.
+strip: character, the
+reject: rowling, j k rowling, daniel radcliffe, radcliffe, emma watson, rupert grint, alan rickman, gandalf, frodo
+why: rowling = the author, not a character
+why: j k rowling = the author, not a character
+why: daniel radcliffe = an actor, not a character
+why: radcliffe = an actor, not a character
+why: emma watson = an actress, not a character
+why: rupert grint = an actor, not a character
+why: alan rickman = an actor, not a character
+why: gandalf = that is The Lord of the Rings
+why: frodo = that is The Lord of the Rings
+golden: the Dursleys' neighbour, a Squib whom Dumbledore asked to watch over young Harry for years
+Гарри Поттер | Harry Potter | harry, potter, the boy who lived
+Гермиона Грейнджер | Hermione Granger | hermione, granger
+Рон Уизли | Ron Weasley | ron, ronald weasley
+Альбус Дамблдор | Albus Dumbledore | dumbledore, albus
+Волан-де-Морт | Voldemort | lord voldemort, tom riddle, the dark lord, he who must not be named, you know who
+Северус Снегг | Severus Snape | snape, severus
+Рубеус Хагрид | Rubeus Hagrid | hagrid
+Драко Малфой | Draco Malfoy | draco, malfoy
+Добби | Dobby | 
+Сириус Блэк | Sirius Black | sirius, padfoot
+Минерва Макгонагалл | Minerva McGonagall | mcgonagall
+Беллатриса Лестрейндж | Bellatrix Lestrange | bellatrix, lestrange
+Джинни Уизли | Ginny Weasley | ginny
+Невилл Долгопупс | Neville Longbottom | neville, longbottom
+Полумна Лавгуд | Luna Lovegood | luna, lovegood
+Букля | Hedwig | 
+Долорес Амбридж | Dolores Umbridge | umbridge
+Фред Уизли | Fred Weasley | fred
+Джордж Уизли | George Weasley | george
+Люциус Малфой | Lucius Malfoy | lucius
+Римус Люпин | Remus Lupin | lupin, moony
+Седрик Диггори | Cedric Diggory | cedric, diggory
+Дадли Дурсль | Dudley Dursley | dudley
+Питер Петтигрю | Peter Pettigrew | pettigrew, wormtail
+Нимфадора Тонкс | Nymphadora Tonks | tonks
+Аластор Грюм | Alastor Moody | mad-eye moody, moody, mad-eye
+Златопуст Локонс | Gilderoy Lockhart | lockhart
+Чжоу Чанг | Cho Chang | cho
+Вернон Дурсль | Vernon Dursley | uncle vernon, vernon
+Петуния Дурсль | Petunia Dursley | aunt petunia, petunia
+Молли Уизли | Molly Weasley | molly
+Артур Уизли | Arthur Weasley | arthur
+Лили Поттер | Lily Potter | lily, lily evans
+Джеймс Поттер | James Potter | prongs
+Плакса Миртл | Moaning Myrtle | myrtle
+Аргус Филч | Argus Filch | filch
+Кикимер | Kreacher | 
+Флёр Делакур | Fleur Delacour | fleur
+Виктор Крам | Viktor Krum | krum
+Квиринус Квиррелл | Quirinus Quirrell | quirrell
+Почти Безголовый Ник | Nearly Headless Nick | headless nick
+Геллерт Грин-де-Вальд | Gellert Grindelwald | grindelwald
+Нагайна | Nagini | 
+Клювокрыл | Buckbeak | witherwings
+Короста | Scabbers | 
+Перси Уизли | Percy Weasley | percy
+Билл Уизли | Bill Weasley | bill
+Ньют Саламандер | Newt Scamander | newt
+Чарли Уизли | Charlie Weasley | charlie
+Миссис Норрис | Mrs Norris | mrs. norris
+Пивз | Peeves | 
+Живоглот | Crookshanks | 
+Фоукс | Fawkes | 
+Пушок | Fluffy | 
+Гораций Слизнорт | Horace Slughorn | slughorn
+Сивилла Трелони | Sybill Trelawney | trelawney
+Гаррик Олливандер | Garrick Ollivander | ollivander
+Корнелиус Фадж | Cornelius Fudge | fudge
+Филиус Флитвик | Filius Flitwick | flitwick
+Винсент Крэбб | Vincent Crabbe | crabbe
+Грегори Гойл | Gregory Goyle | goyle
+Симус Финниган | Seamus Finnigan | seamus
+Годрик Гриффиндор | Godric Gryffindor | gryffindor
+Салазар Слизерин | Salazar Slytherin | slytherin
+Ровена Когтевран | Rowena Ravenclaw | ravenclaw
+Пенелопа Пуффендуй | Helga Hufflepuff | hufflepuff
+Поппи Помфри | Poppy Pomfrey | madam pomfrey, pomfrey
+Помона Стебль | Pomona Sprout | sprout
+Лаванда Браун | Lavender Brown | lavender
+Дин Томас | Dean Thomas | 
+Оливер Вуд | Oliver Wood | wood
+Кингсли Бруствер | Kingsley Shacklebolt | kingsley, shacklebolt
+Барти Крауч | Barty Crouch | crouch
+Регулус Блэк | Regulus Black | regulus
+Аберфорт Дамблдор | Aberforth Dumbledore | aberforth
+Николас Фламель | Nicolas Flamel | flamel
+Мундунгус Флетчер | Mundungus Fletcher | mundungus, dung fletcher
+Ксенофилиус Лавгуд | Xenophilius Lovegood | xenophilius
+Арабелла Фигг | Arabella Figg | mrs figg, figg
+
+## d3r3
+text: Name a piece of furniture
+hint: Count any piece of furniture: for sitting, lying, storage, tables, including antique pieces (secretaire, causeuse) and fitted ones (fitted kitchen). Appliances, lights, rugs, doors and windows do not count.
+strip: furniture, piece, the, a
+reject: furniture, door, window, chandelier, lamp, carpet, fridge, television, mirror, mattress
+why: furniture = name a specific piece
+why: door = part of the house, not furniture
+why: window = part of the house, not furniture
+why: chandelier = a light, not furniture
+why: lamp = a light, not furniture
+why: carpet = a textile, not furniture
+why: fridge = an appliance, not furniture
+why: television = an appliance, not furniture
+why: mirror = a decor item; a pier glass counts
+why: mattress = part of a bed
+golden: a kind of sofa that gave its name to the snack: the topping sits on the bread the way people sit on a sofa
+Стол | Table | 
+Стул | Chair | 
+Шкаф | Wardrobe | cupboard, cabinet
+Кровать | Bed | 
+Диван | Sofa | couch, settee
+Кресло | Armchair | 
+Тумбочка | Bedside table | nightstand, night table
+Комод | Chest of drawers | dresser, commode
+Табуретка | Stool | 
+Полка | Shelf | bookshelf
+Стеллаж | Shelving unit | rack, bookcase
+Пуф | Pouffe | pouf, ottoman stool
+Сервант | Sideboard | china cabinet
+Журнальный столик | Coffee table | 
+Письменный стол | Desk | writing desk
+Шифоньер | Chiffonier | 
+Трюмо | Pier glass | trumeau, dressing table with mirror
+Буфет | Buffet | hutch
+Скамейка | Bench | 
+Стенка | Wall unit | furniture wall
+Гардероб | Armoire | clothes press
+Банкетка | Upholstered bench | banquette
+Софа | Settee sofa | sofa bed couch
+Кушетка | Couch daybed | chaise
+Шкаф-купе | Sliding wardrobe | 
+Парта | School desk | 
+Вешалка | Coat stand | coat rack, hat stand
+Детская кроватка | Cot | crib, cradle
+Кресло-качалка | Rocking chair | 
+Секретер | Secretary desk | secretaire
+Бюро | Bureau | 
+Тахта | Divan | tahta
+Этажерка | Whatnot | etagere
+Сундук | Chest | trunk
+Кухонный гарнитур | Fitted kitchen | kitchen set
+Двухъярусная кровать | Bunk bed | 
+Раскладушка | Camp bed | folding bed, cot bed
+Диван-кровать | Sofa bed | 
+Кресло-мешок | Bean bag | beanbag chair
+Шезлонг | Deckchair | sun lounger, chaise longue
+Оттоманка | Ottoman | 
+Барный стул | Bar stool | 
+Туалетный столик | Dressing table | vanity
+Обувница | Shoe cabinet | shoe rack
+Антресоль | Overhead cupboard | mezzanine shelf
+Козетка | Causeuse | tete-a-tete sofa
+Кресло-кровать | Chair bed | 
+Витрина | Display cabinet | vitrine
+Ширма | Folding screen | screen
+Трон | Throne | 
+Консоль | Console table | 
+Пенал | Tall narrow cabinet | tallboy
+Канапе | Canapé | canape
+Конторка | Standing desk | lectern desk
+Стол-книжка | Gateleg table | drop-leaf table
+Ларь | Storage chest | coffer
+Полати | Polati | sleeping shelf
+Футон | Futon | 
+Кровать-чердак | Loft bed | 
+Сервировочный столик | Serving trolley | tea trolley
+Вольтеровское кресло | Voltaire chair | wing chair
+Рекамье | Récamier | recamier
+Бержер | Bergère | bergere
+
+## d3r4
+text: Name an island
+note: An island or an archipelago
+hint: Count any real island or archipelago, including island countries (Cuba, Iceland, Japan) and islands in rivers and lakes (Manhattan, Olkhon). Continents (Australia), peninsulas (Crimea, Kamchatka) and fictional islands do not count.
+strip: island, islands, isle, the
+reject: australia, antarctica, crimea, kamchatka, alaska, yamal, atlantis, buyan, dominican republic
+why: australia = a continent, not an island
+why: antarctica = a continent, not an island
+why: crimea = a peninsula
+why: kamchatka = a peninsula
+why: alaska = a peninsula
+why: yamal = a peninsula
+why: atlantis = a mythical island
+why: buyan = a fairy-tale island
+why: dominican republic = a country on the island of Hispaniola; the island itself counts
+golden: the most remote island in the world: the nearest land, Antarctica, is about 1,700 km away
+Мадагаскар | Madagascar | 
+Сахалин | Sakhalin | 
+Гренландия | Greenland | 
+Кипр | Cyprus | 
+Шри-Ланка | Sri Lanka | ceylon
+Куба | Cuba | 
+Бали | Bali | 
+Крит | Crete | 
+Сицилия | Sicily | 
+Исландия | Iceland | 
+Мальта | Malta | 
+Тасмания | Tasmania | 
+Ямайка | Jamaica | 
+Великобритания | Great Britain | britain
+Ирландия | Ireland | 
+Пхукет | Phuket | 
+Сардиния | Sardinia | 
+Корсика | Corsica | 
+Мальдивы | Maldives | the maldives
+Япония | Japan | japanese islands
+Ява | Java | 
+Гавайи | Hawaii | hawaiian islands
+Канарские острова | Canary Islands | canaries
+Новая Зеландия | New Zealand | 
+Суматра | Sumatra | 
+Калимантан | Borneo | kalimantan
+Новая Гвинея | New Guinea | 
+Тайвань | Taiwan | 
+Сейшелы | Seychelles | 
+Маврикий | Mauritius | 
+Тенерифе | Tenerife | 
+Майорка | Majorca | mallorca
+Новая Земля | Novaya Zemlya | 
+Курильские острова | Kuril Islands | kurils, kuriles
+Остров Пасхи | Easter Island | rapa nui
+Хоккайдо | Hokkaido | 
+Хонсю | Honshu | 
+Занзибар | Zanzibar | 
+Ибица | Ibiza | 
+Родос | Rhodes | 
+Санторини | Santorini | thira
+Валаам | Valaam | 
+Соловецкие острова | Solovetsky Islands | solovki
+Шпицберген | Svalbard | spitsbergen
+Галапагосские острова | Galápagos Islands | galapagos
+Таити | Tahiti | 
+Корфу | Corfu | 
+Капри | Capri | 
+Кижи | Kizhi | 
+Русский остров | Russky Island | russky
+Остров Врангеля | Wrangel Island | wrangel
+Огненная Земля | Tierra del Fuego | 
+Бора-Бора | Bora Bora | 
+Манхэттен | Manhattan | 
+Самуи | Ko Samui | koh samui, samui
+Хайнань | Hainan | 
+Ольхон | Olkhon | 
+Мадейра | Madeira | 
+Итуруп | Iturup | 
+Фиджи | Fiji | 
+Окинава | Okinawa | 
+Пуэрто-Рико | Puerto Rico | 
+Остров Святой Елены | Saint Helena | st helena
+Филиппины | Philippines | the philippines
+Кунашир | Kunashir | 
+Ньюфаундленд | Newfoundland | 
+Баффинова Земля | Baffin Island | 
+Сокотра | Socotra | 
+Реюньон | Réunion | reunion
+Гаити | Hispaniola | haiti island
+Фолклендские острова | Falkland Islands | falklands, malvinas
+Земля Франца-Иосифа | Franz Josef Land | 
+Командорские острова | Commander Islands | 
+Остров Робинзона Крузо | Robinson Crusoe Island | 
+Науру | Nauru | 
+Тристан-да-Кунья | Tristan da Cunha | 
+Кергелен | Kerguelen | 
+Питкэрн | Pitcairn | 
+Остров Буве | Bouvet Island | bouvet
+
+## d3r5
+text: Name something that glows in the dark
+hint: Count anything that is seen glowing in the dark: its own light (lamp, fire, screen), luminescence (fireflies, phosphorus, jellyfish, glowing under UV) and things that visibly shine with reflected light (the Moon, cat's eyes, reflectors).
+strip: the, a
+reject: sun, darkness
+why: sun = when the Sun shines it is no longer dark
+why: darkness = it does not glow
+golden: its exoskeleton contains fluorescent chemicals and glows under ultraviolet light
+Светлячок | Firefly | fireflies, glow-worm, lightning bug
+Луна | The Moon | moon
+Фонарик | Torch | flashlight, lantern
+Телефон | Phone | smartphone, phone screen
+Звёзды | Stars | star
+Кошачьи глаза | Cat's eyes | cat, eyes
+Лампа | Lamp | light bulb, bulb
+Свеча | Candle | 
+Часы | Watch hands | watch, clock, clock hands
+Медуза | Jellyfish | 
+Фосфор | Phosphorus | 
+Наклейки-звёзды | Glow-in-the-dark stickers | glow stars, stickers
+Экран | Screen | monitor, tv
+Гирлянда | Fairy lights | christmas lights
+Костёр | Campfire | fire, bonfire
+Гнилушки | Foxfire | rotten wood
+Неон | Neon sign | neon
+Северное сияние | Northern lights | aurora, aurora borealis
+Ночник | Night light | 
+Ёлка | Christmas tree | 
+Маяк | Lighthouse | 
+Фары | Headlights | headlight
+Светофор | Traffic light | traffic lights
+Удильщик | Anglerfish | angler fish
+Планктон | Plankton | bioluminescent plankton, noctiluca
+Светоотражатель | Reflector | high-vis vest, reflective strip
+Молния | Lightning | 
+Привидение | Ghost | 
+Угли | Embers | coals
+Грибы | Glowing mushrooms | mushrooms, fungi
+Лава | Lava | volcano
+Выключатель | Light switch | switch
+Светодиод | LED | indicator light
+Светящиеся палочки | Glow stick | glowsticks
+Фейерверк | Fireworks | firework
+Клавиатура | Keyboard | backlit keyboard
+Дорожный знак | Road sign | road signs
+Глубоководные рыбы | Deep-sea fish | 
+Падающая звезда | Shooting star | meteor
+Люминофор | Phosphor | luminophore
+Радий | Radium | 
+Сигарета | Cigarette | cigarette end
+Бенгальский огонь | Sparkler | 
+Спичка | Match | 
+Зажигалка | Lighter | 
+Табло | Scoreboard | display board
+Комета | Comet | 
+Тритий | Tritium | tritium keychain
+Кальмар | Squid | firefly squid
+Банкноты | Banknotes | banknote
+Бактерии | Bioluminescent bacteria | bacteria
+Тоник | Tonic water | tonic
+Скорпион | Scorpion | scorpions
+Пиросома | Pyrosome | pyrosoma
+
+## d3r6
+text: Name a brand named after a real person's first name or surname
+note: The founder or anyone else
+hint: Count brands named after a real person's first name or surname (the founder, a relative or a famous person), including through translation, abbreviation or blends (Audi: Horch in Latin; Adidas: Adi Dassler). Brands named after gods, fictional characters, animals or places (Nike, Puma, Amazon) do not count.
+strip: brand, company, the
+reject: nike, apple, puma, lego, amazon, samsung
+why: nike = named after the goddess Nike, not a real person
+why: apple = named after the fruit
+why: puma = named after the animal
+why: lego = from Danish "leg godt", "play well"
+why: amazon = named after the river
+why: samsung = Korean for "three stars"
+golden: the founder's surname, Horch, means "listen" in German, and Audi is the same word in Latin
+Форд | Ford | 
+Феррари | Ferrari | 
+Порше | Porsche | 
+Адидас | Adidas | 
+Тесла | Tesla | 
+Мерседес | Mercedes-Benz | mercedes
+Шанель | Chanel | 
+Макдоналдс | McDonald's | mcdonalds
+Диор | Dior | christian dior
+Гуччи | Gucci | 
+Ламборгини | Lamborghini | 
+Дисней | Disney | walt disney
+Прада | Prada | 
+Луи Виттон | Louis Vuitton | 
+Хонда | Honda | 
+Боинг | Boeing | 
+Тойота | Toyota | 
+Версаче | Versace | 
+Армани | Armani | giorgio armani
+Пежо | Peugeot | 
+Рено | Renault | 
+Ситроен | Citroën | citroen
+Шевроле | Chevrolet | chevy
+Сузуки | Suzuki | 
+Нестле | Nestlé | nestle
+Кельвин Кляйн | Calvin Klein | 
+Дольче и Габбана | Dolce & Gabbana | dolce and gabbana, d and g
+Марс | Mars | 
+Бош | Bosch | 
+Ив Сен-Лоран | Yves Saint Laurent | ysl, saint laurent
+Хьюго Босс | Hugo Boss | boss
+Гермес | Hermès | hermes
+Роллс-Ройс | Rolls-Royce | rolls royce
+Томми Хилфигер | Tommy Hilfiger | 
+Бугатти | Bugatti | 
+Ральф Лорен | Ralph Lauren | 
+Левайс | Levi's | levis
+Лакост | Lacoste | 
+Баленсиага | Balenciaga | 
+Келлогг | Kellogg's | kelloggs
+Хайнц | Heinz | 
+Ферреро | Ferrero | 
+Джек Дэниелс | Jack Daniel's | jack daniels
+Смирнофф | Smirnoff | 
+Тинькофф | Tinkoff | 
+Делл | Dell | 
+Хьюлетт-Паккард | Hewlett-Packard | hp
+Сименс | Siemens | 
+Филипс | Philips | 
+Додж | Dodge | 
+Опель | Opel | 
+Макларен | McLaren | 
+Бентли | Bentley | 
+Бёрберри | Burberry | 
+Живанши | Givenchy | 
+Джонни Уокер | Johnnie Walker | 
+Липтон | Lipton | 
+Жиллетт | Gillette | 
+Колгейт | Colgate | 
+Икея | IKEA | ikea
+Фаберже | Fabergé | faberge
+Лаборатория Касперского | Kaspersky | kaspersky lab
+Астон Мартин | Aston Martin | 
+Мазерати | Maserati | 
+Линкольн | Lincoln | 
+Кадиллак | Cadillac | 
+Харли-Дэвидсон | Harley-Davidson | harley
+Мишлен | Michelin | 
+Хилтон | Hilton | 
+Картье | Cartier | 
+Тиффани | Tiffany & Co. | tiffany
+Сваровски | Swarovski | 
+Валентино | Valentino | 
+Фенди | Fendi | 
+Лабутен | Christian Louboutin | louboutin
+Харибо | Haribo | 
+Карлсберг | Carlsberg | 
+Гудиер | Goodyear | 
+Ауди | Audi | 
+
+## d3r7
+text: Name a building taller than 300 metres
+note: A skyscraper with floors, not a TV tower
+hint: Count buildings with floors (skyscrapers, offices, hotels) with an architectural height over 300 m by CTBUH (Wikipedia "List of tallest buildings"), spires included, antennas not. TV and observation towers (Eiffel Tower, Ostankino, CN Tower) and buildings under 300 m do not count.
+strip: building, skyscraper, the
+reject: eiffel tower, ostankino tower, cn tower, tokyo skytree, canton tower, berlin tv tower, moscow city, trump tower
+why: eiffel tower = a tower without floors, not a building
+why: ostankino tower = a TV tower, not a building
+why: cn tower = a TV tower, not a building
+why: tokyo skytree = a TV tower, not a building
+why: canton tower = a TV tower, not a building
+why: berlin tv tower = a TV tower, not a building
+why: moscow city = a business district; its towers count (Federation, OKO, Mercury, Neva Towers)
+why: trump tower = Trump Tower in New York is under 300 m; the Chicago one counts
+golden: the first man-made structure taller than 1,000 feet, or 305 metres (1930): its spire was secretly assembled inside the building and raised at the last moment
+Бурдж-Халифа | Burj Khalifa | burj dubai
+Лахта-центр | Lakhta Center | lakhta centre, lakhta
+Эмпайр-стейт-билдинг | Empire State Building | empire state
+Башня Федерация | Federation Tower | federation tower east
+Башни Петронас | Petronas Towers | petronas, petronas twin towers
+Всемирный торговый центр 1 | One World Trade Center | world trade center, freedom tower, 1 wtc, one wtc
+Шанхайская башня | Shanghai Tower | 
+Тайбэй 101 | Taipei 101 | 
+Башня ОКО | OKO Tower | oko
+Уиллис-тауэр | Willis Tower | sears tower
+Абрадж аль-Бейт | Abraj Al-Bait | makkah royal clock tower, royal clock tower
+Меркурий Сити Тауэр | Mercury City Tower | mercury
+Мердека 118 | Merdeka 118 | merdeka
+Бурдж аль-Араб | Burj Al Arab | 
+Лотте Уорлд Тауэр | Lotte World Tower | lotte tower
+Шанхайский всемирный финансовый центр | Shanghai World Financial Center | swfc, the bottle opener
+Пинань | Ping An Finance Center | ping an
+Осколок | The Shard | shard
+Нева Тауэрс | Neva Towers | 
+Крайслер-билдинг | Chrysler Building | chrysler
+Международный коммерческий центр | International Commerce Centre | icc
+Сентрал Парк Тауэр | Central Park Tower | 
+Цзинь Мао | Jin Mao Tower | jin mao
+Трамп Интернэшнл Чикаго | Trump International Hotel and Tower (Chicago) | trump tower chicago
+Банк Китая | Bank of China Tower | 
+Эмирейтс Тауэрс | Emirates Office Tower | emirates towers
+Ландмарк 81 | Landmark 81 | 
+432 Парк-авеню | 432 Park Avenue | 
+Гуанчжоу CTF | Guangzhou CTF Finance Centre | 
+Чайна Цзунь | CITIC Tower | china zun
+Гостиница Рюгён | Ryugyong Hotel | ryugyong
+Марина 101 | Marina 101 | 
+Принцесс Тауэр | Princess Tower | 
+Тяньцзинь CTF | Tianjin CTF Finance Centre | 
+111 Западная 57-я улица | 111 West 57th Street | steinway tower
+Уан Вандербильт | One Vanderbilt | 
+Джон Хэнкок-центр | John Hancock Center | 875 north michigan avenue
+Бэнк оф Америка Тауэр | Bank of America Tower | 
+Q1 | Q1 | 
+Кингдом-центр | Kingdom Centre | 
+Варсо Тауэр | Varso Tower | varso
+Аон-центр | Aon Center | 
+Аль-Хамра | Al Hamra Tower | 
+
+## d3c1
+text: Name a band
+note: Any genre, any country
+hint: Count music groups of any genre and country, including vocal groups. Solo artists do not count.
+strip: band, group, the
+reject: tsoi, michael jackson, freddie mercury, pugacheva
+why: tsoi = the singer of Kino: name the band
+why: michael jackson = a solo artist, not a band
+why: freddie mercury = the singer of Queen: name the band
+why: pugacheva = a solo singer, not a band
+Битлз | The Beatles | beatles
+Кино | Kino | 
+Queen | Queen | 
+Король и Шут | Korol i Shut | king and jester
+ABBA | ABBA | 
+Rammstein | Rammstein | 
+Nirvana | Nirvana | 
+Linkin Park | Linkin Park | 
+Ленинград | Leningrad | 
+Metallica | Metallica | 
+The Rolling Stones | The Rolling Stones | rolling stones
+ДДТ | DDT | 
+Руки Вверх | Ruki Vverh | hands up
+Ария | Aria | 
+Би-2 | Bi-2 | 
+Машина времени | Mashina Vremeni | time machine
+Imagine Dragons | Imagine Dragons | 
+BTS | BTS | 
+Сплин | Splean | splin
+Pink Floyd | Pink Floyd | 
+Scorpions | Scorpions | 
+AC/DC | AC/DC | acdc
+Depeche Mode | Depeche Mode | 
+Мумий Тролль | Mumiy Troll | 
+Ласковый май | Laskovy May | 
+Звери | Zveri | 
+Алиса | Alisa | 
+Наутилус Помпилиус | Nautilus Pompilius | nautilus
+Сектор Газа | Sektor Gaza | 
+Любэ | Lube | lyube
+Led Zeppelin | Led Zeppelin | 
+Coldplay | Coldplay | 
+Агата Кристи | Agata Kristi | 
+Аквариум | Akvarium | 
+Тату | t.A.T.u. | tatu
+ВИА Гра | VIA Gra | nu virgos
+Иванушки International | Ivanushki International | ivanushki
+Modern Talking | Modern Talking | 
+Чайф | Chaif | 
+Гражданская оборона | Grazhdanskaya Oborona | civil defense
+Boney M | Boney M. | boney m
+Måneskin | Måneskin | maneskin
+U2 | U2 | 
+Red Hot Chili Peppers | Red Hot Chili Peppers | rhcp
+Пикник | Piknik | 
+Песняры | Pesniary | 
+Секрет | Sekret | 
+Браво | Bravo | 
+Мираж | Mirage | 
+Блестящие | Blestyashchiye | 
+Ace of Base | Ace of Base | 
+Roxette | Roxette | 
+Spice Girls | Spice Girls | 
+Backstreet Boys | Backstreet Boys | 
+Green Day | Green Day | 
+The Doors | The Doors | doors
+Kiss | Kiss | 
+Iron Maiden | Iron Maiden | 
+Oasis | Oasis | 
+
+## d3c2
+text: Name something people eat for breakfast
+reject: coffee, tea, juice
+why: coffee = you drink it
+why: tea = you drink it
+why: juice = you drink it
+Яичница | Eggs | fried eggs, boiled egg, egg, scrambled eggs
+Каша | Porridge | kasha
+Бутерброд | Sandwich | open sandwich
+Овсянка | Oatmeal | oats, oat porridge
+Омлет | Omelette | omelet
+Хлопья | Cereal | cornflakes
+Творог | Cottage cheese | tvorog, quark
+Сырники | Syrniki | cottage cheese pancakes
+Блины | Blini | crepes
+Мюсли | Muesli | granola
+Йогурт | Yoghurt | yogurt
+Тосты | Toast | 
+Оладьи | Fritters | oladyi
+Манная каша | Semolina | semolina porridge
+Гречка | Buckwheat | 
+Сосиски | Sausages | sausage
+Круассан | Croissant | 
+Бекон | Bacon | 
+Панкейки | Pancakes | 
+Сыр | Cheese | 
+Фрукты | Fruit | 
+Колбаса | Cured sausage | salami
+Банан | Banana | 
+Яблоко | Apple | 
+Хлеб | Bread | 
+Булочка | Bun | roll
+Запеканка | Cottage cheese bake | casserole
+Шакшука | Shakshuka | 
+Авокадо | Avocado | avocado toast
+Кефир | Kefir | 
+Печенье | Biscuits | cookies
+Гренки | French toast | 
+Пицца | Pizza | leftover pizza
+Пшённая каша | Millet porridge | 
+Рисовая каша | Rice porridge | 
+Английский завтрак | Full English | english breakfast
+Яйца Бенедикт | Eggs Benedict | 
+Смузи | Smoothie | 
+Вафли | Waffles | 
+Мёд | Honey | 
+Варенье | Jam | 
+Драники | Potato pancakes | hash browns
+Хачапури | Khachapuri | 
+Остатки ужина | Last night's leftovers | leftovers
+Ленивые вареники | Lazy dumplings | 
+
+## d3c3
+text: Name something that can be hot
+Чай | Tea | 
+Кофе | Coffee | 
+Суп | Soup | 
+Утюг | Iron | 
+Огонь | Fire | 
+Солнце | The Sun | sun
+Плита | Stove | hob, cooker
+Батарея | Radiator | heater
+Вода | Water | boiling water
+Чайник | Kettle | 
+Песок | Sand | 
+Сковородка | Frying pan | pan
+Печь | Oven | stove fire
+Духовка | Cooker oven | roasting oven
+Лава | Lava | 
+Ванна | Bath | 
+Костёр | Bonfire | campfire
+Еда | Food | 
+Душ | Shower | 
+Пирожки | Pies | pie
+Горячий шоколад | Hot chocolate | chocolate
+Баня | Banya | sauna
+Лоб | Forehead | fever, temperature
+Глинтвейн | Mulled wine | 
+Какао | Cocoa | 
+Молоко | Milk | 
+Сердце | Heart | warm heart
+Человек | Person | hot-tempered person, temper
+Камин | Fireplace | 
+Лето | Summer | 
+Блины | Pancakes | blini
+Новости | News | hot news
+Горячий источник | Hot spring | geyser
+Угли | Embers | coals
+Хлеб | Bread | fresh bread
+Двигатель | Engine | motor
+Асфальт | Tarmac | asphalt
+Пустыня | Desert | 
+Пицца | Pizza | 
+Обед | Lunch | 
+Горячая линия | Hotline | 
+Горячая точка | Hot spot | hotspot
+Горячие клавиши | Hotkeys | keyboard shortcuts
+Спор | Argument | heated argument
+Поцелуй | Kiss | 
+Фен | Hairdryer | 
+Паяльник | Soldering iron | 
+Пар | Steam | 
+Гриль | Grill | 
+Звезда | Star | 
+Кровь | Blood | hot blood
+Хот-дог | Hot dog | 
+Привет | Greetings | warm regards
+Ядро Земли | Earth's core | 
+Голова | Hothead | hot head
+
+## d3c4
+text: Name something you got told off for as a child
+Оценки | Bad grades | grades, bad marks, marks
+Беспорядок | Mess | messy room, not tidying up, toys everywhere
+Поздно пришёл | Coming home late | staying out late
+Грязная одежда | Dirty clothes | getting dirty, mud
+Драка | Fighting | fights, a fight
+Уроки | Homework | not doing homework
+Непослушание | Disobedience | not listening
+Разбитая посуда | Breaking things | broken vase, broken window
+Враньё | Lying | lies
+Плохое поведение | Bad behaviour | behaviour, note in the school diary
+Курение | Smoking | cigarettes
+Компьютерные игры | Video games | computer, gaming
+Мусор | Not taking out the rubbish | rubbish, trash
+Шалости | Mischief | pranks
+Грубость | Rudeness | being rude, cheek
+Прогулы | Skipping school | truancy, bunking off
+Ссоры | Fighting with siblings | sibling fights
+Не доел | Not finishing food | not eating, food
+Телевизор | TV | watching tv
+Мокрые ноги | Wet feet | puddles
+Лень | Laziness | 
+Шум | Noise | shouting
+Телефон | Phone | 
+Потеря вещей | Losing things | lost keys
+Шапка | Not wearing a hat | hat
+Сладкое | Sweets | candy, sweets before dinner
+Мат | Swearing | bad words
+Поздно лёг | Staying up late | not sleeping
+Порванная одежда | Torn clothes | ripped trousers
+Рисование на обоях | Drawing on the wallpaper | wallpaper, drawing on walls
+Деньги | Taking money | money
+Гаражи | Climbing garages | building sites
+Манеры за столом | Table manners | elbows on the table
+Ковыряние в носу | Picking your nose | nose picking
+Ногти | Biting nails | nail biting
+Почерк | Bad handwriting | handwriting
+Разговоры на уроке | Talking in class | chatting in class
+Беготня | Running around | running indoors
+Осанка | Bad posture | slouching
+Чтение под одеялом | Reading under the covers | reading at night
+Животные | Bringing home animals | stray kitten
+Хлопанье дверью | Slamming doors | door slamming
+
+## d3c5
+text: Name a writer
+note: Any country
+hint: Count authors of fiction of any country and era, including poets and playwrights.
+strip: writer, author, the
+Пушкин | Pushkin | alexander pushkin
+Толстой | Tolstoy | leo tolstoy
+Достоевский | Dostoevsky | dostoyevsky, fyodor dostoevsky
+Чехов | Chekhov | anton chekhov
+Гоголь | Gogol | nikolai gogol
+Булгаков | Bulgakov | mikhail bulgakov
+Лермонтов | Lermontov | 
+Тургенев | Turgenev | 
+Шекспир | Shakespeare | 
+Есенин | Yesenin | esenin
+Горький | Gorky | maxim gorky
+Набоков | Nabokov | 
+Пелевин | Pelevin | 
+Агата Кристи | Agatha Christie | christie
+Стивен Кинг | Stephen King | king
+Роулинг | J. K. Rowling | rowling
+Донцова | Dontsova | 
+Хемингуэй | Hemingway | 
+Ремарк | Remarque | 
+Оруэлл | Orwell | george orwell
+Марк Твен | Mark Twain | twain
+Жюль Верн | Jules Verne | verne
+Толкин | Tolkien | 
+Солженицын | Solzhenitsyn | 
+Бунин | Bunin | 
+Куприн | Kuprin | 
+Шолохов | Sholokhov | 
+Стругацкие | Strugatsky brothers | strugatsky
+Дюма | Dumas | alexandre dumas
+Гюго | Hugo | victor hugo
+Конан Дойл | Arthur Conan Doyle | conan doyle
+Ахматова | Akhmatova | 
+Цветаева | Tsvetaeva | 
+Маяковский | Mayakovsky | 
+Пастернак | Pasternak | 
+Островский | Ostrovsky | 
+Грибоедов | Griboyedov | 
+Довлатов | Dovlatov | 
+Акунин | Akunin | 
+Андерсен | Andersen | hans christian andersen
+Диккенс | Dickens | 
+Кафка | Kafka | 
+Маркес | García Márquez | marquez
+Коэльо | Coelho | paulo coelho
+Мураками | Murakami | 
+Брэдбери | Bradbury | 
+Джейн Остин | Jane Austen | austen
+Карамзин | Karamzin | 
+Салтыков-Щедрин | Saltykov-Shchedrin | 
+Бродский | Brodsky | 
+Носов | Nosov | 
+Бальзак | Balzac | 
+Сэлинджер | Salinger | 
+Улицкая | Ulitskaya | 
+Ильф и Петров | Ilf and Petrov | 
+Паустовский | Paustovsky | 
+Платонов | Platonov | 
+
+## d3c6
+text: Name an animal you can see at the zoo
+strip: animal, the
+reject: dinosaur
+why: dinosaur = extinct, you will not see one at a zoo
+Слон | Elephant | 
+Жираф | Giraffe | 
+Лев | Lion | 
+Обезьяна | Monkey | ape
+Тигр | Tiger | 
+Медведь | Bear | 
+Зебра | Zebra | 
+Бегемот | Hippo | hippopotamus
+Крокодил | Crocodile | alligator
+Пингвин | Penguin | 
+Кенгуру | Kangaroo | 
+Носорог | Rhino | rhinoceros
+Белый медведь | Polar bear | 
+Панда | Panda | giant panda
+Верблюд | Camel | 
+Волк | Wolf | 
+Лиса | Fox | 
+Горилла | Gorilla | 
+Фламинго | Flamingo | 
+Змея | Snake | python, boa
+Павлин | Peacock | 
+Попугай | Parrot | 
+Шимпанзе | Chimpanzee | chimp
+Черепаха | Tortoise | turtle
+Страус | Ostrich | 
+Енот | Raccoon | 
+Капибара | Capybara | 
+Леопард | Leopard | 
+Орангутан | Orangutan | 
+Лемур | Lemur | 
+Тюлень | Seal | sea lion
+Олень | Deer | 
+Лама | Llama | alpaca
+Сурикат | Meerkat | 
+Ягуар | Jaguar | 
+Гепард | Cheetah | 
+Рысь | Lynx | 
+Морж | Walrus | 
+Коала | Koala | 
+Ленивец | Sloth | 
+Коза | Goat | 
+Пони | Pony | 
+Сова | Owl | 
+Орёл | Eagle | 
+Як | Yak | 
+Лось | Moose | elk
+Муравьед | Anteater | 
+Ёж | Hedgehog | 
+Красная панда | Red panda | 
+Дикобраз | Porcupine | 
+Бизон | Bison | 
+Снежный барс | Snow leopard | 
+Тапир | Tapir | 
+Окапи | Okapi | 
+Росомаха | Wolverine | 
+Варан | Monitor lizard | 
+
+## d3c7
+text: Name something people keep on the balcony
+strip: balcony
+Хлам | Junk | old stuff, clutter
+Велосипед | Bicycle | bike
+Лыжи | Skis | 
+Банки | Jars | preserves, pickles
+Бельё | Laundry | drying rack, washing
+Санки | Sledge | sled
+Картошка | Potatoes | 
+Шины | Tyres | wheels
+Инструменты | Tools | 
+Коробки | Boxes | 
+Цветы | Plants | flowers, seedlings
+Ёлка | Christmas tree | artificial tree
+Самокат | Scooter | 
+Коляска | Pram | pushchair, stroller
+Стройматериалы | Building materials | planks
+Удочки | Fishing rods | fishing tackle
+Палатка | Tent | camping gear
+Овощи | Vegetables | 
+Чемодан | Suitcase | 
+Стулья | Chairs | folding chair
+Гантели | Dumbbells | exercise machine
+Коньки | Ice skates | skates
+Пустые бутылки | Empty bottles | bottles
+Пепельница | Ashtray | cigarettes
+Зимние вещи | Winter clothes | clothes
+Стремянка | Stepladder | 
+Продукты | Food | groceries
+Лук | Onions | 
+Яблоки | Apples | 
+Мангал | Barbecue | grill
+Ковёр | Rug | carpet
+Старая обувь | Old shoes | shoes
+Краска | Paint | 
+Игрушки | Toys | 
+Макулатура | Old newspapers | books, magazines
+Ёлочные игрушки | Christmas decorations | baubles
+Сноуборд | Snowboard | 
+Холодильник | Fridge | old fridge
+Кресло | Armchair | 
+Ведро | Bucket | 
+Швабра | Mop | 
+Лопата | Shovel | spade
+Старая мебель | Old furniture | furniture
+Матрас | Mattress | 
+Детская ванночка | Baby bath | 
+Корм для животных | Pet food | 
+Кот | Cat | 

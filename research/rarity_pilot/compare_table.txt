@@ -1,0 +1,26 @@
+
+## Назовите реку России
+method                 rho_vs_freelist   rank of: Ангара
+wiki_views_12m         +0.93          11.0
+wiki_median_month      +0.93          11.0
+wiki_editions          +0.91          10.0
+wiki_incoming_links    +0.73          14.0
+wiki_length            +0.77          9.0
+ngram_ru2019           +0.82          12.0
+llm_survey_any         +0.94          12.0
+llm_freelist_meanpos   +1.00          13.0
+llm_direct_median      +0.95          8.0
+blend_F                +0.98          12.0
+
+## Назовите страну Африки
+method                 rho_vs_freelist   rank of: Мадагаскар/Кабо-Верде
+wiki_views_12m         +0.59          9.0/1.0
+wiki_median_month      +0.80          6.0/9.0
+wiki_editions          +0.89          7.0/11.0
+wiki_incoming_links    +0.91          7.0/13.0
+wiki_length            +0.79          4.0/6.0
+ngram_ru2019           +0.87          5.0/14.0
+llm_survey_any         +1.00          7.0/11.5
+llm_freelist_meanpos   +1.00          7.0/11.5
+llm_direct_median      +0.92          7.0/10.0
+blend_F                +0.91          7.0/10.0

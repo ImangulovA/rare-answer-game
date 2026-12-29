@@ -1,0 +1,851 @@
+# English layer for content/days/day11.json (written by scripts/gen_day11.py; format: see day0_en.txt).
+
+## d11r1
+text: Name an insect
+note: A species, genus or everyday name
+hint: Count insects: species, genera, orders and everyday names (beetle, butterfly, moth, midge), caterpillars included. Spiders, ticks and scorpions (arachnids), centipedes, woodlice (crustaceans), worms and snails do not count.
+strip: insect, the, a
+reject: spider, tick, scorpion, centipede, millipede, woodlouse, snail, slug, worm, earthworm
+why: spider = an arachnid, not an insect
+why: tick = an arachnid, not an insect
+why: scorpion = an arachnid, not an insect
+why: centipede = a myriapod, not an insect
+why: millipede = a myriapod, not an insect
+why: woodlouse = a crustacean, not an insect
+why: snail = a mollusc
+why: slug = a mollusc
+why: worm = a worm, not an insect
+why: earthworm = a worm, not an insect
+golden: these insects give the red dye carmine (E120), used to colour food and lipstick
+Муравей | Ant | ants
+Бабочка | Butterfly | 
+Муха | Fly | housefly
+Комар | Mosquito | gnat
+Пчела | Bee | honeybee
+Таракан | Cockroach | roach
+Божья коровка | Ladybird | ladybug
+Жук | Beetle | 
+Стрекоза | Dragonfly | 
+Кузнечик | Grasshopper | 
+Оса | Wasp | 
+Шмель | Bumblebee | 
+Саранча | Locust | 
+Богомол | Praying mantis | mantis
+Майский жук | Cockchafer | may bug
+Блоха | Flea | 
+Вошь | Louse | lice
+Моль | Clothes moth | 
+Колорадский жук | Colorado potato beetle | colorado beetle
+Сверчок | Cricket | 
+Светлячок | Firefly | glow-worm
+Термит | Termite | 
+Клоп | Bedbug | bug
+Жук-олень | Stag beetle | 
+Гусеница | Caterpillar | 
+Мотылёк | Moth | 
+Шелкопряд | Silkworm | silk moth
+Слепень | Horsefly | 
+Овод | Botfly | 
+Тля | Aphid | greenfly
+Мошка | Midge | blackfly
+Шершень | Hornet | 
+Цикада | Cicada | 
+Жук-носорог | Rhinoceros beetle | 
+Скарабей | Scarab | 
+Махаон | Swallowtail | 
+Капустница | Cabbage white | 
+Муха цеце | Tsetse fly | tsetse
+Медведка | Mole cricket | 
+Уховёртка | Earwig | 
+Златоглазка | Lacewing | 
+Палочник | Stick insect | 
+Подёнка | Mayfly | 
+Короед | Bark beetle | 
+Жужелица | Ground beetle | 
+Павлиний глаз | Peacock butterfly | 
+Крапивница | Small tortoiseshell | 
+Долгоносик | Weevil | 
+Водомерка | Water strider | pond skater
+Наездник | Parasitoid wasp | ichneumon
+Чешуйница | Silverfish | 
+Клоп-солдатик | Firebug | 
+Кошениль | Cochineal | 
+Жук-бомбардир | Bombardier beetle | 
+Плавунец | Diving beetle | 
+Монарх | Monarch butterfly | monarch
+Адмирал | Red admiral | 
+Ручейник | Caddisfly | 
+Бражник | Hawk moth | death's-head hawkmoth
+Жук-голиаф | Goliath beetle | 
+Жук-геркулес | Hercules beetle | 
+Пилильщик | Sawfly | 
+Пяденица | Geometer moth | inchworm
+Веснянка | Stonefly | 
+
+## d11r2
+text: Name a month of any calendar
+note: Gregorian, Hebrew, Islamic, Old Slavic and others
+hint: Count month names of any calendar: Gregorian, ancient Roman (Quintilis), Old Slavic and Ukrainian (lystopad, traven), Hebrew (Nisan), Islamic (Ramadan), French Republican (Thermidor), Iranian. Days of the week, seasons and holidays (Hanukkah, Easter) do not count.
+strip: month, the
+reject: monday, week, winter, spring, summer, autumn, hanukkah, easter, eid al-adha
+why: monday = a day of the week, not a month
+why: week = not a month
+why: winter = a season, not a month
+why: spring = a season, not a month
+why: summer = a season, not a month
+why: autumn = a season, not a month
+why: hanukkah = a holiday, not a month
+why: easter = a holiday, not a month
+why: eid al-adha = a holiday, not a month
+golden: a month of the French Revolutionary calendar; it named Sardou's play Thermidor (1891), and the play named lobster Thermidor
+Январь | January | 
+Декабрь | December | 
+Май | May | 
+Сентябрь | September | 
+Июнь | June | 
+Март | March | 
+Февраль | February | 
+Июль | July | 
+Август | August | 
+Апрель | April | 
+Октябрь | October | 
+Ноябрь | November | 
+Рамадан | Ramadan | ramazan
+Листопад | Lystopad | listopad
+Лютый | Lyutyi | lyuty
+Травень | Traven | 
+Червень | Cherven | 
+Серпень | Serpen | 
+Березень | Berezen | 
+Грудень | Gruden | hruden
+Студень | Studen | 
+Сечень | Sechen | sichen
+Липень | Lipen | lypen
+Вересень | Veresen | 
+Квітень | Kviten | 
+Жовтень | Zhovten | 
+Термидор | Thermidor | 
+Брюмер | Brumaire | 
+Жерминаль | Germinal | 
+Вандемьер | Vendémiaire | vendemiaire
+Фример | Frimaire | 
+Нивоз | Nivôse | nivose
+Плювиоз | Pluviôse | pluviose
+Вантоз | Ventôse | ventose
+Флореаль | Floréal | floreal
+Прериаль | Prairial | 
+Мессидор | Messidor | 
+Фрюктидор | Fructidor | 
+Нисан | Nisan | 
+Адар | Adar | 
+Ав | Av | 
+Элул | Elul | 
+Тишрей | Tishrei | tishri
+Кислев | Kislev | 
+Сиван | Sivan | 
+Таммуз | Tammuz | 
+Ияр | Iyar | 
+Хешван | Cheshvan | marcheshvan, heshvan
+Тевет | Tevet | 
+Шват | Shevat | shvat
+Мухаррам | Muharram | 
+Раджаб | Rajab | 
+Шаабан | Shaban | shaaban, sha'ban
+Шавваль | Shawwal | 
+Зуль-хиджа | Dhu al-Hijjah | dhul hijjah
+Зуль-када | Dhu al-Qadah | dhul qadah
+Сафар | Safar | 
+Раби аль-авваль | Rabi al-Awwal | 
+Раби ас-сани | Rabi al-Thani | 
+Джумада аль-уля | Jumada al-Ula | 
+Джумада ас-сани | Jumada al-Thani | 
+Квинтилий | Quintilis | 
+Секстилий | Sextilis | 
+Фарвардин | Farvardin | 
+
+## d11r3
+text: Name a waterfall
+note: Any country
+hint: Count natural waterfalls and groups of falls in any country (Iguazu, Plitvice); "Niagara" counts as Niagara Falls. Fountains and man-made cascades (Peterhof), geysers and rapids do not count.
+strip: waterfall, falls, the
+reject: peterhof, fountain, waterfall, geyser
+why: peterhof = its cascades are fountains, not a natural waterfall
+why: fountain = not a waterfall
+why: waterfall = name a particular waterfall
+why: geyser = not a waterfall
+golden: the Swiss falls where Conan Doyle sent Sherlock Holmes to fight Professor Moriarty to the death
+Ниагарский водопад | Niagara Falls | niagara
+Виктория | Victoria Falls | victoria, mosi-oa-tunya
+Анхель | Angel Falls | angel, salto angel
+Игуасу | Iguazu Falls | iguazu, iguacu
+Кивач | Kivach | 
+Йосемитский водопад | Yosemite Falls | yosemite
+Учан-Су | Uchan-Su | 
+Плитвицкие водопады | Plitvice Lakes | plitvice
+Гюдльфосс | Gullfoss | 
+Рейнский водопад | Rhine Falls | 
+Скоугафосс | Skógafoss | skogafoss
+Джур-Джур | Dzhur-Dzhur | 
+Тальниковый | Talnikovy Falls | talnikovy
+Рускеала | Ruskeala Falls | ruskeala
+Деттифосс | Dettifoss | 
+Сельяландсфосс | Seljalandsfoss | 
+Тугела | Tugela Falls | tugela
+Мужские слёзы | Men's Tears | mens tears
+Чегемские водопады | Chegem Falls | chegem
+Свартифосс | Svartifoss | 
+Годафосс | Goðafoss | godafoss
+Крка | Krka | 
+Кайетур | Kaieteur Falls | kaieteur
+Сатерленд | Sutherland Falls | sutherland
+Семь сестёр | Seven Sisters | 
+Корбу | Korbu Falls | korbu
+Учар | Uchar Falls | uchar, big chulcha
+Илья Муромец | Ilya Muromets Falls | 
+Райхенбахский водопад | Reichenbach Falls | reichenbach
+Тис-Ысат | Blue Nile Falls | tis issat, tis abay
+Кримль | Krimml Waterfalls | krimml
+Вёрингсфоссен | Vøringsfossen | voringsfossen
+Хуангошу | Huangguoshu Waterfall | huangguoshu
+Кинзелюкский | Kinzelyuk Falls | kinzelyuk
+Гирвас | Girvas | 
+Штауббах | Staubbach Falls | staubbach
+Трюммельбах | Trümmelbach Falls | trummelbach
+Монморанси | Montmorency Falls | montmorency
+Мултнома | Multnomah Falls | multnomah
+Бан Жок | Ban Gioc Falls | ban gioc, detian
+Ильинский водопад | Ilyinsky Falls | 
+Водопад Датского пролива | Denmark Strait cataract | denmark strait
+Кэгон | Kegon Falls | kegon
+Нати | Nachi Falls | nachi
+Гаварни | Gavarnie Falls | gavarnie
+Кук-Караук | Kuk-Karauk | 
+Акака | Akaka Falls | akaka
+Пауэрскорт | Powerscourt Waterfall | powerscourt
+
+## d11r4
+text: Name a film by Eldar Ryazanov
+note: As director
+hint: Count films Eldar Ryazanov directed or co-directed (Russian Wikipedia filmography), TV films and early documentaries included. Films where he was only a writer or actor (The Irony of Fate 2, the TV play "Sosluzhivtsy") and films by other directors do not count.
+strip: film, movie, the
+reject: the irony of fate 2, the irony of fate continuation, kidnapping caucasian style, the diamond arm, ivan vasilievich changes profession, moscow does not believe in tears, love and pigeons, mimino, afonya, gentlemen of fortune
+why: the irony of fate 2 = directed by Timur Bekmambetov; Ryazanov only has a cameo
+why: the irony of fate continuation = directed by Timur Bekmambetov; Ryazanov only has a cameo
+why: kidnapping caucasian style = directed by Leonid Gaidai
+why: the diamond arm = directed by Leonid Gaidai
+why: ivan vasilievich changes profession = directed by Leonid Gaidai
+why: moscow does not believe in tears = directed by Vladimir Menshov
+why: love and pigeons = directed by Vladimir Menshov
+why: mimino = directed by Georgiy Daneliya
+why: afonya = directed by Georgiy Daneliya
+why: gentlemen of fortune = directed by Aleksandr Seryj
+golden: censorship kept it almost entirely out of cinemas; it gave Sergei Yursky and Anatoli Papanov their first leading roles
+Ирония судьбы, или С лёгким паром! | The Irony of Fate | irony of fate, the irony of fate or enjoy your bath
+Служебный роман | Office Romance | 
+Карнавальная ночь | Carnival Night | 
+Гараж | Garage | 
+Берегись автомобиля | Beware of the Car | 
+Жестокий романс | A Cruel Romance | cruel romance
+Вокзал для двоих | Station for Two | 
+Гусарская баллада | Hussar Ballad | the hussar ballad
+Невероятные приключения итальянцев в России | Unbelievable Adventures of Italians in Russia | adventures of italians in russia
+О бедном гусаре замолвите слово | Say a Word for the Poor Hussar | 
+Забытая мелодия для флейты | Forgotten Melody for a Flute | 
+Старики-разбойники | Old Robbers | the old robbers
+Зигзаг удачи | Zigzag of Success | 
+Небеса обетованные | Promised Heaven | 
+Дорогая Елена Сергеевна | Dear Yelena Sergeyevna | dear elena sergeevna
+Старые клячи | Old Hags | 
+Карнавальная ночь 2 | Carnival Night 2 | 
+Предсказание | The Prediction | 
+Дайте жалобную книгу | Give Me a Complaints Book | 
+Девушка без адреса | Girl Without an Address | 
+Привет, дуралеи! | Hello, Fools! | hello fools
+Тихие омуты | Still Waters | 
+Андерсен. Жизнь без любви | Andersen. Life Without Love | andersen
+Ключ от спальни | The Key to the Bedroom | key to the bedroom
+Человек ниоткуда | Man from Nowhere | the man from nowhere
+Как создавался Робинзон | How Robinson Was Created | 
+Весенние голоса | Spring Voices | 
+Четыре встречи с Владимиром Высоцким | Four Meetings with Vladimir Vysotsky | 
+Они учатся в Москве | They Study in Moscow | 
+Остров Сахалин | Sakhalin Island | 
+День в семье президента | A Day in the President's Family | 
+Музыка жизни | Music of Life | 
+Дорога имени Октября | The Road Named after October | 
+На первенство мира по шахматам | For the World Chess Championship | 
+Твои книжки | Your Books | 
+Недалеко от Краснодара | Not Far from Krasnodar | 
+В дальневосточных морях | In the Far Eastern Seas | 
+
+## d11r5
+text: Name something that claps, bangs or flaps
+note: Or something you clap or slam
+hint: Count anything that claps, bangs, pops or flaps, or that people clap or slam: doors, windows, hands, party poppers, corks, wings, flags and sails in the wind, eyelashes, gunshots, firecrackers, whips.
+strip: the, a
+reject: clap, bang
+why: clap = that is the sound itself: name what makes it
+why: bang = that is the sound itself: name what makes it
+golden: the tip moves faster than sound, so the crack of a whip is a small sonic boom
+Дверь | Door | doors
+Ладоши | Hands | clapping, applause, palms
+Хлопушка | Party popper | cracker, christmas cracker
+Шампанское | Champagne | champagne cork, cork
+Ресницы | Eyelashes | eyes, lashes
+Окно | Window | 
+Воздушный шарик | Balloon | 
+Петарда | Firecracker | banger
+Зрители | Audience | spectators
+Флаг | Flag | 
+Крылья | Wings | bird
+Парус | Sail | 
+Форточка | Small window | vent window
+Салют | Fireworks | firework
+Крышка | Lid | 
+Бельё на ветру | Washing on the line | laundry, sheet
+Калитка | Garden gate | gate
+Ставни | Shutters | 
+Тапки | Flip-flops | slippers
+Мухобойка | Fly swatter | 
+Багажник | Car boot | trunk, bonnet, hood
+Книга | Book | 
+Пузырь жвачки | Bubble gum bubble | bubble gum
+Пакет | Paper bag | bag
+Уши | Ears | 
+Пупырка | Bubble wrap | 
+Ноутбук | Laptop | 
+Глушитель | Exhaust | silencer, muffler
+Попкорн | Popcorn | 
+Выстрел | Gunshot | shot
+Рюмка | Shot glass | a shot of vodka
+Люк | Hatch | 
+Кнут | Whip | 
+Кинохлопушка | Clapperboard | 
+Плечо | Shoulder | pat on the shoulder
+Зонт | Umbrella | 
+Веер | Folding fan | fan
+Шина | Tyre | tire
+Пистоны | Cap gun | caps
+Тюлень | Seal | flippers
+Взрыв | Explosion | 
+Тент | Awning | tarp
+
+## d11r6
+text: Name a Russian tsar, emperor or empress
+hint: Count rulers of Russia with the title of tsar (from 1547, Ivan the Terrible) or emperor and empress (from 1721, Peter the Great) up to Nicholas II, including Boris Godunov, Feodor II, False Dmitry I, Vasili Shuisky and Ivan VI. Grand princes before 1547 (Ivan III), regents (Sophia) and Soviet leaders do not count. A name without a number that fits several rulers does not count.
+strip: tsar, emperor, empress, the
+reject: alexander, nicholas, peter, catherine, ivan, ivan iii, rurik, sophia, lenin, stalin
+why: alexander = which one? There were three emperors called Alexander
+why: nicholas = which one? There were two emperors called Nicholas
+why: peter = which one? There were three emperors called Peter
+why: catherine = which one: Catherine I or Catherine II?
+why: ivan = which one: Ivan the Terrible, Ivan V or Ivan VI?
+why: ivan iii = a grand prince; the first crowned tsar was Ivan the Terrible in 1547
+why: rurik = a prince, not a tsar
+why: sophia = a regent, not a tsaritsa
+why: lenin = a Soviet leader, not a tsar
+why: stalin = a Soviet leader, not a tsar
+golden: proclaimed emperor at two months old, he spent almost his whole life in captivity and was killed by his guards at Shlisselburg aged 23
+Пётр I | Peter the Great | peter i, peter 1
+Екатерина II | Catherine the Great | catherine ii, catherine 2
+Иван Грозный | Ivan the Terrible | ivan iv, ivan 4
+Николай II | Nicholas II | nicholas 2
+Александр II | Alexander II | alexander 2
+Александр I | Alexander I | alexander 1
+Александр III | Alexander III | alexander 3
+Николай I | Nicholas I | nicholas 1
+Павел I | Paul I | paul 1
+Елизавета Петровна | Elizabeth of Russia | elizabeth petrovna
+Борис Годунов | Boris Godunov | 
+Анна Иоанновна | Anna Ioannovna | anna of russia
+Екатерина I | Catherine I | catherine 1
+Алексей Михайлович | Alexis of Russia | alexei mikhailovich
+Михаил Фёдорович | Michael of Russia | mikhail fyodorovich, michael romanov
+Пётр III | Peter III | peter 3
+Пётр II | Peter II | peter 2
+Фёдор Иоаннович | Feodor I | fyodor i
+Василий Шуйский | Vasili Shuisky | vasily iv
+Лжедмитрий I | False Dmitry I | false dmitry
+Фёдор Алексеевич | Feodor III | fyodor iii
+Иван V | Ivan V | ivan 5
+Иван VI | Ivan VI | ivan 6
+Фёдор Годунов | Feodor II | fyodor ii
+
+## d11r7
+text: Name a Russian word with the letter ё
+note: Any form of the word that has ё
+hint: Count Russian words spelled with ё (yolka, myod, vsyo, aktyor) in the form that has ё; spelling it with е is fine. Words without ё in the form given (zvezda, yel, sestra) and words with й (yod) do not count.
+strip: word, the
+reject: zvezda, yel, yod, yoga, yogurt
+why: zvezda = the singular has no ё; zvyozdy (stars) counts
+why: yel = no ё in it; yolka counts
+why: yod = that is й, not ё
+why: yoga = that is й, not ё
+why: yogurt = that is й, not ё
+golden: traditionally counted as the first word printed with the letter ё: it appeared in a poem by Karamzin in 1797
+Ёлка | Yolka (fir tree) | yolka, yolochka
+Ёж | Yozh (hedgehog) | yozh, yozhik
+Мёд | Myod (honey) | myod, med
+Лёд | Lyod (ice) | lyod
+Ещё | Yeshchyo (more) | eshchyo, yeshche
+Всё | Vsyo (everything) | vsyo
+Самолёт | Samolyot (plane) | samolyot
+Звёзды | Zvyozdy (stars) | zvyozdy
+Берёза | Beryoza (birch) | beryoza
+Тётя | Tyotya (aunt) | tyotya
+Ребёнок | Rebyonok (child) | rebyonok
+Котёнок | Kotyonok (kitten) | kotyonok
+Клён | Klyon (maple) | klyon
+Пёс | Pyos (dog) | pyos
+Её | Yeyo (her) | yeyo
+Жёлтый | Zhyoltyi (yellow) | zhyolty
+Зелёный | Zelyonyi (green) | zelyony
+Чёрный | Chyornyi (black) | chyorny
+Ёрш | Yorsh (ruffe) | yorsh
+Ёмкость | Yomkost (container) | yomkost
+Шёлк | Shyolk (silk) | shyolk
+Орёл | Oryol (eagle) | oryol
+Пчёлы | Pchyoly (bees) | pchyoly
+Счёт | Schyot (bill) | schyot
+Чёрт | Chyort (devil) | chyort
+Тёплый | Tyoplyi (warm) | tyoply
+Лёгкий | Lyogkiy (light) | lyogky
+Свёкла | Svyokla (beetroot) | svyokla
+Актёр | Aktyor (actor) | aktyor
+Утёнок | Utyonok (duckling) | utyonok
+Цыплёнок | Tsyplyonok (chick) | tsyplyonok
+Козёл | Kozyol (billy goat) | kozyol
+Костёр | Kostyor (campfire) | kostyor
+Ковёр | Kovyor (carpet) | kovyor
+Шофёр | Shofyor (driver) | shofyor
+Посёлок | Posyolok (settlement) | posyolok
+Сёстры | Syostry (sisters) | syostry
+Лётчик | Lyotchik (pilot) | lyotchik
+Полёт | Polyot (flight) | polyot
+Щётка | Shchyotka (brush) | shchyotka
+Вертолёт | Vertolyot (helicopter) | vertolyot
+Учёба | Uchyoba (studies) | uchyoba
+Пятёрка | Pyatyorka (top mark) | pyatyorka
+Ё-моё | Yo-moyo (oh my) | yo-moyo
+Ёлки-палки | Yolki-palki (dang it) | yolki-palki
+Бельё | Belyo (linen) | belyo
+Осётр | Osyotr (sturgeon) | osyotr
+Боксёр | Boksyor (boxer) | boksyor
+Режиссёр | Rezhissyor (film director) | rezhissyor
+Подъём | Podyom (rise) | podyom
+Учёный | Uchyonyi (scientist) | uchyony
+Сёмга | Syomga (salmon) | syomga
+Партнёр | Partnyor (partner) | partnyor
+Дирижёр | Dirizhyor (conductor) | dirizhyor
+Ёкнуть | Yoknut (to skip a beat) | yoknut
+Слёзы | Slyozy (tears) | slyozy
+Жильё | Zhilyo (housing) | zhilyo
+Копьё | Kopyo (spear) | kopyo
+Ружьё | Ruzhyo (gun) | ruzhyo
+Шёпот | Shyopot (whisper) | shyopot
+Мёртвый | Myortvyi (dead) | myortvy
+Объём | Obyom (volume) | obyom
+Приём | Priyom (reception) | priyom
+Стажёр | Stazhyor (intern) | stazhyor
+Флёр | Flyor (aura) | flyor
+Четвёрка | Chetvyorka (four) | chetvyorka
+Твёрдый | Tvyordyi (hard) | tvyordy
+Остриё | Ostriyo (blade edge) | ostriyo
+Питьё | Pityo (drink) | pityo
+Монтёр | Montyor (electrician) | montyor
+Звездолёт | Zvezdolyot (starship) | zvezdolyot
+Гувернёр | Guvernyor (tutor) | guvernyor
+Ёфикация | Yofikatsiya (putting the dots on ё) | yofikatsiya
+Ретушёр | Retushyor (retoucher) | retushyor
+
+## d11c1
+text: Name a dish on the New Year table, other than Olivier salad
+hint: Count any food put on the New Year table: salads, hot dishes, starters, fruit, desserts. Olivier salad and drinks do not count.
+strip: dish, salad, the
+reject: olivier, olivier salad, russian salad, champagne, vodka, wine
+why: olivier = excluded by the prompt
+why: olivier salad = excluded by the prompt
+why: russian salad = that is Olivier salad, excluded by the prompt
+why: champagne = a drink, not a dish
+why: vodka = a drink, not a dish
+why: wine = a drink, not a dish
+Селёдка под шубой | Herring under a fur coat | shuba, dressed herring
+Холодец | Kholodets | meat jelly, aspic, studen
+Мандарины | Tangerines | tangerine, mandarins, clementines
+Бутерброды с икрой | Caviar sandwiches | caviar, red caviar, sandwiches
+Мимоза | Mimosa salad | mimosa
+Крабовый салат | Crab stick salad | crab salad
+Курица | Roast chicken | chicken
+Мясо по-французски | French-style meat | meat french style
+Винегрет | Vinegret | beetroot salad
+Утка | Duck | duck with apples, roast duck
+Гусь | Goose | roast goose
+Тарталетки | Tartlets | 
+Фаршированные яйца | Stuffed eggs | deviled eggs, eggs
+Нарезка | Cold cuts | cheese platter
+Торт | Cake | napoleon cake, honey cake
+Картошка | Potatoes | mashed potatoes, roast potatoes
+Цезарь | Caesar salad | caesar
+Заливная рыба | Fish in aspic | aspic fish
+Красная рыба | Salmon | red fish
+Буженина | Buzhenina | cold roast pork
+Соленья | Pickles | pickled cucumbers
+Селёдка | Herring | pickled herring
+Пельмени | Pelmeni | dumplings
+Канапе | Canapés | canapes
+Маринованные грибы | Pickled mushrooms | mushrooms
+Индейка | Turkey | roast turkey
+Свинина | Roast pork | pork, pork knuckle
+Жульен | Julienne | 
+Пирог | Pie | pies
+Фрукты | Fruit | fruit platter
+Гранатовый браслет | Pomegranate bracelet salad | pomegranate salad
+Греческий салат | Greek salad | 
+Рулетики из лаваша | Lavash rolls | 
+Шашлык | Shashlik | kebab
+Плов | Plov | pilaf
+Котлеты | Cutlets | meatballs
+Креветки | Prawns | shrimp
+Оливки | Olives | 
+Суши | Sushi | rolls
+Голубцы | Golubtsy | cabbage rolls
+Морковь по-корейски | Korean carrot salad | korean carrots
+Печёночный торт | Liver cake | 
+Пицца | Pizza | 
+Хе | Khe | fish khe
+
+## d11c2
+text: Name a character from a New Year or Christmas tale, other than Father Frost and the Snow Maiden
+hint: Count characters of New Year, Christmas and festive winter tales, stories and cartoons (The Nutcracker, Morozko, The Twelve Months, The Snow Queen, A Christmas Carol, Christmas Eve by Gogol, Frozen), plus Santa Claus and his reindeer. Father Frost and the Snow Maiden do not count.
+strip: character, the
+reject: father frost, ded moroz, snow maiden, snegurochka
+why: father frost = excluded by the prompt
+why: ded moroz = excluded by the prompt
+why: snow maiden = excluded by the prompt
+why: snegurochka = excluded by the prompt
+Щелкунчик | The Nutcracker | nutcracker
+Снеговик | Snowman | 
+Санта-Клаус | Santa Claus | santa, father christmas
+Гринч | The Grinch | grinch
+Снежная королева | The Snow Queen | snow queen
+Герда | Gerda | 
+Кай | Kai | kay
+Морозко | Morozko | jack frost
+Скрудж | Scrooge | ebenezer scrooge
+Олаф | Olaf | 
+Эльза | Elsa | 
+Мышиный король | The Mouse King | mouse king
+Настенька | Nastenka | 
+Мари | Marie | clara, masha
+Двенадцать месяцев | The Twelve Months | twelve months
+Баба-яга | Baba Yaga | 
+Падчерица | The stepdaughter | stepdaughter
+Девочка со спичками | The Little Match Girl | little match girl
+Вакула | Vakula | vakula the smith
+Рудольф | Rudolph | rudolph the red-nosed reindeer, santa's reindeer
+Иванушка | Ivanushka | 
+Чёрт | The devil | devil
+Эльфы | Elves | elf
+Матроскин | Matroskin | 
+Дроссельмейер | Drosselmeyer | 
+Марфушка | Marfushka | 
+Кощей | Koschei | 
+Мороз Иванович | Moroz Ivanovich | 
+Маленькая разбойница | The Little Robber Girl | little robber girl
+Снеговик-почтальон | The Snowman Postman | snowman postman
+Дядя Фёдор | Uncle Fyodor | 
+Шарик | Sharik | 
+Печкин | Pechkin | postman pechkin
+Маша и Витя | Masha and Vitya | 
+Джек Скеллингтон | Jack Skellington | 
+Ёлочка | The Fir Tree | fir tree
+Госпожа Метелица | Mother Hulda | mother holle
+Оксана | Oksana | 
+Солоха | Solokha | 
+Северный олень | The reindeer | reindeer
+Призрак прошлого Рождества | Ghost of Christmas Past | ghosts of christmas
+Пряничный человечек | Gingerbread Man | 
+Королева | The Queen | queen
+Пацюк | Patsyuk | 
+Тайни Тим | Tiny Tim | 
+Крампус | Krampus | 
+Фриц | Fritz | 
+Бефана | Befana | 
+
+## d11c3
+text: Name something that can be heavy
+Камень | Stone | rock, stones
+Гиря | Kettlebell | weight
+Штанга | Barbell | 
+Чемодан | Suitcase | 
+Слон | Elephant | 
+Работа | Work | labour, job
+Сумка | Bag | bags, shopping
+Металл | Metal | iron
+Свинец | Lead | 
+Гантели | Dumbbells | dumbbell
+Характер | Character | personality
+Жизнь | Life | 
+Кирпич | Brick | 
+Мешок | Sack | sack of potatoes
+Рюкзак | Rucksack | backpack
+Утро | Morning | hangover
+Шкаф | Wardrobe | cupboard
+Пианино | Piano | grand piano
+Холодильник | Fridge | refrigerator
+Взгляд | Look | gaze, stare
+Груз | Load | cargo
+Решение | Decision | choice
+Наковальня | Anvil | 
+Танк | Tank | 
+Музыка | Music | heavy metal, heavy rock
+Атлетика | Weightlifting | athletics
+Сердце | Heart | 
+Голова | Head | 
+Еда | Food | heavy food
+Болезнь | Illness | disease
+День | Day | monday
+Вода | Water | heavy water
+Мысли | Thoughts | 
+Случай | Case | hard case
+Ноша | Burden | 
+Золото | Gold | 
+Чугун | Cast iron | cast iron pan
+Ведро | Bucket | 
+Ребёнок | Child | baby
+Воздух | Air | 
+Потеря | Loss | 
+Крест | Cross | 
+Артиллерия | Artillery | 
+Промышленность | Industry | heavy industry
+Детство | Childhood | 
+Сон | Sleep | dream
+Веки | Eyelids | 
+Беременность | Pregnancy | 
+Земля | Earth | soil
+Бетон | Concrete | 
+Разговор | Conversation | talk
+Шапка Мономаха | Cap of Monomakh | crown
+
+## d11c4
+text: Name something people do on 31 December
+Готовят салаты | Making salads | cooking, chopping salads
+Наряжают ёлку | Decorating the tree | decorate the christmas tree
+Смотрят «Иронию судьбы» | Watching The Irony of Fate | the irony of fate
+Загадывают желание | Making a wish | wish
+Слушают куранты | Listening to the Kremlin chimes | chimes
+Пьют шампанское | Drinking champagne | champagne
+Смотрят обращение президента | Watching the president's address | president's speech
+Дарят подарки | Giving presents | presents, gifts
+Убираются | Cleaning | tidying up
+Накрывают на стол | Laying the table | setting the table
+Запускают салют | Setting off fireworks | fireworks
+Празднуют | Celebrating | seeing in the new year
+Ходят в гости | Visiting friends | going to a party
+Покупают подарки | Buying presents | shopping for gifts
+Едят | Eating | 
+Поздравляют | Congratulating | season's greetings
+Сжигают записку с желанием | Burning a wish note | ash in champagne
+Наряжаются | Dressing up | 
+Спят днём | Napping | sleeping
+Звонят родным | Calling family | phone calls
+Подводят итоги года | Looking back on the year | year review
+Бегут в магазин | Running to the shop | last-minute shopping
+Зажигают бенгальские огни | Lighting sparklers | sparklers
+Ходят в баню | Going to the banya | bathhouse
+Смотрят телевизор | Watching TV | tv
+Едят мандарины | Eating tangerines | tangerines
+Хлопают хлопушками | Pulling crackers | party poppers
+Танцуют | Dancing | 
+Смотрят «Голубой огонёк» | Watching Blue Light | blue light show
+Поют караоке | Singing karaoke | karaoke
+Работают | Working | 
+Гуляют | Going for a walk | walking
+Пьют | Drinking | 
+Строят планы | Making plans | resolutions
+Пишут открытки | Writing cards | cards
+Ждут Деда Мороза | Waiting for Father Frost | waiting for santa
+Играют в настольные игры | Playing board games | board games
+Делают причёску | Getting their hair done | manicure
+Ссорятся | Quarrelling | arguing
+Опаздывают | Running late | 
+Катаются на коньках | Ice skating | skating
+Ложатся спать рано | Going to bed early | 
+
+## d11c5
+text: Name a female literary character
+hint: Count female characters of fiction from any country, fairy tales, plays and epics included. Women writers and poets (Akhmatova, Tsvetaeva) do not count.
+strip: heroine, character, the
+reject: akhmatova, tsvetaeva
+why: akhmatova = a poet, not a character
+why: tsvetaeva = a poet, not a character
+Наташа Ростова | Natasha Rostova | 
+Анна Каренина | Anna Karenina | 
+Татьяна Ларина | Tatyana Larina | 
+Маргарита | Margarita | 
+Джульетта | Juliet | 
+Ассоль | Assol | 
+Сонечка Мармеладова | Sonya Marmeladova | 
+Катерина | Katerina Kabanova | 
+Алиса | Alice | 
+Гермиона | Hermione Granger | hermione
+Скарлетт О'Хара | Scarlett O'Hara | scarlett
+Золушка | Cinderella | 
+Бедная Лиза | Poor Liza | 
+Маша Миронова | Masha Mironova | 
+Джейн Эйр | Jane Eyre | 
+Ольга Ларина | Olga Larina | 
+Элизабет Беннет | Elizabeth Bennet | 
+Пеппи Длинныйчулок | Pippi Longstocking | pippi
+Мэри Поппинс | Mary Poppins | 
+Эсмеральда | Esmeralda | 
+Дюймовочка | Thumbelina | 
+Красная Шапочка | Little Red Riding Hood | 
+Герда | Gerda | 
+Бэла | Bela | 
+Княжна Мэри | Princess Mary | 
+Офелия | Ophelia | 
+Дездемона | Desdemona | 
+Мальвина | Malvina | 
+Миледи | Milady | milady de winter
+Констанция | Constance Bonacieux | 
+Кармен | Carmen | 
+Лолита | Lolita | 
+Эмма Бовари | Emma Bovary | madame bovary
+Настасья Филипповна | Nastasya Filippovna | 
+Лара | Lara | lara antipova
+Олеся | Olesya | 
+Ася | Asya | 
+Китнисс Эвердин | Katniss Everdeen | katniss
+Белла Свон | Bella Swan | 
+Леди Макбет | Lady Macbeth | 
+Грушенька | Grushenka | 
+Кити | Kitty | kitty shcherbatskaya
+Элен Безухова | Hélène Kuragina | helene
+Матрёна | Matryona | 
+Хозяйка Медной горы | The Mistress of the Copper Mountain | 
+Дейзи Бьюкенен | Daisy Buchanan | 
+Лисбет Саландер | Lisbeth Salander | 
+Мисс Марпл | Miss Marple | 
+Гретхен | Gretchen | 
+Манон Леско | Manon Lescaut | 
+Пенелопа | Penelope | 
+Анна Сергеевна | Anna Sergeyevna | the lady with the dog
+
+## d11c6
+text: Name something people get down from the top cupboard
+note: Antresoli: the storage shelf above a door or under the ceiling
+strip: the, a
+Ёлка | Christmas tree | artificial tree, tree
+Ёлочные игрушки | Tree decorations | baubles, ornaments
+Чемодан | Suitcase | 
+Гирлянда | Fairy lights | garland
+Зимние вещи | Winter clothes | warm clothes, clothes
+Коробки | Boxes | box
+Обувь | Shoes | boots
+Одеяло | Blanket | duvet
+Подушки | Pillows | pillow
+Банки | Jars | 
+Старые вещи | Old things | junk
+Мишура | Tinsel | 
+Фотоальбомы | Photo albums | photos
+Дорожная сумка | Travel bag | bag
+Шапки | Hats | hat
+Инструменты | Tools | 
+Вентилятор | Fan | 
+Лыжи | Skis | 
+Обогреватель | Heater | 
+Палатка | Tent | 
+Детские игрушки | Toys | 
+Детские вещи | Children's clothes | 
+Коньки | Skates | 
+Спальник | Sleeping bag | 
+Надувной матрас | Air mattress | inflatable mattress
+Пластинки | Records | vinyl
+Журналы | Magazines | 
+Книги | Books | 
+Документы | Documents | papers
+Обои | Wallpaper | 
+Постельное бельё | Bedding | bed linen
+Праздничный сервиз | Best china | china, crystal
+Пыль | Dust | 
+Раскладушка | Camp bed | folding bed
+Краска | Paint | 
+Шторы | Curtains | 
+Ковёр | Carpet | rug
+Швейная машинка | Sewing machine | 
+Удочки | Fishing rods | fishing rod
+Дрель | Drill | 
+Подставка для ёлки | Tree stand | 
+Самовар | Samovar | 
+Фотоаппарат | Camera | 
+Гитара | Guitar | 
+Диафильмы | Filmstrips | filmstrip projector
+Пылесос | Vacuum cleaner | hoover
+Санки | Sledge | sled
+Кот | Cat | 
+Заначка | Secret stash | stash
+Карнавальный костюм | Fancy dress costume | costume
+Сундук | Chest | trunk
+
+## d11c7
+text: Name a TV presenter
+hint: Count presenters of TV programmes from any country and era, newsreaders included.
+strip: presenter, host, the
+Иван Ургант | Ivan Urgant | urgant
+Андрей Малахов | Andrey Malakhov | malakhov
+Леонид Якубович | Leonid Yakubovich | yakubovich
+Александр Масляков | Alexander Maslyakov | maslyakov
+Максим Галкин | Maxim Galkin | galkin
+Елена Малышева | Elena Malysheva | malysheva
+Николай Дроздов | Nikolai Drozdov | drozdov
+Дмитрий Нагиев | Dmitry Nagiyev | nagiev
+Владимир Познер | Vladimir Pozner | pozner
+Ксения Собчак | Ksenia Sobchak | sobchak
+Валдис Пельш | Valdis Pelsh | pelsh
+Владимир Ворошилов | Vladimir Voroshilov | voroshilov
+Борис Крюк | Boris Kryuk | kryuk
+Юрий Николаев | Yury Nikolaev | 
+Дмитрий Дибров | Dmitry Dibrov | dibrov
+Владимир Соловьёв | Vladimir Solovyov | solovyov
+Александр Гордон | Alexander Gordon | 
+Юрий Сенкевич | Yury Senkevich | senkevich
+Ольга Бузова | Olga Buzova | buzova
+Влад Листьев | Vlad Listyev | listyev
+Юлия Меньшова | Yulia Menshova | menshova
+Тина Канделаки | Tina Kandelaki | kandelaki
+Ксения Бородина | Ksenia Borodina | borodina
+Екатерина Андреева | Ekaterina Andreeva | 
+Валентина Леонтьева | Valentina Leontyeva | leontyeva
+Леонид Парфёнов | Leonid Parfyonov | parfyonov
+Опра Уинфри | Oprah Winfrey | oprah
+Регина Тодоренко | Regina Todorenko | todorenko
+Дмитрий Киселёв | Dmitry Kiselyov | kiselyov
+Игорь Кириллов | Igor Kirillov | 
+Александр Пушной | Alexander Pushnoy | pushnoy
+Дмитрий Шепелев | Dmitry Shepelev | shepelev
+Джереми Кларксон | Jeremy Clarkson | clarkson
+Жанна Бадоева | Zhanna Badoeva | badoeva
+Антон Птушкин | Anton Ptushkin | ptushkin
+Лолита | Lolita Milyavskaya | lolita
+Сергей Супонев | Sergey Suponev | suponev
+Александр Любимов | Alexander Lyubimov | 
+Эллен Дедженерес | Ellen DeGeneres | ellen
+Джимми Фэллон | Jimmy Fallon | fallon
+Дэвид Аттенборо | David Attenborough | attenborough
+Гордон Рамзи | Gordon Ramsay | ramsay
+Ларри Кинг | Larry King | 
+Иван Затевахин | Ivan Zatevakhin | zatevakhin
+Татьяна Лазарева | Tatyana Lazareva | 
+Михаил Шац | Mikhail Shats | shats
+Отар Кушанашвили | Otar Kushanashvili | kushanashvili
+Михаил Ширвиндт | Mikhail Shirvindt | 
+Андрей Норкин | Andrey Norkin | norkin
+Татьяна Веденеева | Tatyana Vedeneeva | vedeneeva
+Ангелина Вовк | Angelina Vovk | vovk
+Владимир Молчанов | Vladimir Molchanov | 
+Джимми Киммел | Jimmy Kimmel | kimmel
+Дэвид Леттерман | David Letterman | letterman
+Конан О'Брайен | Conan O'Brien | conan
+Стивен Кольбер | Stephen Colbert | colbert
+Джон Оливер | John Oliver | 

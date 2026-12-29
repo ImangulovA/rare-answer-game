@@ -1,0 +1,19 @@
+# Allowlist: only design docs, the article, rarity research, scripts and day content are public.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/research/
+!/scripts/
+!/content/
+/docs/ART_BRIEF.md
+/docs/JUDGE_FIX_PLAN.md
+/docs/article/NOTES.md
+/research/*
+!/research/rarity_methods_2026-12-21.md
+!/research/judge_prompt_eval_2026-12-22.md
+!/research/prompt_structures.md
+!/research/rarity_day1/
+!/research/rarity_pilot/
+__pycache__/
+*.pyc
