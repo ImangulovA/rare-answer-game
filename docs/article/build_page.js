@@ -36,8 +36,8 @@ html = html.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/t
 html = html.replace(/<a href="(https?:[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener"');
 
 const T = {
-  ru: { back: "← Исследования", other: "Read in English", game: "Играть в Криллионер", desc: "Как игра «Кто хочет стать криллионером?» считала редкость ответов, почему за Килауэа давали 500 000, а за Чимборасо миллион, и что мы поменяли 29 декабря 2026 года." },
-  en: { back: "← Research", other: "Читать по-русски", game: "Play Krillioner", desc: "How the game Who Wants to Be a Krillioner? priced the rarity of answers, why Kilauea paid £500,000 and Chimborazo a million, and what we changed on 29 December 2026." },
+  ru: { back: "← Исследования", backShort: "←", other: "Read in English", otherShort: "EN", game: "Играть в Криллионер", desc: "Как игра «Кто хочет стать криллионером?» считала редкость ответов, почему за Килауэа давали 500 000, а за Чимборасо миллион, и что мы поменяли 29 декабря 2026 года." },
+  en: { back: "← Research", backShort: "←", other: "Читать по-русски", otherShort: "RU", game: "Play Krillioner", desc: "How the game Who Wants to Be a Krillioner? priced the rarity of answers, why Kilauea paid £500,000 and Chimborazo a million, and what we changed on 29 December 2026." },
 }[lang];
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 
@@ -57,9 +57,15 @@ const page = `<!DOCTYPE html>
 body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:17px}
 a{color:var(--accent)}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--border);padding:40px 0 28px}
-.nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;margin-bottom:22px}
-.nav a{text-decoration:none}
+header{border-bottom:1px solid var(--border);padding:28px 0 28px}
+.topbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;gap:6px 18px;font-size:14px;min-height:52px;padding-top:6px;padding-bottom:6px}
+.nav a{text-decoration:none;white-space:nowrap}
+.nav .short{display:none}
+@media (max-width:520px){.nav .full{display:none}.nav .short{display:inline}.nav{gap:6px 16px}}
+.nav .play{margin-left:auto;background:var(--accent);color:#fff;font-weight:600;padding:7px 14px;border-radius:999px;white-space:nowrap}
+@media (prefers-color-scheme:dark){.nav .play{color:#0a0e1a}}
+.nav .play:hover{filter:brightness(1.08)}
 h1{font-size:clamp(26px,5vw,38px);line-height:1.15;letter-spacing:-.015em;margin:0}
 .dateline{color:var(--dim);margin:12px 0 0;font-size:15px}
 main{padding:12px 0 64px}
@@ -86,8 +92,8 @@ footer{border-top:1px solid var(--border);color:var(--dim);font-size:13px;paddin
 </style>
 </head>
 <body>
+<div class="topbar"><nav class="nav wrap"><a href="/research/" aria-label="${T.back}"><span class="full">${T.back}</span><span class="short">${T.backShort}</span></a><a href="${otherHref}" hreflang="${lang === "ru" ? "en" : "ru"}" aria-label="${T.other}"><span class="full">${T.other}</span><span class="short">${T.otherShort}</span></a><a class="play" href="/krillioner">${T.game}</a></nav></div>
 <header><div class="wrap">
-<nav class="nav"><a href="/research/">${T.back}</a><a href="${otherHref}" hreflang="${lang === "ru" ? "en" : "ru"}">${T.other}</a><a href="/krillioner">${T.game}</a></nav>
 <h1>${md.renderInline(title)}</h1>
 <p class="dateline">${md.renderInline(dateline)}</p>
 </div></header>
