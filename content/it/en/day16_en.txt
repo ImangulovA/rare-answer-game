@@ -1,0 +1,684 @@
+# English layer for content/it/days/day16.json (written by scripts/it/gen_it_day16.py; format: see content/en/day0_en.txt).
+
+## i16r1
+text: Name a ride-hailing or food delivery app
+note: Any country, like Uber
+hint: Count apps and services for ordering a taxi or food delivery from any country, including closed and merged ones (Beat, Seamless). Uber and Uber Eats are different answers, Yandex Go and Yandex Taxi are one. Lodging services, carpooling, restaurant chains and general words do not count. Russian and English names count the same.
+strip: app, service, taxi, delivery, food delivery, ride-hailing, the, a
+reject: taxi, delivery
+why: airbnb = a lodging service, not a ride or delivery app
+why: blablacar = a carpooling service, not a ride or delivery app
+why: kfc = a restaurant chain, not a ride or delivery app
+why: mcdonalds = a restaurant chain, not a ride or delivery app
+why: google maps = maps, not a ride or delivery app
+why: taxi = name a specific app
+why: delivery = name a specific app
+golden: this ride-hailing service from Dubai was acquired by Uber in January 2020 for 3.1 billion dollars
+Uber | Uber | 
+Яндекс Go | Яндекс Go | 
+Bolt | Bolt | 
+Яндекс Еда | Яндекс Еда | 
+Delivery Club | Delivery Club | 
+Uber Eats | Uber Eats | 
+DoorDash | DoorDash | 
+Glovo | Glovo | 
+Wolt | Wolt | 
+Lyft | Lyft | 
+inDrive | inDrive | 
+Maxim | Maxim | 
+Grubhub | Grubhub | 
+Deliveroo | Deliveroo | 
+Just Eat | Just Eat | 
+Самокат | Самокат | 
+Яндекс Лавка | Яндекс Лавка | 
+Didi | Didi | 
+Grab | Grab | 
+Gojek | Gojek | 
+Ola | Ola | 
+Foodpanda | Foodpanda | 
+Zomato | Zomato | 
+Swiggy | Swiggy | 
+Cabify | Cabify | 
+FREE NOW | FREE NOW | 
+Gett | Gett | 
+Ситимобил | Ситимобил | 
+Везёт | Везёт | 
+Таксовичкоф | Таксовичкоф | 
+Wheely | Wheely | 
+Postmates | Postmates | 
+Instacart | Instacart | 
+Seamless | Seamless | 
+Caviar | Caviar | 
+Menulog | Menulog | 
+Talabat | Talabat | 
+Rappi | Rappi | 
+iFood | iFood | 
+PedidosYa | PedidosYa | 
+Uklon | Uklon | 
+Bolt Food | Bolt Food | 
+Careem | Careem | 
+Beat | Beat | 
+Heetch | Heetch | 
+Hailo | Hailo | 
+Sidecar | Sidecar | 
+Via | Via | 
+Kapten | Kapten | 
+Jumia Food | Jumia Food | 
+Addison Lee | Addison Lee | 
+Chowdeck | Chowdeck | 
+Swvl | Swvl | 
+
+## i16r2
+text: Name an Amazon Web Services (AWS) service
+note: Like S3 or Lambda
+hint: Count AWS services: compute, storage, databases, networking, security, analytics, machine learning and developer tools. A full and a short name (Elastic Compute Cloud and EC2) are one answer, while Aurora and RDS are different. Services of other clouds (Azure, Google Cloud), third-party products and general words do not count. Russian and English names count the same.
+strip: service, aws service, aws, amazon, the, a
+reject: google cloud, amazon web services, service
+why: azure = a Microsoft cloud, not an AWS service
+why: google cloud = a Google cloud, not an AWS service
+why: firebase = a Google service, not AWS
+why: heroku = another platform, not an AWS service
+why: docker = not an AWS service
+why: kubernetes = a project, not an AWS service; the AWS service is called EKS
+why: terraform = not an AWS service
+why: cloudflare = another company, not an AWS service
+why: amazon web services = a specific service is needed
+why: service = a specific service is needed
+golden: this marketplace of human micro-tasks launched in 2005 and is named after the 18th-century chess-playing automaton known as the Mechanical Turk
+S3 | S3 | 
+EC2 | EC2 | 
+Lambda | Lambda | 
+RDS | RDS | 
+DynamoDB | DynamoDB | 
+CloudFront | CloudFront | 
+CloudWatch | CloudWatch | 
+IAM | IAM | 
+VPC | VPC | 
+Route 53 | Route 53 | 
+SQS | SQS | 
+SNS | SNS | 
+EKS | EKS | 
+ECS | ECS | 
+Fargate | Fargate | 
+Redshift | Redshift | 
+Athena | Athena | 
+Glue | Glue | 
+Kinesis | Kinesis | 
+EMR | EMR | 
+SageMaker | SageMaker | 
+Bedrock | Bedrock | 
+CloudFormation | CloudFormation | 
+Elastic Beanstalk | Elastic Beanstalk | 
+API Gateway | API Gateway | 
+Cognito | Cognito | 
+ElastiCache | ElastiCache | 
+Aurora | Aurora | 
+Step Functions | Step Functions | 
+EventBridge | EventBridge | 
+CloudTrail | CloudTrail | 
+KMS | KMS | 
+Secrets Manager | Secrets Manager | 
+Systems Manager | Systems Manager | 
+CodeBuild | CodeBuild | 
+CodePipeline | CodePipeline | 
+CodeDeploy | CodeDeploy | 
+CodeCommit | CodeCommit | 
+Amplify | Amplify | 
+AppSync | AppSync | 
+Lightsail | Lightsail | 
+Glacier | Glacier | 
+EBS | EBS | 
+EFS | EFS | 
+FSx | FSx | 
+Snowball | Snowball | 
+Snowmobile | Snowmobile | 
+Storage Gateway | Storage Gateway | 
+Direct Connect | Direct Connect | 
+Transit Gateway | Transit Gateway | 
+ELB | ELB | 
+Auto Scaling | Auto Scaling | 
+WAF | WAF | 
+Shield | Shield | 
+GuardDuty | GuardDuty | 
+Inspector | Inspector | 
+Macie | Macie | 
+AWS Config | AWS Config | 
+Organizations | Organizations | 
+Trusted Advisor | Trusted Advisor | 
+Rekognition | Rekognition | 
+Textract | Textract | 
+Comprehend | Comprehend | 
+Polly | Polly | 
+Transcribe | Transcribe | 
+Translate | Translate | 
+Lex | Lex | 
+Kendra | Kendra | 
+Personalize | Personalize | 
+Forecast | Forecast | 
+DeepRacer | DeepRacer | 
+Mechanical Turk | Mechanical Turk | 
+SimpleDB | SimpleDB | 
+QLDB | QLDB | 
+Neptune | Neptune | 
+DocumentDB | DocumentDB | 
+Timestream | Timestream | 
+Keyspaces | Keyspaces | 
+MemoryDB | MemoryDB | 
+QuickSight | QuickSight | 
+Data Pipeline | Data Pipeline | 
+Lake Formation | Lake Formation | 
+AWS Batch | AWS Batch | 
+Outposts | Outposts | 
+Ground Station | Ground Station | 
+RoboMaker | RoboMaker | 
+IoT Core | IoT Core | 
+Greengrass | Greengrass | 
+Amazon Connect | Amazon Connect | 
+Chime | Chime | 
+WorkSpaces | WorkSpaces | 
+AppStream | AppStream | 
+WorkDocs | WorkDocs | 
+SES | SES | 
+Pinpoint | Pinpoint | 
+Amazon MQ | Amazon MQ | 
+MSK | MSK | 
+X-Ray | X-Ray | 
+Elastic Transcoder | Elastic Transcoder | 
+MediaConvert | MediaConvert | 
+Cloud9 | Cloud9 | 
+CDK | CDK | 
+SAM | SAM | 
+Braket | Braket | 
+GameLift | GameLift | 
+Panorama | Panorama | 
+
+## i16r3
+text: Name a hyperparameter of a machine learning model
+note: Like learning rate
+hint: Count hyperparameters that are set before training: learning rate, batch size, number of epochs, network depth and width, regularization, parameters of trees, kernels, text generation and reinforcement learning. One hyperparameter under several names (lr and learning rate) is one answer. Learned parameters (weights, bias), metrics and general words do not count. Russian and English names count the same.
+strip: hyperparameter, parameter, the, a
+reject: weight, hyperparameter, parameter
+why: weight = learned model parameters, not a hyperparameter
+why: bias = a learned parameter, not a hyperparameter
+why: accuracy = a metric, not a hyperparameter
+why: loss = a loss value, not a hyperparameter
+why: gradient = a computed value, not a hyperparameter
+why: hyperparameter = name a specific one
+why: parameter = name a specific hyperparameter
+golden: this setting is chosen by hand in the t-SNE algorithm, it reflects the effective number of neighbours of a point, and typical values lie between 5 and 50
+Learning rate | Learning rate | 
+Batch size | Batch size | 
+Epochs | Epochs | 
+Dropout rate | Dropout rate | 
+Number of layers | Number of layers | 
+Number of neurons | Number of neurons | 
+Regularization strength | Regularization strength | 
+Weight decay | Weight decay | 
+Momentum | Momentum | 
+Activation function | Activation function | 
+Optimizer | Optimizer | 
+Kernel | Kernel | 
+C | C | 
+Gamma | Gamma | 
+Number of trees | Number of trees | 
+Max depth | Max depth | 
+Min samples split | Min samples split | 
+Min samples leaf | Min samples leaf | 
+Max features | Max features | 
+Number of neighbors | Number of neighbors | 
+Number of clusters | Number of clusters | 
+Learning rate schedule | Learning rate schedule | 
+Warmup steps | Warmup steps | 
+Beta | Beta | 
+Epsilon | Epsilon | 
+Temperature | Temperature | 
+Top-k | Top-k | 
+Top-p | Top-p | 
+Context length | Context length | 
+Embedding dimension | Embedding dimension | 
+Number of heads | Number of heads | 
+Kernel size | Kernel size | 
+Stride | Stride | 
+Padding | Padding | 
+Pooling size | Pooling size | 
+Number of filters | Number of filters | 
+Gradient clipping | Gradient clipping | 
+Label smoothing | Label smoothing | 
+Patience | Patience | 
+Random seed | Random seed | 
+Loss function | Loss function | 
+Weight initialization | Weight initialization | 
+Perplexity | Perplexity | 
+Number of components | Number of components | 
+Min child weight | Min child weight | 
+Subsample | Subsample | 
+Colsample bytree | Colsample bytree | 
+Discount factor | Discount factor | 
+Exploration rate | Exploration rate | 
+Replay buffer size | Replay buffer size | 
+Target update frequency | Target update frequency | 
+Entropy coefficient | Entropy coefficient | 
+Clip range | Clip range | 
+GAE lambda | GAE lambda | 
+Number of iterations | Number of iterations | 
+Tolerance | Tolerance | 
+Batch norm momentum | Batch norm momentum | 
+Beam width | Beam width | 
+Length penalty | Length penalty | 
+Repetition penalty | Repetition penalty | 
+Max tokens | Max tokens | 
+Bandwidth | Bandwidth | 
+Contamination | Contamination | 
+Eps | Eps | 
+Min samples | Min samples | 
+Dimension reduction components | Dimension reduction components | 
+
+## i16r4
+text: Name a term from A/B testing or hypothesis testing
+note: Like p-value; not a test name
+hint: Count terms from A/B testing and statistical hypothesis testing (p-value, confidence interval, power, MDE, CUPED, Bonferroni correction). Names of the tests themselves (t-test, chi-square, ANOVA), the A/B test itself and general words do not count. Terms in Russian and English count the same. Russian and English names count the same.
+strip: term, concept, the, a
+reject: term
+why: t test = the name of a test, not a term
+why: chi square = the name of a test, not a term
+why: anova = the name of a method, not a term
+why: mann whitney = the name of a test, not a term
+why: z test = the name of a test, not a term
+why: kolmogorov smirnov = the name of a test, not a term
+why: ab test = the method itself, not a term from it
+why: term = name a specific term
+golden: Edward Simpson first described the effect in 1951, but Karl Pearson in 1899 and Udny Yule in 1903 had noticed similar effects: a trend inside groups can vanish or reverse in the total
+p-value | p-value | 
+Statistical significance | Statistical significance | 
+Confidence interval | Confidence interval | 
+Null hypothesis | Null hypothesis | 
+Alternative hypothesis | Alternative hypothesis | 
+Type I error | Type I error | 
+Type II error | Type II error | 
+Statistical power | Statistical power | 
+Sample size | Sample size | 
+Effect size | Effect size | 
+Minimum detectable effect | Minimum detectable effect | 
+Control group | Control group | 
+Treatment group | Treatment group | 
+Conversion rate | Conversion rate | 
+Significance level | Significance level | 
+Confidence level | Confidence level | 
+Standard deviation | Standard deviation | 
+Variance | Variance | 
+Standard error | Standard error | 
+Randomization | Randomization | 
+Bonferroni correction | Bonferroni correction | 
+Multiple comparisons problem | Multiple comparisons problem | 
+False discovery rate | False discovery rate | 
+Peeking | Peeking | 
+Novelty effect | Novelty effect | 
+Sample ratio mismatch | Sample ratio mismatch | 
+A/A test | A/A test | 
+Lift | Lift | 
+CUPED | CUPED | 
+Uplift | Uplift | 
+Stratification | Stratification | 
+Bootstrap | Bootstrap | 
+Z-score | Z-score | 
+Degrees of freedom | Degrees of freedom | 
+One-tailed test | One-tailed test | 
+Two-tailed test | Two-tailed test | 
+Prior | Prior | 
+Posterior | Posterior | 
+Credible interval | Credible interval | 
+Bayes factor | Bayes factor | 
+Expected loss | Expected loss | 
+Sequential testing | Sequential testing | 
+Multi-armed bandit | Multi-armed bandit | 
+Holdout group | Holdout group | 
+Guardrail metric | Guardrail metric | 
+North star metric | North star metric | 
+Primary metric | Primary metric | 
+Hypothesis | Hypothesis | 
+Variant | Variant | 
+Baseline | Baseline | 
+Test duration | Test duration | 
+Traffic split | Traffic split | 
+Interaction effect | Interaction effect | 
+Simpson's paradox | Simpson's paradox | 
+Winner's curse | Winner's curse | 
+Regression to the mean | Regression to the mean | 
+Heterogeneous treatment effect | Heterogeneous treatment effect | 
+Delta method | Delta method | 
+Pooled variance | Pooled variance | 
+Critical value | Critical value | 
+Rejection region | Rejection region | 
+Test statistic | Test statistic | 
+P-hacking | P-hacking | 
+HARKing | HARKing | 
+Family-wise error rate | Family-wise error rate | 
+Holm-Bonferroni | Holm-Bonferroni | 
+Benjamini-Hochberg | Benjamini-Hochberg | 
+Sidak correction | Sidak correction | 
+Intention to treat | Intention to treat | 
+Randomization unit | Randomization unit | 
+SUTVA | SUTVA | 
+Network effects | Network effects | 
+Cannibalization | Cannibalization | 
+Ramp-up | Ramp-up | 
+
+## i16r5
+text: Name a CSS property
+note: Like color or margin
+hint: Count CSS properties, including obsolete and non-standard ones (zoom, azimuth). Spelling with a hyphen or with a space is the same (font-size and font size). Pseudo-classes, rules (@media), HTML attributes, module names (Flexbox) and general words do not count. Russian and English names count the same.
+strip: property, css property, css, the, a
+reject: property
+why: hover = a pseudo-class, not a property
+why: flexbox = a layout module, not a single property
+why: media = a rule, not a property
+why: class = an HTML attribute, not a CSS property
+why: href = an HTML attribute, not a CSS property
+why: property = name a specific property
+golden: this property scales an element and affects the page layout, whereas transform: scale() does not move other elements
+color | color | 
+margin | margin | 
+padding | padding | 
+display | display | 
+background | background | 
+width | width | 
+height | height | 
+font-size | font-size | 
+border | border | 
+position | position | 
+flex | flex | 
+float | float | 
+font-family | font-family | 
+text-align | text-align | 
+z-index | z-index | 
+opacity | opacity | 
+overflow | overflow | 
+grid | grid | 
+transform | transform | 
+transition | transition | 
+cursor | cursor | 
+background-color | background-color | 
+font-weight | font-weight | 
+line-height | line-height | 
+box-shadow | box-shadow | 
+border-radius | border-radius | 
+animation | animation | 
+content | content | 
+visibility | visibility | 
+justify-content | justify-content | 
+align-items | align-items | 
+flex-direction | flex-direction | 
+gap | gap | 
+top | top | 
+left | left | 
+right | right | 
+bottom | bottom | 
+max-width | max-width | 
+min-height | min-height | 
+box-sizing | box-sizing | 
+text-decoration | text-decoration | 
+letter-spacing | letter-spacing | 
+white-space | white-space | 
+word-break | word-break | 
+text-transform | text-transform | 
+list-style | list-style | 
+outline | outline | 
+filter | filter | 
+backdrop-filter | backdrop-filter | 
+clip-path | clip-path | 
+mix-blend-mode | mix-blend-mode | 
+object-fit | object-fit | 
+aspect-ratio | aspect-ratio | 
+pointer-events | pointer-events | 
+user-select | user-select | 
+resize | resize | 
+appearance | appearance | 
+will-change | will-change | 
+scroll-behavior | scroll-behavior | 
+scroll-snap-type | scroll-snap-type | 
+grid-template-columns | grid-template-columns | 
+grid-area | grid-area | 
+order | order | 
+flex-wrap | flex-wrap | 
+flex-grow | flex-grow | 
+flex-shrink | flex-shrink | 
+flex-basis | flex-basis | 
+align-self | align-self | 
+place-items | place-items | 
+writing-mode | writing-mode | 
+direction | direction | 
+unicode-bidi | unicode-bidi | 
+text-shadow | text-shadow | 
+text-overflow | text-overflow | 
+text-indent | text-indent | 
+vertical-align | vertical-align | 
+border-collapse | border-collapse | 
+caption-side | caption-side | 
+table-layout | table-layout | 
+empty-cells | empty-cells | 
+quotes | quotes | 
+counter-increment | counter-increment | 
+counter-reset | counter-reset | 
+orphans | orphans | 
+widows | widows | 
+page-break-after | page-break-after | 
+azimuth | azimuth | 
+speak | speak | 
+zoom | zoom | 
+font-variant | font-variant | 
+font-style | font-style | 
+font-stretch | font-stretch | 
+caret-color | caret-color | 
+accent-color | accent-color | 
+tab-size | tab-size | 
+hyphens | hyphens | 
+all | all | 
+isolation | isolation | 
+contain | contain | 
+perspective | perspective | 
+backface-visibility | backface-visibility | 
+inset | inset | 
+margin-block | margin-block | 
+overscroll-behavior | overscroll-behavior | 
+touch-action | touch-action | 
+clear | clear | 
+
+## i16r6
+text: Name a mobile phone model released before 2010
+note: A specific model, like Nokia 3310
+hint: Count specific mobile phone and smartphone models released before 2010 (Nokia 3310, the first iPhone, Motorola RAZR V3, BlackBerry Bold). The model number alone (3310) is enough. Plain iPhone counts as the first iPhone, while iPhone 3G and 3GS are separate models. Models from 2010 or later, a brand without a model and general words do not count. Russian and English names count the same.
+strip: phone, model, mobile phone, the, a
+reject: phone
+why: iphone 4 = this model came out in 2010, not before
+why: iphone 5 = this model came out after 2010
+why: galaxy s = this model came out in 2010
+why: nokia lumia = this line came out after 2010
+why: htc desire = this model came out in 2010
+why: nokia n8 = this model came out in 2010
+why: pixel = this line came out after 2010
+why: nokia = a specific model is needed
+why: phone = a specific model is needed
+golden: this touchscreen device was shown in 1992 and sold from August 1994 at 899 dollars; it is retrospectively called the first true smartphone
+Nokia 3310 | Nokia 3310 | 
+iPhone 2G | iPhone 2G | 
+Nokia 1100 | Nokia 1100 | 
+Motorola RAZR V3 | Motorola RAZR V3 | 
+Nokia N95 | Nokia N95 | 
+Nokia 3210 | Nokia 3210 | 
+Nokia 8210 | Nokia 8210 | 
+Nokia 5110 | Nokia 5110 | 
+Nokia 6310 | Nokia 6310 | 
+Nokia 6600 | Nokia 6600 | 
+Nokia N73 | Nokia N73 | 
+Nokia N70 | Nokia N70 | 
+Nokia N-Gage | Nokia N-Gage | 
+Nokia 7110 | Nokia 7110 | 
+Nokia 8110 | Nokia 8110 | 
+Nokia 9000 Communicator | Nokia 9000 Communicator | 
+Nokia 2110 | Nokia 2110 | 
+Nokia 1600 | Nokia 1600 | 
+Nokia 6230 | Nokia 6230 | 
+Nokia E71 | Nokia E71 | 
+Nokia 5800 XpressMusic | Nokia 5800 XpressMusic | 
+Nokia N900 | Nokia N900 | 
+Nokia 6100 | Nokia 6100 | 
+Nokia 7650 | Nokia 7650 | 
+Nokia 3510i | Nokia 3510i | 
+Nokia 3410 | Nokia 3410 | 
+Nokia 1110 | Nokia 1110 | 
+Nokia 6110 | Nokia 6110 | 
+Nokia 2600 | Nokia 2600 | 
+Nokia 1011 | Nokia 1011 | 
+Nokia 6300 | Nokia 6300 | 
+Nokia 8800 | Nokia 8800 | 
+Nokia 6500 Classic | Nokia 6500 Classic | 
+Nokia N97 | Nokia N97 | 
+Nokia N96 | Nokia N96 | 
+Nokia 5310 XpressMusic | Nokia 5310 XpressMusic | 
+Nokia 6280 | Nokia 6280 | 
+Nokia 7210 | Nokia 7210 | 
+Nokia 9210 Communicator | Nokia 9210 Communicator | 
+iPhone 3G | iPhone 3G | 
+iPhone 3GS | iPhone 3GS | 
+Siemens S65 | Siemens S65 | 
+Siemens C35 | Siemens C35 | 
+Siemens A52 | Siemens A52 | 
+Siemens ME45 | Siemens ME45 | 
+Siemens S10 | Siemens S10 | 
+Siemens SL45 | Siemens SL45 | 
+Sony Ericsson K750i | Sony Ericsson K750i | 
+Sony Ericsson W800i | Sony Ericsson W800i | 
+Sony Ericsson T610 | Sony Ericsson T610 | 
+Sony Ericsson T68i | Sony Ericsson T68i | 
+Sony Ericsson K800i | Sony Ericsson K800i | 
+Sony Ericsson W810i | Sony Ericsson W810i | 
+Sony Ericsson P990i | Sony Ericsson P990i | 
+Sony Ericsson P910i | Sony Ericsson P910i | 
+Sony Ericsson T630 | Sony Ericsson T630 | 
+Sony Ericsson T39 | Sony Ericsson T39 | 
+Sony Ericsson Xperia X1 | Sony Ericsson Xperia X1 | 
+Motorola DynaTAC 8000X | Motorola DynaTAC 8000X | 
+Motorola StarTAC | Motorola StarTAC | 
+Motorola MicroTAC | Motorola MicroTAC | 
+Motorola PEBL | Motorola PEBL | 
+Motorola ROKR E1 | Motorola ROKR E1 | 
+Motorola Droid | Motorola Droid | 
+BlackBerry 850 | BlackBerry 850 | 
+BlackBerry Pearl | BlackBerry Pearl | 
+BlackBerry Bold 9000 | BlackBerry Bold 9000 | 
+BlackBerry Curve 8300 | BlackBerry Curve 8300 | 
+BlackBerry Storm | BlackBerry Storm | 
+Palm Treo 650 | Palm Treo 650 | 
+Palm Pre | Palm Pre | 
+Palm Centro | Palm Centro | 
+HTC Dream | HTC Dream | 
+HTC Hero | HTC Hero | 
+HTC Magic | HTC Magic | 
+HTC Touch Diamond | HTC Touch Diamond | 
+HTC Touch | HTC Touch | 
+Samsung SGH-D800 | Samsung SGH-D800 | 
+Samsung SGH-E250 | Samsung SGH-E250 | 
+Samsung Galaxy i7500 | Samsung Galaxy i7500 | 
+Samsung Omnia | Samsung Omnia | 
+Samsung Star | Samsung Star | 
+LG Chocolate | LG Chocolate | 
+LG Prada | LG Prada | 
+LG KG800 | LG KG800 | 
+LG Shine | LG Shine | 
+IBM Simon | IBM Simon | 
+Ericsson R380 | Ericsson R380 | 
+Ericsson T28 | Ericsson T28 | 
+T-Mobile Sidekick | T-Mobile Sidekick | 
+Philips Xenium | Philips Xenium | 
+Vertu Signature | Vertu Signature | 
+Benefon Esc | Benefon Esc | 
+Alcatel One Touch Easy | Alcatel One Touch Easy | 
+Sagem MY X-5 | Sagem MY X-5 | 
+Sendo X | Sendo X | 
+
+## i16r7
+text: Name a famous hacker or hacker group
+note: Real people or groups, any side of the law
+hint: Count real hackers and hacker groups on any side of the law: security researchers, hacktivists, criminals and state-linked groups (Kevin Mitnick, Anonymous, Lazarus Group). A surname or well-known handle is enough. Fictional characters, whistleblowers and general words do not count. Russian and English names count the same.
+strip: hacker, hacker group, group, the, a
+reject: snowden, hacker, group
+why: snowden = a whistleblower, not a hacker
+why: neo = a fictional character, not a real person
+why: elliot alderson = a fictional character, not a real person
+why: bill gates = not a hacker
+why: mark zuckerberg = not a hacker
+why: hacker = a specific person or group is needed
+why: group = a specific group is needed
+golden: on 1 June 1990 he took over all the phone lines of the Los Angeles radio station KIIS-FM to be the 102nd caller, and won a Porsche 944 S2
+Kevin Mitnick | Kevin Mitnick | 
+Anonymous | Anonymous | 
+LulzSec | LulzSec | 
+Lazarus Group | Lazarus Group | 
+Fancy Bear | Fancy Bear | 
+Cozy Bear | Cozy Bear | 
+Julian Assange | Julian Assange | 
+Lizard Squad | Lizard Squad | 
+Sandworm | Sandworm | 
+Shadow Brokers | Shadow Brokers | 
+Aaron Swartz | Aaron Swartz | 
+Adrian Lamo | Adrian Lamo | 
+Gary McKinnon | Gary McKinnon | 
+Kevin Poulsen | Kevin Poulsen | 
+Albert Gonzalez | Albert Gonzalez | 
+Jonathan James | Jonathan James | 
+Robert Tappan Morris | Robert Tappan Morris | 
+Vladimir Levin | Vladimir Levin | 
+Kim Dotcom | Kim Dotcom | 
+George Hotz | George Hotz | 
+Mudge | Mudge | 
+Dan Kaminsky | Dan Kaminsky | 
+Charlie Miller | Charlie Miller | 
+Tsutomu Shimomura | Tsutomu Shimomura | 
+Marcus Hutchins | Marcus Hutchins | 
+Mafiaboy | Mafiaboy | 
+John Draper | John Draper | 
+Chaos Computer Club | Chaos Computer Club | 
+Cult of the Dead Cow | Cult of the Dead Cow | 
+Legion of Doom | Legion of Doom | 
+Masters of Deception | Masters of Deception | 
+L0pht | L0pht | 
+Lapsus$ | Lapsus$ | 
+REvil | REvil | 
+Conti | Conti | 
+DarkSide | DarkSide | 
+LockBit | LockBit | 
+Killnet | Killnet | 
+Syrian Electronic Army | Syrian Electronic Army | 
+Guccifer 2.0 | Guccifer 2.0 | 
+Guccifer | Guccifer | 
+Cyber Berkut | Cyber Berkut | 
+Hacking Team | Hacking Team | 
+APT1 | APT1 | 
+Turla | Turla | 
+Carbanak | Carbanak | 
+FIN7 | FIN7 | 
+Evil Corp | Evil Corp | 
+Wizard Spider | Wizard Spider | 
+Scattered Spider | Scattered Spider | 
+ShinyHunters | ShinyHunters | 
+Anonymous Sudan | Anonymous Sudan | 
+Evgeniy Bogachev | Evgeniy Bogachev | 
+Alexey Belan | Alexey Belan | 
+Maksim Yakubets | Maksim Yakubets | 
+Phineas Fisher | Phineas Fisher | 
+The Mentor | The Mentor | 
+Emmanuel Goldstein | Emmanuel Goldstein | 
+Dark Tangent | Dark Tangent | 
+Curador | Curador | 
+Lauri Love | Lauri Love | 
+Kayla | Kayla | 
+Sabu | Sabu | 
+Jeremy Hammond | Jeremy Hammond | 
+Topiary | Topiary | 
+Barrett Brown | Barrett Brown | 
+weev | weev | 
+Joanna Rutkowska | Joanna Rutkowska | 
+Samy Kamkar | Samy Kamkar | 
+Phiber Optik | Phiber Optik | 
+Captain Zap | Captain Zap | 
+Cult of the Dead Cow Ninja | Cult of the Dead Cow Ninja | 

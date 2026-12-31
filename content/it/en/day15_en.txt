@@ -1,0 +1,654 @@
+# English layer for content/it/days/day15.json (written by scripts/it/gen_it_day15.py; format: see content/en/day0_en.txt).
+
+## i15r1
+text: Name a Unix or Linux terminal command
+note: A command you type in the shell, not a whole program with a window
+hint: Count Unix and Linux commands and utilities that you type in a terminal (ls, grep, chmod, cowsay), including console editors and package managers (vim, apt). Windows commands (dir, cls), shells (bash) and programs with a window do not count. A command with options (ls -la) is the same answer as ls. Russian and English names count the same.
+strip: command, utility, terminal command, the, a
+reject: terminal, command
+why: dir = a Windows command, not Unix or Linux
+why: cls = a Windows command, not Unix or Linux
+why: ipconfig = a Windows command, not Unix or Linux
+why: powershell = a Windows shell, not a Unix command
+why: firefox = a program with a window, not a terminal command
+why: chrome = a program with a window, not a terminal command
+why: bash = a shell, not a command
+why: terminal = a specific command is needed
+why: command = a specific command is needed
+golden: this program draws an ASCII-art cow in the terminal saying your message; it was written by Tony Monroe and first released in 1999
+ls | ls | 
+cd | cd | 
+grep | grep | 
+cat | cat | 
+rm | rm | 
+pwd | pwd | 
+mkdir | mkdir | 
+cp | cp | 
+mv | mv | 
+chmod | chmod | 
+sudo | sudo | 
+echo | echo | 
+touch | touch | 
+find | find | 
+sed | sed | 
+awk | awk | 
+tar | tar | 
+ssh | ssh | 
+curl | curl | 
+wget | wget | 
+ps | ps | 
+kill | kill | 
+top | top | 
+htop | htop | 
+man | man | 
+head | head | 
+tail | tail | 
+less | less | 
+more | more | 
+wc | wc | 
+sort | sort | 
+uniq | uniq | 
+cut | cut | 
+tr | tr | 
+diff | diff | 
+chown | chown | 
+chgrp | chgrp | 
+ln | ln | 
+df | df | 
+du | du | 
+free | free | 
+uname | uname | 
+whoami | whoami | 
+date | date | 
+cal | cal | 
+history | history | 
+alias | alias | 
+export | export | 
+source | source | 
+which | which | 
+whereis | whereis | 
+xargs | xargs | 
+tee | tee | 
+ping | ping | 
+ifconfig | ifconfig | 
+netstat | netstat | 
+scp | scp | 
+rsync | rsync | 
+systemctl | systemctl | 
+journalctl | journalctl | 
+apt | apt | 
+apt-get | apt-get | 
+yum | yum | 
+dnf | dnf | 
+pacman | pacman | 
+git | git | 
+vim | vim | 
+nano | nano | 
+exit | exit | 
+clear | clear | 
+ls -la | ls -la | 
+passwd | passwd | 
+useradd | useradd | 
+su | su | 
+who | who | 
+last | last | 
+uptime | uptime | 
+dmesg | dmesg | 
+env | env | 
+printenv | printenv | 
+lsof | lsof | 
+strace | strace | 
+dd | dd | 
+nohup | nohup | 
+screen | screen | 
+tmux | tmux | 
+crontab | crontab | 
+watch | watch | 
+basename | basename | 
+dirname | dirname | 
+realpath | realpath | 
+stat | stat | 
+file | file | 
+strings | strings | 
+hexdump | hexdump | 
+xxd | xxd | 
+od | od | 
+split | split | 
+paste | paste | 
+join | join | 
+comm | comm | 
+fold | fold | 
+yes | yes | 
+seq | seq | 
+printf | printf | 
+sleep | sleep | 
+time | time | 
+timeout | timeout | 
+nice | nice | 
+renice | renice | 
+jobs | jobs | 
+fg | fg | 
+bg | bg | 
+disown | disown | 
+lscpu | lscpu | 
+lsblk | lsblk | 
+mount | mount | 
+umount | umount | 
+fdisk | fdisk | 
+mkfs | mkfs | 
+fsck | fsck | 
+id | id | 
+groups | groups | 
+tty | tty | 
+stty | stty | 
+tput | tput | 
+reset | reset | 
+factor | factor | 
+shuf | shuf | 
+bc | bc | 
+rev | rev | 
+tac | tac | 
+nl | nl | 
+banner | banner | 
+fortune | fortune | 
+sl | sl | 
+cowsay | cowsay | 
+
+## i15r2
+text: Name an open-source license
+note: Like MIT or GPL
+hint: Count licenses of open-source software and open content (MIT, GPL, Apache, BSD, Creative Commons, WTFPL). Versions of one license (GPL v2 and GPL v3) are one answer, while LGPL and AGPL are separate. Source-available but not open licenses (SSPL, BUSL), closed licenses and general words do not count. Russian and English names count the same.
+strip: license, licence, open source license, the, a
+reject: server side public license, business source license, license
+why: server side public license = a source-available license, not open source by the OSI definition
+why: business source license = a source-available license, not open source by the OSI definition
+why: commons clause = a restriction, not an open-source license
+why: proprietary = a closed license
+why: eula = a user agreement, not an open-source license
+why: copyright = a right, not a license
+why: license = name a specific license
+why: open source = the name of an approach, not a license
+golden: Beerware is a tongue-in-cheek license: its text is titled Revision 42 and lets you do whatever you want with the code as long as you keep the notice
+MIT | MIT | 
+GPL | GPL | 
+Apache 2.0 | Apache 2.0 | 
+BSD | BSD | 
+LGPL | LGPL | 
+AGPL | AGPL | 
+MPL | MPL | 
+Creative Commons | Creative Commons | 
+Unlicense | Unlicense | 
+WTFPL | WTFPL | 
+Public domain | Public domain | 
+ISC | ISC | 
+EPL | EPL | 
+CDDL | CDDL | 
+Artistic License | Artistic License | 
+Zlib | Zlib | 
+Boost Software License | Boost Software License | 
+OFL | OFL | 
+Beerware | Beerware | 
+0BSD | 0BSD | 
+Python Software Foundation License | Python Software Foundation License | 
+Ruby License | Ruby License | 
+PostgreSQL License | PostgreSQL License | 
+Apple Public Source License | Apple Public Source License | 
+CeCILL | CeCILL | 
+EUPL | EUPL | 
+Mulan PSL | Mulan PSL | 
+GNU FDL | GNU FDL | 
+Common Public License | Common Public License | 
+IBM Public License | IBM Public License | 
+Sleepycat License | Sleepycat License | 
+OpenSSL License | OpenSSL License | 
+curl License | curl License | 
+MIT-0 | MIT-0 | 
+JSON License | JSON License | 
+Vim License | Vim License | 
+NCSA License | NCSA License | 
+Unicode License | Unicode License | 
+X11 License | X11 License | 
+Open Software License | Open Software License | 
+Academic Free License | Academic Free License | 
+Microsoft Public License | Microsoft Public License | 
+Microsoft Reciprocal License | Microsoft Reciprocal License | 
+Eiffel Forum License | Eiffel Forum License | 
+W3C License | W3C License | 
+Free Art License | Free Art License | 
+Open Database License | Open Database License | 
+Zope Public License | Zope Public License | 
+Netscape Public License | Netscape Public License | 
+Tcl License | Tcl License | 
+Apache 1.1 | Apache 1.1 | 
+Educational Community License | Educational Community License | 
+GPL with classpath exception | GPL with classpath exception | 
+Open Government Licence | Open Government Licence | 
+Hippocratic License | Hippocratic License | 
+
+## i15r3
+text: Name a computer vision task
+note: Like object detection
+hint: Count computer vision tasks: classification, detection, segmentation, recognition (faces, text, actions), image generation and enhancement, depth and pose estimation, tracking. Different kinds of segmentation (semantic, instance) are different answers, and plain segmentation counts as semantic. Models, libraries and the name of the field itself do not count. Russian and English names count the same.
+strip: task, computer vision task, computer vision, the, a
+reject: machine learning, computer vision
+why: yolo = a model, not a task
+why: opencv = a library, not a task
+why: cnn = an architecture, not a task
+why: resnet = a model, not a task
+why: machine learning = a field, not a task
+why: computer vision = the name of the field, not a task
+why: компьютерное зрение = the name of the field, not a task
+why: nlp = another field
+golden: the psychologist James Gibson introduced the idea of optical flow: he published his theory in 1947 and coined the name in 1950; today it is used to estimate motion between video frames
+Image classification | Image classification | 
+Object detection | Object detection | 
+Semantic segmentation | Semantic segmentation | 
+Instance segmentation | Instance segmentation | 
+Panoptic segmentation | Panoptic segmentation | 
+Face recognition | Face recognition | 
+Face detection | Face detection | 
+OCR | OCR | 
+Pose estimation | Pose estimation | 
+Image captioning | Image captioning | 
+Image generation | Image generation | 
+Super-resolution | Super-resolution | 
+Image inpainting | Image inpainting | 
+Style transfer | Style transfer | 
+Object tracking | Object tracking | 
+Optical flow | Optical flow | 
+Depth estimation | Depth estimation | 
+3D reconstruction | 3D reconstruction | 
+Image denoising | Image denoising | 
+Image colorization | Image colorization | 
+Image retrieval | Image retrieval | 
+Visual question answering | Visual question answering | 
+Scene text recognition | Scene text recognition | 
+Action recognition | Action recognition | 
+Gesture recognition | Gesture recognition | 
+Emotion recognition | Emotion recognition | 
+Anomaly detection | Anomaly detection | 
+Keypoint detection | Keypoint detection | 
+Edge detection | Edge detection | 
+Feature matching | Feature matching | 
+Image stitching | Image stitching | 
+Image registration | Image registration | 
+Visual odometry | Visual odometry | 
+SLAM | SLAM | 
+Structure from motion | Structure from motion | 
+Person re-identification | Person re-identification | 
+Crowd counting | Crowd counting | 
+Lane detection | Lane detection | 
+Traffic sign recognition | Traffic sign recognition | 
+License plate recognition | License plate recognition | 
+Handwriting recognition | Handwriting recognition | 
+Barcode recognition | Barcode recognition | 
+Image matting | Image matting | 
+Background removal | Background removal | 
+Video classification | Video classification | 
+Video summarization | Video summarization | 
+Video object segmentation | Video object segmentation | 
+Saliency detection | Saliency detection | 
+Texture analysis | Texture analysis | 
+Image deblurring | Image deblurring | 
+Image dehazing | Image dehazing | 
+Medical image analysis | Medical image analysis | 
+Change detection | Change detection | 
+Visual grounding | Visual grounding | 
+Zero-shot classification | Zero-shot classification | 
+Image-to-image translation | Image-to-image translation | 
+Face verification | Face verification | 
+Deepfake generation | Deepfake generation | 
+Hand tracking | Hand tracking | 
+Gaze estimation | Gaze estimation | 
+Image quality assessment | Image quality assessment | 
+Visual place recognition | Visual place recognition | 
+Object counting | Object counting | 
+Image enhancement | Image enhancement | 
+Human parsing | Human parsing | 
+
+## i15r4
+text: Name a type of regression
+note: Like linear or logistic regression
+hint: Count types of regression and regression models from statistics and machine learning (linear, logistic, ridge, lasso, Cox, Tobit, SVR). Simple and multiple linear regression are one answer, while tree-based and forest-based regression are separate. Classifiers, clustering and general words do not count. Russian and English names count the same.
+strip: regression, type of regression, the, a
+reject: k nearest neighbors, regression, классификация
+why: k-means = clustering, not regression
+why: k nearest neighbors = a nearest neighbors method, not a type of regression
+why: naive bayes = a classifier, not a regression
+why: pca = dimensionality reduction, not a regression
+why: regression = a specific type is needed
+why: классификация = another task
+golden: the economist Arthur Goldberger coined the name in honour of James Tobin; it may be short for Tobin's probit, but Goldberger never confirmed it
+Linear regression | Linear regression | 
+Logistic regression | Logistic regression | 
+Polynomial regression | Polynomial regression | 
+Ridge regression | Ridge regression | 
+Lasso regression | Lasso regression | 
+Elastic Net | Elastic Net | 
+Stepwise regression | Stepwise regression | 
+Quantile regression | Quantile regression | 
+Poisson regression | Poisson regression | 
+Negative binomial regression | Negative binomial regression | 
+Cox regression | Cox regression | 
+Probit regression | Probit regression | 
+Tobit regression | Tobit regression | 
+Ordinal regression | Ordinal regression | 
+Multinomial regression | Multinomial regression | 
+Bayesian regression | Bayesian regression | 
+Support vector regression | Support vector regression | 
+Decision tree regression | Decision tree regression | 
+Random forest regression | Random forest regression | 
+Gradient boosting regression | Gradient boosting regression | 
+Kernel regression | Kernel regression | 
+Gaussian process regression | Gaussian process regression | 
+Nonlinear regression | Nonlinear regression | 
+Symbolic regression | Symbolic regression | 
+Principal component regression | Principal component regression | 
+Partial least squares | Partial least squares | 
+Total least squares | Total least squares | 
+Weighted least squares | Weighted least squares | 
+Robust regression | Robust regression | 
+Theil-Sen regression | Theil-Sen regression | 
+Isotonic regression | Isotonic regression | 
+LOESS | LOESS | 
+Spline regression | Spline regression | 
+Piecewise regression | Piecewise regression | 
+Least angle regression | Least angle regression | 
+Beta regression | Beta regression | 
+Gamma regression | Gamma regression | 
+Zero-inflated regression | Zero-inflated regression | 
+Autoregression | Autoregression | 
+Deming regression | Deming regression | 
+Tweedie regression | Tweedie regression | 
+Log-linear regression | Log-linear regression | 
+Exponential regression | Exponential regression | 
+Logarithmic regression | Logarithmic regression | 
+Power regression | Power regression | 
+Ridge logistic regression | Ridge logistic regression | 
+
+## i15r5
+text: Name a Chinese tech company
+note: Electronics, internet or AI, like Huawei
+hint: Count Chinese technology companies: electronics, internet, AI, semiconductors, robots, games and electric cars (Huawei, Tencent, DeepSeek, DJI, BYD). Taiwanese companies, apps (WeChat, TikTok) and non-Chinese companies do not count. Russian and English names count the same.
+strip: company, chinese company, tech company, the, a
+reject: company
+why: samsung = a Korean company
+why: lg = a Korean company
+why: foxconn = a Taiwanese company
+why: tsmc = a Taiwanese company
+why: asus = a Taiwanese company
+why: acer = a Taiwanese company
+why: tiktok = an app, not a company
+why: wechat = an app, not a company
+why: company = name a specific company
+golden: this Chinese maker of video surveillance equipment was founded in 2001, is headquartered in Hangzhou and is partly state-owned
+Huawei | Huawei | 
+Xiaomi | Xiaomi | 
+Tencent | Tencent | 
+Alibaba | Alibaba | 
+Baidu | Baidu | 
+ByteDance | ByteDance | 
+Lenovo | Lenovo | 
+DeepSeek | DeepSeek | 
+ZTE | ZTE | 
+DJI | DJI | 
+Oppo | Oppo | 
+Vivo | Vivo | 
+OnePlus | OnePlus | 
+BYD | BYD | 
+Honor | Honor | 
+Realme | Realme | 
+JD.com | JD.com | 
+Meituan | Meituan | 
+Pinduoduo | Pinduoduo | 
+NetEase | NetEase | 
+Didi | Didi | 
+Kuaishou | Kuaishou | 
+Bilibili | Bilibili | 
+SMIC | SMIC | 
+Hikvision | Hikvision | 
+Dahua | Dahua | 
+TP-Link | TP-Link | 
+Hisense | Hisense | 
+TCL | TCL | 
+Unitree | Unitree | 
+UBTech | UBTech | 
+SenseTime | SenseTime | 
+Megvii | Megvii | 
+iFlytek | iFlytek | 
+Moonshot AI | Moonshot AI | 
+Zhipu AI | Zhipu AI | 
+MiniMax | MiniMax | 
+01.AI | 01.AI | 
+Baichuan | Baichuan | 
+Qihoo 360 | Qihoo 360 | 
+Weibo | Weibo | 
+Sina | Sina | 
+Sohu | Sohu | 
+Sogou | Sogou | 
+Kingsoft | Kingsoft | 
+Xpeng | Xpeng | 
+NIO | NIO | 
+Li Auto | Li Auto | 
+Hesai | Hesai | 
+RoboSense | RoboSense | 
+Horizon Robotics | Horizon Robotics | 
+Cambricon | Cambricon | 
+Biren | Biren | 
+Moore Threads | Moore Threads | 
+Loongson | Loongson | 
+HiSilicon | HiSilicon | 
+Unisoc | Unisoc | 
+YMTC | YMTC | 
+CXMT | CXMT | 
+Ant Group | Ant Group | 
+Zhihu | Zhihu | 
+Xiaohongshu | Xiaohongshu | 
+Trip.com | Trip.com | 
+Dewu | Dewu | 
+Ecovacs | Ecovacs | 
+Roborock | Roborock | 
+Dreame | Dreame | 
+Anker | Anker | 
+Insta360 | Insta360 | 
+Meizu | Meizu | 
+Coolpad | Coolpad | 
+Transsion | Transsion | 
+Cainiao | Cainiao | 
+miHoYo | miHoYo | 
+Perfect World | Perfect World | 
+NetDragon | NetDragon | 
+Tencent Music | Tencent Music | 
+
+## i15r6
+text: Name one of the most common passwords
+note: From published lists of leaked passwords, like 123456
+hint: Count passwords that appear in published lists of the most common leaked passwords (SplashData, NordPass and similar): digit runs, keyboard runs (qwerty, the Russian keyboard row), simple words and names. The word пароль counts as password, and password1 and passw0rd are the same answer. Invented long passwords and general phrases do not count. Russian and English names count the same.
+strip: common password, the, a
+reject: my password
+why: my password = a general phrase, not a password from leaked lists
+why: random = a specific password from the lists is needed
+why: qwertyuiopasdfghjkl = it is not in the known lists
+golden: this password appeared in SplashData's annual worst passwords list: 9th in 2011 and 12th in 2012
+123456 | 123456 | 
+password | password | 
+12345678 | 12345678 | 
+qwerty | qwerty | 
+123456789 | 123456789 | 
+12345 | 12345 | 
+1234567 | 1234567 | 
+111111 | 111111 | 
+123123 | 123123 | 
+abc123 | abc123 | 
+1234567890 | 1234567890 | 
+1234 | 1234 | 
+iloveyou | iloveyou | 
+admin | admin | 
+welcome | welcome | 
+letmein | letmein | 
+monkey | monkey | 
+dragon | dragon | 
+sunshine | sunshine | 
+master | master | 
+football | football | 
+baseball | baseball | 
+princess | princess | 
+login | login | 
+000000 | 000000 | 
+654321 | 654321 | 
+666666 | 666666 | 
+7777777 | 7777777 | 
+121212 | 121212 | 
+112233 | 112233 | 
+qwerty123 | qwerty123 | 
+1q2w3e4r | 1q2w3e4r | 
+1qaz2wsx | 1qaz2wsx | 
+zaq1zaq1 | zaq1zaq1 | 
+qazwsx | qazwsx | 
+qwertyuiop | qwertyuiop | 
+asdfgh | asdfgh | 
+asdfghjkl | asdfghjkl | 
+zxcvbnm | zxcvbnm | 
+987654321 | 987654321 | 
+1234qwer | 1234qwer | 
+trustno1 | trustno1 | 
+hello | hello | 
+freedom | freedom | 
+whatever | whatever | 
+shadow | shadow | 
+michael | michael | 
+jordan | jordan | 
+superman | superman | 
+batman | batman | 
+hunter | hunter | 
+ranger | ranger | 
+harley | harley | 
+soccer | soccer | 
+hockey | hockey | 
+killer | killer | 
+charlie | charlie | 
+tigger | tigger | 
+thomas | thomas | 
+robert | robert | 
+access | access | 
+flower | flower | 
+mustang | mustang | 
+matrix | matrix | 
+cheese | cheese | 
+summer | summer | 
+ashley | ashley | 
+jessica | jessica | 
+lovely | lovely | 
+daniel | daniel | 
+696969 | 696969 | 
+11111111 | 11111111 | 
+00000000 | 00000000 | 
+88888888 | 88888888 | 
+12341234 | 12341234 | 
+123321 | 123321 | 
+159753 | 159753 | 
+1111 | 1111 | 
+0000 | 0000 | 
+йцукен | йцукен | 
+123qwe | 123qwe | 
+a123456 | a123456 | 
+123abc | 123abc | 
+1q2w3e | 1q2w3e | 
+q1w2e3r4 | q1w2e3r4 | 
+qwe123 | qwe123 | 
+default | default | 
+guest | guest | 
+root | root | 
+test | test | 
+secret | secret | 
+changeme | changeme | 
+5201314 | 5201314 | 
+password123 | password123 | 
+admin123 | admin123 | 
+
+## i15r7
+text: Name a placeholder name used in code or examples
+note: Like foo, or Alice and Bob
+hint: Count placeholder names and words from code and teaching examples: metasyntactic variables (foo, bar, baz), cryptography characters (Alice, Bob, Eve), stand-in people (John Doe, Vasya Pupkin, Ivan Ivanov). Alice and Bob count separately. The lorem ipsum text, hello world and general words do not count. Russian and English names count the same.
+strip: name, placeholder, placeholder name, the, a
+reject: stub, name
+why: lorem ipsum = placeholder text, not a name
+why: hello world = a sample program, not a name
+why: placeholder = a specific placeholder name is needed
+why: stub = a specific placeholder name is needed
+why: name = a specific placeholder name is needed
+why: null = a value, not a placeholder name
+golden: it is a magic word from the text game Colossal Cave Adventure; along with plugh it moved from there into programmers' list of placeholder words
+foo | foo | 
+bar | bar | 
+baz | baz | 
+Alice | Alice | 
+Bob | Bob | 
+foobar | foobar | 
+John Doe | John Doe | 
+Jane Doe | Jane Doe | 
+Вася Пупкин | Вася Пупкин | 
+Иван Иванов | Иван Иванов | 
+test | test | 
+qux | qux | 
+quux | quux | 
+corge | corge | 
+grault | grault | 
+garply | garply | 
+waldo | waldo | 
+fred | fred | 
+plugh | plugh | 
+thud | thud | 
+xyzzy | xyzzy | 
+Eve | Eve | 
+Charlie | Charlie | 
+Mallory | Mallory | 
+Trent | Trent | 
+Carol | Carol | 
+Dave | Dave | 
+Oscar | Oscar | 
+Peggy | Peggy | 
+Victor | Victor | 
+Walter | Walter | 
+Sybil | Sybil | 
+Trudy | Trudy | 
+Craig | Craig | 
+Frank | Frank | 
+Grace | Grace | 
+Heidi | Heidi | 
+Ivan | Ivan | 
+Judy | Judy | 
+John Smith | John Smith | 
+Jane Smith | Jane Smith | 
+Joe Bloggs | Joe Bloggs | 
+Joe Schmoe | Joe Schmoe | 
+Max Mustermann | Max Mustermann | 
+Jan Kowalski | Jan Kowalski | 
+Juan Perez | Juan Perez | 
+Mario Rossi | Mario Rossi | 
+Jean Dupont | Jean Dupont | 
+Richard Roe | Richard Roe | 
+Bobby Tables | Bobby Tables | 
+spam | spam | 
+eggs | eggs | 
+ham | ham | 
+toto | toto | 
+titi | titi | 
+tata | tata | 
+hoge | hoge | 
+fuga | fuga | 
+piyo | piyo | 
+asdf | asdf | 
+abc | abc | 
+xyz | xyz | 
+temp | temp | 
+tmp | tmp | 
+dummy | dummy | 
+sample | sample | 
+example | example | 
+user | user | 
+username | username | 
+Mr. X | Mr. X | 
+Петя | Петя | 
+Петя Петров | Петя Петров | 
+Иван Петров | Иван Петров | 

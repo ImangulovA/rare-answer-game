@@ -1,0 +1,475 @@
+# English layer for content/it/days/day28.json (written by scripts/it/gen_it_day28.py; format: see content/en/day0_en.txt).
+
+## i28r1
+text: Name a European tech company
+note: Headquartered in Europe, like SAP or Spotify
+hint: Count IT companies headquartered in Europe (including Russia, Ukraine and Turkey, but not the USA or Asia): SAP, Spotify, Nokia, JetBrains, Kaspersky, Yandex, Revolut, Mistral AI, Opera and others. A company under its full and short name (Dassault Systemes and Dassault) is one answer. Companies headquartered in the USA (Google, Microsoft) or Asia (Samsung) do not count. Russian and English names count the same.
+strip: company, european company, it company, europe, the
+why: google = Google is headquartered in the USA, not in Europe
+why: microsoft = Microsoft is headquartered in the USA, not in Europe
+why: apple = Apple is headquartered in the USA, not in Europe
+why: samsung = Samsung is headquartered in South Korea, not in Europe
+why: amazon = Amazon is headquartered in the USA, not in Europe
+why: ibm = IBM is headquartered in the USA, not in Europe
+golden: Jon Stephenson von Tetzchner and Geir Ivarsoy started developing the Opera browser at Telenor in 1994, and founded Opera Software AS in 1995
+SAP | SAP | sap se
+Spotify | Spotify | 
+Nokia | Nokia | 
+JetBrains | JetBrains | jet brains
+Kaspersky | Kaspersky | kaspersky lab
+Ericsson | Ericsson | 
+ASML | ASML | 
+Yandex | Yandex | 
+Siemens | Siemens | 
+Arm | Arm | arm holdings
+Philips | Philips | 
+Revolut | Revolut | 
+Booking.com | Booking.com | booking
+Ubisoft | Ubisoft | 
+Avast | Avast | 
+VK | VK | vkontakte, mail.ru group, vk company, mail.ru
+Klarna | Klarna | 
+Proton | Proton | proton ag, protonmail, proton mail
+CD Projekt | CD Projekt | cd projekt red
+Mistral AI | Mistral AI | mistral
+DeepMind | DeepMind | google deepmind
+Infineon | Infineon | 
+Dassault Systemes | Dassault Systemes | dassault systèmes, dassault
+Capgemini | Capgemini | 
+Adyen | Adyen | 
+1C | 1C | 
+ESET | ESET | 
+Vodafone | Vodafone | 
+Deutsche Telekom | Deutsche Telekom | 
+Wise | Wise | transferwise
+Zalando | Zalando | 
+Bolt | Bolt | 
+Hetzner | Hetzner | 
+Bitdefender | Bitdefender | 
+Orange | Orange | 
+OVHcloud | OVHcloud | ovh
+Atos | Atos | 
+NXP | NXP | nxp semiconductors
+Rovio | Rovio | 
+Supercell | Supercell | 
+STMicroelectronics | STMicroelectronics | stmicro, st micro
+Sage | Sage | sage group
+DeepL | DeepL | 
+N26 | N26 | 
+Deezer | Deezer | 
+Criteo | Criteo | 
+Elastic | Elastic | elastic nv
+Acronis | Acronis | 
+Raspberry Pi | Raspberry Pi | raspberry pi ltd
+Allegro | Allegro | 
+Playtech | Playtech | 
+Telia | Telia | 
+Vinted | Vinted | 
+Glovo | Glovo | 
+Sophos | Sophos | 
+Delivery Hero | Delivery Hero | 
+Olivetti | Olivetti | 
+Mojang | Mojang | 
+Graphcore | Graphcore | 
+Celonis | Celonis | 
+Arduino | Arduino | 
+Acorn Computers | Acorn Computers | acorn
+Software AG | Software AG | 
+Mollie | Mollie | 
+Scaleway | Scaleway | 
+Just Eat | Just Eat | 
+Opera | Opera | opera software
+Nordic Semiconductor | Nordic Semiconductor | nordic
+Qt Company | Qt Company | trolltech, qt group
+Psion | Psion | 
+Nixdorf | Nixdorf | nixdorf computer
+Temenos | Temenos | 
+Typeform | Typeform | 
+Darktrace | Darktrace | 
+Mullvad | Mullvad | 
+
+## i28r2
+text: Name a tech company named after a person
+note: Like Dell or Tesla
+hint: Count IT and technology companies named after a person: Dell (Michael Dell), Tesla (Nikola Tesla), HP (Hewlett and Packard), Siemens, Ericsson, Kaspersky, Fairchild and others. A company name with or without a suffix (Dell and Dell Technologies, HP and Hewlett-Packard) is one answer. Companies not named after a person (Apple, Google, Microsoft) do not count. Russian and English names count the same.
+strip: company, it company, surname, person, the
+why: microsoft = the name is not from a person
+why: apple = the name is not from a person
+why: google = the name is not from a person (it is a variation of googol)
+why: amazon = the name is not from a person
+why: sony = the name is not from a person
+why: oracle = the name is not from a person
+golden: Fairchild Semiconductor was created by Sherman Fairchild's Fairchild Camera and Instrument as a semiconductor division for the traitorous eight
+Dell | Dell | dell technologies, dell computer
+Tesla | Tesla | tesla motors
+HP | HP | hp inc, hewlett-packard, hewlett packard, hewlett packard enterprise, hpe
+Siemens | Siemens | 
+Ericsson | Ericsson | 
+Kaspersky | Kaspersky | kaspersky lab
+Philips | Philips | 
+Bosch | Bosch | 
+Bell Labs | Bell Labs | bell laboratories, bell
+Dolby | Dolby | dolby laboratories
+Bose | Bose | 
+Bloomberg | Bloomberg | 
+Casio | Casio | 
+Garmin | Garmin | 
+Yamaha | Yamaha | 
+Zeiss | Zeiss | carl zeiss
+Wang Laboratories | Wang Laboratories | wang
+Wolfram Research | Wolfram Research | wolfram, wolfram alpha
+Cray | Cray | cray research
+Marconi | Marconi | 
+Edison | Edison | edison electric
+Sennheiser | Sennheiser | 
+Westinghouse | Westinghouse | 
+Harman Kardon | Harman Kardon | harman
+Honeywell | Honeywell | 
+Dassault | Dassault | dassault systemes
+Sinclair Research | Sinclair Research | sinclair, sinclair radionics
+Tandy | Tandy | 
+Olivetti | Olivetti | 
+Burroughs | Burroughs | burroughs corporation
+Amdahl | Amdahl | 
+Moog | Moog | 
+Remington | Remington | remington rand
+Schneider Electric | Schneider Electric | schneider
+Rockwell | Rockwell | rockwell automation
+Fairchild Semiconductor | Fairchild Semiconductor | fairchild
+Osborne Computer | Osborne Computer | osborne
+Bull | Bull | groupe bull, bull sas
+Zuse KG | Zuse KG | zuse
+Nixdorf | Nixdorf | 
+Hasselblad | Hasselblad | 
+Hollerith | Hollerith | tabulating machine company
+Underwood | Underwood | 
+Leica | Leica | leitz
+Dyson | Dyson | 
+
+## i28r3
+text: Name a technique for making AI models smaller or faster
+note: Like quantization
+hint: Count ways to make a finished AI model smaller, faster or cheaper to run: quantization, pruning, distillation, mixed precision, KV cache, Flash Attention, speculative decoding, mixture of experts and rare ones (Optimal Brain Damage, GPTQ, AWQ). The same method under different names (pruning and trimming, quantization and int8) is one answer. Fine-tuning (LoRA), transfer learning, buying hardware and prompt work do not count. Russian and English names count the same.
+strip: way, method, technique, optimization, optimisation, model compression, the
+reject: fine-tuning, more gpus
+why: lora = LoRA is a fine-tuning method, not a way to make a finished model smaller or faster
+why: fine tuning = fine-tuning does not make a model smaller or faster
+why: fine-tuning = fine-tuning does not make a model smaller or faster
+why: more gpus = buying hardware, not a method for the model itself
+why: transfer learning = transfer learning does not make a model smaller or faster
+why: prompt engineering = it works on prompts, not on model speed
+golden: Optimal Brain Damage, introduced in the 1980s, prunes a neural network by scoring the importance of each weight with the diagonal of the Hessian matrix of the loss function
+Quantization | Quantization | quantisation, int8, int4, int8 quantization
+Pruning | Pruning | 
+Knowledge distillation | Knowledge distillation | distillation, model distillation
+Mixed precision | Mixed precision | fp16, half precision, bf16, bfloat16
+Flash Attention | Flash Attention | flashattention, flash-attention
+KV cache | KV cache | kv-cache, key value cache
+Mixture of experts | Mixture of experts | moe
+ONNX | ONNX | onnx runtime, onnxruntime
+TensorRT | TensorRT | tensor rt
+Post-training quantization | Post-training quantization | ptq, post training quantization
+Sparsity | Sparsity | sparse model
+Speculative decoding | Speculative decoding | speculative sampling
+Low-rank factorization | Low-rank factorization | low rank, low-rank decomposition, matrix factorization, low rank factorization
+Batching | Batching | 
+Caching | Caching | cache
+GPTQ | GPTQ | 
+Quantization-aware training | Quantization-aware training | qat, quantization aware training
+Weight sharing | Weight sharing | shared weights, parameter sharing
+Operator fusion | Operator fusion | kernel fusion, layer fusion, fused kernels, fusion
+AWQ | AWQ | activation-aware weight quantization
+GGUF | GGUF | gguf format, ggml
+Neural architecture search | Neural architecture search | nas
+Lottery ticket hypothesis | Lottery ticket hypothesis | lottery ticket
+Structured pruning | Structured pruning | 
+Tensor decomposition | Tensor decomposition | tensor factorization, tucker decomposition, cp decomposition
+Dynamic quantization | Dynamic quantization | 
+Sparse attention | Sparse attention | 
+Unstructured pruning | Unstructured pruning | 
+Continuous batching | Continuous batching | in-flight batching, continuous batch
+Gradient checkpointing | Gradient checkpointing | activation checkpointing
+Early exit | Early exit | early exiting
+Offloading | Offloading | cpu offload, offload
+Prompt caching | Prompt caching | prefix caching
+Binarization | Binarization | binary neural network, binary weights
+Magnitude pruning | Magnitude pruning | 
+PagedAttention | PagedAttention | paged attention
+Grouped-query attention | Grouped-query attention | gqa, grouped query attention
+Optimal Brain Damage | Optimal Brain Damage | obd
+Huffman coding of weights | Huffman coding of weights | huffman, deep compression
+Ternary weights | Ternary weights | ternary quantization
+SmoothQuant | SmoothQuant | smooth quant
+Multi-query attention | Multi-query attention | mqa, multi query attention
+Weight clustering | Weight clustering | 
+Sliding window attention | Sliding window attention | window attention
+Linear attention | Linear attention | 
+Hashing trick | Hashing trick | hashednets
+Optimal Brain Surgeon | Optimal Brain Surgeon | obs
+
+## i28r4
+text: Name an MLOps tool
+note: For tracking, deploying or monitoring models, like MLflow
+hint: Count MLOps tools for experiment tracking, data and model versioning, deployment, orchestration and monitoring: MLflow, Kubeflow, Weights & Biases, SageMaker, Airflow, DVC, BentoML, Prefect, Dagster, Seldon and others. A name with and without a part (Kubeflow and Kubeflow Pipelines) is one answer. General tools (Kubernetes, Docker, Git, Jenkins, Streamlit, Jupyter) do not count. Russian and English names count the same.
+strip: tool, mlops, platform, service, the
+why: kubernetes = a general container orchestrator, not a dedicated MLOps tool
+why: docker = general containers, not a dedicated MLOps tool
+why: streamlit = a UI tool, not for tracking, deploying or monitoring models
+why: git = a general version control system, not an MLOps tool
+why: jenkins = a general CI tool, not a dedicated MLOps tool
+why: jupyter = a notebook environment, not an MLOps tool
+golden: DVC is a free and open-source version system for data, machine learning models and experiments; the first beta, DVC 0.6, was launched in May 2017
+MLflow | MLflow | ml flow
+Kubeflow | Kubeflow | kubeflow pipelines, kfp
+Weights & Biases | Weights & Biases | wandb, w&b, weights and biases, wb
+SageMaker | SageMaker | amazon sagemaker, aws sagemaker
+Airflow | Airflow | apache airflow
+TensorBoard | TensorBoard | tensor board
+Vertex AI | Vertex AI | vertex, google vertex
+Neptune | Neptune | neptune.ai
+Azure ML | Azure ML | azure machine learning, azureml
+Triton | Triton | nvidia triton, triton inference server
+BentoML | BentoML | bento ml
+Comet | Comet | comet ml, cometml
+Prefect | Prefect | 
+Dagster | Dagster | 
+Seldon | Seldon | seldon core
+Evidently | Evidently | evidently ai
+TorchServe | TorchServe | torch serve
+TensorFlow Serving | TensorFlow Serving | tf serving
+TFX | TFX | tensorflow extended
+Ray | Ray | ray serve, ray cluster
+Optuna | Optuna | 
+Metaflow | Metaflow | 
+ClearML | ClearML | clear ml
+Feast | Feast | feast feature store
+Great Expectations | Great Expectations | gx
+KServe | KServe | kfserving
+ZenML | ZenML | 
+Kedro | Kedro | 
+Argo Workflows | Argo Workflows | argo
+Arize | Arize | arize ai, arize phoenix
+DVC | DVC | data version control, dvc iterative
+Pachyderm | Pachyderm | 
+Flyte | Flyte | 
+Hopsworks | Hopsworks | 
+Polyaxon | Polyaxon | 
+Tecton | Tecton | 
+Fiddler | Fiddler | fiddler ai
+WhyLabs | WhyLabs | whylabs ai
+Determined AI | Determined AI | determined
+MLRun | MLRun | ml run
+Sacred | Sacred | sacred ml
+Algorithmia | Algorithmia | 
+Valohai | Valohai | 
+Cortex | Cortex | cortex labs
+whylogs | whylogs | why logs
+Guild AI | Guild AI | guild
+Nuclio | Nuclio | 
+
+## i28r5
+text: Name a software design principle
+note: Like DRY or KISS; not a design pattern
+hint: Count software design and development principles: DRY, KISS, YAGNI, SOLID and its five principles separately, Law of Demeter, composition over inheritance, the robustness principle (Postel's law) and rare ones (Hyrum's law, Rule of least power). SOLID and each SOLID letter (for example Single responsibility) are different answers. Design patterns (Singleton, MVC), methodologies (Agile) and practices (TDD) do not count. Russian and English names count the same.
+strip: principle, design principle, rule, law, the
+why: singleton = Singleton is a design pattern, not a principle
+why: factory = Factory is a design pattern, not a principle
+why: mvc = MVC is an architectural pattern, not a principle
+why: observer = Observer is a design pattern, not a principle
+why: agile = Agile is a methodology, not a software design principle
+why: tdd = TDD is a development practice, not a design principle
+golden: the robustness principle, also known as Postel's law, says: be conservative in what you do, be liberal in what you accept from others; Jon Postel used the wording in an early TCP specification
+DRY | DRY | dont repeat yourself, don't repeat yourself
+KISS | KISS | keep it simple stupid, keep it simple
+SOLID | SOLID | 
+YAGNI | YAGNI | you aren't gonna need it, you arent gonna need it, you ain't gonna need it
+Single responsibility principle | Single responsibility principle | srp, single responsibility
+Open-closed principle | Open-closed principle | ocp, open closed principle, open/closed
+Liskov substitution principle | Liskov substitution principle | lsp, liskov
+Dependency inversion principle | Dependency inversion principle | dip, dependency inversion
+Interface segregation principle | Interface segregation principle | isp, interface segregation
+Separation of concerns | Separation of concerns | soc
+Composition over inheritance | Composition over inheritance | favor composition over inheritance, prefer composition over inheritance
+Law of Demeter | Law of Demeter | principle of least knowledge
+Inversion of control | Inversion of control | ioc
+Principle of least astonishment | Principle of least astonishment | pola, least surprise, principle of least surprise
+Low coupling | Low coupling | loose coupling
+High cohesion | High cohesion | 
+Convention over configuration | Convention over configuration | coc
+Fail fast | Fail fast | fail-fast
+Unix philosophy | Unix philosophy | do one thing well
+Conway's law | Conway's law | conways law
+Information hiding | Information hiding | 
+Rule of three | Rule of three | 
+Boy Scout rule | Boy Scout rule | boy scout principle
+Tell, don't ask | Tell, don't ask | tell dont ask
+Principle of least privilege | Principle of least privilege | polp, least privilege
+Premature optimization | Premature optimization | 
+Program to an interface | Program to an interface | programming to interface
+GRASP | GRASP | 
+Abstraction | Abstraction | 
+Design by contract | Design by contract | dbc
+Single source of truth | Single source of truth | ssot
+Secure by default | Secure by default | 
+Defense in depth | Defense in depth | 
+Worse is better | Worse is better | 
+Robustness principle | Robustness principle | postel's law, postels law, be liberal in what you accept
+Command-query separation | Command-query separation | cqs, command query separation
+Orthogonality | Orthogonality | 
+Hyrum's law | Hyrum's law | hyrums law
+Rule of least power | Rule of least power | least power
+Make illegal states unrepresentable | Make illegal states unrepresentable | 
+Parse, don't validate | Parse, don't validate | parse dont validate
+Pit of success | Pit of success | 
+Stable dependencies principle | Stable dependencies principle | sdp
+Acyclic dependencies principle | Acyclic dependencies principle | adp
+
+## i28r6
+text: Name a famous data breach or leak
+note: A real incident at a company or service, like Equifax in 2017
+hint: Count well-known data breaches named after the company or service where they happened: Equifax, Yahoo, LinkedIn, Target, Marriott, Adobe, Yandex, and also RockYou and others. A breach is named by its company (Equifax 2017 and Equifax are one answer). Vulnerabilities (Heartbleed), ransomware outbreaks (WannaCry), types of attack and publishers (WikiLeaks) do not count. Russian and English names count the same.
+strip: breach, data breach, leak, company, hack, the
+why: heartbleed = Heartbleed is a vulnerability in OpenSSL, not a breach at a particular company
+why: wikileaks = WikiLeaks is a publisher, not a breach at a company or service
+why: snowden = a whistleblower disclosure, not a breach at a company or service
+why: wannacry = a ransomware outbreak, not a data breach
+why: phishing = a type of attack, not a breach at a particular company
+why: haveibeenpwned = a breach-checking service, not a breach itself
+golden: in December 2009 RockYou lost the data of over 32 million users, with passwords stored in plain text
+Equifax | Equifax | equifax 2017
+Yahoo | Yahoo | yahoo 2013, yahoo 2014
+LinkedIn | LinkedIn | linkedin 2012
+Facebook | Facebook | cambridge analytica, facebook 2019
+Target | Target | target 2013
+Sony PlayStation Network | Sony PlayStation Network | sony, psn, playstation network, sony psn, sony 2011
+Marriott | Marriott | marriott starwood, starwood
+Capital One | Capital One | capital one 2019
+Ashley Madison | Ashley Madison | 
+Sony Pictures | Sony Pictures | sony pictures 2014
+Adobe | Adobe | adobe 2013
+eBay | eBay | ebay 2014
+T-Mobile | T-Mobile | t mobile
+SolarWinds | SolarWinds | sunburst
+Panama Papers | Panama Papers | 
+Uber | Uber | uber 2016
+Dropbox | Dropbox | dropbox 2012
+Twitter | Twitter | twitter 2022
+LastPass | LastPass | last pass
+Home Depot | Home Depot | 
+OPM | OPM | office of personnel management, opm 2015
+AT&T | AT&T | att
+JPMorgan Chase | JPMorgan Chase | jpmorgan, jp morgan
+Twitch | Twitch | twitch leak
+Yandex | Yandex | yandex source code leak, yandex 2022
+Sberbank | Sberbank | sber
+Anthem | Anthem | anthem 2015
+Ticketmaster | Ticketmaster | 
+MOVEit | MOVEit | moveit transfer, moveit 2023
+Okta | Okta | okta 2022
+Snowflake | Snowflake | snowflake 2024
+Experian | Experian | 
+TJX | TJX | tj maxx, tjx companies
+MySpace | MySpace | my space
+Delivery Club | Delivery Club | delivery club 2022
+Heartland Payment Systems | Heartland Payment Systems | heartland, heartland payment
+Collection #1 | Collection #1 | collection 1, collection one
+Tumblr | Tumblr | 
+Nvidia | Nvidia | nvidia 2022
+Samsung | Samsung | samsung 2022
+British Airways | British Airways | british airways 2018
+Canva | Canva | canva 2019
+Zynga | Zynga | zynga 2019
+Optus | Optus | 
+Medibank | Medibank | 
+Quora | Quora | 
+Friend Finder Networks | Friend Finder Networks | adultfriendfinder, adult friend finder, friendfinder
+Stratfor | Stratfor | 
+Hacking Team | Hacking Team | 
+Cloudbleed | Cloudbleed | cloudflare leak
+Verizon | Verizon | 
+Rockstar Games | Rockstar Games | rockstar, gta 6 leak, gta vi leak
+VK | VK | vkontakte
+Gawker | Gawker | 
+SDEK | SDEK | cdek
+Robinhood | Robinhood | 
+Zoom | Zoom | 
+RockYou | RockYou | rockyou 2009
+Neiman Marcus | Neiman Marcus | 
+Staples | Staples | 
+VTech | VTech | 
+Evernote | Evernote | 
+Ledger | Ledger | ledger 2020
+Badoo | Badoo | 
+Deezer | Deezer | 
+Dailymotion | Dailymotion | 
+Cathay Pacific | Cathay Pacific | 
+Imgur | Imgur | 
+Disqus | Disqus | 
+Last.fm | Last.fm | lastfm, last fm
+Bitly | Bitly | 
+Michaels | Michaels | 
+
+## i28r7
+text: Name a slogan or motto of a tech company
+note: Like Think Different; English or Russian
+hint: Count slogans and mottos of IT companies and their products in English or Russian: Think Different, Don't be evil, Intel Inside, Move fast and break things, Connecting People, Yandex's Find everything, Sega's Genesis does what Nintendon't and others. A slogan with and without the company name (Think Different and Apple Think Different) is one answer; the Russian translation counts. Company names and slogans of non-tech companies (Just Do It) do not count. Russian and English names count the same.
+strip: slogan, motto, tagline, phrase, the
+why: just do it = this is Nike's slogan, not an IT company's
+why: i'm lovin' it = this is McDonald's slogan, not an IT company's
+why: big blue = a nickname of IBM, not a slogan
+why: google = a company name, not a slogan
+why: apple = a company name, not a slogan
+why: just google it = not an official company slogan
+golden: in its campaign against Nintendo, Sega used slogans including Genesis does what Nintendon't
+Think Different | Think Different | think different apple, apple think different
+Don't be evil | Don't be evil | dont be evil, do no evil, don t be evil
+Intel Inside | Intel Inside | 
+Move fast and break things | Move fast and break things | move fast break things
+Connecting People | Connecting People | connecting people nokia, nokia connecting people
+IBM THINK | THINK | think, think ibm
+Yandex finds everything | Yandex finds everything | yandex finds everything
+A computer on every desk | A computer on every desk | a computer on every desk and in every home
+It just works | It just works | 
+Write once, run anywhere | Write once, run anywhere | write once run anywhere, wora
+Where do you want to go today | Where do you want to go today | 
+There's an app for that | There's an app for that | there is an app for that, theres an app for that
+Organize the world's information | Organize the world's information | organize the worlds information
+Do you Yahoo | Do you Yahoo | 
+The free encyclopedia | The free encyclopedia | wikipedia the free encyclopedia
+Life's Good | Life's Good | lifes good, lg life's good, life is good
+Live in Your World. Play in Ours | Live in Your World. Play in Ours | live in your world play in ours
+The network is the computer | The network is the computer | the network is the computer sun
+1,000 songs in your pocket | 1,000 songs in your pocket | 1000 songs in your pocket
+Designed by Apple in California | Designed by Apple in California | designed by apple in california
+What's happening | What's happening | whats happening
+Music for everyone | Music for everyone | spotify music for everyone
+Facebook is free | It's free and always will be | its free and always will be, it is free and always will be, facebook is free
+The way it's meant to be played | The way it's meant to be played | the way its meant to be played
+Work hard. Have fun. Make history | Work hard. Have fun. Make history | work hard have fun make history
+Empower every person on the planet to achieve more | Empower every person on the planet to achieve more | empower every person and organization on the planet to achieve more, achieve more
+Belong anywhere | Belong anywhere | 
+Python: batteries included | Batteries included | python batteries included
+Hello, I'm a Mac | Hello, I'm a Mac | hello im a mac, i'm a mac, im a mac
+Day 1 | Day 1 | day one
+Hewlett-Packard Invent | HP Invent | hp invent, invent, hewlett packard invent
+Dude, you're getting a Dell | Dude, you're getting a Dell | dude youre getting a dell
+There's more than one way to do it | There's more than one way to do it | there is more than one way to do it, tmtowtdi, theres more than one way to do it
+Remember everything | Remember everything | evernote remember everything
+Bing it | Bing it | 
+Linux for human beings | Linux for human beings | ubuntu linux for human beings
+The computer for the rest of us | The computer for the rest of us | 
+Now you're playing with power | Now you're playing with power | now youre playing with power
+Blast processing | Blast processing | 
+It Only Does Everything | It Only Does Everything | 
+Oracle Software. Hardware. Complete | Software. Hardware. Complete | software hardware complete
+The Human Network | The Human Network | welcome to the human network
+Fearless concurrency | Fearless concurrency | rust fearless concurrency
+Do What You Can't | Do What You Can't | do what you cant
+Jump In | Jump In | xbox jump in
+Take back the web | Take back the web | take back the web firefox
+Simplify your life | Simplify your life | dropbox simplify your life
+Free as in freedom | Free as in freedom | free as in speech
+The future is Fusion | The future is Fusion | amd the future is fusion
+Genesis does what Nintendon't | Genesis does what Nintendon't | sega does what nintendon't, sega does what nintendont, genesis does what nintendont, genesis does what nintendon t
+Be together. Not the same | Be together. Not the same | be together not the same
+Ruby: A programmer's best friend | A programmer's best friend | a programmers best friend

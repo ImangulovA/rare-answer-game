@@ -1,0 +1,594 @@
+# English layer for content/it/days/day14.json (written by scripts/it/gen_it_day14.py; format: see content/en/day0_en.txt).
+
+## i14r1
+text: Name a term that starts with the word "data"
+note: Like data lake; a real term in English
+hint: Count real English terms whose first word is data (Data lake, Data science, Data frame). Single-word forms (Database, Dataset, DataFrame) count as Data base, Data set, Data frame. Roles (Data engineer, Data scientist) and fields (Data engineering, Data science) are different answers. Terms starting with big or meta (Big data, Metadata) and the word data alone do not count. Russian and English names count the same.
+strip: term, the, a
+reject: bigdata, meta data, term
+why: bigdata = the first word here is big, not data
+why: meta data = the word starts with meta, not data
+why: datum = the singular of data, not a term
+why: data = a term of two words is needed, not the word data alone
+why: term = name a specific term
+golden: the journalist David Shenk coined it for his 1997 book, and it was added to the Oxford English Dictionary in 2004: it means information overload
+Data science | Data science | 
+Database | Database | 
+Data structure | Data structure | 
+Data warehouse | Data warehouse | 
+Data lake | Data lake | 
+Data mining | Data mining | 
+Data frame | Data frame | 
+Dataset | Dataset | 
+Data center | Data center | 
+Data type | Data type | 
+Data analysis | Data analysis | 
+Data scientist | Data scientist | 
+Data engineer | Data engineer | 
+Data analyst | Data analyst | 
+Data engineering | Data engineering | 
+Data pipeline | Data pipeline | 
+Data model | Data model | 
+Data modeling | Data modeling | 
+Data mart | Data mart | 
+Data governance | Data governance | 
+Data quality | Data quality | 
+Data leakage | Data leakage | 
+Data visualization | Data visualization | 
+Data cleaning | Data cleaning | 
+Data wrangling | Data wrangling | 
+Data augmentation | Data augmentation | 
+Data drift | Data drift | 
+Data lineage | Data lineage | 
+Data catalog | Data catalog | 
+Data mesh | Data mesh | 
+Data fabric | Data fabric | 
+Data lakehouse | Data lakehouse | 
+Data vault | Data vault | 
+Data integrity | Data integrity | 
+Data security | Data security | 
+Data privacy | Data privacy | 
+Data protection | Data protection | 
+Data migration | Data migration | 
+Data normalization | Data normalization | 
+Data architect | Data architect | 
+Data steward | Data steward | 
+Data dictionary | Data dictionary | 
+Data definition language | Data definition language | 
+Data manipulation language | Data manipulation language | 
+Data link layer | Data link layer | 
+Data segment | Data segment | 
+Data bus | Data bus | 
+Data race | Data race | 
+Data URI | Data URI | 
+Data class | Data class | 
+Data matrix | Data matrix | 
+Data loader | Data loader | 
+Data compression | Data compression | 
+Data encryption | Data encryption | 
+Data Encryption Standard | Data Encryption Standard | 
+Data Execution Prevention | Data Execution Prevention | 
+Data General | Data General | 
+Data diode | Data diode | 
+Data remanence | Data remanence | 
+Data dredging | Data dredging | 
+Data smog | Data smog | 
+Data deduplication | Data deduplication | 
+Data sharding | Data sharding | 
+Data replication | Data replication | 
+Data sovereignty | Data sovereignty | 
+Data residency | Data residency | 
+Data contract | Data contract | 
+Data observability | Data observability | 
+Data product | Data product | 
+Data literacy | Data literacy | 
+Data storytelling | Data storytelling | 
+Data journalism | Data journalism | 
+Data broker | Data broker | 
+Data portability | Data portability | 
+Data transfer object | Data transfer object | 
+Data access object | Data access object | 
+Data mapper | Data mapper | 
+Data hub | Data hub | 
+Data fusion | Data fusion | 
+Data point | Data point | 
+Data stream | Data stream | 
+Data processing | Data processing | 
+Data collection | Data collection | 
+Data labeling | Data labeling | 
+Data imputation | Data imputation | 
+Data ingestion | Data ingestion | 
+Data transformation | Data transformation | 
+Data profiling | Data profiling | 
+
+## i14r2
+text: Name a sampling method
+note: In statistics or ML, like stratified sampling
+hint: Count sampling methods from statistics and machine learning: simple random, stratified, cluster, bootstrap, Monte Carlo and MCMC methods, token sampling (top-k, top-p), class balancing (oversampling, SMOTE). Model evaluation methods (cross-validation), surveys and general words do not count. Russian and English names count the same.
+strip: method, sampling, sample, the, a
+reject: survey, sample, ab test
+why: cross validation = a way to evaluate a model, not a sampling method
+why: survey = a way to collect data, not a sampling method
+why: sample = name a specific method
+why: sampling = name a specific method
+why: ab test = an experiment, not a sampling method
+golden: William Thompson described it back in 1933, long before machine learning; today it is used to choose which option to show in ads and tests
+Simple random sampling | Simple random sampling | 
+Stratified sampling | Stratified sampling | 
+Cluster sampling | Cluster sampling | 
+Systematic sampling | Systematic sampling | 
+Convenience sampling | Convenience sampling | 
+Snowball sampling | Snowball sampling | 
+Quota sampling | Quota sampling | 
+Bootstrap | Bootstrap | 
+Monte Carlo sampling | Monte Carlo sampling | 
+Importance sampling | Importance sampling | 
+Gibbs sampling | Gibbs sampling | 
+Metropolis-Hastings | Metropolis-Hastings | 
+Rejection sampling | Rejection sampling | 
+Reservoir sampling | Reservoir sampling | 
+Thompson sampling | Thompson sampling | 
+Oversampling | Oversampling | 
+Undersampling | Undersampling | 
+SMOTE | SMOTE | 
+Latin hypercube sampling | Latin hypercube sampling | 
+Sobol sequence | Sobol sequence | 
+Halton sequence | Halton sequence | 
+Purposive sampling | Purposive sampling | 
+Probability sampling | Probability sampling | 
+Non-probability sampling | Non-probability sampling | 
+Multistage sampling | Multistage sampling | 
+Two-stage sampling | Two-stage sampling | 
+Weighted sampling | Weighted sampling | 
+Sampling with replacement | Sampling with replacement | 
+Sampling without replacement | Sampling without replacement | 
+Probability proportional to size | Probability proportional to size | 
+Adaptive sampling | Adaptive sampling | 
+Self-selection sampling | Self-selection sampling | 
+Respondent-driven sampling | Respondent-driven sampling | 
+Top-k sampling | Top-k sampling | 
+Top-p sampling | Top-p sampling | 
+Temperature sampling | Temperature sampling | 
+Slice sampling | Slice sampling | 
+Hamiltonian Monte Carlo | Hamiltonian Monte Carlo | 
+Sequential Monte Carlo | Sequential Monte Carlo | 
+Ancestral sampling | Ancestral sampling | 
+Inverse transform sampling | Inverse transform sampling | 
+Box-Muller transform | Box-Muller transform | 
+Poisson disk sampling | Poisson disk sampling | 
+Negative sampling | Negative sampling | 
+Subsampling | Subsampling | 
+Jackknife | Jackknife | 
+Proportional sampling | Proportional sampling | 
+Panel sampling | Panel sampling | 
+Mini-batch sampling | Mini-batch sampling | 
+Stratified k-fold | Stratified k-fold | 
+Block sampling | Block sampling | 
+Spatial sampling | Spatial sampling | 
+Random walk sampling | Random walk sampling | 
+Antithetic sampling | Antithetic sampling | 
+Quasi-Monte Carlo | Quasi-Monte Carlo | 
+Systematic random sampling | Systematic random sampling | 
+Uniform sampling | Uniform sampling | 
+
+## i14r3
+text: Name a neural network architecture
+note: A named design or model family, like ResNet or Transformer
+hint: Count named neural network architectures and model families: convolutional (ResNet, U-Net), recurrent (LSTM, GRU), transformers (Transformer, BERT, GPT, Llama), generative (GAN, VAE, diffusion), graph and older ones (Perceptron, Hopfield). A model family (GPT, Llama) is one answer, its versions (GPT-4) are the same answer. Frameworks, optimizers, activation functions and classic methods such as random forest do not count. Russian and English names count the same.
+strip: architecture, neural network, network, model, the, a
+reject: neural network
+why: neural network = name a specific architecture
+why: deep learning = a field, not an architecture
+why: pytorch = a framework, not an architecture
+why: tensorflow = a framework, not an architecture
+why: keras = a framework, not an architecture
+why: relu = an activation function, not an architecture
+why: adam = an optimizer, not an architecture
+why: chatgpt = a product, not an architecture; the architecture here is GPT
+why: random forest = not a neural network
+golden: Kunihiko Fukushima proposed this hierarchical network in 1979, and it inspired convolutional neural networks
+Transformer | Transformer | 
+CNN | CNN | 
+ResNet | ResNet | 
+LSTM | LSTM | 
+RNN | RNN | 
+BERT | BERT | 
+GPT | GPT | 
+GAN | GAN | 
+Autoencoder | Autoencoder | 
+U-Net | U-Net | 
+VGG | VGG | 
+AlexNet | AlexNet | 
+LeNet | LeNet | 
+GoogLeNet | GoogLeNet | 
+YOLO | YOLO | 
+Perceptron | Perceptron | 
+Multilayer perceptron | Multilayer perceptron | 
+GRU | GRU | 
+Variational autoencoder | Variational autoencoder | 
+Diffusion model | Diffusion model | 
+Vision Transformer | Vision Transformer | 
+EfficientNet | EfficientNet | 
+MobileNet | MobileNet | 
+DenseNet | DenseNet | 
+Xception | Xception | 
+SqueezeNet | SqueezeNet | 
+ShuffleNet | ShuffleNet | 
+Faster R-CNN | Faster R-CNN | 
+Mask R-CNN | Mask R-CNN | 
+SSD | SSD | 
+RetinaNet | RetinaNet | 
+DETR | DETR | 
+SegNet | SegNet | 
+DeepLab | DeepLab | 
+FCN | FCN | 
+Seq2Seq | Seq2Seq | 
+T5 | T5 | 
+BART | BART | 
+RoBERTa | RoBERTa | 
+DistilBERT | DistilBERT | 
+ALBERT | ALBERT | 
+XLNet | XLNet | 
+ELECTRA | ELECTRA | 
+Llama | Llama | 
+Mistral | Mistral | 
+Gemini | Gemini | 
+Claude | Claude | 
+PaLM | PaLM | 
+Mixture of Experts | Mixture of Experts | 
+Word2Vec | Word2Vec | 
+FastText | FastText | 
+Mamba | Mamba | 
+S4 | S4 | 
+Hopfield network | Hopfield network | 
+Boltzmann machine | Boltzmann machine | 
+Deep belief network | Deep belief network | 
+Self-organizing map | Self-organizing map | 
+Radial basis function network | Radial basis function network | 
+Capsule network | Capsule network | 
+Neural ODE | Neural ODE | 
+Graph neural network | Graph neural network | 
+Graph attention network | Graph attention network | 
+GraphSAGE | GraphSAGE | 
+Siamese network | Siamese network | 
+Neural Turing machine | Neural Turing machine | 
+Memory network | Memory network | 
+Pointer network | Pointer network | 
+Highway network | Highway network | 
+WaveNet | WaveNet | 
+Tacotron | Tacotron | 
+Whisper | Whisper | 
+CLIP | CLIP | 
+NeRF | NeRF | 
+Neocognitron | Neocognitron | 
+Echo state network | Echo state network | 
+Elman network | Elman network | 
+ELMo | ELMo | 
+Longformer | Longformer | 
+Swin Transformer | Swin Transformer | 
+ConvNeXt | ConvNeXt | 
+RegNet | RegNet | 
+NASNet | NASNet | 
+AlphaFold | AlphaFold | 
+Reformer | Reformer | 
+Performer | Performer | 
+
+## i14r4
+text: Name an algorithm named after a person
+note: Surname is enough, like Dijkstra
+hint: Count algorithms whose name contains the surname or name of a person (Dijkstra, Huffman, Levenshtein, Floyd-Warshall). A surname is enough; for double names either surname is enough if it is unambiguous. Names not after a person (A*, quicksort, SHA-256) do not count. Russian and English names count the same.
+strip: algorithm, method, the, a
+reject: sha256, algorithm
+why: a* = the name is not after a person
+why: quicksort = the name is not after a person
+why: bubble sort = the name is not after a person
+why: sha256 = the name is not after a person
+why: algorithm = name a specific one
+why: google = a company, not a person
+golden: Hans Peter Luhn of IBM devised this checksum in 1954, and today it validates the numbers of most credit cards
+Dijkstra | Dijkstra | 
+Euclid | Euclid | 
+Huffman | Huffman | 
+Kruskal | Kruskal | 
+Prim | Prim | 
+Floyd-Warshall | Floyd-Warshall | 
+Bellman-Ford | Bellman-Ford | 
+Levenshtein | Levenshtein | 
+Karatsuba | Karatsuba | 
+Eratosthenes | Eratosthenes | 
+Knuth-Morris-Pratt | Knuth-Morris-Pratt | 
+Boyer-Moore | Boyer-Moore | 
+Rabin-Karp | Rabin-Karp | 
+Aho-Corasick | Aho-Corasick | 
+Ford-Fulkerson | Ford-Fulkerson | 
+Edmonds-Karp | Edmonds-Karp | 
+Dinic | Dinic | 
+Tarjan | Tarjan | 
+Kosaraju | Kosaraju | 
+Kahn | Kahn | 
+Hamming | Hamming | 
+Fisher-Yates | Fisher-Yates | 
+Gauss | Gauss | 
+Newton | Newton | 
+Euler | Euler | 
+Horner | Horner | 
+Strassen | Strassen | 
+Cooley-Tukey | Cooley-Tukey | 
+Miller-Rabin | Miller-Rabin | 
+Diffie-Hellman | Diffie-Hellman | 
+RSA | RSA | 
+Bresenham | Bresenham | 
+Lempel-Ziv | Lempel-Ziv | 
+Viterbi | Viterbi | 
+Kalman | Kalman | 
+Bayes | Bayes | 
+Lloyd | Lloyd | 
+Voronoi | Voronoi | 
+Delaunay | Delaunay | 
+Graham scan | Graham scan | 
+Jarvis march | Jarvis march | 
+Kadane | Kadane | 
+Manacher | Manacher | 
+Luhn | Luhn | 
+Damm | Damm | 
+Verhoeff | Verhoeff | 
+Kahan summation | Kahan summation | 
+Schonhage-Strassen | Schonhage-Strassen | 
+Toom-Cook | Toom-Cook | 
+Lamport | Lamport | 
+Peterson | Peterson | 
+Dekker | Dekker | 
+Needleman-Wunsch | Needleman-Wunsch | 
+Smith-Waterman | Smith-Waterman | 
+Hirschberg | Hirschberg | 
+Gale-Shapley | Gale-Shapley | 
+Kuhn-Munkres | Kuhn-Munkres | 
+Hopcroft-Karp | Hopcroft-Karp | 
+Johnson | Johnson | 
+Held-Karp | Held-Karp | 
+Christofides | Christofides | 
+Lin-Kernighan | Lin-Kernighan | 
+Quine-McCluskey | Quine-McCluskey | 
+Buchberger | Buchberger | 
+Gram-Schmidt | Gram-Schmidt | 
+Householder | Householder | 
+Cholesky | Cholesky | 
+Jacobi | Jacobi | 
+Gauss-Seidel | Gauss-Seidel | 
+Runge-Kutta | Runge-Kutta | 
+Simpson | Simpson | 
+Nelder-Mead | Nelder-Mead | 
+Metropolis-Hastings | Metropolis-Hastings | 
+Bloom | Bloom | 
+Merkle | Merkle | 
+Fibonacci | Fibonacci | 
+Floyd cycle detection | Floyd cycle detection | 
+Lehmer | Lehmer | 
+Zobrist | Zobrist | 
+Chandy-Lamport | Chandy-Lamport | 
+Bentley-Ottmann | Bentley-Ottmann | 
+Booth | Booth | 
+
+## i14r5
+text: Name an online marketplace or shopping site
+note: Any country, like eBay
+hint: Count online marketplaces and shopping sites of any country, including closed ones (Boo.com, Pets.com) and classified sites (Avito, OLX). App and game stores (Google Play, Steam), payment systems, social networks and general words do not count. Russian and English names count the same.
+strip: shop, store, marketplace, site, the, a
+reject: shop, marketplace
+why: google play = an app store, not a marketplace
+why: app store = an app store, not a marketplace
+why: steam = a game store, not a marketplace
+why: paypal = a payment system, not a shop
+why: shop = name a specific site
+why: marketplace = name a specific site
+why: instagram = a social network, not a marketplace
+golden: this British fashion shop launched in autumn 1999 and spent about 135 million dollars of venture money in 18 months, then went into receivership on 18 May 2000: a famous dot-com failure
+Amazon | Amazon | 
+Wildberries | Wildberries | 
+Ozon | Ozon | 
+AliExpress | AliExpress | 
+eBay | eBay | 
+Яндекс Маркет | Яндекс Маркет | 
+Avito | Avito | 
+Alibaba | Alibaba | 
+Etsy | Etsy | 
+Walmart | Walmart | 
+Taobao | Taobao | 
+Temu | Temu | 
+Shein | Shein | 
+Tmall | Tmall | 
+JD.com | JD.com | 
+Wish | Wish | 
+Rakuten | Rakuten | 
+Mercado Libre | Mercado Libre | 
+Flipkart | Flipkart | 
+Shopee | Shopee | 
+Lazada | Lazada | 
+Zalando | Zalando | 
+OLX | OLX | 
+Craigslist | Craigslist | 
+Best Buy | Best Buy | 
+Target | Target | 
+Costco | Costco | 
+Newegg | Newegg | 
+Allegro | Allegro | 
+Otto | Otto | 
+Bol.com | Bol.com | 
+Coupang | Coupang | 
+Gmarket | Gmarket | 
+Kaspi | Kaspi | 
+Lamoda | Lamoda | 
+KazanExpress | KazanExpress | 
+Мегамаркет | Мегамаркет | 
+DNS | DNS | 
+Citilink | Citilink | 
+М.Видео | М.Видео | 
+Эльдорадо | Эльдорадо | 
+Joom | Joom | 
+Vinted | Vinted | 
+Depop | Depop | 
+Poshmark | Poshmark | 
+Mercari | Mercari | 
+Grailed | Grailed | 
+StockX | StockX | 
+Gumtree | Gumtree | 
+Trade Me | Trade Me | 
+Overstock | Overstock | 
+Wayfair | Wayfair | 
+Home Depot | Home Depot | 
+IKEA | IKEA | 
+Groupon | Groupon | 
+Trendyol | Trendyol | 
+Hepsiburada | Hepsiburada | 
+Jumia | Jumia | 
+Konga | Konga | 
+Takealot | Takealot | 
+Noon | Noon | 
+Souq | Souq | 
+Daraz | Daraz | 
+Tokopedia | Tokopedia | 
+Bukalapak | Bukalapak | 
+Tiki | Tiki | 
+Pinduoduo | Pinduoduo | 
+Xianyu | Xianyu | 
+Meesho | Meesho | 
+Snapdeal | Snapdeal | 
+Myntra | Myntra | 
+Boo.com | Boo.com | 
+Pets.com | Pets.com | 
+Zappos | Zappos | 
+Chewy | Chewy | 
+Sears | Sears | 
+Rozetka | Rozetka | 
+Prom.ua | Prom.ua | 
+Kasta | Kasta | 
+Kupivip | Kupivip | 
+Aliexpress Russia | Aliexpress Russia | 
+
+## i14r6
+text: Name a famous software bug or IT outage
+note: A real incident, like Y2K
+hint: Count real famous incidents: software bugs (Y2K, Pentium FDIV, Therac-25), vulnerabilities that are code bugs (Heartbleed, Log4Shell, Spectre) and big IT outages (CrowdStrike, an AWS outage). One incident under several names is one answer. Malware attacks and viruses (WannaCry, Stuxnet) and general words do not count. Russian and English names count the same.
+strip: bug, outage, incident, the, a
+reject: wanna cry, bug, outage
+why: wanna cry = a malware attack, not a bug or outage
+why: stuxnet = malware, not a bug or outage
+why: notpetya = a malware attack, not a bug or outage
+why: solarwinds = a supply-chain attack, not a bug or outage
+why: morris worm = a malicious worm, not a bug or outage
+why: bug = a specific incident is needed
+why: outage = a specific incident is needed
+golden: at midnight on 31 December 2008 many first-generation Zune players froze: Microsoft blamed the way the device handles a leap year
+Y2K | Y2K | 
+CrowdStrike outage | CrowdStrike outage | 
+Heartbleed | Heartbleed | 
+Log4Shell | Log4Shell | 
+Ariane 5 | Ariane 5 | 
+Therac-25 | Therac-25 | 
+Pentium FDIV bug | Pentium FDIV bug | 
+Mars Climate Orbiter | Mars Climate Orbiter | 
+Facebook outage 2021 | Facebook outage 2021 | 
+AWS outage | AWS outage | 
+Knight Capital | Knight Capital | 
+Spectre and Meltdown | Spectre and Meltdown | 
+Cloudflare outage | Cloudflare outage | 
+Shellshock | Shellshock | 
+Dirty COW | Dirty COW | 
+EternalBlue | EternalBlue | 
+Cloudbleed | Cloudbleed | 
+Toyota unintended acceleration | Toyota unintended acceleration | 
+Boeing 737 MAX MCAS | Boeing 737 MAX MCAS | 
+Patriot missile failure | Patriot missile failure | 
+Apollo 11 1202 alarm | Apollo 11 1202 alarm | 
+Northeast blackout 2003 | Northeast blackout 2003 | 
+Windows 95 49.7 days bug | Windows 95 49.7 days bug | 
+Y2038 | Y2038 | 
+Intel F00F bug | Intel F00F bug | 
+GitLab database outage 2017 | GitLab database outage 2017 | 
+Toy Story 2 deletion | Toy Story 2 deletion | 
+Google Cloud outage | Google Cloud outage | 
+Starliner clock error | Starliner clock error | 
+Hawaii false missile alert | Hawaii false missile alert | 
+Mariner 1 | Mariner 1 | 
+Post Office Horizon scandal | Post Office Horizon scandal | 
+Healthcare.gov launch | Healthcare.gov launch | 
+Skype outage 2007 | Skype outage 2007 | 
+BlackBerry outage 2011 | BlackBerry outage 2011 | 
+Azure leap day outage | Azure leap day outage | 
+Fail whale | Fail whale | 
+Steam Linux rm -rf bug | Steam Linux rm -rf bug | 
+Excel row limit COVID bug | Excel row limit COVID bug | 
+goto fail | goto fail | 
+Leap second bug | Leap second bug | 
+Zune leap year bug | Zune leap year bug | 
+
+## i14r7
+text: Name a hacker or programmer character from a film or TV series
+note: A fictional character, like Neo
+hint: Count fictional hackers and programmers from films and TV series (Neo, Elliot Alderson, Gilfoyle), including anime and game-based series. A first name or surname is enough if it is unambiguous (Nedry, Gilfoyle). Real people, AIs and programs (Skynet, Tron), engineers who do not program (Tony Stark) and general words do not count. Russian and English names count the same.
+strip: character, hacker, programmer, the, a
+reject: iron man, hacker
+why: kevin mitnick = a real person, not a character
+why: iron man = an engineer, not a hacker or programmer
+why: tron = a program inside the film, not a person
+why: skynet = an AI, not a hacker or programmer
+why: mark zuckerberg = a real person, not a fictional character
+why: hacker = name a specific character
+golden: in the film Hackers (1995) eleven-year-old Dade Murphy, known as Zero Cool, crashed 1,507 computer systems and was barred from computers and phones until age 18
+Neo | Neo | 
+Elliot Alderson | Elliot Alderson | 
+Lisbeth Salander | Lisbeth Salander | 
+Richard Hendricks | Richard Hendricks | 
+Gilfoyle | Gilfoyle | 
+Trinity | Trinity | 
+Kevin Flynn | Kevin Flynn | 
+Dennis Nedry | Dennis Nedry | 
+Moss | Moss | 
+Roy | Roy | 
+Harold Finch | Harold Finch | 
+Dinesh | Dinesh | 
+Erlich Bachman | Erlich Bachman | 
+Penelope Garcia | Penelope Garcia | 
+David Lightman | David Lightman | 
+Lex Murphy | Lex Murphy | 
+Felicity Smoak | Felicity Smoak | 
+Acid Burn | Acid Burn | 
+Aiden Pearce | Aiden Pearce | 
+Lain Iwakura | Lain Iwakura | 
+Tyrell Wellick | Tyrell Wellick | 
+Marcus Holloway | Marcus Holloway | 
+Angela Moss | Angela Moss | 
+Darlene Alderson | Darlene Alderson | 
+Chuck Bartowski | Chuck Bartowski | 
+Walter O'Brien | Walter O'Brien | 
+Johnny Mnemonic | Johnny Mnemonic | 
+Case | Case | 
+Cypher | Cypher | 
+Tank | Tank | 
+Mouse | Mouse | 
+Hiro Protagonist | Hiro Protagonist | 
+Alan Bradley | Alan Bradley | 
+Sam Flynn | Sam Flynn | 
+Stanley Jobson | Stanley Jobson | 
+Angela Bennett | Angela Bennett | 
+Milo Hoffman | Milo Hoffman | 
+Matt Farrell | Matt Farrell | 
+Thomas Gabriel | Thomas Gabriel | 
+Gavin Orsay | Gavin Orsay | 
+Cameron Howe | Cameron Howe | 
+Joe MacMillan | Joe MacMillan | 
+Gordon Clark | Gordon Clark | 
+Big Head | Big Head | 
+Hackerman | Hackerman | 
+Cereal Killer | Cereal Killer | 
+Lord Nikon | Lord Nikon | 
+Phantom Phreak | Phantom Phreak | 
+The Plague | The Plague | 
+Radical Edward | Radical Edward | 
+Puppet Master | Puppet Master | 
+Root | Root | 
+Wrench | Wrench | 
+T-Bone | T-Bone | 
+Marcus Yallow | Marcus Yallow | 
+Martin Bishop | Martin Bishop | 
+Zero Cool | Zero Cool | 

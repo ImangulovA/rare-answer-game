@@ -1,0 +1,536 @@
+# English layer for content/it/days/day25.json (written by scripts/it/gen_it_day25.py; format: see content/en/day0_en.txt).
+
+## i25r1
+text: Name a chatbot released before ChatGPT
+note: Before November 2022, like ELIZA; voice assistants do not count
+hint: Count chatbots and natural-language conversation programs released before November 2022 (ELIZA, PARRY, Cleverbot, Tay, Replika). Voice assistants (Siri, Alexa, Cortana, Yandex Alice) do not count. ChatGPT and bots released after it (Claude, Gemini, Bard) do not count. Russian and English names count the same.
+strip: chatbot, chat bot, bot, program, assistant, the, a
+reject: alisa, gpt4, chatbot
+why: siri = a voice assistant, not a chatbot
+why: alexa = a voice assistant, not a chatbot
+why: alisa = a voice assistant, not a chatbot
+why: cortana = a voice assistant, not a chatbot
+why: chatgpt = released in November 2022, not earlier
+why: gpt4 = released in 2023, after ChatGPT
+why: claude = released in 2023, after ChatGPT
+why: gemini = released in 2023, after ChatGPT
+why: bard = released in 2023, after ChatGPT
+why: grok = released in 2023, after ChatGPT
+why: chatbot = name a specific chatbot
+golden: a 1972 program by psychiatrist Kenneth Colby at Stanford that simulated a person with paranoid schizophrenia; it was connected to ELIZA in a conversation in 1972
+ELIZA | ELIZA | eliza chatbot
+Cleverbot | Cleverbot | clever bot
+Tay | Tay | microsoft tay
+Mitsuku | Mitsuku | kuki
+A.L.I.C.E. | A.L.I.C.E. | alice, alice chatbot
+SmarterChild | SmarterChild | smarter child
+Jabberwacky | Jabberwacky | 
+Replika | Replika | replika ai
+Eugene Goostman | Eugene Goostman | eugene
+Xiaoice | Xiaoice | xiaobing, xiao ice
+Evie | Evie | 
+Zo | Zo | zo microsoft
+Meena | Meena | google meena
+BlenderBot | BlenderBot | blender bot
+LaMDA | LaMDA | lamda google
+DialoGPT | DialoGPT | dialo gpt
+Rose | Rose | suzette
+Racter | Racter | 
+PARRY | PARRY | parry chatbot, parry colby
+Albert One | Albert One | albert
+Julia | Julia | julia chatbot
+Dr. Sbaitso | Dr. Sbaitso | sbaitso, dr sbaitso
+Elbot | Elbot | 
+Ultra Hal | Ultra Hal | hal assistant
+Ask Jeeves | Ask Jeeves | jeeves
+Anna IKEA | Anna (IKEA) | anna ikea, ikea anna
+Woebot | Woebot | 
+Wysa | Wysa | 
+Ellie | Ellie | ellie darpa
+MegaHAL | MegaHAL | mega hal
+Eliza Doctor | DOCTOR (ELIZA script) | doctor, doctor script
+Emacs Psychotherapist | Emacs Psychotherapist | emacs doctor, m-x doctor
+Rinna | Rinna | rinna microsoft
+ChatScript | ChatScript | chat script
+Pandorabots | Pandorabots | pandora bots
+
+## i25r2
+text: Name a person whose name is part of a term in AI or machine learning
+note: Surname is enough, like Turing (Turing test)
+hint: Count people whose surname is part of a term, law, paradox, network, test or algorithm from AI, machine learning and related mathematics (Turing, Bayes, Markov, Gauss, Hopfield, Moravec). The surname is enough, full names count the same. People without a term named after them and fictional characters do not count. Russian and English names count the same.
+strip: person, scientist, surname, name, the, a
+reject: person, test
+why: chatgpt = a product, not a person
+why: alexa = a product name, not a person in a term
+why: person = a specific surname is needed
+why: test = a specific surname is needed
+golden: Moravec's paradox: what is hard for people (logic, chess) is easier for machines, and what is easy (walking, seeing) is hard for machines; this was articulated in the 1980s by Moravec, Rodney Brooks, Marvin Minsky and others
+Тьюринг | Turing | alan turing, turing test, turing machine
+Байес | Bayes | bayesian, naive bayes, thomas bayes, bayes theorem
+Маркова | Markov | markov chain, hidden markov model, markov decision process
+Гаусс | Gauss | gaussian, gaussian process
+Больцман | Boltzmann | boltzmann machine
+Хопфилд | Hopfield | hopfield network
+Розенблатт | Rosenblatt | rosenblatt perceptron
+Вапник | Vapnik | vapnik chervonenkis, vc dimension
+Евклид | Euclid | euclidean, euclidean distance
+Манхэттен | Manhattan | manhattan distance
+Минковский | Minkowski | minkowski distance
+Махаланобис | Mahalanobis | mahalanobis distance
+Левенштейн | Levenshtein | levenshtein distance
+Жаккар | Jaccard | jaccard index
+Хэмминг | Hamming | hamming distance, hamming code
+Колмогоров | Kolmogorov | kolmogorov complexity
+Шеннон | Shannon | claude shannon, shannon entropy
+Кульбак | Kullback | kullback leibler, kl divergence
+Фишер | Fisher | fisher information
+Пирсон | Pearson | pearson correlation
+Спирмен | Spearman | spearman correlation
+Стьюдент | Student | student's t-test, student t
+Лаплас | Laplace | laplacian, laplace smoothing
+Фурье | Fourier | fourier transform
+Ньютон | Newton | newton method
+Ляпунов | Lyapunov | lyapunov function
+Фон Нейман | von Neumann | von neumann architecture, neumann
+Маккарти | McCarthy | john mccarthy
+Минский | Minsky | marvin minsky
+Хебб | Hebb | hebbian learning, hebb rule
+Мак-Каллок | McCulloch | mcculloch pitts, mcculloch-pitts neuron
+Питтс | Pitts | walter pitts
+Вейценбаум | Weizenbaum | joseph weizenbaum
+Сёрл | Searle | john searle, chinese room
+Моравек | Moravec | hans moravec, moravec's paradox
+Брукс | Brooks | rodney brooks
+Асимов | Asimov | isaac asimov, three laws of robotics
+Чёрч | Church | church turing thesis, alonzo church
+Гёдель | Godel | godel's theorem, kurt godel
+Бэббидж | Babbage | charles babbage
+Ада Лавлейс | Lovelace | ada lovelace
+Нэш | Nash | nash equilibrium
+Беллман | Bellman | bellman equation
+Дейкстра | Dijkstra | dijkstra's algorithm
+Флойд | Floyd | floyd warshall
+Монте-Карло | Monte Carlo | monte carlo method, mcts
+Гиббс | Gibbs | gibbs sampling
+Метрополис | Metropolis | metropolis hastings
+Лагранж | Lagrange | lagrange multipliers
+Тихонов | Tikhonov | tikhonov regularization
+Оккам | Occam | occam's razor, ockham
+Хаффман | Huffman | huffman coding
+Булев | Boole | boolean, george boole
+Эйлер | Euler | euler method
+Коши | Cauchy | cauchy distribution
+Вейвлет Хаар | Haar | haar cascade, haar wavelet
+Витерби | Viterbi | viterbi algorithm
+Калман | Kalman | kalman filter
+
+## i25r3
+text: Name a descriptive statistic
+note: A number that summarizes data, like the median
+hint: Count numerical measures that describe a sample or distribution: center (mean, median, mode), spread (variance, standard deviation, range), shape (skewness, kurtosis), association (correlation, covariance) and position (quartile, percentile). Hypothesis tests, models and charts do not count. Russian and English names count the same.
+strip: statistic, descriptive statistic, measure, metric, the, a
+reject: regression, statistic, histogram
+why: p value = a hypothesis test result, not a descriptive statistic
+why: t-тест = a hypothesis test, not a descriptive statistic
+why: regression = a model, not a descriptive statistic
+why: statistic = name a specific descriptive statistic
+why: histogram = a chart, not a number
+golden: a measure of the center of a distribution, a weighted average of the quartiles (Q1 + 2*Q2 + Q3) / 4, popularized by John Tukey in his 1977 book
+Среднее | Mean | average, arithmetic mean, avg
+Медиана | Median | median value
+Мода | Mode | modal value
+Дисперсия | Variance | var, sample variance
+Стандартное отклонение | Standard deviation | std, std dev, sd
+Размах | Range | spread
+Квартиль | Quartile | quartiles, q1, q3
+Процентиль | Percentile | percentiles
+Межквартильный размах | Interquartile range | iqr
+Минимум | Minimum | min, minimum value
+Максимум | Maximum | max, maximum value
+Корреляция | Correlation | correlation coefficient, pearson correlation
+Ковариация | Covariance | cov
+Коэффициент вариации | Coefficient of variation | cv
+Асимметрия | Skewness | skew
+Эксцесс | Kurtosis | 
+Сумма | Sum | total
+Количество | Count | n, sample size
+Среднее геометрическое | Geometric mean | 
+Среднее гармоническое | Harmonic mean | 
+Среднее квадратичное | Root mean square | rms, quadratic mean
+Взвешенное среднее | Weighted mean | weighted average
+Усечённое среднее | Trimmed mean | truncated mean
+Винзоризованное среднее | Winsorized mean | winsorized
+Трёхсредняя | Trimean | tukey trimean
+Среднее размаха | Midrange | mid-range
+Срединное отклонение | Median absolute deviation | mad, mean absolute deviation
+Стандартная ошибка | Standard error | sem, se
+Доверительный интервал | Confidence interval | ci
+Z-оценка | Z-score | z score, standard score
+Ранг | Rank | ranks
+Частота | Frequency | absolute frequency
+Относительная частота | Relative frequency | proportion
+Накопленная частота | Cumulative frequency | 
+Коэффициент детерминации | R-squared | r2, r^2, coefficient of determination
+Коэффициент Джини | Gini coefficient | gini, gini index
+Энтропия | Entropy | shannon entropy
+Децили | Decile | deciles
+Квинтиль | Quintile | quintiles
+Выбросы | Outliers | outlier
+Автокорреляция | Autocorrelation | acf
+Коэффициент Спирмена | Spearman correlation | spearman, rank correlation
+Коэффициент Кендалла | Kendall tau | kendall
+Моменты | Moments | moment, central moment
+Сводка из пяти чисел | Five-number summary | five number summary
+Boxplot | Boxplot | box plot, box and whisker
+Сумма квадратов | Sum of squares | ss, sse, rss
+RMSE | RMSE | root mean squared error
+MAE | MAE | mean absolute error
+MSE | MSE | mean squared error
+
+## i25r4
+text: Name a CI/CD or DevOps tool
+note: Like Jenkins or Docker
+hint: Count build, delivery, container, orchestration, infrastructure-as-code, monitoring and testing tools used in DevOps (Jenkins, Docker, Kubernetes, Terraform, Ansible, Prometheus). Former and renamed names (Hudson) count. Programming languages, methodologies and general words do not count. Russian and English names count the same.
+strip: tool, devops tool, ci/cd tool, software, utility, the, a
+reject: ci cd, tool
+why: python = a programming language, not a CI/CD tool
+why: linux = an operating system, not a CI/CD tool
+why: scrum = a methodology, not a tool
+why: devops = a specific tool is needed
+why: ci cd = a specific tool is needed
+why: tool = a specific tool is needed
+golden: the first name of Jenkins: the project was called Hudson until Oracle claimed the name and applied for a trademark in December 2010, after which a community vote on 29 January 2011 created Jenkins
+Docker | Docker | docker engine, docker desktop, docker compose
+Jenkins | Jenkins | jenkins ci
+Kubernetes | Kubernetes | k8s, kube
+GitHub Actions | GitHub Actions | gh actions, actions
+GitLab CI | GitLab CI | gitlab, gitlab ci/cd, gitlab runner
+Terraform | Terraform | hashicorp terraform
+Ansible | Ansible | red hat ansible
+CircleCI | CircleCI | circle ci
+Travis CI | Travis CI | travis
+TeamCity | TeamCity | team city
+Bamboo | Bamboo | atlassian bamboo
+Azure DevOps | Azure DevOps | azure pipelines, tfs, vsts
+Argo CD | Argo CD | argocd, argo
+Flux | Flux | flux cd, fluxcd
+Helm | Helm | helm chart, helm charts
+Puppet | Puppet | 
+Chef | Chef | chef infra
+SaltStack | SaltStack | salt, salt stack
+Vagrant | Vagrant | 
+Packer | Packer | hashicorp packer
+Prometheus | Prometheus | 
+Grafana | Grafana | 
+Nagios | Nagios | 
+Zabbix | Zabbix | 
+Datadog | Datadog | data dog
+ELK | ELK Stack | elasticsearch, elastic stack, logstash, kibana
+Splunk | Splunk | 
+New Relic | New Relic | newrelic
+Sentry | Sentry | sentry.io
+SonarQube | SonarQube | sonar, sonarcloud
+Nexus | Nexus | sonatype nexus, nexus repository
+Artifactory | Artifactory | jfrog artifactory, jfrog
+Maven | Maven | apache maven
+Gradle | Gradle | 
+Make | Make | makefile, gnu make
+Bazel | Bazel | bazel build
+npm | npm | node package manager
+Webpack | Webpack | 
+Spinnaker | Spinnaker | 
+Tekton | Tekton | tekton pipelines
+Drone | Drone CI | drone, drone.io
+Buildkite | Buildkite | build kite
+Concourse | Concourse CI | concourse
+GoCD | GoCD | go cd
+Codefresh | Codefresh | code fresh
+Harness | Harness | harness.io
+Octopus Deploy | Octopus Deploy | octopus
+CruiseControl | CruiseControl | cruise control
+Hudson | Hudson | hudson ci
+Buildbot | Buildbot | build bot
+AWS CodePipeline | AWS CodePipeline | codepipeline, codebuild, codedeploy
+Google Cloud Build | Google Cloud Build | cloud build
+Bitbucket Pipelines | Bitbucket Pipelines | bitbucket
+Vault | Vault | hashicorp vault
+Consul | Consul | hashicorp consul
+Nomad | Nomad | hashicorp nomad
+Pulumi | Pulumi | 
+CloudFormation | CloudFormation | aws cloudformation, cfn
+Crossplane | Crossplane | 
+OpenShift | OpenShift | red hat openshift, okd
+Rancher | Rancher | k3s
+Docker Swarm | Docker Swarm | swarm
+Podman | Podman | 
+Skaffold | Skaffold | 
+Tilt | Tilt | tilt dev
+Kustomize | Kustomize | 
+Istio | Istio | istio mesh
+Linkerd | Linkerd | 
+Trivy | Trivy | trivy scanner
+Snyk | Snyk | 
+Checkmarx | Checkmarx | 
+OWASP ZAP | OWASP ZAP | zap, zed attack proxy
+Selenium | Selenium | selenium webdriver
+Cypress | Cypress | 
+Playwright | Playwright | 
+JUnit | JUnit | j unit
+pytest | pytest | py.test
+JMeter | JMeter | apache jmeter
+Gatling | Gatling | 
+k6 | k6 | grafana k6
+Locust | Locust | locust.io
+PagerDuty | PagerDuty | pager duty
+Opsgenie | Opsgenie | ops genie
+Fluentd | Fluentd | fluent bit, fluentbit
+Loki | Loki | grafana loki
+Jaeger | Jaeger | jaeger tracing
+OpenTelemetry | OpenTelemetry | otel, open telemetry
+Dependabot | Dependabot | 
+Renovate | Renovate | renovate bot
+Husky | Husky | husky git hooks
+pre-commit | pre-commit | pre commit
+
+## i25r5
+text: Name a city where a major tech company has its headquarters
+note: Like Cupertino (Apple)
+hint: Count cities and settlements that host the headquarters of a major tech company (Cupertino, Mountain View, Redmond, Seoul, Shenzhen, Armonk). The name is enough, the state or country is optional. Regions (Silicon Valley), states, countries and general words do not count. Russian and English names count the same.
+strip: city, town, headquarters, hq, the, a
+reject: silicon valley, california, usa, china, headquarters, city
+why: silicon valley = a region, not a city
+why: california = a state, not a city
+why: usa = a country, not a city
+why: china = a country, not a city
+why: headquarters = name a city
+why: city = name a specific city
+golden: a small hamlet in Westchester County, New York, with a population of about 4,500 at the 2020 census; the corporate headquarters of IBM are here
+Купертино | Cupertino | cupertino california
+Маунтин-Вью | Mountain View | mountain view california
+Редмонд | Redmond | redmond washington
+Сиэтл | Seattle | seattle washington
+Менло-Парк | Menlo Park | menlo park california
+Пало-Альто | Palo Alto | palo alto california
+Санта-Клара | Santa Clara | santa clara california
+Сан-Франциско | San Francisco | sf, san francisco california
+Сан-Хосе | San Jose | san josé, san jose california
+Остин | Austin | austin texas
+Сьюннивейл | Sunnyvale | sunnyvale california
+Редвуд-Сити | Redwood City | redwood city california
+Лос-Гатос | Los Gatos | los gatos california
+Армонк | Armonk | armonk new york
+Нью-Йорк | New York | new york city, nyc
+Бостон | Boston | boston massachusetts
+Кембридж | Cambridge | cambridge massachusetts
+Чикаго | Chicago | chicago illinois
+Раунд-Рок | Round Rock | round rock texas
+Хьюстон | Houston | houston texas
+Даллас | Dallas | dallas texas
+Плано | Plano | plano texas
+Редвуд-Шорс | Redwood Shores | redwood shores california
+Сан-Матео | San Mateo | san mateo california
+Милпитас | Milpitas | milpitas california
+Фремонт | Fremont | fremont california
+Сан-Рамон | San Ramon | san ramon california
+Пасадена | Pasadena | pasadena california
+Лос-Анджелес | Los Angeles | la, los angeles california
+Сан-Диего | San Diego | san diego california
+Бивертон | Beaverton | beaverton oregon
+Хиллсборо | Hillsboro | hillsboro oregon
+Портленд | Portland | portland oregon
+Бойсе | Boise | boise idaho
+Атланта | Atlanta | atlanta georgia
+Роли | Raleigh | raleigh north carolina
+Дарем | Durham | durham north carolina
+Лондон | London | london england
+Дублин | Dublin | dublin ireland
+Берлин | Berlin | berlin germany
+Мюнхен | Munich | münchen
+Вальдорф | Walldorf | walldorf germany
+Париж | Paris | paris france
+Амстердам | Amsterdam | amsterdam netherlands
+Эйндховен | Eindhoven | eindhoven netherlands
+Хельсинки | Helsinki | helsinki finland
+Эспоо | Espoo | espoo finland
+Стокгольм | Stockholm | stockholm sweden
+Тель-Авив | Tel Aviv | tel aviv israel
+Хайфа | Haifa | haifa israel
+Москва | Moscow | moscow russia
+Санкт-Петербург | Saint Petersburg | st petersburg, spb
+Киев | Kyiv | kiev
+Минск | Minsk | minsk belarus
+Новосибирск | Novosibirsk | novosibirsk russia
+Токио | Tokyo | tokyo japan
+Киото | Kyoto | kyoto japan
+Осака | Osaka | osaka japan
+Йокогама | Yokohama | yokohama japan
+Сеул | Seoul | seoul korea
+Сувон | Suwon | suwon korea
+Пангё | Pangyo | pangyo korea
+Пекин | Beijing | beijing china
+Шэньчжэнь | Shenzhen | shenzhen china
+Ханчжоу | Hangzhou | hangzhou china
+Шанхай | Shanghai | shanghai china
+Гонконг | Hong Kong | hongkong
+Тайбэй | Taipei | taipei taiwan
+Синьчжу | Hsinchu | hsinchu taiwan
+Сингапур | Singapore | 
+Бангалор | Bangalore | bengaluru
+Хайдарабад | Hyderabad | hyderabad india
+Пуна | Pune | pune india
+Мумбаи | Mumbai | mumbai india
+Гургаон | Gurugram | gurgaon
+Ченнаи | Chennai | chennai india
+Сидней | Sydney | sydney australia
+Торонто | Toronto | toronto canada
+Ватерлоо | Waterloo | waterloo ontario
+Оттава | Ottawa | ottawa canada
+Дубай | Dubai | dubai uae
+Сан-Паулу | Sao Paulo | são paulo
+
+## i25r6
+text: Name a networking device
+note: Like a router or a switch
+hint: Count devices that carry, connect, protect or inspect network traffic (router, switch, modem, firewall, data diode). A name and its colloquial form (router, switch) are one answer. Computers, servers, cables and technologies do not count. Russian and English names count the same.
+strip: device, networking device, network device, equipment, hardware, appliance, the, a
+reject: computer, server, smartphone, cable, wifi, internet, device
+why: computer = an end device, not a networking device
+why: server = an end device, not a networking device
+why: smartphone = an end device, not a networking device
+why: cable = a transmission medium, not a device
+why: wifi = a technology, not a device
+why: internet = a network, not a device
+why: device = name a specific device
+golden: a network appliance that passes data in one direction only, placed between networks of different security classification; the article notes that the US Nuclear Regulatory Commission (NRC) now mandates data diodes
+Маршрутизатор | Router | wifi router, wi-fi router, wireless router
+Коммутатор | Switch | network switch, ethernet switch
+Модем | Modem | cable modem, dsl modem
+Хаб | Hub | network hub, ethernet hub
+Точка доступа | Access point | wap, wireless access point, ap
+Мост | Bridge | network bridge
+Репитер | Repeater | extender, wifi extender, range extender
+Шлюз | Gateway | network gateway
+Межсетевой экран | Firewall | firewall appliance
+Балансировщик нагрузки | Load balancer | balancer
+Сетевая карта | Network card | nic, network adapter, ethernet adapter
+Wi-Fi адаптер | Wi-Fi adapter | wifi adapter, wireless adapter
+Патч-панель | Patch panel | 
+Медиаконвертер | Media converter | 
+Оптический терминал | Optical network terminal | ont, onu
+Прокси-сервер | Proxy server | proxy
+Powerline-адаптер | Powerline adapter | powerline, homeplug
+Mesh-система | Mesh system | mesh, mesh wifi, mesh router
+Сетевое хранилище | NAS | network attached storage
+Принт-сервер | Print server | 
+VoIP-шлюз | VoIP gateway | ata, sip gateway
+DSLAM | DSLAM | 
+Мультиплексор | Multiplexer | mux
+Трансивер | Transceiver | sfp, sfp module, qsfp
+Сетевой тестер | Cable tester | lan tester
+Диод данных | Data diode | unidirectional gateway
+Sniffer | Network sniffer | packet sniffer, network analyzer
+Network tap | Network tap | tap
+Honeypot | Honeypot | honey pot
+IDS | IDS/IPS | ids, ips, idps
+VPN-концентратор | VPN concentrator | vpn gateway
+Контроллер Wi-Fi | Wireless LAN controller | wlc, wlan controller
+Коммутатор уровня 3 | Layer 3 switch | l3 switch
+Ethernet-удлинитель | Ethernet extender | lan extender
+KVM-переключатель | KVM switch | kvm
+PoE-инжектор | PoE injector | poe, poe adapter
+Сплиттер | Splitter | dsl splitter, adsl splitter
+Антенна | Antenna | wifi antenna
+Терминатор | Terminator | bnc terminator
+MAU | MAU | medium attachment unit
+Token Ring MSAU | MSAU | token ring hub
+Радиомодем | Radio modem | 
+Спутниковый терминал | Satellite terminal | vsat, starlink terminal
+Роутер 4G | LTE router | 4g router, mobile router, mifi, 5g router
+ISDN-адаптер | ISDN adapter | isdn terminal adapter
+Брандмауэр веб-приложений | Web application firewall | waf
+CDN | CDN node | cdn, content delivery network
+Сервер доступа | Access server | remote access server
+Маршрутизатор Cisco | Cisco router | cisco
+
+## i25r7
+text: Name a chat slang abbreviation
+note: English or Russian, like LOL
+hint: Count internet and chat slang abbreviations in English and Russian (LOL, BRB, IMHO, СПС, ХЗ), including meme acronyms (AYBABTU) and programmer jargon (RTFM, PEBKAC). The expansion and the abbreviation are one answer. Smileys, emoji and general words do not count. Russian and English names count the same.
+strip: abbreviation, acronym, slang, internet slang, the, a
+reject: эмодзи, smiley, meme, abbreviation
+why: эмодзи = pictographs, not an abbreviation
+why: smiley = a pictograph, not an abbreviation
+why: meme = an abbreviation is needed, not the word meme
+why: abbreviation = name a specific abbreviation
+golden: short for the meme "All your base are belong to us": the broken English phrase first appeared in the European release of the Sega Mega Drive conversion of the 1989 Japanese arcade game Zero Wing
+LOL | LOL | laughing out loud
+OMG | OMG | oh my god
+BRB | BRB | be right back
+IMHO | IMHO | in my humble opinion
+BTW | BTW | by the way
+LMAO | LMAO | laughing my ass off
+ROFL | ROFL | rolling on the floor laughing
+TL;DR | TL;DR | tldr, too long didn't read
+IDK | IDK | i don't know
+FYI | FYI | for your information
+AFK | AFK | away from keyboard
+GG | GG | good game
+WP | WP | well played
+GLHF | GLHF | good luck have fun
+NSFW | NSFW | not safe for work
+FOMO | FOMO | fear of missing out
+YOLO | YOLO | you only live once
+TBH | TBH | to be honest
+SMH | SMH | shaking my head
+IRL | IRL | in real life
+DM | DM | direct message
+PM | PM | private message
+FAQ | FAQ | frequently asked questions
+ASAP | ASAP | as soon as possible
+DIY | DIY | do it yourself
+AMA | AMA | ask me anything
+ELI5 | ELI5 | explain like i'm five
+TIL | TIL | today i learned
+OP | OP | original poster
+IIRC | IIRC | if i recall correctly
+AFAIK | AFAIK | as far as i know
+FTW | FTW | for the win
+WTF | WTF | what the fuck
+ILY | ILY | i love you
+ICYMI | ICYMI | in case you missed it
+TMI | TMI | too much information
+NVM | NVM | never mind
+THX | THX | thanks
+PLS | PLS | plz, please
+NP | NP | no problem
+GTG | GTG | got to go, g2g
+TTYL | TTYL | talk to you later
+BFF | BFF | best friends forever
+JK | JK | just kidding
+AYBABTU | AYBABTU | all your base are belong to us, all your base
+LMGTFY | LMGTFY | let me google that for you
+WYSIWYG | WYSIWYG | what you see is what you get
+YMMV | YMMV | your mileage may vary
+IANAL | IANAL | i am not a lawyer
+RTFM | RTFM | read the manual, read the fine manual
+STFU | STFU | shut the fuck up
+KISS | KISS | keep it simple stupid
+DRY | DRY | don't repeat yourself
+YAGNI | YAGNI | you aren't gonna need it
+PEBKAC | PEBKAC | problem exists between keyboard and chair
+ПЗДЦ | PZDC | 
+СПС | SPS | spasibo
+ПЖЛСТ | PZHLST | pozhaluysta
+ХЗ | HZ | hz
+ИМО | IMO | in my opinion
+Лол кек чебурек | Kek | lol kek
+Ржу не могу | RNM | rzhunimagu
+КМК | KMK | as it seems to me
+ЧСВ | CHSV | sense of self-importance
+ЧЯДНТ | CHYADNT | what am i doing wrong
+Нзч | NZCH | not at all
+Сорян | SRY | sorry
+Ку | HI | hi
+Бб | BB | bye bye
+ЗЫ | PS | p.s., post scriptum
+ЕМНИП | EMNIP | if memory serves

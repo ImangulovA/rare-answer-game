@@ -1,0 +1,624 @@
+# English layer for content/it/days/day24.json (written by scripts/it/gen_it_day24.py; format: see content/en/day0_en.txt).
+
+## i24r1
+text: Name a computer or video game released before 2000
+note: Any platform, like Tetris
+hint: Count computer and video games of any platform (arcade, console, PC, handheld) first released before 1 January 2000, including educational and scientific ones (Tennis for Two, Spacewar!). Sequels count if released before 2000; a series name without a number (Mario, Zelda, Doom) counts as its first game. Games released in 2000 or later and general words do not count. Russian and English names count the same.
+strip: game, video game, computer game, the, a
+reject: warcraft iii, game, dota 2
+why: minecraft = released in 2009, not before 2000
+why: the sims = released in 2000, not before 2000
+why: counter strike = the full release was in 2000, not before 2000
+why: warcraft iii = released in 2002, not before 2000
+why: gta 5 = released in 2013, not before 2000
+why: fortnite = released in 2017, not before 2000
+why: game = name a specific game
+why: dota 2 = released in 2003 as a mod, not before 2000
+golden: physicist William Higinbotham made it for the open day of Brookhaven National Laboratory and first showed it on 18 October 1958: the picture was on an oscilloscope and players used two custom aluminum controllers
+Tetris | Tetris | tetris game boy
+Doom | Doom | doom 1993, doom 2
+Super Mario Bros. | Super Mario Bros. | mario, super mario, super mario bros
+Pac-Man | Pac-Man | pacman, pac man
+Pong | Pong | 
+Space Invaders | Space Invaders | space invader
+The Legend of Zelda | The Legend of Zelda | zelda
+Sonic the Hedgehog | Sonic the Hedgehog | sonic
+Prince of Persia | Prince of Persia | prince of persia 1989
+Civilization | Civilization | civ, sid meier's civilization
+SimCity | SimCity | sim city
+Quake | Quake | quake 3, quake iii arena
+Half-Life | Half-Life | half life
+Warcraft | Warcraft | warcraft 2, warcraft ii
+StarCraft | StarCraft | starcraft brood war, brood war
+Diablo | Diablo | diablo 2, diablo ii
+Wolfenstein 3D | Wolfenstein 3D | wolfenstein, wolf 3d
+Duke Nukem 3D | Duke Nukem 3D | duke nukem
+Lemmings | Lemmings | lemming
+Worms | Worms | worms armageddon
+Age of Empires | Age of Empires | age of empires 2, aoe, aoe2
+Command & Conquer | Command & Conquer | command and conquer, c&c, red alert
+Dune II | Dune II | dune 2
+Myst | Myst | 
+Monkey Island | The Secret of Monkey Island | monkey island
+Tomb Raider | Tomb Raider | tomb raider 1996
+Final Fantasy VII | Final Fantasy VII | final fantasy 7, ff7, final fantasy
+Metal Gear Solid | Metal Gear Solid | metal gear, mgs
+Grand Theft Auto | Grand Theft Auto | gta, gta 2
+Resident Evil | Resident Evil | resident evil 2, biohazard
+Unreal Tournament | Unreal Tournament | unreal, ut99
+Heroes of Might and Magic | Heroes of Might and Magic | heroes 3, homm3, homm
+Fallout | Fallout | fallout 2
+Baldur's Gate | Baldur's Gate | baldurs gate
+Arkanoid | Arkanoid | 
+Oregon Trail | The Oregon Trail | oregon trail
+Zork | Zork | 
+Colossal Cave Adventure | Colossal Cave Adventure | colossal cave
+Spacewar! | Spacewar! | spacewar
+Tennis for Two | Tennis for Two | tennis for 2
+Pitfall! | Pitfall! | pitfall
+Space Quest | Space Quest | space quest 4
+King's Quest | King's Quest | kings quest
+Leisure Suit Larry | Leisure Suit Larry | larry
+Maniac Mansion | Maniac Mansion | maniac mansion game
+Day of the Tentacle | Day of the Tentacle | day of tentacle
+Full Throttle | Full Throttle | full throttle lucasarts
+Syndicate | Syndicate | syndicate 1993
+Carmageddon | Carmageddon | 
+Need for Speed | Need for Speed | nfs, need for speed 3
+Wipeout | Wipeout | wipeout 1995
+Gran Turismo | Gran Turismo | gt1, gran turismo 2
+Crash Bandicoot | Crash Bandicoot | crash
+Spyro the Dragon | Spyro the Dragon | spyro
+Kirby's Dream Land | Kirby's Dream Land | kirby
+Metroid | Metroid | super metroid
+Castlevania | Castlevania | castlevania symphony of the night
+Mega Man | Mega Man | rockman, mega man 2
+Contra | Contra | contra nes, probotector
+Battletoads | Battletoads | battle toads
+Donkey Kong | Donkey Kong | donkey kong country
+Asteroids | Asteroids | 
+Galaga | Galaga | galaxian
+Frogger | Frogger | 
+Q*bert | Q*bert | qbert, q bert
+Defender | Defender (Williams) | defender
+Missile Command | Missile Command | missile command game
+Breakout | Breakout | atari breakout
+Rogue | Rogue | rogue 1980
+NetHack | NetHack | nethack game
+Elite | Elite | elite 1984
+Ultima | Ultima | ultima online
+Wizardry | Wizardry | 
+Dungeon Master | Dungeon Master | dungeon master game
+Populous | Populous | populous 1989
+Theme Park | Theme Park | theme park bullfrog
+Dungeon Keeper | Dungeon Keeper | dungeon keeper 1997
+The Settlers | The Settlers | settlers, the settlers 2
+Transport Tycoon | Transport Tycoon | ttd, transport tycoon deluxe
+Railroad Tycoon | Railroad Tycoon | 
+Master of Orion | Master of Orion | moo, master of orion 2
+X-COM | X-COM | xcom, x com, ufo enemy unknown
+Alone in the Dark | Alone in the Dark | alone in dark
+Descent | Descent | 
+System Shock | System Shock | system shock 2
+Thief | Thief: The Dark Project | thief, thief the dark project
+Minesweeper | Minesweeper | minesweeper windows
+Solitaire | Solitaire | windows solitaire, klondike
+FreeCell | FreeCell | freecell windows
+Space Cadet Pinball | 3D Pinball for Windows - Space Cadet | space cadet pinball, 3d pinball, space cadet
+GoldenEye 007 | GoldenEye 007 | goldeneye
+Super Mario 64 | Super Mario 64 | mario 64
+Mario Kart | Mario Kart | mario kart 64, super mario kart
+Pokemon Red and Blue | Pokemon Red and Blue | pokemon, pokemon red, pokemon blue
+Street Fighter II | Street Fighter II | street fighter, street fighter 2, sf2
+Mortal Kombat | Mortal Kombat | mk, mortal kombat 2
+Chrono Trigger | Chrono Trigger | 
+Secret of Mana | Secret of Mana | 
+EarthBound | EarthBound | mother 2
+Banjo-Kazooie | Banjo-Kazooie | banjo kazooie
+Star Fox | Star Fox | star fox 64
+Lode Runner | Lode Runner | 
+Digger | Digger | 
+Boulder Dash | Boulder Dash | 
+Ну, погоди! | Nu, pogodi! (Elektronika) | nu pogodi, wolf and eggs
+Вангеры | Vangers | vangers one for the road
+Аллоды | Rage of Mages | allods, allods the seal of mystery
+Петька и Василий Иванович | Petka and Vasily Ivanovich | petka, petka and vasiliy ivanovich
+Паркан | Parkan: Iron Strategy | parkan
+Sid Meier's Pirates! | Sid Meier's Pirates! | pirates, sid meiers pirates
+Commander Keen | Commander Keen | keen, commander keen 4
+Pinball Fantasies | Pinball Fantasies | pinball dreams
+Scorched Earth | Scorched Earth | scorched earth game
+Gorillas | Gorillas (QBasic) | gorillas qbasic, gorilla.bas
+Nibbles | Nibbles (QBasic) | nibbles qbasic
+Snake | Snake | nokia snake
+Zaxxon | Zaxxon | 
+Dig Dug | Dig Dug | digdug
+Joust | Joust | 
+Tempest | Tempest | 
+Battlezone | Battlezone | 
+Pole Position | Pole Position | pole position namco
+Adventure | Adventure (Atari 2600) | atari adventure
+E.T. the Extra-Terrestrial | E.T. the Extra-Terrestrial (Atari 2600) | et atari, e.t. atari
+
+## i24r2
+text: Name an "as a service" term
+note: The acronym or full form, like SaaS
+hint: Count terms of the form X as a Service, as acronyms (SaaS, FaaS) or in full (Software as a Service), including security and crime ones (Ransomware as a service). Terms with the same acronym and different meaning (DaaS as desktop and as data; BaaS as backend and as blockchain) are one answer. IaC (as code) and other words do not count. Russian and English names count the same.
+strip: as a service, aas, service, the, a
+reject: infrastructure as code, cloud, service
+why: infrastructure as code = infrastructure as code, not as a service
+why: saas платформа = a term is needed, not a description
+why: cloud = a specific as-a-service term is needed
+why: aas = a specific as-a-service term is needed
+why: service = a specific as-a-service term is needed
+why: devops = an approach to development, not an as-a-service term
+why: api = an interface, not an as-a-service term
+golden: this is a cybercrime business model in which a ransomware developer sells access to other hackers, and a common split gives the developer 20 percent and the affiliate 80 percent
+SaaS | SaaS | software as a service
+IaaS | IaaS | infrastructure as a service
+PaaS | PaaS | platform as a service
+FaaS | FaaS | function as a service
+DaaS | DaaS | desktop as a service, data as a service
+BaaS | BaaS | backend as a service, blockchain as a service, mbaas
+CaaS | CaaS | container as a service, communications as a service
+XaaS | XaaS | everything as a service, anything as a service
+MLaaS | MLaaS | machine learning as a service, ml as a service
+AIaaS | AIaaS | ai as a service
+DBaaS | DBaaS | database as a service
+STaaS | STaaS | storage as a service
+NaaS | NaaS | network as a service
+DRaaS | DRaaS | disaster recovery as a service
+SECaaS | SECaaS | security as a service
+IDaaS | IDaaS | identity as a service
+MaaS | MaaS | mobility as a service, metal as a service, model as a service
+HaaS | HaaS | hardware as a service
+BPaaS | BPaaS | business process as a service
+CCaaS | CCaaS | contact center as a service
+UCaaS | UCaaS | unified communications as a service
+TaaS | TaaS | testing as a service, test as a service
+Ransomware as a service | Ransomware as a service | raas
+Analytics as a service | Analytics as a service | aaas
+BIaaS | BIaaS | business intelligence as a service
+Monitoring as a service | Monitoring as a service | moaas
+Logging as a service | Logging as a service | laas
+Compliance as a service | Compliance as a service | compaas
+Cybercrime as a service | Cybercrime as a service | crime as a service
+Malware as a service | Malware as a service | maas malware
+Phishing as a service | Phishing as a service | phaas
+DDoS as a service | DDoS as a service | booter, stresser
+Penetration testing as a service | Penetration testing as a service | ptaas, pentest as a service
+Vulnerability management as a service | Vulnerability management as a service | vmaas
+EDR as a service | Managed detection and response | mdr
+SOC as a service | SOC as a service | socaas
+GPU as a service | GPU as a service | gpuaas
+Compute as a service | Compute as a service | cpuaas
+Learning as a service | Learning as a service | education as a service
+Gaming as a service | Games as a service | gaas, gaming as a service
+Content as a service | Content as a service | 
+Voice as a service | Voice as a service | vaas
+Video as a service | Video as a service | vidaas
+Email as a service | Email as a service | emaas
+Print as a service | Print as a service | managed print services
+Space as a service | Space as a service | spaas
+Insurance as a service | Insurance as a service | 
+Bank as a service | Banking as a service | bank as a service
+Fraud as a service | Fraud as a service | fraudaas
+Dev environment as a service | Dev environment as a service | deaas
+IDE as a service | IDE as a service | cloud ide
+Coding as a service | Coding as a service | codaas
+Backup as a service | Backup as a service | bkaas
+Workspace as a service | Workspace as a service | wsaas
+
+## i24r3
+text: Name a famous AI or machine learning research paper
+note: Title or common name, like Attention Is All You Need
+hint: Count research papers on AI and machine learning, by title or by common name (Transformer, ResNet, GAN, the Turing test). A paper and the model of the same name (BERT, GPT-3, AlexNet) are one answer. Products (ChatGPT), libraries (TensorFlow), sites (arXiv), books and general words do not count. Russian and English names count the same.
+strip: paper, article, research paper, publication, the, a
+reject: gpt4, paper
+why: chatgpt = a product, not a paper
+why: gpt4 = a model, not a paper
+why: transformers = a Hugging Face library, not a paper
+why: paper = name a specific paper
+why: arxiv = a preprint site, not a paper
+why: tensorflow = a library, not a paper
+golden: the 1943 paper by Warren McCulloch and Walter Pitts: in it they attempted to show that a Turing machine program could be implemented in a finite network of formal neurons
+Attention Is All You Need | Attention Is All You Need | transformer, vaswani
+ImageNet Classification with Deep Convolutional Neural Networks | ImageNet Classification with Deep Convolutional Neural Networks | alexnet, krizhevsky
+Deep Residual Learning for Image Recognition | Deep Residual Learning for Image Recognition | resnet, deep residual learning
+Generative Adversarial Networks | Generative Adversarial Networks | gan, gans
+BERT: Pre-training of Deep Bidirectional Transformers | BERT: Pre-training of Deep Bidirectional Transformers | bert
+Language Models are Few-Shot Learners | Language Models are Few-Shot Learners | gpt-3, gpt3
+Adam: A Method for Stochastic Optimization | Adam: A Method for Stochastic Optimization | adam
+Dropout: A Simple Way to Prevent Neural Networks from Overfitting | Dropout: A Simple Way to Prevent Neural Networks from Overfitting | dropout
+Batch Normalization | Batch Normalization | batchnorm, batch norm
+Playing Atari with Deep Reinforcement Learning | Playing Atari with Deep Reinforcement Learning | dqn, playing atari
+Human-level control through deep reinforcement learning | Human-level control through deep reinforcement learning | human level control
+Mastering the game of Go with deep neural networks and tree search | Mastering the game of Go with deep neural networks and tree search | alphago, mastering the game of go
+Mastering Chess and Shogi by Self-Play | Mastering Chess and Shogi by Self-Play | alphazero
+Highly accurate protein structure prediction with AlphaFold | Highly accurate protein structure prediction with AlphaFold | alphafold
+Efficient Estimation of Word Representations in Vector Space | Efficient Estimation of Word Representations in Vector Space | word2vec
+GloVe: Global Vectors for Word Representation | GloVe: Global Vectors for Word Representation | glove
+Long Short-Term Memory | Long Short-Term Memory | lstm, hochreiter
+Sequence to Sequence Learning with Neural Networks | Sequence to Sequence Learning with Neural Networks | seq2seq
+Neural Machine Translation by Jointly Learning to Align and Translate | Neural Machine Translation by Jointly Learning to Align and Translate | bahdanau
+Auto-Encoding Variational Bayes | Auto-Encoding Variational Bayes | vae
+Denoising Diffusion Probabilistic Models | Denoising Diffusion Probabilistic Models | ddpm, diffusion models
+High-Resolution Image Synthesis with Latent Diffusion Models | High-Resolution Image Synthesis with Latent Diffusion Models | latent diffusion, stable diffusion
+Learning Transferable Visual Models From Natural Language Supervision | Learning Transferable Visual Models From Natural Language Supervision | clip
+An Image is Worth 16x16 Words | An Image is Worth 16x16 Words | vit, vision transformer
+Scaling Laws for Neural Language Models | Scaling Laws for Neural Language Models | scaling laws
+Training Compute-Optimal Large Language Models | Training Compute-Optimal Large Language Models | chinchilla
+LLaMA: Open and Efficient Foundation Language Models | LLaMA: Open and Efficient Foundation Language Models | llama
+Training language models to follow instructions with human feedback | Training language models to follow instructions with human feedback | instructgpt, rlhf
+Chain-of-Thought Prompting Elicits Reasoning in Large Language Models | Chain-of-Thought Prompting Elicits Reasoning in Large Language Models | chain of thought, cot
+Constitutional AI: Harmlessness from AI Feedback | Constitutional AI: Harmlessness from AI Feedback | constitutional ai
+LoRA: Low-Rank Adaptation of Large Language Models | LoRA: Low-Rank Adaptation of Large Language Models | lora
+Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer | Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer | mixture of experts, moe
+You Only Look Once: Unified, Real-Time Object Detection | You Only Look Once: Unified, Real-Time Object Detection | yolo
+Faster R-CNN | Faster R-CNN | faster rcnn, r-cnn
+U-Net: Convolutional Networks for Biomedical Image Segmentation | U-Net: Convolutional Networks for Biomedical Image Segmentation | u-net, unet
+Very Deep Convolutional Networks for Large-Scale Image Recognition | Very Deep Convolutional Networks for Large-Scale Image Recognition | vgg, vgg16
+Going Deeper with Convolutions | Going Deeper with Convolutions | inception, googlenet
+Densely Connected Convolutional Networks | Densely Connected Convolutional Networks | densenet
+Gradient-Based Learning Applied to Document Recognition | Gradient-Based Learning Applied to Document Recognition | lenet, lenet-5
+Deep learning | Deep learning (LeCun, Bengio, Hinton) | deep learning nature
+Learning representations by back-propagating errors | Learning representations by back-propagating errors | backpropagation, backprop, rumelhart
+Computing Machinery and Intelligence | Computing Machinery and Intelligence | turing test, imitation game
+The Perceptron | The Perceptron: A Probabilistic Model | perceptron, rosenblatt
+A Logical Calculus of the Ideas Immanent in Nervous Activity | A Logical Calculus of the Ideas Immanent in Nervous Activity | mcculloch pitts, mcculloch and pitts
+A Fast Learning Algorithm for Deep Belief Nets | A Fast Learning Algorithm for Deep Belief Nets | deep belief nets, dbn
+Reducing the Dimensionality of Data with Neural Networks | Reducing the Dimensionality of Data with Neural Networks | hinton autoencoder
+Neural Turing Machines | Neural Turing Machines | neural turing machine, ntm
+Proximal Policy Optimization Algorithms | Proximal Policy Optimization Algorithms | ppo
+Asynchronous Methods for Deep Reinforcement Learning | Asynchronous Methods for Deep Reinforcement Learning | a3c
+A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence | A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence | dartmouth proposal, dartmouth workshop
+Minds, Brains, and Programs | Minds, Brains, and Programs | chinese room, searle
+EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks | EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks | efficientnet
+Swin Transformer | Swin Transformer | swin
+Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer | Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer | t5
+Language Models are Unsupervised Multitask Learners | Language Models are Unsupervised Multitask Learners | gpt-2, gpt2
+Improving Language Understanding by Generative Pre-Training | Improving Language Understanding by Generative Pre-Training | gpt-1, gpt1
+Deep Contextualized Word Representations | Deep Contextualized Word Representations | elmo
+Flamingo: a Visual Language Model for Few-Shot Learning | Flamingo: a Visual Language Model for Few-Shot Learning | flamingo
+Segment Anything | Segment Anything | sam, segment anything model
+Zero-Shot Text-to-Image Generation | Zero-Shot Text-to-Image Generation | dall-e, dalle
+Robust Speech Recognition via Large-Scale Weak Supervision | Robust Speech Recognition via Large-Scale Weak Supervision | whisper
+Toolformer: Language Models Can Teach Themselves to Use Tools | Toolformer: Language Models Can Teach Themselves to Use Tools | toolformer
+ReAct: Synergizing Reasoning and Acting in Language Models | ReAct: Synergizing Reasoning and Acting in Language Models | react, react prompting
+Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks | Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks | rag, retrieval augmented generation
+Mamba: Linear-Time Sequence Modeling with Selective State Spaces | Mamba: Linear-Time Sequence Modeling with Selective State Spaces | mamba
+Sparks of Artificial General Intelligence | Sparks of Artificial General Intelligence | sparks of agi
+On the Dangers of Stochastic Parrots | On the Dangers of Stochastic Parrots | stochastic parrots
+Concrete Problems in AI Safety | Concrete Problems in AI Safety | concrete problems
+Explaining and Harnessing Adversarial Examples | Explaining and Harnessing Adversarial Examples | adversarial examples, fgsm
+Intriguing properties of neural networks | Intriguing properties of neural networks | intriguing properties
+XGBoost: A Scalable Tree Boosting System | XGBoost: A Scalable Tree Boosting System | xgboost
+Random Forests | Random Forests | random forest, breiman
+Support-Vector Networks | Support-Vector Networks | svm, support vector networks
+Greedy Function Approximation: A Gradient Boosting Machine | Greedy Function Approximation: A Gradient Boosting Machine | gradient boosting, friedman
+A Decision-Theoretic Generalization of On-Line Learning | A Decision-Theoretic Generalization of On-Line Learning | adaboost
+Neural Architecture Search with Reinforcement Learning | Neural Architecture Search with Reinforcement Learning | nas, neural architecture search
+Learning to learn by gradient descent by gradient descent | Learning to learn by gradient descent by gradient descent | learning to learn
+Deep Speech: Scaling up end-to-end speech recognition | Deep Speech: Scaling up end-to-end speech recognition | deep speech
+WaveNet: A Generative Model for Raw Audio | WaveNet: A Generative Model for Raw Audio | wavenet
+Neural Style Transfer | A Neural Algorithm of Artistic Style | neural style transfer, style transfer
+Distilling the Knowledge in a Neural Network | Distilling the Knowledge in a Neural Network | knowledge distillation, distillation
+Layer Normalization | Layer Normalization | layernorm, layer norm
+Rectified Linear Units Improve Restricted Boltzmann Machines | Rectified Linear Units Improve Restricted Boltzmann Machines | relu paper
+Understanding the difficulty of training deep feedforward neural networks | Understanding the difficulty of training deep feedforward neural networks | xavier initialization, glorot
+Delving Deep into Rectifiers | Delving Deep into Rectifiers | he initialization, kaiming
+
+## i24r4
+text: Name software or a language for statistics
+note: Like R or SPSS
+hint: Count programs, packages and languages used for statistics and data analysis: dedicated (R, SPSS, SAS, Stata, Minitab, JASP), general (Python, MATLAB, Excel) and libraries (SciPy, statsmodels). Pandas counts as Python; SciPy, NumPy and statsmodels are separate answers. General-purpose languages without statistical use (C++, Java), word processors and general words do not count. Russian and English names count the same.
+strip: software, program, language, statistics software, statistics, package, the, a
+reject: statistics, calculator
+why: statistics = a specific program or language is needed
+why: calculator = a specific program or language is needed
+why: word = a word processor, not statistics software
+why: powerpoint = presentations, not statistics software
+why: photoshop = a graphics editor, not statistics software
+why: c++ = a general-purpose language, not a statistics language
+why: java = a general-purpose language, not a statistics language
+why: javascript = a general-purpose language, not a statistics language
+golden: researchers Barbara Ryan, Thomas Ryan Jr. and Brian Joiner developed it at Pennsylvania State University and released it in 1972
+R | R | r language, r lang, rstudio
+Python | Python | pandas, python pandas
+SPSS | SPSS | ibm spss, spss statistics
+Excel | Excel | ms excel, microsoft excel
+SAS | SAS | sas institute
+Stata | Stata | stata statistics
+MATLAB | MATLAB | matlab statistics toolbox
+Statistica | Statistica | statsoft statistica
+JASP | JASP | jasp stats
+jamovi | jamovi | jamovi stats
+JMP | JMP | jmp sas
+Minitab | Minitab | minitab statistical software
+EViews | EViews | e views
+GraphPad Prism | GraphPad Prism | graphpad, prism
+Gretl | Gretl | gretl econometrics
+PSPP | PSPP | gnu pspp
+Julia | Julia | julia lang, julia language
+Mathematica | Mathematica | wolfram mathematica, wolfram
+Octave | GNU Octave | octave
+Origin | OriginPro | origin, origin pro
+SigmaPlot | SigmaPlot | sigma plot
+Statgraphics | Statgraphics | stat graphics
+SYSTAT | SYSTAT | sys stat
+NCSS | NCSS | 
+BMDP | BMDP | biomedical data package
+GenStat | GenStat | gen stat
+MedCalc | MedCalc | med calc
+XLSTAT | XLSTAT | xl stat
+Stan | Stan | rstan, pystan
+JAGS | JAGS | just another gibbs sampler
+WinBUGS | WinBUGS | win bugs, openbugs, bugs
+PyMC | PyMC | pymc3, pymc4
+S-PLUS | S-PLUS | splus, s plus
+S | S | s language
+Mplus | Mplus | m plus
+LISREL | LISREL | lis rel
+AMOS | AMOS | ibm amos, spss amos
+Orange | Orange | orange data mining
+RapidMiner | RapidMiner | rapid miner
+KNIME | KNIME | knime analytics
+Weka | Weka | weka machine learning
+SOFA Statistics | SOFA Statistics | sofa
+Epi Info | Epi Info | epiinfo
+OpenEpi | OpenEpi | open epi
+Design-Expert | Design-Expert | design expert, stat-ease
+RATS | RATS | regression analysis of time series
+GAUSS | GAUSS | gauss aptech
+Ox | OxMetrics | ox, ox metrics
+LIMDEP | LIMDEP | nlogit
+SHAZAM | SHAZAM | shazam software
+Mathcad | Mathcad | math cad
+Maple | Maple | maple soft
+Statsmodels | statsmodels | stats models
+SciPy | SciPy | sci py
+NumPy | NumPy | num py
+Seaborn | Seaborn | 
+scikit-learn | scikit-learn | sklearn, scikit learn
+Tableau | Tableau | tableau software
+Power BI | Power BI | powerbi, power bi desktop
+LibreOffice Calc | LibreOffice Calc | libreoffice, calc
+Google Sheets | Google Sheets | gsheets, g sheets
+SQL | SQL | sql queries
+Lisp-Stat | Lisp-Stat | lispstat, xlisp-stat
+DataDesk | Data Desk | datadesk
+StatView | StatView | stat view
+JuliaStats | JuliaStats | juliastats
+Past | PAST | paleontological statistics
+Statistix | Statistix | statistix analytical software
+IBM SPSS Modeler | SPSS Modeler | clementine, ibm spss modeler
+Wolfram Alpha | Wolfram Alpha | wolframalpha
+
+## i24r5
+text: Name a Python keyword
+note: Reserved words, like def
+hint: Count the reserved words of Python 3: there are 35 (False, None, True, and, as, assert, async, await, break, class, continue, def, del, elif, else, except, finally, for, from, global, if, import, in, is, lambda, nonlocal, not, or, pass, raise, return, try, while, with, yield). Soft keywords (match, case, type, _), built-in functions (print, len), Python 2 words (exec) and words of other languages (switch, null) do not count. Russian and English names count the same.
+strip: keyword, reserved word, word, statement, the, a
+reject: keyword
+why: print = a function in Python 3, not a keyword
+why: exec = a function in Python 3, not a keyword
+why: len = a built-in function, not a keyword
+why: range = a built-in type, not a keyword
+why: self = an ordinary name of the first argument, not a keyword
+why: match = a soft keyword, it can still be used as a name
+why: case = a soft keyword, it can still be used as a name
+why: switch = Python has no such word
+why: null = Python has no such word
+why: keyword = name a specific word
+golden: this word appeared only in Python 3.0: it lets a nested function change a variable of the enclosing function instead of creating its own
+def | def | def keyword
+if | if | if keyword
+for | for | for loop
+while | while | while loop
+class | class | class keyword
+import | import | import keyword
+return | return | return keyword
+else | else | else keyword
+elif | elif | elif keyword
+try | try | try keyword
+except | except | except keyword
+finally | finally | finally keyword
+raise | raise | raise keyword
+with | with | with keyword
+as | as | as keyword
+from | from | from keyword
+pass | pass | pass keyword
+break | break | break keyword
+continue | continue | continue keyword
+lambda | lambda | lambda keyword
+yield | yield | yield keyword
+True | True | true value
+False | False | false value
+None | None | none value
+and | and | and keyword
+or | or | or keyword
+not | not | not keyword
+in | in | in keyword
+is | is | is keyword
+del | del | del keyword
+global | global | global keyword
+nonlocal | nonlocal | non local, nonlocal keyword
+assert | assert | assert keyword
+async | async | async keyword
+await | await | await keyword
+
+## i24r6
+text: Name a tech company that no longer exists
+note: Closed, bankrupt or fully absorbed, like Sun Microsystems
+hint: Count tech companies that no longer exist as independent ones: closed, bankrupt or fully absorbed and gone as a company (Sun Microsystems, Netscape, Compaq, DEC, 3dfx, Be Inc.). Services and products without a separate company (Vine, GeoCities) count by name. Companies that still operate (Google, Microsoft, Yahoo) and general words do not count. Russian and English names count the same.
+strip: company, tech company, corporation, firm, the, a
+reject: company
+why: google = this company still exists
+why: microsoft = this company still exists
+why: apple = this company still exists
+why: ibm = this company still exists
+why: intel = this company still exists
+why: yahoo = this company still exists
+why: company = name a specific company
+golden: the company that created the BeOS operating system; on 16 August 2001 it was announced that Palm would acquire it for just 11 million dollars
+Sun Microsystems | Sun Microsystems | sun
+Netscape | Netscape | netscape communications
+Digital Equipment Corporation | Digital Equipment Corporation | dec, digital equipment
+Compaq | Compaq | 
+Commodore | Commodore | commodore international
+Silicon Graphics | Silicon Graphics | sgi
+Novell | Novell | 
+Borland | Borland | borland software
+Lotus Development | Lotus Development | lotus
+Wang Laboratories | Wang Laboratories | wang
+Control Data Corporation | Control Data Corporation | control data, cdc
+Cray Research | Cray Research | cray
+Thinking Machines | Thinking Machines Corporation | thinking machines
+3dfx | 3dfx Interactive | 3dfx
+Cyrix | Cyrix | 
+Transmeta | Transmeta | 
+AltaVista | AltaVista | alta vista
+Lycos | Lycos | 
+Excite | Excite | 
+Napster | Napster | 
+GeoCities | GeoCities | geo cities
+Friendster | Friendster | 
+Orkut | Orkut | 
+Vine | Vine | vine app
+MySpace | Myspace | my space
+CompuServe | CompuServe | compu serve
+Prodigy | Prodigy | 
+Nortel | Nortel | nortel networks
+Lucent | Lucent Technologies | lucent
+Motorola Mobility | Motorola Mobility | 
+Sony Ericsson | Sony Ericsson | sonyericsson
+Siemens Mobile | Siemens Mobile | 
+BenQ Mobile | BenQ Mobile | benq
+Be Inc. | Be Inc. | be, beos
+NeXT | NeXT | next computer, next inc
+General Magic | General Magic | general magic inc
+Symbolics | Symbolics | 
+Ashton-Tate | Ashton-Tate | ashton tate
+Digital Research | Digital Research | dri, digital research inc
+WordPerfect Corporation | WordPerfect Corporation | wordperfect
+Netcom | Netcom | 
+Gateway Computers | Gateway | gateway computers
+Packard Bell | Packard Bell | 
+Sinclair Research | Sinclair Research | sinclair
+Acorn Computers | Acorn Computers | acorn
+Amstrad | Amstrad | 
+Kaypro | Kaypro | 
+Osborne Computer Corporation | Osborne Computer Corporation | osborne
+Tandy | Tandy | 
+Sierra Online | Sierra On-Line | sierra
+Looking Glass Studios | Looking Glass Studios | looking glass
+Westwood Studios | Westwood Studios | westwood
+Bullfrog | Bullfrog Productions | bullfrog
+MicroProse | MicroProse | 
+Ion Storm | Ion Storm | 
+3D Realms | 3D Realms | 
+Black Isle Studios | Black Isle Studios | black isle
+Mandrake Software | Mandriva | mandrake
+Caldera | Caldera Systems | caldera, sco group
+Corel | Corel | 
+MySQL AB | MySQL AB | mysql
+Sybase | Sybase | 
+Informix | Informix | 
+Ingres | Ingres | 
+PeopleSoft | PeopleSoft | 
+Siebel Systems | Siebel Systems | siebel
+BEA Systems | BEA Systems | bea
+Lernout & Hauspie | Lernout & Hauspie | l&h
+Pets.com | Pets.com | petscom
+Webvan | Webvan | 
+Boo.com | Boo.com | boo
+eToys | eToys | 
+
+## i24r7
+text: Name a brand of gaming mice, keyboards or headsets
+note: Like Logitech or Razer
+hint: Count brands and makers of gaming mice, keyboards and headsets from any country, current and closed (Mad Catz): specialised (Razer, SteelSeries, Logitech G) and general ones with a gaming line (ASUS ROG, MSI, Sennheiser). Computer brands without peripherals, graphics card makers and general words do not count. Russian and English names count the same.
+strip: brand, gaming brand, maker, manufacturer, peripherals, the, a
+reject: playstation, mouse, keyboard, headset
+why: apple = not a gaming brand of mice, keyboards or headsets
+why: dell = a computer brand, not a gaming peripherals brand
+why: nvidia = a graphics card maker, not mice, keyboards or headsets
+why: intel = a processor maker, not a peripherals brand
+why: playstation = a gaming mouse, keyboard or headset brand is needed, not a console
+why: mouse = a brand is needed, not a device type
+why: keyboard = a brand is needed, not a device type
+why: headset = a brand is needed, not a device type
+golden: the company ceased operations on 30 March 2017 and filed for bankruptcy, and in January 2018 a Hong Kong firm, Mad Catz Global, relaunched the brand
+Logitech | Logitech | logitech g, logi
+Razer | Razer | razer inc
+SteelSeries | SteelSeries | steel series
+Corsair | Corsair | corsair gaming
+HyperX | HyperX | hyper x
+A4Tech | A4Tech | a4 tech, bloody
+Redragon | Redragon | red dragon
+Cooler Master | Cooler Master | coolermaster, cm storm
+Roccat | Roccat | roccat gaming
+Zowie | Zowie | benq zowie
+Glorious | Glorious | glorious pc gaming race
+Ducky | Ducky | ducky channel
+Keychron | Keychron | 
+ASUS ROG | ASUS ROG | rog, asus, republic of gamers
+MSI | MSI | msi gaming
+HP Omen | HP Omen | omen
+Turtle Beach | Turtle Beach | turtlebeach
+ASTRO Gaming | ASTRO Gaming | astro
+JBL Quantum | JBL Quantum | jbl
+Cougar | Cougar | cougar gaming
+Mad Catz | Mad Catz | madcatz
+Sharkoon | Sharkoon | 
+Trust Gaming | Trust Gaming | trust, trust gxt
+Genesis | Genesis (Natec) | genesis, natec genesis
+Hama uRage | Hama uRage | hama, urage
+Thermaltake | Thermaltake | tt esports
+Gigabyte Aorus | Gigabyte Aorus | aorus, gigabyte
+Ozone | Ozone Gaming | ozone
+Xtrfy | Xtrfy | 
+Endgame Gear | Endgame Gear | endgame
+Finalmouse | Finalmouse | final mouse
+Pulsar | Pulsar Gaming Gears | pulsar
+Lamzu | Lamzu | 
+Wooting | Wooting | 
+Varmilo | Varmilo | 
+Leopold | Leopold | leopold keyboard
+Filco | Filco | 
+Cherry | Cherry | cherry mx
+Das Keyboard | Das Keyboard | 
+Royal Kludge | Royal Kludge | rk
+Akko | Akko | 
+Epomaker | Epomaker | 
+NZXT | NZXT | nzxt gaming
+Alienware | Alienware | dell alienware
+Mionix | Mionix | 
+Func | Func | func gaming
+Tesoro | Tesoro | 
+Qpad | Qpad | 
+Plantronics RIG | Plantronics RIG | rig, plantronics
+Creative | Creative Sound BlasterX | creative, sound blaster
+Audio-Technica | Audio-Technica | audio technica
+Sennheiser | Sennheiser | sennheiser gaming
+Sades | Sades | 
+Defender | Defender | defender gaming
+Oklick | Oklick | 
+Gembird | Gembird | 
+Havit | Havit | 
+Rapoo | Rapoo | 
+Marvo | Marvo | 
+Fantech | Fantech | 
+Xiaomi Gaming | Xiaomi Gaming | xiaomi, black shark
+Dareu | Dareu | 
+Ajazz | Ajazz | 
+Zalman | Zalman | 
+Genius | Genius | genius gaming
+Microsoft | Microsoft Sidewinder | microsoft, sidewinder
+Saitek | Saitek | 
+Thrustmaster | Thrustmaster | 
+Fanatec | Fanatec | 
+Anne Pro | Anne Pro | obins
+Nacon | Nacon | 
+PowerA | PowerA | 
+Hori | Hori | 

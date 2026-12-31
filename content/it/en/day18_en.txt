@@ -1,0 +1,562 @@
+# English layer for content/it/days/day18.json (written by scripts/it/gen_it_day18.py; format: see content/en/day0_en.txt).
+
+## i18r1
+text: Name a word from gamer slang
+note: English or Russian, like noob or nerf
+hint: Count words and phrases from gamer slang, English and Russian, including loan words and transliterations (noob, nerf, buff, grind, GG, AFK). Capitalisation and hyphens do not matter. Names of genres, games or platforms do not count. General words without a gaming sense (game, play) do not count. Russian and English names count the same.
+strip: word, slang, gamer slang, term, the, a
+reject: game, gamer, stream, play, word, slang
+why: game = not slang, just the name of the activity
+why: gamer = a name for the player, not a slang word
+why: stream = a general word for broadcasts, not gamer slang
+why: play = an ordinary verb, not slang
+why: word = name a specific word
+why: slang = name a specific word
+golden: the tactic is named after the Zerg faction of StarCraft (1998), and in April 2012 Google hid an Easter egg in its search: for the query 'Zerg rush', letter Os attack the results and can be destroyed by clicking
+Нуб | Noob | newbie, n00b
+Нерф | Nerf | nerfed
+Бафф | Buff | buffed
+GG | GG | good game
+AFK | AFK | away from keyboard
+Лаг | Lag | laggy
+Имба | Imba | op, overpowered
+Фраг | Frag | 
+Лут | Loot | looting
+Гринд | Grind | grinding
+Ганк | Gank | ganking
+Рашить | Rush | 
+Кемпер | Camper | camping, camp
+Смурф | Smurf | 
+Фид | Feed | feeder, feeding
+Керри | Carry | 
+Танк | Tank | 
+Хилер | Healer | heal
+ДПС | DPS | damage per second
+Агро | Aggro | agro
+Моб | Mob | 
+Респаун | Respawn | 
+Спаун | Spawn | 
+Овнить | Pwn | pwned, owned
+Рейджквит | Rage quit | ragequit
+Токсик | Toxic | 
+Тролль | Troll | trolling
+Мета | Meta | metagame
+Клатч | Clutch | 
+Хедшот | Headshot | head shot
+Валлхак | Wallhack | wh
+Аимбот | Aimbot | aim bot
+Хитбокс | Hitbox | hit box
+Пинг | Ping | 
+Скилл | Skill | 
+Фарм | Farm | farming
+Крит | Crit | critical hit
+Дроп | Drop | 
+Рейд | Raid | 
+НПС | NPC | non player character
+РНГ | RNG | random number generator
+Pay to win | Pay to win | p2w
+Спидран | Speedrun | speedrunning
+Глитч | Glitch | 
+Эксплойт | Exploit | 
+Комбо | Combo | 
+Билд | Build | 
+Скин | Skin | 
+Лутбокс | Lootbox | loot box
+Стрейф | Strafe | strafing
+Саппорт | Support | 
+Лайн | Lane | 
+Крип | Creep | 
+Ласт хит | Last hit | lasthit
+Ульт | Ult | ultimate
+Кулдаун | Cooldown | cd
+Баннихоп | Bunny hop | bhop, bunnyhop
+Тиббэг | Teabag | tbag, t-bag
+Тильт | Tilt | tilted
+Кайтинг | Kiting | kite
+Чизить | Cheese | cheesing
+Рубербендинг | Rubber banding | rubberbanding
+Каппа | Kappa | 
+Поггерс | Poggers | pog, pogchamp
+Скрабы | Scrub | 
+Новичок | Newb | 
+Хардкор | Hardcore | 
+Казуал | Casual | 
+Донатер | Donator | 
+Босс | Boss | 
+Квест | Quest | 
+Лвл | Lvl | level up, levelling
+Zerg rush | Zerg rush | zergling rush
+
+## i18r2
+text: Name a real word ending in -ware
+note: Like malware
+hint: Count existing English words ending in -ware: IT ones (malware, firmware, shareware) and non-IT ones (cookware, tableware, silverware). Invented words and jokes such as dogware do not count unless they are in dictionaries or in notable use. Words ending in -wear (nightwear) and words with another ending do not count. Transliteration counts as the same word. Russian and English names count the same.
+strip: word, ending in ware, ware, the, a
+reject: word
+why: wear = this word ends in -wear, not -ware
+why: swear = this word ends in -wear, not -ware
+why: where = a different word, it does not end in -ware
+why: virus = not a word ending in -ware
+why: word = name a specific word
+golden: this is a tongue-in-cheek permissive software licence: its author Poul-Henning Kamp wrote that if you ever meet and think the software is worth it, you can buy him a beer
+Malware | Malware | malicious software
+Software | Software | soft
+Hardware | Hardware | hard
+Firmware | Firmware | 
+Shareware | Shareware | 
+Freeware | Freeware | 
+Spyware | Spyware | 
+Ransomware | Ransomware | ransom
+Adware | Adware | 
+Middleware | Middleware | middle ware
+Vaporware | Vaporware | vapourware
+Abandonware | Abandonware | abandoned ware
+Wetware | Wetware | 
+Groupware | Groupware | 
+Scareware | Scareware | 
+Crimeware | Crimeware | 
+Stalkerware | Stalkerware | 
+Nagware | Nagware | 
+Bloatware | Bloatware | bloat ware
+Crapware | Crapware | 
+Shovelware | Shovelware | 
+Trialware | Trialware | trial ware
+Donationware | Donationware | 
+Careware | Careware | charityware
+Postcardware | Postcardware | cardware
+Beerware | Beerware | beer ware
+Liveware | Liveware | 
+Courseware | Courseware | 
+Cloudware | Cloudware | 
+Rogueware | Rogueware | rogue ware
+Netware | Netware | novell netware
+Slackware | Slackware | slackware linux
+Warez | Warez | 
+Tupperware | Tupperware | 
+Silverware | Silverware | 
+Glassware | Glassware | 
+Aware | Aware | 
+Beware | Beware | 
+Cyberware | Cyberware | cyber ware
+Cookware | Cookware | 
+Kitchenware | Kitchenware | 
+Homeware | Homeware | 
+Dinnerware | Dinnerware | 
+Drinkware | Drinkware | 
+Giftware | Giftware | 
+Stoneware | Stoneware | 
+Earthenware | Earthenware | 
+Chinaware | Chinaware | 
+Flatware | Flatware | 
+Hollowware | Hollowware | 
+Ovenware | Ovenware | 
+Tableware | Tableware | 
+
+## i18r3
+text: Name a kind of learning in machine learning
+note: Something learning, like supervised learning
+hint: Count kinds and paradigms of learning in machine learning (supervised, unsupervised, reinforcement, transfer, federated, few-shot, curriculum and others), including recent ones. Fine-tuning, RLHF and in-context learning count as kinds of learning. Algorithms (gradient descent), models (neural network) and the words learning or machine learning alone do not count. Deep learning counts as a kind of learning. Russian and English names count the same.
+strip: learning, kind of learning, type of learning, the, a, machine
+reject: neural network, learning, backprop
+why: neural network = a model, not a kind of learning
+why: learning = name a specific kind of learning
+why: ml = machine learning itself, not a kind of it
+why: gradient descent = an optimization algorithm, not a kind of learning
+why: backprop = a way of computing gradients, not a kind of learning
+golden: the term was introduced by Yoshua Bengio and colleagues in 2009: the model is trained on examples of increasing difficulty, like a pupil; an early precursor is Jeffrey Elman's 1993 paper on the importance of starting small
+Supervised learning | Supervised learning | supervised
+Unsupervised learning | Unsupervised learning | unsupervised
+Reinforcement learning | Reinforcement learning | rl
+Deep learning | Deep learning | dl
+Transfer learning | Transfer learning | 
+Semi-supervised learning | Semi-supervised learning | semi supervised, semisupervised
+Self-supervised learning | Self-supervised learning | self supervised, ssl
+Online learning | Online learning | 
+Federated learning | Federated learning | federated
+Active learning | Active learning | 
+Meta-learning | Meta-learning | meta learning, learning to learn
+Zero-shot learning | Zero-shot learning | zero shot, zero-shot
+Few-shot learning | Few-shot learning | few shot, few-shot
+One-shot learning | One-shot learning | one shot, one-shot
+Ensemble learning | Ensemble learning | ensembling, ensemble
+Multi-task learning | Multi-task learning | multitask learning, multitask
+Contrastive learning | Contrastive learning | contrastive
+Imitation learning | Imitation learning | behavioral cloning
+Inverse reinforcement learning | Inverse reinforcement learning | irl
+Curriculum learning | Curriculum learning | curriculum
+Continual learning | Continual learning | lifelong learning, continual
+Incremental learning | Incremental learning | incremental
+Representation learning | Representation learning | feature learning
+Metric learning | Metric learning | 
+Distillation | Knowledge distillation | distillation
+Adversarial learning | Adversarial learning | adversarial training
+Q-learning | Q-learning | q learning
+Multi-agent reinforcement learning | Multi-agent reinforcement learning | marl
+Offline reinforcement learning | Offline reinforcement learning | offline rl
+Instance-based learning | Instance-based learning | lazy learning, memory-based learning
+Learning to rank | Learning to rank | ltr
+Statistical learning | Statistical learning | 
+Inductive learning | Inductive learning | 
+Transductive learning | Transductive learning | transduction
+Weakly supervised learning | Weakly supervised learning | weak supervision
+Positive-unlabeled learning | Positive-unlabeled learning | pu learning
+Learning from demonstration | Learning from demonstration | lfd
+Reinforcement learning from human feedback | Reinforcement learning from human feedback | rlhf
+Supervised fine-tuning | Fine-tuning | sft, fine tuning, finetuning, supervised fine-tuning
+In-context learning | In-context learning | icl, in context learning
+Self-training | Self-training | pseudo-labeling, pseudo labeling
+Co-training | Co-training | cotraining
+Rote learning | Rote learning | 
+Hebbian learning | Hebbian learning | hebbian, hebb's rule
+Competitive learning | Competitive learning | 
+Quantum machine learning | Quantum machine learning | qml
+Automated machine learning | Automated machine learning | automl
+
+## i18r4
+text: Name an Apache Software Foundation project
+note: Like Apache Spark; current or retired
+hint: Count Apache Software Foundation projects, current and retired to the Attic: Spark, Kafka, Hadoop, Airflow, Tomcat, Ant and others. The name with and without the word Apache is one answer. The word Apache alone counts as Apache HTTP Server. Projects of other organisations (Kubernetes, Elasticsearch, Redis) and products that merely use the Apache 2.0 licence do not count. Russian and English names count the same.
+strip: project, apache, the, a
+reject: project
+why: nginx = not an Apache Software Foundation project
+why: elasticsearch = not an Apache Software Foundation project
+why: kubernetes = a CNCF project, not an Apache Software Foundation one
+why: docker = not an Apache Software Foundation project
+why: redis = not an Apache Software Foundation project
+why: mongodb = not an Apache Software Foundation project
+why: project = name a specific project
+golden: the name stands for Another Neat Tool: the build tool was conceived by James Duncan Davidson while working on Sun's JSP and Servlet reference engine, and it became a standalone release on 19 July 2000
+Apache Spark | Apache Spark | spark
+Apache Kafka | Apache Kafka | kafka
+Apache Hadoop | Apache Hadoop | hadoop
+Apache Airflow | Apache Airflow | airflow
+Apache HTTP Server | Apache HTTP Server | apache, httpd, apache web server
+Apache Tomcat | Apache Tomcat | tomcat
+Apache Flink | Apache Flink | flink
+Apache Cassandra | Apache Cassandra | cassandra
+Apache Hive | Apache Hive | hive
+Apache HBase | Apache HBase | hbase
+Apache Maven | Apache Maven | maven
+Apache NiFi | Apache NiFi | nifi
+Apache Beam | Apache Beam | beam
+Apache Zookeeper | Apache ZooKeeper | zookeeper
+Apache Lucene | Apache Lucene | lucene
+Apache Solr | Apache Solr | solr
+Apache Superset | Apache Superset | superset
+Apache Parquet | Apache Parquet | parquet
+Apache Arrow | Apache Arrow | arrow
+Apache Iceberg | Apache Iceberg | iceberg
+Apache Hudi | Apache Hudi | hudi
+Apache Avro | Apache Avro | avro
+Apache Pulsar | Apache Pulsar | pulsar
+Apache Druid | Apache Druid | druid
+Apache Kylin | Apache Kylin | kylin
+Apache Camel | Apache Camel | camel
+Apache Ant | Apache Ant | ant
+Apache Ignite | Apache Ignite | ignite
+Apache Impala | Apache Impala | impala
+Apache Storm | Apache Storm | storm
+Apache Mesos | Apache Mesos | mesos
+Apache Struts | Apache Struts | struts
+Apache Cordova | Apache Cordova | cordova, phonegap
+Apache OpenOffice | Apache OpenOffice | openoffice, open office
+Apache Subversion | Apache Subversion | subversion, svn
+Apache Groovy | Apache Groovy | groovy
+Apache Velocity | Apache Velocity | velocity
+Apache CouchDB | Apache CouchDB | couchdb, couch db
+Apache Wicket | Apache Wicket | wicket
+Apache Kudu | Apache Kudu | kudu
+Apache Drill | Apache Drill | drill
+Apache Zeppelin | Apache Zeppelin | zeppelin
+Apache Oozie | Apache Oozie | oozie
+Apache Pig | Apache Pig | pig
+Apache Sqoop | Apache Sqoop | sqoop
+Apache Flume | Apache Flume | flume
+Apache Ranger | Apache Ranger | ranger
+Apache Atlas | Apache Atlas | atlas
+Apache Mahout | Apache Mahout | mahout
+Apache Thrift | Apache Thrift | thrift
+Apache Commons | Apache Commons | commons
+Apache POI | Apache POI | poi
+Apache Log4j | Apache Log4j | log4j, log4j2
+Apache Shiro | Apache Shiro | shiro
+Apache Karaf | Apache Karaf | karaf
+Apache ActiveMQ | Apache ActiveMQ | activemq, active mq
+Apache Qpid | Apache Qpid | qpid
+Apache Nutch | Apache Nutch | nutch
+Apache Tika | Apache Tika | tika
+Apache James | Apache James | james
+Apache Cocoon | Apache Cocoon | cocoon
+Apache Harmony | Apache Harmony | harmony
+Apache Gora | Apache Gora | gora
+Apache Giraph | Apache Giraph | giraph
+Apache Airavata | Apache Airavata | airavata
+Apache OpenWhisk | Apache OpenWhisk | openwhisk
+Apache SkyWalking | Apache SkyWalking | skywalking
+Apache Dubbo | Apache Dubbo | dubbo
+Apache ShardingSphere | Apache ShardingSphere | shardingsphere
+Apache Doris | Apache Doris | doris
+Apache Pinot | Apache Pinot | pinot
+Apache Hop | Apache Hop | hop
+Apache Ozone | Apache Ozone | ozone
+Apache Livy | Apache Livy | livy
+Apache Samza | Apache Samza | samza
+Apache Gobblin | Apache Gobblin | gobblin
+Apache Calcite | Apache Calcite | calcite
+Apache Trafodion | Apache Trafodion | trafodion
+Apache MXNet | Apache MXNet | mxnet
+
+## i18r5
+text: Name a Kubernetes or Docker term
+note: Like pod or container
+hint: Count terms, objects and commands of Kubernetes and Docker: pod, deployment, ingress, namespace, kubectl, Dockerfile, image, volume, compose, swarm and others. Component names (kubelet, etcd, containerd) count too. The words Kubernetes, k8s and Docker themselves and general concepts outside these systems (virtual machine, DevOps) do not count. Russian and English names count the same.
+strip: term, kubernetes, docker, k8s, the, a
+reject: virtual machine, term
+why: kubernetes = the platform itself, not a term from it
+why: k8s = an abbreviation of the platform itself, not a term from it
+why: docker = the tool itself, not a term from it
+why: devops = an approach, not a Kubernetes or Docker term
+why: virtual machine = a virtual machine is not a Kubernetes or Docker term
+why: term = name a specific term
+golden: the name comes from the /etc directory where Unix keeps configuration files plus the letter d: /etc serves a single system, while etcd stores configuration for distributed systems, and it is where Kubernetes keeps its state
+Pod | Pod | pods
+Container | Container | containers
+Docker image | Image | docker image, images, container image
+Dockerfile | Dockerfile | docker file
+Deployment | Deployment | deployments
+Service | Service | services
+Node | Node | nodes
+Cluster | Cluster | clusters
+Namespace | Namespace | namespaces
+Ingress | Ingress | ingress controller
+Volume | Volume | volumes
+ConfigMap | ConfigMap | config map
+Secret | Secret | secrets
+Helm | Helm | helm chart, chart
+kubectl | kubectl | kube control, kubecuddle
+Kubelet | Kubelet | 
+ReplicaSet | ReplicaSet | replica set, replica
+StatefulSet | StatefulSet | stateful set
+DaemonSet | DaemonSet | daemon set
+Job | Job | jobs
+CronJob | CronJob | cron job
+Docker Compose | Docker Compose | docker-compose, compose
+Docker Swarm | Docker Swarm | swarm
+Docker Hub | Docker Hub | dockerhub
+Registry | Registry | container registry
+Sidecar | Sidecar | sidecar container
+Init container | Init container | init-container
+Taint | Taint | taints
+Toleration | Toleration | tolerations
+Affinity | Affinity | node affinity, pod affinity
+Label | Label | labels
+Selector | Selector | label selector
+Annotation | Annotation | annotations
+Control plane | Control plane | control-plane, master node
+API server | API server | kube-apiserver
+etcd | etcd | etc d
+Scheduler | Scheduler | kube-scheduler
+Controller manager | Controller manager | kube-controller-manager
+kube-proxy | kube-proxy | kube proxy
+CNI | CNI | container network interface
+CRI | CRI | container runtime interface
+containerd | containerd | 
+runc | runc | 
+CRD | CRD | custom resource definition, custom resource
+Operator | Operator | k8s operator, kubernetes operator
+HPA | HPA | horizontal pod autoscaler
+PersistentVolume | PersistentVolume | pv, persistent volume
+PersistentVolumeClaim | PersistentVolumeClaim | pvc, persistent volume claim
+StorageClass | StorageClass | storage class
+RBAC | RBAC | role based access control
+ServiceAccount | ServiceAccount | service account
+Readiness probe | Readiness probe | readiness
+Liveness probe | Liveness probe | liveness
+Rolling update | Rolling update | rolling-update, rollout
+Minikube | Minikube | 
+Kind | kind | kubernetes in docker
+k3s | k3s | 
+Kustomize | Kustomize | kustomization
+Multi-stage build | Multi-stage build | multistage build, multi stage build
+Layer | Layer | layers
+Docker daemon | Docker daemon | dockerd
+Docker network | Docker network | bridge network, bridge
+Entrypoint | ENTRYPOINT | entry point, docker entrypoint
+CMD | CMD | 
+.dockerignore | .dockerignore | dockerignore
+Pause container | Pause container | pause
+Ephemeral container | Ephemeral container | ephemeral
+Pod disruption budget | Pod disruption budget | pdb
+Admission controller | Admission controller | admission webhook
+Network policy | NetworkPolicy | network policy
+Istio | Istio | 
+Kubeadm | kubeadm | kube adm
+Podman | Podman | 
+Buildah | Buildah | 
+
+## i18r6
+text: Name a Microsoft product
+note: Software, service or device, current or discontinued
+hint: Count Microsoft programs, services, games, languages, devices and operating systems, current and discontinued (Windows, Office, Azure, Xbox, Zune, Kin). Windows versions are separate answers (Windows XP and Windows 11 differ) and plain Windows is its own answer. Products of acquired companies count (GitHub, LinkedIn, Skype, Minecraft). The company name itself and products of other firms do not count. Russian and English names count the same.
+strip: product, microsoft, from microsoft, the, a
+reject: product
+why: iphone = an Apple product, not a Microsoft one
+why: google = a different company, not a Microsoft product
+why: linux = not a Microsoft product
+why: macos = an Apple product, not a Microsoft one
+why: microsoft = a specific product is needed, not the company name
+why: product = name a specific product
+golden: Microsoft pulled this line of social-network phones after 48 days: Kin ONE and Kin TWO went on sale on 14 May 2010 and the line was discontinued on 30 June 2010
+Windows | Windows | windows os
+Office | Microsoft Office | office, ms office
+Word | Word | microsoft word, ms word
+Excel | Excel | microsoft excel, ms excel
+Azure | Azure | microsoft azure
+Xbox | Xbox | x box
+Teams | Teams | microsoft teams
+Outlook | Outlook | ms outlook
+PowerPoint | PowerPoint | power point
+Visual Studio | Visual Studio | vs, vs ide
+Visual Studio Code | Visual Studio Code | vs code, vscode
+Internet Explorer | Internet Explorer | ie
+Edge | Edge | microsoft edge
+Surface | Surface | microsoft surface
+Bing | Bing | 
+SQL Server | SQL Server | mssql, ms sql
+GitHub | GitHub | 
+LinkedIn | LinkedIn | 
+Skype | Skype | 
+OneDrive | OneDrive | one drive
+OneNote | OneNote | one note
+SharePoint | SharePoint | share point
+Copilot | Copilot | microsoft copilot
+Paint | Paint | ms paint, mspaint
+Notepad | Notepad | 
+Minecraft | Minecraft | 
+Clippy | Clippy | office assistant
+Internet Information Services | IIS | internet information services
+.NET | .NET | dotnet, net, .net framework
+C# | C# | c sharp, csharp
+TypeScript | TypeScript | ts
+PowerShell | PowerShell | power shell
+Power BI | Power BI | powerbi
+Power Apps | Power Apps | power app
+Power Automate | Power Automate | microsoft flow
+Dynamics 365 | Dynamics 365 | dynamics, dynamics crm
+Hotmail | Hotmail | 
+MSN Messenger | MSN Messenger | msn, windows live messenger
+Windows Phone | Windows Phone | windows mobile
+Zune | Zune | 
+Kinect | Kinect | 
+HoloLens | HoloLens | holo lens
+Cortana | Cortana | 
+Windows Media Player | Windows Media Player | wmp
+Silverlight | Silverlight | 
+Access | Access | microsoft access, ms access
+Publisher | Publisher | ms publisher
+Visio | Visio | microsoft visio
+Project | Project | microsoft project, ms project
+FrontPage | FrontPage | front page
+Encarta | Encarta | 
+Windows Vista | Windows Vista | vista
+Windows XP | Windows XP | xp, win xp, winxp
+Windows 11 | Windows 11 | win 11
+Windows 95 | Windows 95 | win 95, win95
+Windows ME | Windows ME | millennium, windows millennium edition
+MS-DOS | MS-DOS | dos, ms dos
+Windows Server | Windows Server | server
+Hyper-V | Hyper-V | hyper v, hyperv
+Active Directory | Active Directory | ad
+Exchange | Exchange | exchange server
+Windows Defender | Windows Defender | defender, microsoft defender
+Microsoft Bob | Microsoft Bob | bob
+Microsoft Kin | Microsoft Kin | kin
+Windows RT | Windows RT | 
+Microsoft Band | Microsoft Band | band
+Microsoft Tay | Microsoft Tay | tay
+Xbox Live | Xbox Live | xbox live gold
+Game Pass | Game Pass | xbox game pass
+Age of Empires | Age of Empires | aoe
+Flight Simulator | Flight Simulator | microsoft flight simulator, msfs
+Halo | Halo | 
+Solitaire | Solitaire | klondike
+Minesweeper | Minesweeper | 
+Windows Terminal | Windows Terminal | 
+WSL | WSL | windows subsystem for linux, wsl2
+Playwright | Playwright | 
+Entra ID | Entra ID | entra, azure ad
+Fabric | Microsoft Fabric | fabric
+Windows 10 Mobile | Windows 10 Mobile | 
+
+## i18r7
+text: Name a wireless communication technology
+note: Like Wi-Fi or Bluetooth
+hint: Count wireless communication technologies and standards of any scale: Wi-Fi, Bluetooth, NFC, Zigbee, LoRa, cellular generations (4G, 5G), RFID, infrared, radio, satellite links. Versions of a standard (Wi-Fi 6) are separate answers, and so is Bluetooth Low Energy. Wired interfaces, the internet as a network and the general phrase wireless communication do not count. Russian and English names count the same.
+strip: technology, wireless, wireless technology, communication, the, a
+reject: fiber, internet, wireless
+why: ethernet = a wired network, not wireless
+why: usb = a wired interface, not wireless
+why: hdmi = a wired interface, not wireless
+why: fiber = a wired link, not wireless
+why: internet = a network, not a wireless technology
+why: wireless = name a specific technology
+golden: Nokia developed this low-power radio technology in 2006 under the name Wibree, and in December 2009 it was integrated into Bluetooth 4.0 as Bluetooth Low Energy
+Wi-Fi | Wi-Fi | wifi, wlan, 802.11
+Bluetooth | Bluetooth | bt
+NFC | NFC | near field communication
+5G | 5G | 
+4G | 4G | lte, 4g lte
+3G | 3G | umts
+2G | 2G | gsm, gprs
+LoRa | LoRa | lorawan, lora wan
+Zigbee | Zigbee | zig bee
+Z-Wave | Z-Wave | z wave, zwave
+RFID | RFID | rf id
+Infrared | Infrared | irda, ir
+Radio | Radio | radio waves
+GPS | GPS | gnss
+Satellite communication | Satellite communication | satellite, satellite internet
+LTE-M | LTE-M | lte m, cat-m1
+NB-IoT | NB-IoT | nbiot, nb iot
+Sigfox | Sigfox | 
+Thread | Thread | thread protocol
+Matter | Matter | 
+UWB | UWB | ultra wideband
+WiMAX | WiMAX | wi max
+Li-Fi | Li-Fi | li fi, lifi
+HSPA | HSPA | hspa+
+CDMA | CDMA | 
+TDMA | TDMA | 
+WiGig | WiGig | wi gig, 802.11ad
+Wi-Fi Direct | Wi-Fi Direct | wifi direct
+AirDrop | AirDrop | air drop
+Miracast | Miracast | 
+AirPlay | AirPlay | air play
+Chromecast | Chromecast | google cast
+Bluetooth Low Energy | Bluetooth Low Energy | ble, bluetooth le
+Wibree | Wibree | 
+ANT+ | ANT+ | ant plus, ant
+DECT | DECT | dect phone
+Wireless USB | Wireless USB | wusb
+HomeRF | HomeRF | home rf
+Радиорелейная связь | Microwave link | microwave relay, radio relay
+Tetra | TETRA | tetra radio
+GSM-R | GSM-R | gsm r
+Ham radio | Amateur radio | ham radio, ham
+CB radio | CB radio | citizens band, cb
+Walkie-talkie | Walkie-talkie | walkie talkie
+LoRa Mesh | Meshtastic | lora mesh
+Wireless HART | WirelessHART | wireless hart
+6LoWPAN | 6LoWPAN | 6lowpan
+Wi-SUN | Wi-SUN | wisun
+Wi-Fi HaLow | Wi-Fi HaLow | halow, 802.11ah
+Wi-Fi 6 | Wi-Fi 6 | wifi 6, 802.11ax
+Wi-Fi 7 | Wi-Fi 7 | wifi 7, 802.11be
+6G | 6G | 
+Qi | Qi | wireless charging
+MagSafe | MagSafe | 
+Visible light communication | Visible light communication | vlc
+Mobile phone network | Cellular network | cellular, mobile network
+Pager network | Paging | pager, pocsag
+iBeacon | iBeacon | beacon, eddystone
+DVB-T | DVB-T | dvb t, digital tv

@@ -1,0 +1,512 @@
+# English layer for content/it/days/day27.json (written by scripts/it/gen_it_day27.py; format: see content/en/day0_en.txt).
+
+## i27r1
+text: Name a programming paradigm
+note: Like object-oriented programming
+hint: Count programming paradigms and styles (object-oriented, functional, procedural, declarative, event-driven, logic, reactive and rarer ones such as concatenative or aspect-oriented). With or without the word programming it is one answer. Languages (Python, Java), methodologies (Agile, Scrum) and process models (Waterfall) do not count. Russian and English names count the same.
+strip: paradigm, programming, programming paradigm, the
+why: agile = a development methodology, not a programming paradigm
+why: scrum = a management methodology, not a programming paradigm
+why: waterfall = a process model, not a paradigm
+why: python = a programming language, not a paradigm
+why: java = a programming language, not a paradigm
+why: devops = a culture and practice, not a programming paradigm
+golden: intentional programming was developed in the 1990s by a Microsoft Research team led by Charles Simonyi, who later co-founded Intentional Software in 2002
+Object-oriented programming | Object-oriented programming | oop, oo, object oriented, object-oriented, object orientation
+Functional programming | Functional programming | fp, functional
+Procedural programming | Procedural programming | procedural
+Imperative programming | Imperative programming | imperative
+Declarative programming | Declarative programming | declarative
+Event-driven programming | Event-driven programming | event driven, event-driven
+Structured programming | Structured programming | structured
+Logic programming | Logic programming | logic, logical programming
+Reactive programming | Reactive programming | reactive
+Aspect-oriented programming | Aspect-oriented programming | aop, aspect oriented
+Concurrent programming | Concurrent programming | concurrent
+Parallel programming | Parallel programming | parallel
+Generic programming | Generic programming | generics, generic
+Metaprogramming | Metaprogramming | 
+Dataflow programming | Dataflow programming | dataflow
+Prototype-based programming | Prototype-based programming | prototype based, prototypal
+Component-based programming | Component-based programming | component based, component-oriented
+Agent-oriented programming | Agent-oriented programming | agent oriented
+Array programming | Array programming | array-oriented, array oriented
+Concatenative programming | Concatenative programming | concatenative
+Constraint programming | Constraint programming | constraint, constraint-based
+Literate programming | Literate programming | literate
+Actor model | Actor model | actors, actor, actor-based
+Stack-oriented programming | Stack-oriented programming | stack oriented, stack based
+Automata-based programming | Automata-based programming | state machine programming, finite state machine
+Probabilistic programming | Probabilistic programming | probabilistic
+Differentiable programming | Differentiable programming | differentiable
+Quantum programming | Quantum programming | quantum
+Domain-specific programming | Domain-specific programming | dsl, domain specific, domain-specific language
+Data-oriented programming | Data-oriented programming | data oriented, data-oriented design, dod
+Design by contract | Design by contract | dbc, contract programming
+Flow-based programming | Flow-based programming | fbp, flow based
+Reflective programming | Reflective programming | reflection, reflective
+Rule-based programming | Rule-based programming | rule based
+Class-based programming | Class-based programming | class based, class-oriented
+Modular programming | Modular programming | modular
+Message passing | Message passing | message-passing, message oriented
+Tacit programming | Tacit programming | point-free, point free, tacit
+Visual programming | Visual programming | visual
+Role-oriented programming | Role-oriented programming | role oriented
+Context-oriented programming | Context-oriented programming | cop, context oriented
+Subject-oriented programming | Subject-oriented programming | subject oriented
+Symbolic programming | Symbolic programming | symbolic
+Template metaprogramming | Template metaprogramming | templates, template programming
+Intentional programming | Intentional programming | intentional
+Monadic programming | Monadic programming | monads, monadic
+Object-based programming | Object-based programming | object based
+Lazy programming | Lazy programming | lazy evaluation, lazy
+Recursive programming | Recursive programming | recursion, recursive
+
+## i27r2
+text: Name a character encoding
+note: Like UTF-8 or KOI8-R
+hint: Count character encodings and code pages: UTF-8, ASCII, Windows-1251, KOI8, ISO-8859-x, CP866, UTF-16, EBCDIC, East Asian (Shift JIS, GBK, Big5) and historic ones (Baudot, PETSCII). With a hyphen, a space or neither (UTF-8, utf8) it is one answer. Unicode as a character set, Base64, hexadecimal and Morse code do not count. Russian and English names count the same.
+strip: encoding, character encoding, charset, the
+reject: morse, cyrillic
+why: unicode = Unicode is a character set standard, not an encoding; name a specific encoding (UTF-8, UTF-16)
+why: base64 = Base64 turns binary data into text, it is not a character encoding
+why: hex = hexadecimal is a number notation, not a character encoding
+why: morse = Morse code is not a computer character encoding
+why: url encoding = percent encoding of URLs is not a character encoding
+why: html entities = HTML entities are not a character encoding
+why: cyrillic = an alphabet, not an encoding
+golden: PETSCII was used by Commodore computers starting with the PET in 1977, and was designed largely by Leonard Tramiel and Chuck Peddle
+UTF-8 | UTF-8 | utf8
+ASCII | ASCII | us-ascii, us ascii, ascii-7
+Windows-1251 | Windows-1251 | cp1251, win1251, win-1251, cp 1251, windows 1251
+KOI8-R | KOI8-R | koi8, koi-8, koi8r
+UTF-16 | UTF-16 | utf16
+CP866 | CP866 | dos 866, cp 866, ibm866, 866
+ISO-8859-1 | ISO-8859-1 | latin-1, latin1, iso 8859 1, iso8859-1
+Windows-1252 | Windows-1252 | cp1252, win1252, windows 1252
+UTF-32 | UTF-32 | utf32
+EBCDIC | EBCDIC | ebcdic-500
+UCS-2 | UCS-2 | ucs2, ucs 2
+Shift JIS | Shift JIS | sjis, shift-jis
+CP437 | CP437 | ibm437, cp 437, code page 437
+Big5 | Big5 | big-5
+GB2312 | GB2312 | gb 2312
+GBK | GBK | 
+GB18030 | GB18030 | gb 18030
+MacRoman | MacRoman | mac roman, mac os roman
+KOI8-U | KOI8-U | koi8u
+Windows-1250 | Windows-1250 | cp1250, win1250, windows 1250
+Baudot code | Baudot code | baudot, ita2
+UTF-7 | UTF-7 | utf7
+ISO-8859-15 | ISO-8859-15 | latin-9, latin9, iso 8859 15
+ISO-8859-2 | ISO-8859-2 | latin-2, latin2, iso 8859 2
+EUC-JP | EUC-JP | euc jp
+CP850 | CP850 | ibm850, cp 850
+EUC-KR | EUC-KR | euc kr
+ISO-8859-5 | ISO-8859-5 | iso 8859 5, iso8859-5
+MacCyrillic | MacCyrillic | mac cyrillic
+KOI-7 | KOI-7 | koi7
+ISO 646 | ISO 646 | iso646, iso-646
+ISO-2022-JP | ISO-2022-JP | iso 2022 jp
+TIS-620 | TIS-620 | tis 620
+ISCII | ISCII | 
+PETSCII | PETSCII | commodore petscii
+ATASCII | ATASCII | 
+FIELDATA | FIELDATA | 
+BCDIC | BCDIC | 
+Radix-50 | Radix-50 | radix 50, rad50
+GSM 03.38 | GSM 03.38 | gsm-7, gsm 7, gsm7, gsm 7 bit, gsm charset
+UCS-4 | UCS-4 | ucs4, ucs 4
+CESU-8 | CESU-8 | cesu8
+Modified UTF-8 | Modified UTF-8 | mutf-8, m-utf-8
+UTF-EBCDIC | UTF-EBCDIC | utf ebcdic
+HZ | HZ | hz-gb-2312, hz gb 2312
+TSCII | TSCII | 
+VISCII | VISCII | 
+ISO-8859-7 | ISO-8859-7 | iso 8859 7
+ISO-8859-9 | ISO-8859-9 | latin-5, latin5, iso 8859 9
+Windows-1254 | Windows-1254 | cp1254, win1254
+Windows-1256 | Windows-1256 | cp1256, win1256
+ArmSCII | ArmSCII | armscii-8, armscii 8
+Windows-1253 | Windows-1253 | cp1253, win1253
+Windows-1257 | Windows-1257 | cp1257, win1257
+CP855 | CP855 | ibm855, cp 855
+CP737 | CP737 | ibm737, cp 737
+
+## i27r3
+text: Name a term from reinforcement learning
+note: Like reward or Q-learning
+hint: Count terms, concepts and algorithms of reinforcement learning: reward, policy, agent, environment, state, Q-learning, DQN, PPO, SARSA, value functions and others. One concept under several names (Replay buffer and Experience replay) is one answer. General machine learning notions (neural network, gradient descent), other kinds of learning and particular systems (AlphaGo) do not count. Russian and English names count the same.
+strip: term, reinforcement learning, rl, the
+reject: neural network, gradient descent, обучение с учителем
+why: neural network = a term of reinforcement learning is needed
+why: gradient descent = a general optimization method, not an RL term
+why: обучение с учителем = a different kind of machine learning
+why: openai gym = a library, not a term
+why: alphago = a particular system, not a term
+golden: the name SARSA, proposed by Rich Sutton, was only mentioned as a footnote in the original paper; the algorithm updates its estimate along the chain state, action, reward, state, action
+Reward | Reward | reward function
+Q-learning | Q-learning | q learning, q-learning algorithm
+Policy | Policy | policy function
+Agent | Agent | 
+Environment | Environment | env
+State | State | state space
+Action | Action | action space
+Markov decision process | Markov decision process | mdp
+Value function | Value function | v function, value-function
+Exploration | Exploration | 
+Exploitation | Exploitation | 
+Epsilon-greedy | Epsilon-greedy | e-greedy, epsilon greedy
+Bellman equation | Bellman equation | bellman, bellman optimality
+Discount factor | Discount factor | discount, gamma
+DQN | DQN | deep q network, deep q-network, deep q learning
+Policy gradient | Policy gradient | policy gradients, reinforce
+PPO | PPO | proximal policy optimization
+Actor-critic | Actor-critic | actor critic
+Episode | Episode | 
+Multi-armed bandit | Multi-armed bandit | bandit, k-armed bandit
+Temporal difference | Temporal difference | td, td learning
+Experience replay | Experience replay | replay buffer, replay memory
+Value iteration | Value iteration | 
+Return | Return | cumulative reward
+Policy iteration | Policy iteration | 
+Model-free | Model-free | model free
+RLHF | RLHF | 
+Q-table | Q-table | q table
+Trajectory | Trajectory | rollout
+A3C | A3C | asynchronous advantage actor critic
+A2C | A2C | advantage actor critic
+Monte Carlo | Monte Carlo | monte carlo methods
+Model-based | Model-based | model based
+Markov property | Markov property | 
+On-policy | On-policy | on policy
+Off-policy | Off-policy | off policy
+Imitation learning | Imitation learning | behavioral cloning, behaviour cloning
+Advantage | Advantage | advantage function
+SARSA | SARSA | sarsa algorithm
+Inverse reinforcement learning | Inverse reinforcement learning | irl, inverse rl
+Reward shaping | Reward shaping | 
+Stochastic policy | Stochastic policy | 
+TRPO | TRPO | trust region policy optimization
+DDPG | DDPG | deep deterministic policy gradient
+SAC | SAC | soft actor critic, soft actor-critic
+Curiosity | Curiosity | intrinsic motivation, curiosity-driven
+UCB | UCB | upper confidence bound, ucb1
+Thompson sampling | Thompson sampling | 
+Deterministic policy | Deterministic policy | 
+Bootstrapping | Bootstrapping | bootstrap
+Terminal state | Terminal state | 
+TD3 | TD3 | twin delayed ddpg
+Rainbow | Rainbow | rainbow dqn
+Dueling DQN | Dueling DQN | dueling network
+Double Q-learning | Double Q-learning | double q learning, double dqn, ddqn
+Eligibility trace | Eligibility trace | eligibility traces, td lambda
+Hindsight experience replay | Hindsight experience replay | her
+Entropy regularization | Entropy regularization | entropy bonus
+Generalized advantage estimation | Generalized advantage estimation | gae
+
+## i27r4
+text: Name a query language
+note: For any database or data tool, like SQL or GraphQL; dialects count
+hint: Count query languages for databases and data tools: SQL and its dialects (T-SQL, PL/SQL), GraphQL, SPARQL, Cypher, XPath, MongoDB Query Language, PromQL, KQL, LINQ and rare ones (QBE, QUEL, N1QL). KQL counts both as Kusto and as Kibana Query Language. General-purpose programming languages, formats (JSON), database systems (MySQL) and ORMs do not count. Russian and English names count the same.
+strip: language, query language, queries, the
+why: python = a general-purpose programming language, not a query language
+why: json = a data format, not a query language
+why: nosql = a class of databases, not a query language
+why: orm = an approach to data access, not a query language
+why: mysql = a database system, not a query language (the language is SQL)
+why: postgresql = a database system, not a query language (the language is SQL)
+why: regex = regular expressions are a pattern language, not a data query language
+golden: Query by Example (QBE) was developed by Moshe Zloof at IBM Research in the mid-1970s, in parallel to SQL
+SQL | SQL | sequel, structured query language
+GraphQL | GraphQL | graph ql
+T-SQL | T-SQL | tsql, transact-sql, transact sql
+LINQ | LINQ | language integrated query
+XPath | XPath | 
+Cypher | Cypher | opencypher, open cypher, cypher query language
+SPARQL | SPARQL | 
+KQL | KQL | kusto, kusto query language, kibana query language
+PromQL | PromQL | prometheus query language, prom ql
+MongoDB Query Language | MongoDB Query Language | mql, mongodb query, mongo query, mongodb, mongo
+PL/SQL | PL/SQL | plsql, pl sql
+XQuery | XQuery | x query
+HiveQL | HiveQL | hive ql, hive, hive sql
+CQL | CQL | cassandra query language, cassandra
+HQL | HQL | hibernate query language
+Gremlin | Gremlin | tinkerpop, apache tinkerpop
+Elasticsearch Query DSL | Elasticsearch Query DSL | query dsl, elasticsearch dsl, elastic dsl, es dsl, elasticsearch, elastic
+jq | jq | jq query
+JPQL | JPQL | java persistence query language
+DAX | DAX | data analysis expressions
+Spark SQL | Spark SQL | sparksql
+MDX | MDX | multidimensional expressions
+JSONPath | JSONPath | json path
+OData | OData | odata query
+JQL | JQL | jira query language
+PL/pgSQL | PL/pgSQL | plpgsql, pl pgsql
+SPL | SPL | search processing language, splunk spl, splunk
+Datalog | Datalog | 
+Lucene query syntax | Lucene query syntax | lucene, lucene query, lucene syntax, apache lucene, solr query
+SOQL | SOQL | salesforce object query language
+GQL | GQL | graph query language
+AQL | AQL | arangodb query language, arangodb aql
+Flux | Flux | influx flux, influxdb flux, flux query
+InfluxQL | InfluxQL | influx ql
+LogQL | LogQL | loki query language
+Query by Example | Query by Example | qbe
+N1QL | N1QL | sqlpp, couchbase n1ql
+ReQL | ReQL | rql, rethinkdb query language, rethinkdb
+Presto SQL | Presto SQL | trino sql, presto, trino
+PartiQL | PartiQL | partiql dynamodb, partiql aws
+BigQuery SQL | BigQuery SQL | bigquery, googlesql, google sql
+OQL | OQL | object query language
+GROQ | GROQ | sanity groq
+QUEL | QUEL | ingres quel
+SOSL | SOSL | salesforce object search language
+FQL | FQL | facebook query language
+YQL | YQL | yahoo query language
+DQL | DQL | dgraph query language
+EdgeQL | EdgeQL | edge ql, edgedb query language
+CAML | CAML | collaborative application markup language
+PRQL | PRQL | pipelined relational query language
+
+## i27r5
+text: Name a project management or task tracking tool
+note: Like Jira or Trello
+hint: Count project management systems, task trackers and bug trackers: Jira, Trello, Asana, Notion, ClickUp, Redmine, YouTrack, Linear, Bitrix24, Azure DevOps, Phabricator and the like. Code hosting modules (GitHub Projects, GitLab Issues) count; messengers (Slack, Telegram), wikis (Confluence), spreadsheets (Excel) and methodologies (Scrum, Kanban) do not. Russian and English names count the same.
+strip: system, tracker, task tracker, service, app, the
+why: slack = a messenger, not a task tracker
+why: confluence = a documentation wiki, not a task tracker
+why: excel = a spreadsheet, not a project management system
+why: google sheets = a spreadsheet, not a project management system
+why: telegram = a messenger, not a task tracker
+why: scrum = a methodology, not a system
+why: kanban = a method, not a system
+golden: Phabricator began as an internal tool at Facebook overseen by Evan Priestley; the community later forked it as Phorge, which announced a stable release on 7 September 2022
+Jira | Jira | atlassian jira, jira software
+Trello | Trello | 
+Asana | Asana | 
+Notion | Notion | 
+ClickUp | ClickUp | click up
+Monday.com | Monday.com | monday, monday com
+Redmine | Redmine | 
+YouTrack | YouTrack | jetbrains youtrack, you track
+Azure DevOps | Azure DevOps | azure boards, ado, tfs, team foundation server
+Microsoft Project | Microsoft Project | ms project
+GitHub Projects | GitHub Projects | github issues, github project, github
+Linear | Linear | linear app
+Basecamp | Basecamp | 
+Bitrix24 | Bitrix24 | bitrix, bitrix 24
+GitLab Issues | GitLab Issues | gitlab, gitlab boards
+Wrike | Wrike | 
+Todoist | Todoist | 
+Bugzilla | Bugzilla | 
+Microsoft Planner | Microsoft Planner | planner, ms planner
+Smartsheet | Smartsheet | 
+Airtable | Airtable | 
+Zoho Projects | Zoho Projects | zoho, zoho project
+Megaplan | Megaplan | 
+Pivotal Tracker | Pivotal Tracker | pivotal, pivotaltracker
+Yandex Tracker | Yandex Tracker | yandex.tracker
+Teamwork | Teamwork | teamwork.com, teamwork projects
+Mantis | Mantis | mantisbt, mantis bug tracker
+Taiga | Taiga | taiga.io
+OpenProject | OpenProject | open project
+Shortcut | Shortcut | clubhouse
+Kanboard | Kanboard | 
+Pyrus | Pyrus | 
+Kaiten | Kaiten | 
+Planfix | Planfix | 
+Phabricator | Phabricator | phacility
+Plane | Plane | plane.so
+Rally | Rally | rally software, ca agile central, agile central
+Targetprocess | Targetprocess | target process
+VersionOne | VersionOne | version one
+Podio | Podio | 
+Freedcamp | Freedcamp | 
+Height | Height | height app, height.app
+Hive | Hive | hive.com, hive project
+ProofHub | ProofHub | 
+Worksection | Worksection | 
+TeamGantt | TeamGantt | team gantt
+Focalboard | Focalboard | 
+Wekan | Wekan | 
+Planka | Planka | 
+Tuleap | Tuleap | 
+Productive | Productive | productive.io
+Paymo | Paymo | 
+Nifty | Nifty | nifty pm, nifty.pm
+Leantime | Leantime | 
+Hansoft | Hansoft | 
+Scrumwise | Scrumwise | 
+
+## i27r6
+text: Name a type of cyberattack
+note: A kind of attack, like phishing, not a named incident
+hint: Count types of cyberattacks and threats: phishing, DDoS, SQL injection, XSS, ransomware, man-in-the-middle, brute force, social engineering, trojan, and rare ones (Slowloris, Smurf, Rowhammer). An attack under its abbreviation and its full name (DDoS, distributed attack) is one answer; DoS and DDoS are different answers. Particular incidents (WannaCry, Equifax), defences and the general word hacking do not count. Russian and English names count the same.
+strip: attack, type of attack, cyberattack, threat, the
+reject: hack, antivirus, брандмауэр
+why: hacking = name a specific type of attack, not the general word hacking
+why: hack = name a specific type of attack, not the general word hacking
+why: equifax = a particular case, not a type of attack
+why: wannacry = a particular program, not a type of attack
+why: antivirus = a defence, not an attack
+why: брандмауэр = a defence, not an attack
+golden: Slowloris is the prototypical slow DoS tool: it opens many connections to a web server, sends partial requests and holds the connections open as long as possible
+Phishing | Phishing | phishing attack
+DDoS | DDoS | ddos attack, distributed denial of service
+SQL injection | SQL injection | sqli, sql injection attack
+Ransomware | Ransomware | ransom, cryptolocker
+XSS | XSS | cross site scripting, cross-site scripting
+Man-in-the-middle | Man-in-the-middle | mitm, man in the middle
+Brute force | Brute force | brute-force, bruteforce
+Malware | Malware | 
+Social engineering | Social engineering | 
+Virus | Virus | computer virus
+Spear phishing | Spear phishing | spearphishing
+Zero-day exploit | Zero-day exploit | zero day, 0day, 0-day, zero day attack, zero-day
+CSRF | CSRF | xsrf, cross site request forgery, cross-site request forgery
+Trojan | Trojan | trojan horse
+DoS | DoS | dos attack, denial of service
+Spyware | Spyware | 
+Credential stuffing | Credential stuffing | 
+Keylogging | Keylogging | keylogger
+Session hijacking | Session hijacking | session hijack, cookie hijacking
+Supply chain attack | Supply chain attack | supply-chain attack
+DNS spoofing | DNS spoofing | dns poisoning, dns cache poisoning
+Buffer overflow | Buffer overflow | 
+Cryptojacking | Cryptojacking | 
+Worm | Worm | computer worm
+Dictionary attack | Dictionary attack | 
+Password spraying | Password spraying | password spray
+ARP spoofing | ARP spoofing | arp poisoning
+IP spoofing | IP spoofing | 
+Vishing | Vishing | voice phishing
+Smishing | Smishing | sms phishing
+Rootkit | Rootkit | 
+SYN flood | SYN flood | syn flooding
+Prompt injection | Prompt injection | 
+Insider threat | Insider threat | insider attack, insider
+Business email compromise | Business email compromise | bec
+SIM swapping | SIM swapping | sim swap, sim swap attack
+Watering hole | Watering hole | watering hole attack
+Whaling | Whaling | whaling attack
+Pharming | Pharming | 
+Clickjacking | Clickjacking | ui redressing
+Command injection | Command injection | os command injection
+Directory traversal | Directory traversal | path traversal
+Replay attack | Replay attack | replay
+Side-channel attack | Side-channel attack | spectre, meltdown, side channel
+Rainbow table | Rainbow table | rainbow tables
+Logic bomb | Logic bomb | 
+Ping of death | Ping of death | 
+Evil twin | Evil twin | rogue access point, rogue ap
+Malvertising | Malvertising | malicious advertising
+Drive-by download | Drive-by download | drive by download
+Data poisoning | Data poisoning | training data poisoning
+Typosquatting | Typosquatting | url hijacking
+Tailgating | Tailgating | piggybacking
+Slowloris | Slowloris | slow loris, slowloris attack
+Smurf attack | Smurf attack | smurf
+Juice jacking | Juice jacking | juice-jacking
+Rowhammer | Rowhammer | row hammer
+Cache poisoning | Cache poisoning | web cache poisoning
+Pass-the-hash | Pass-the-hash | pass the hash, pth
+Teardrop attack | Teardrop attack | teardrop
+Bluejacking | Bluejacking | 
+Evil maid attack | Evil maid attack | evil maid
+Kerberoasting | Kerberoasting | 
+Dumpster diving | Dumpster diving | 
+Bluesnarfing | Bluesnarfing | 
+Cold boot attack | Cold boot attack | cold boot
+DNS tunneling | DNS tunneling | dns tunnelling
+Magecart | Magecart | 
+Golden ticket attack | Golden ticket attack | golden ticket
+
+## i27r7
+text: Name a video game studio or publisher
+note: Any country, alive or closed
+hint: Count video game studios and publishers of any country, active or closed: Ubisoft, EA, Blizzard, Valve, Rockstar, CD Projekt Red, GSC Game World, Looking Glass Studios and others. A studio and its division (Rockstar and Rockstar North) are one answer. Platforms and stores (Steam), engines (Unity), consoles and the games themselves do not count. Russian and English names count the same.
+strip: studio, company, developer, publisher, the
+why: steam = a store, not a studio or publisher
+why: unity = an engine, not a game studio
+why: unreal engine = an engine, not a studio
+why: playstation = a console, not a studio
+why: xbox = a console and platform brand, not a studio
+why: minecraft = a game, not a studio
+golden: Looking Glass was founded by Paul Neurath with Ned Lerner as Blue Sky Productions in 1990, and merged in 1992 into LookingGlass Technologies
+Ubisoft | Ubisoft | ubi soft
+Electronic Arts | Electronic Arts | ea, ea games, ea sports
+Blizzard | Blizzard | blizzard entertainment
+Valve | Valve | valve corporation
+Rockstar Games | Rockstar Games | rockstar, rockstar north
+CD Projekt Red | CD Projekt Red | cd projekt, cdpr, cd project, cd project red
+Bethesda | Bethesda | bethesda softworks, bethesda game studios
+Activision | Activision | activision blizzard
+Nintendo | Nintendo | 
+Epic Games | Epic Games | epic
+Square Enix | Square Enix | squaresoft, square
+Capcom | Capcom | 
+FromSoftware | FromSoftware | from software
+Sega | Sega | 
+Wargaming | Wargaming | wargaming.net
+GSC Game World | GSC Game World | gsc, gsc gameworld
+Sony Interactive Entertainment | Sony Interactive Entertainment | sony, playstation studios, sie, sony computer entertainment
+Konami | Konami | 
+BioWare | BioWare | 
+Riot Games | Riot Games | riot
+id Software | id Software | 
+Naughty Dog | Naughty Dog | 
+Bandai Namco | Bandai Namco | namco, bandai
+Paradox Interactive | Paradox Interactive | paradox
+Crytek | Crytek | 
+Supercell | Supercell | 
+Mojang | Mojang | mojang studios
+Larian Studios | Larian Studios | larian
+Obsidian Entertainment | Obsidian Entertainment | obsidian
+Rovio | Rovio | rovio entertainment
+Atari | Atari | 
+Westwood Studios | Westwood Studios | westwood
+LucasArts | LucasArts | lucasfilm games
+Playrix | Playrix | 
+Zynga | Zynga | 
+King | King | king digital
+Remedy Entertainment | Remedy Entertainment | remedy
+miHoYo | miHoYo | hoyoverse
+Sierra Entertainment | Sierra Entertainment | sierra, sierra on-line, sierra online
+Niantic | Niantic | 
+4A Games | 4A Games | 4a
+Maxis | Maxis | 
+Interplay | Interplay | interplay entertainment
+Double Fine | Double Fine | double fine productions
+Telltale Games | Telltale Games | telltale
+Gearbox | Gearbox | gearbox software
+Respawn Entertainment | Respawn Entertainment | respawn
+1C | 1C | 1c company
+Rare | Rare | rare ltd
+Bullfrog | Bullfrog | bullfrog productions
+Infocom | Infocom | 
+Ice-Pick Lodge | Ice-Pick Lodge | ice pick lodge
+Nival | Nival | nival interactive
+Midway | Midway | midway games
+Tencent | Tencent | 
+NetEase | NetEase | 
+Team17 | Team17 | team 17
+Core Design | Core Design | 
+Black Isle Studios | Black Isle Studios | black isle
+Ion Storm | Ion Storm | 
+Ensemble Studios | Ensemble Studios | ensemble
+Frogwares | Frogwares | 
+Daedalic Entertainment | Daedalic Entertainment | daedalic
+Frictional Games | Frictional Games | frictional
+Cyan Worlds | Cyan Worlds | cyan, cyan inc
+Zachtronics | Zachtronics | 
+Acclaim Entertainment | Acclaim Entertainment | acclaim
+Akella | Akella | 
+Spiders | Spiders | 
+Psygnosis | Psygnosis | 
+Looking Glass Studios | Looking Glass Studios | looking glass, lookingglass technologies, looking glass technologies
+Introversion Software | Introversion Software | introversion
+Buka Entertainment | Buka Entertainment | buka
+Cinemaware | Cinemaware | 
+Haemimont Games | Haemimont Games | haemimont

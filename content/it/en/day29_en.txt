@@ -1,0 +1,449 @@
+# English layer for content/it/days/day29.json (written by scripts/it/gen_it_day29.py; format: see content/en/day0_en.txt).
+
+## i29r1
+text: Name a keyboard layout
+note: Like QWERTY or ЙЦУКЕН
+hint: Count keyboard layouts: QWERTY, JCUKEN, Dvorak, Colemak, AZERTY, QWERTZ and rare ones (Workman, Neo, Maltron, Halmak). Layouts for different languages (Ukrainian, Turkish, Korean) count separately. A layout under its full and short name (Colemak-DH and Colemak DH) is one answer. Keyboard devices and switch types (mechanical, Cherry MX) do not count. Russian and English names count the same.
+strip: layout, keyboard layout, keyboard, the
+why: windows = Windows is an OS, not a layout
+why: ergodox = ErgoDox is a keyboard device, not a layout
+why: mechanical = a mechanical keyboard is a device type, not a layout
+why: cherry mx = a switch type, not a layout
+why: t9 = T9 is a phone input system, not a keyboard layout
+why: emoji = an emoji keyboard is a symbol set, not a layout
+golden: Maltron makes ergonomic keyboards and a layout of the same name; the company was founded by inventor Lillian Malt and manufacturer Stephen Hobday
+QWERTY | QWERTY | qwerty us, us qwerty
+ЙЦУКЕН | JCUKEN | ycuken, russian layout, russian keyboard layout
+Dvorak | Dvorak | dvorak simplified keyboard, simplified keyboard
+Colemak | Colemak | 
+AZERTY | AZERTY | french layout
+QWERTZ | QWERTZ | german layout
+Workman | Workman | 
+Colemak-DH | Colemak-DH | colemak dh
+Neo | Neo | neo layout
+BEPO | BEPO | 
+Programmer Dvorak | Programmer Dvorak | 
+Norman | Norman | 
+Asset | Asset | 
+ЙЦУКЕН Украина | Ukrainian layout | ukrainian keyboard layout, ukrainian jcuken
+Фонетическая раскладка | Phonetic layout | yawerty, russian phonetic, russian phonetic layout
+Турецкая Q | Turkish Q | turkish layout
+Турецкая F | Turkish F | f klavye
+Hangul | Korean layout | hangul layout, dubeolsik
+JIS | JIS | jis keyboard, jis layout, japanese layout
+Kana | Kana layout | kana
+Pinyin | Pinyin layout | chinese layout
+Wubi | Wubi | 
+Arabic | Arabic layout | arabic keyboard
+Hebrew | Hebrew layout | hebrew keyboard
+Greek | Greek layout | greek keyboard
+Devanagari InScript | InScript | devanagari inscript
+Dvorak left-handed | Dvorak left-handed | left handed dvorak
+Dvorak right-handed | Dvorak right-handed | right handed dvorak
+Capewell-Dvorak | Capewell-Dvorak | capewell dvorak, capewell
+Minimak | Minimak | 
+Halmak | Halmak | 
+MTGAP | MTGAP | mtgap 2.0
+Engram | Engram | 
+Carpalx | Carpalx | qgmlwb
+Maltron | Maltron | maltron layout
+Arensito | Arensito | 
+Hands Down | Hands Down | hands down layout
+Sturdy | Sturdy | 
+Canary | Canary | 
+Dvorak Svorak | Svorak | 
+Bone | Bone | 
+Stenotype | Stenotype | steno, plover
+Chorded keyboard | Chorded keyboard | chording
+Alphabetical layout | Alphabetical layout | abcde, abc layout
+Typewriter layout | Sholes layout | sholes, typewriter layout
+
+## i29r2
+text: Name an assembly language instruction
+note: Any processor, like MOV
+hint: Count assembly language instruction mnemonics of any processor: MOV, ADD, JMP, PUSH, POP, CALL, RET, LDA, BNE and rare ones (HCF, XLAT, SALC). One instruction with and without its spelled-out name (HLT and halt) is one answer. Assembler directives (db, section) and high-level language statements (if, printf) do not count. Russian and English names count the same.
+strip: instruction, command, assembly, mnemonic, the
+why: printf = printf is a C function, not an assembler instruction
+why: if = if is a high-level language statement, not an assembler instruction
+why: for = for is a high-level language statement, not an assembler instruction
+why: while = while is a high-level language statement, not an assembler instruction
+why: section = section is an assembler directive, not a processor instruction
+why: db = DB is a data directive, not a processor instruction
+golden: HCF (Halt and Catch Fire) is a fictitious machine code instruction that came from a 1964 joke about the IBM System/360; the name was later used for real processor failures such as the MC6800
+MOV | MOV | move
+ADD | ADD | 
+JMP | JMP | jump
+PUSH | PUSH | 
+POP | POP | 
+CALL | CALL | 
+RET | RET | return
+CMP | CMP | compare
+SUB | SUB | subtract
+NOP | NOP | no operation, noop
+INT | INT | interrupt
+LEA | LEA | load effective address
+XOR | XOR | 
+AND | AND | 
+OR | OR | 
+NOT | NOT | 
+MUL | MUL | multiply
+DIV | DIV | divide
+INC | INC | increment
+DEC | DEC | decrement
+JE | JE | jump if equal
+JNE | JNE | jnz, jump if not equal
+JZ | JZ | jump if zero
+SHL | SHL | shift left
+SHR | SHR | shift right
+TEST | TEST | 
+LDA | LDA | load accumulator
+STA | STA | store accumulator
+LDR | LDR | load register
+STR | STR | store register
+HLT | HLT | halt
+XCHG | XCHG | exchange
+LOOP | LOOP | 
+NEG | NEG | negate
+ROL | ROL | rotate left
+ROR | ROR | rotate right
+ADC | ADC | add with carry
+SBB | SBB | subtract with borrow
+IRET | IRET | interrupt return
+CLI | CLI | clear interrupt
+STI | STI | set interrupt
+SYSCALL | SYSCALL | 
+CPUID | CPUID | 
+BNE | BNE | branch if not equal
+BEQ | BEQ | branch if equal
+BL | BL | branch with link
+MOVZX | MOVZX | 
+CDQ | CDQ | 
+RDTSC | RDTSC | 
+BRK | BRK | 
+LDX | LDX | 
+PUSHAD | PUSHAD | 
+XLAT | XLAT | 
+Halt and Catch Fire | HCF | halt and catch fire
+LOCK | LOCK | 
+REP | REP | 
+AAA | AAA | 
+DAA | DAA | 
+SALC | SALC | 
+UD2 | UD2 | 
+
+## i29r3
+text: Name a dimensionality reduction method
+note: Like PCA or t-SNE
+hint: Count dimensionality reduction methods: PCA, t-SNE, UMAP, LDA, SVD, autoencoder, MDS, Isomap, NMF and rare ones (Sammon mapping, PaCMAP, LTSA). A method under its full and short name (PCA and principal component analysis) is one answer. Clustering (k-means), classifiers and scaling do not count. Russian and English names count the same.
+strip: method, algorithm, dimensionality reduction, the
+why: k means = k-means is clustering, not dimensionality reduction
+why: random forest = random forest is a classifier, not a dimensionality reduction method
+why: knn = kNN is a classifier, not a dimensionality reduction method
+why: pandas = pandas is a library, not a method
+why: standard scaler = scaling does not reduce dimensionality
+why: dbscan = DBSCAN is clustering, not dimensionality reduction
+golden: Sammon mapping was proposed by John W. Sammon in 1969 to project high-dimensional data onto a plane
+PCA | PCA | principal component analysis
+t-SNE | t-SNE | tsne, t sne
+UMAP | UMAP | 
+LDA | LDA | linear discriminant analysis, discriminant analysis
+SVD | SVD | singular value decomposition, truncated svd
+Autoencoder | Autoencoder | auto-encoder
+ICA | ICA | independent component analysis
+MDS | MDS | multidimensional scaling
+Isomap | Isomap | 
+LLE | LLE | locally linear embedding
+NMF | NMF | non-negative matrix factorization, nonnegative matrix factorization
+Kernel PCA | Kernel PCA | kpca
+Random projection | Random projection | johnson lindenstrauss
+Feature selection | Feature selection | 
+Factor analysis | Factor analysis | 
+Variational autoencoder | Variational autoencoder | vae
+Spectral embedding | Spectral embedding | laplacian eigenmaps
+Sparse PCA | Sparse PCA | 
+Incremental PCA | Incremental PCA | 
+Hashing trick | Feature hashing | hashing trick
+Word2Vec | Word2Vec | 
+PaCMAP | PaCMAP | 
+TriMap | TriMap | 
+LargeVis | LargeVis | 
+Diffusion maps | Diffusion maps | 
+Hessian LLE | Hessian LLE | hlle
+Modified LLE | Modified LLE | mlle
+LTSA | LTSA | local tangent space alignment
+Sammon mapping | Sammon mapping | sammon projection, sammon
+Self-organizing map | Self-organizing map | som, kohonen map, kohonen
+CUR decomposition | CUR decomposition | 
+Curvilinear component analysis | Curvilinear component analysis | 
+Principal curves | Principal curves | 
+Maximum variance unfolding | Maximum variance unfolding | mvu
+Canonical correlation analysis | Canonical correlation analysis | 
+Partial least squares | Partial least squares | pls
+Locality preserving projections | Locality preserving projections | lpp
+Neighborhood components analysis | Neighborhood components analysis | nca
+Multiple correspondence analysis | Multiple correspondence analysis | mca, correspondence analysis
+Probabilistic PCA | Probabilistic PCA | ppca
+Low variance filter | Low variance filter | variance threshold
+Backward feature elimination | Backward feature elimination | rfe
+
+## i29r4
+text: Name a tool or file format for maps and geodata
+note: Like QGIS or GeoJSON
+hint: Count tools, services and formats for maps and geodata: Google Maps, QGIS, GeoJSON, OpenStreetMap, ArcGIS, Yandex Maps, Shapefile, KML, Leaflet, PostGIS and rare ones (WKT, FlatGeobuf, PMTiles). One tool under its full and short name (Well-known text and WKT) is one answer. General tools (Excel, Python) and general formats (CSV, JSON) do not count. Russian and English names count the same.
+strip: tool, format, map, geodata, geospatial, the
+why: excel = Excel is a spreadsheet, not a maps or geodata tool
+why: photoshop = Photoshop is an image editor, not a geodata tool
+why: csv = CSV is a general tabular format, not a geodata format
+why: json = JSON is a general data format, not a geodata format
+why: gps = GPS is a satellite navigation system, not a tool or format
+why: python = Python is a programming language, not a maps tool
+golden: WKT (Well-known text) is a text markup format for vector geometry, defined by the Open Geospatial Consortium and ISO/IEC 13249-3:2016
+Google Maps | Google Maps | gmaps
+QGIS | QGIS | 
+GeoJSON | GeoJSON | geo json
+OpenStreetMap | OpenStreetMap | osm, open street map
+ArcGIS | ArcGIS | arc gis
+Yandex Maps | Yandex Maps | 
+2GIS | 2GIS | 
+Shapefile | Shapefile | shp, esri shapefile
+KML | KML | keyhole markup language
+Leaflet | Leaflet | leaflet js, leafletjs
+Mapbox | Mapbox | 
+PostGIS | PostGIS | 
+GPX | GPX | gps exchange format
+GDAL | GDAL | 
+Google Earth | Google Earth | 
+GeoTIFF | GeoTIFF | geotif
+OpenLayers | OpenLayers | open layers
+Apple Maps | Apple Maps | 
+Waze | Waze | 
+Here WeGo | HERE WeGo | here maps, here, nokia here
+H3 | H3 | uber h3
+Geohash | Geohash | 
+GeoPandas | GeoPandas | 
+Folium | Folium | 
+Cesium | Cesium | cesiumjs
+TopoJSON | TopoJSON | 
+GeoPackage | GeoPackage | gpkg
+WMS | WMS | web map service
+WFS | WFS | web feature service
+GRASS GIS | GRASS GIS | grass
+MapInfo | MapInfo | 
+Carto | Carto | cartodb
+Kepler.gl | Kepler.gl | kepler, keplergl
+D3 | D3 | d3 geo, d3.js maps, d3js
+Tableau Maps | Tableau Maps | tableau
+Turf.js | Turf.js | turf, turfjs
+Overpass API | Overpass API | overpass
+OSRM | OSRM | open source routing machine
+GraphHopper | GraphHopper | 
+Valhalla | Valhalla | 
+MapLibre | MapLibre | maplibre gl
+Vector tiles | Vector tiles | mvt, mapbox vector tiles
+MBTiles | MBTiles | 
+PMTiles | PMTiles | 
+Cloud Optimized GeoTIFF | Cloud Optimized GeoTIFF | cog
+GeoParquet | GeoParquet | 
+FlatGeobuf | FlatGeobuf | 
+Well-known text | Well-known text | wkt, well known text
+SpatiaLite | SpatiaLite | 
+Proj | PROJ | proj4, proj.4, pyproj
+Shapely | Shapely | 
+Rasterio | Rasterio | 
+ENVI | ENVI | 
+GeoServer | GeoServer | 
+MapServer | MapServer | 
+Mapillary | Mapillary | 
+
+## i29r5
+text: Name a code smell or anti-pattern
+note: Like spaghetti code
+hint: Count code smells and antipatterns: spaghetti code, God object, copy-paste, magic numbers, long method, Big ball of mud, Golden hammer, Feature envy and rare ones (Lava flow, Boat anchor, Object cesspool). A name in Russian and in English is one answer. Design patterns, principles (SOLID) and practices (refactoring, unit tests) do not count. Russian and English names count the same.
+strip: code smell, antipattern, anti-pattern, smell, bad practice, the
+why: singleton pattern = the Singleton pattern by itself is not a smell
+why: clean code = clean code is the opposite of a code smell
+why: refactoring = refactoring is the cure for a smell, not a smell
+why: bug = a bug is an error, not a code smell or antipattern
+why: solid = SOLID is a set of good design principles, not a smell
+why: unit test = a unit test is a practice, not a smell
+golden: Lava flow is an anti-pattern where code deployed in a sub-optimal state is expanded and hardens like lava, so it becomes hard to refactor
+Spaghetti code | Spaghetti code | spaghetti
+God object | God object | god class
+Copy-paste | Copy-paste | copy paste, copypaste, copy and paste programming
+Magic numbers | Magic numbers | magic number
+Long method | Long method | long function
+Duplicated code | Duplicated code | code duplication
+Big ball of mud | Big ball of mud | 
+Golden hammer | Golden hammer | 
+Feature envy | Feature envy | 
+Shotgun surgery | Shotgun surgery | 
+Dead code | Dead code | 
+Large class | Large class | blob
+Long parameter list | Long parameter list | 
+Poltergeist | Poltergeist | 
+Boat anchor | Boat anchor | 
+Lava flow | Lava flow | 
+Premature optimization | Premature optimization | 
+Hard coding | Hard coding | hardcode, hardcoding
+Global variables | Global variables | global state
+Callback hell | Callback hell | pyramid of doom
+Primitive obsession | Primitive obsession | 
+Data clumps | Data clumps | 
+Divergent change | Divergent change | 
+Lazy class | Lazy class | 
+Message chains | Message chains | train wreck
+Middle man | Middle man | 
+Refused bequest | Refused bequest | 
+Speculative generality | Speculative generality | 
+Temporary field | Temporary field | 
+Switch statements | Switch statements | 
+Comments smell | Comments smell | 
+Inappropriate intimacy | Inappropriate intimacy | 
+Parallel inheritance hierarchies | Parallel inheritance hierarchies | 
+Alternative classes with different interfaces | Alternative classes with different interfaces | 
+Anemic domain model | Anemic domain model | 
+Singleton overuse | Singleton overuse | singleton
+Cargo cult programming | Cargo cult programming | cargo cult
+Cut-and-paste programming | Cut-and-paste programming | cut and paste programming
+Yo-yo problem | Yo-yo problem | yo yo problem
+Sequential coupling | Sequential coupling | 
+Magic strings | Magic strings | magic string
+Input kludge | Input kludge | 
+Gold plating | Gold plating | gold-plating
+Vendor lock-in | Vendor lock-in | vendor lock in
+Error hiding | Error hiding | swallowed exception, empty catch
+Object cesspool | Object cesspool | 
+BaseBean | BaseBean | 
+Busy spin | Busy spin | busy waiting
+Interface bloat | Interface bloat | 
+Soft coding | Soft coding | soft-coding
+Ravioli code | Ravioli code | ravioli
+Lasagna code | Lasagna code | lasagna
+
+## i29r6
+text: Name a tech company founded by people from the former USSR
+note: At least one founder born in the USSR or its former republics
+hint: Count IT companies where at least one founder was born in the USSR or its former republics (Russia, Ukraine, Belarus, Estonia and others): Google (Sergey Brin), Yandex, Kaspersky, JetBrains, Telegram, WhatsApp, Evernote and others. A company under its full and short name (Kaspersky and Kaspersky Lab) is one answer. Companies whose founders were not born in the USSR (Microsoft, Apple) do not count. Russian and English names count the same.
+strip: company, it company, founder, the
+why: microsoft = Microsoft's founders are from the USA
+why: apple = Apple's founders are from the USA
+why: facebook = Facebook's founders are from the USA
+why: amazon = Amazon's founder is from the USA
+why: nokia = Nokia's founders are from Finland, not the USSR
+why: spotify = Spotify's founders are from Sweden
+golden: Evernote was founded in 2007 by Russian entrepreneur Stepan Pachikov; the first public version came out on 24 June 2008
+Google | Google | 
+Yandex | Yandex | 
+Kaspersky | Kaspersky | kaspersky lab
+JetBrains | JetBrains | jet brains
+Telegram | Telegram | 
+Parallels | Parallels | 
+Acronis | Acronis | 
+WhatsApp | WhatsApp | 
+VK | VK | vkontakte
+Wargaming | Wargaming | 
+PayPal | PayPal | 
+Revolut | Revolut | 
+OpenAI | OpenAI | 
+Grammarly | Grammarly | 
+Skype | Skype | 
+Wise | Wise | transferwise
+Veeam | Veeam | 
+ABBYY | ABBYY | 
+Nginx | Nginx | 
+1C | 1C | 
+EPAM | EPAM | 
+Miro | Miro | realtimeboard
+Mirantis | Mirantis | 
+Viber | Viber | 
+Odnoklassniki | Odnoklassniki | 
+Mail.ru | Mail.ru | mailru
+Ozon | Ozon | 
+Avito | Avito | 
+Readdle | Readdle | 
+Playrix | Playrix | 
+Flo Health | Flo Health | flo
+Wrike | Wrike | 
+Rambler | Rambler | 
+Dr.Web | Dr.Web | drweb, doctor web
+Kontur | Kontur | 
+Hola | Hola | 
+Playtika | Playtika | 
+Qiwi | Qiwi | 
+Cognitive Technologies | Cognitive Technologies | 
+Intento | Intento | 
+Lyft | Lyft | 
+Tinkoff | Tinkoff | t-bank, tbank
+Evernote | Evernote | 
+Jooble | Jooble | 
+Petcube | Petcube | 
+Preply | Preply | 
+Ajax Systems | Ajax Systems | ajax
+Genesis | Genesis | 
+Depositphotos | Depositphotos | 
+Terrasoft | Terrasoft | 
+PandaDoc | PandaDoc | 
+
+## i29r7
+text: Name a novel about computers, hackers or AI
+note: Where it is a main theme, like Neuromancer
+hint: Count novels where the main theme is computers, hackers, networks or AI: Neuromancer, Snow Crash, Do Androids Dream of Electric Sheep?, Ready Player One, Labyrinth of Reflections and rare ones (The Adolescence of P-1, The Shockwave Rider). A title in Russian and in English is one answer. Short story collections, non-fiction and novels without this theme do not count. Russian and English names count the same.
+strip: novel, book, the
+why: 1984 = Orwell's 1984 is about totalitarianism, not computers, hackers or AI
+why: dune = Dune is not about computers or AI (machines are banned there)
+why: solaris = Solaris is about contact with a sentient ocean, not computers or AI
+why: the hobbit = this is fantasy, not about computers
+why: harry potter = this is fantasy, not about computers
+why: clean code = this is a technical book, not a novel
+golden: a 1977 novel by Thomas Joseph Ryan about a hacker who creates the AI program P-1; adapted in 1984 as the TV film Hide and Seek
+Neuromancer | Neuromancer | 
+Snow Crash | Snow Crash | snowcrash
+Do Androids Dream of Electric Sheep? | Do Androids Dream of Electric Sheep? | do androids dream of electric sheep, blade runner
+Ready Player One | Ready Player One | ready player 1
+2001: A Space Odyssey | 2001: A Space Odyssey | 2001 a space odyssey, 2001 space odyssey
+I, Robot | I, Robot | i robot
+Daemon | Daemon | daemon suarez
+Cryptonomicon | Cryptonomicon | 
+The Moon Is a Harsh Mistress | The Moon Is a Harsh Mistress | moon is a harsh mistress
+Count Zero | Count Zero | 
+Mona Lisa Overdrive | Mona Lisa Overdrive | 
+Digital Fortress | Digital Fortress | 
+The Circle | The Circle | the circle eggers
+Little Brother | Little Brother | little brother doctorow
+Microserfs | Microserfs | 
+Accelerando | Accelerando | 
+Permutation City | Permutation City | 
+Machines Like Me | Machines Like Me | 
+Klara and the Sun | Klara and the Sun | 
+Colossus | Colossus | colossus the forbin project
+When HARLIE Was One | When HARLIE Was One | harlie
+The Shockwave Rider | The Shockwave Rider | 
+Software | Software | software rucker
+Wetware | Wetware | wetware rucker
+Halting State | Halting State | 
+Rainbows End | Rainbows End | rainbow's end
+A Fire Upon the Deep | A Fire Upon the Deep | 
+WWW: Wake | WWW: Wake | www wake
+Idoru | Idoru | 
+Virtual Light | Virtual Light | 
+Pattern Recognition | Pattern Recognition | 
+Лабиринт отражений | Labyrinth of Reflections | labyrinth of reflections lukyanenko
+Generation П | Generation P | generation p pelevin
+R.U.R. | R.U.R. | rur, rossums universal robots
+Robopocalypse | Robopocalypse | 
+Autonomous | Autonomous | 
+Demon Seed | Demon Seed | 
+The Terminal Man | The Terminal Man | 
+Freedom TM | Freedom TM | 
+Zero Day | Zero Day | 
+The Adolescence of P-1 | The Adolescence of P-1 | adolescence of p 1, the adolescence of p1
+The Cuckoo's Egg | The Cuckoo's Egg | the cuckoos egg
+True Names | True Names | 
+The Lifecycle of Software Objects | The Lifecycle of Software Objects | 
+Ghost in the Wires | Ghost in the Wires | 
+The Machine Stops | The Machine Stops | 
+The Two Faces of Tomorrow | The Two Faces of Tomorrow | 
+Destination: Void | Destination: Void | destination void
+The Metamorphosis of Prime Intellect | The Metamorphosis of Prime Intellect | metamorphosis of prime intellect
+Cyberiad | The Cyberiad | cyberiad
+Golem XIV | Golem XIV | golem 14

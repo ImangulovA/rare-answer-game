@@ -1,0 +1,458 @@
+# English layer for content/it/days/day20.json (written by scripts/it/gen_it_day20.py; format: see content/en/day0_en.txt).
+
+## i20r1
+text: Name a spreadsheet program
+note: Any era, like Excel
+hint: Count spreadsheet programs and services of any era: Excel, Google Sheets, LibreOffice Calc, Numbers, Lotus 1-2-3, VisiCalc, Quattro Pro, and Russian alternatives (MyOffice, R7-Office). The name of an office suite (LibreOffice, OpenOffice, WPS) counts as its spreadsheet editor. Word processors, presentation tools, databases (Access) and query languages do not count. Russian and English names count the same.
+strip: program, spreadsheet, spreadsheets, software, the, a
+reject: 1c, table, office
+why: word = a word processor, not a spreadsheet program
+why: access = a database, not a spreadsheet
+why: powerpoint = a presentation program, not a spreadsheet
+why: 1c = an accounting system, not a spreadsheet program
+why: sql = a query language, not a spreadsheet program
+why: table = name a specific program
+why: office = name a specific spreadsheet program
+golden: Lotus Development released this spreadsheet in 1991, first for NeXTSTEP and later for Windows 3.1, and it kept formulas outside the cells; the product is long discontinued
+Microsoft Excel | Microsoft Excel | excel, ms excel, excel online
+Google Sheets | Google Sheets | google spreadsheets, google sheet
+LibreOffice Calc | LibreOffice Calc | libreoffice, calc
+Apple Numbers | Apple Numbers | numbers
+Lotus 1-2-3 | Lotus 1-2-3 | lotus 123, lotus
+VisiCalc | VisiCalc | visi calc
+Quattro Pro | Quattro Pro | quattro, borland quattro pro
+OpenOffice Calc | OpenOffice Calc | openoffice, open office
+Microsoft Works | Microsoft Works | ms works
+Gnumeric | Gnumeric | 
+Zoho Sheet | Zoho Sheet | zoho sheets, zoho
+Airtable | Airtable | 
+Smartsheet | Smartsheet | smart sheet
+WPS Spreadsheets | WPS Spreadsheets | wps office, wps
+МойОфис Таблица | MyOffice Spreadsheet | myoffice, my office
+Р7-Офис | R7-Office | r7 office, r7
+OnlyOffice | OnlyOffice | only office
+SuperCalc | SuperCalc | super calc
+Multiplan | Multiplan | microsoft multiplan
+AppleWorks | AppleWorks | apple works, clarisworks
+Lotus Symphony | Lotus Symphony | ibm lotus symphony
+Lotus Improv | Lotus Improv | improv
+Framework | Framework (Ashton-Tate) | framework iii, ashton-tate framework
+Resolver One | Resolver One | resolver
+EtherCalc | EtherCalc | ether calc
+Grist | Grist | grist spreadsheet
+Quip | Quip | salesforce quip
+Calligra Sheets | Calligra Sheets | kspread, calligra
+Pyspread | Pyspread | 
+StarOffice Calc | StarOffice Calc | staroffice, starcalc
+SoftMaker PlanMaker | SoftMaker PlanMaker | planmaker, softmaker
+TK Solver | TK Solver | tk!solver, tksolver
+Notion Database | Notion Database | notion, notion table
+Coda | Coda | coda.io
+Collabora Online Calc | Collabora Online Calc | collabora
+Яндекс Таблицы | Yandex Tables | yandex spreadsheet
+Rows | Rows | rows.com
+Excel Mobile | Excel Mobile | microsoft excel mobile
+
+## i20r2
+text: Name a term or model from time series analysis
+note: Like ARIMA or seasonality
+hint: Count terms, models, tests, metrics and methods of time series analysis and forecasting: ARIMA, seasonality, trend, stationarity, Prophet, LSTM, the Dickey-Fuller test, the Hurst exponent. A method and its abbreviation (STL and STL decomposition) are one answer. General words (model, analysis), the phrase time series itself and methods with no time series link (linear regression, clustering) do not count. Russian and English names count the same.
+strip: term, time series analysis, the, a
+reject: time series, linear regression, clustering, analysis, model
+why: time series = the subject itself, not a term or a model
+why: pandas = a library, not a term or a model
+why: linear regression = not a time series term or model
+why: clustering = not a time series term
+why: analysis = name a specific term or model
+why: model = name a specific term or model
+golden: the exponent is named after the British hydrologist Harold Edwin Hurst (1880-1978), who studied the Nile and reservoir capacity, and it measures the long-term memory of a time series
+ARIMA | ARIMA | arima model, arima(p, d, q)
+Seasonality | Seasonality | seasonal component, seasonal
+Trend | Trend | trend component
+Stationarity | Stationarity | stationary, stationary series
+Autocorrelation | Autocorrelation | acf, autocorrelation function
+Moving average | Moving average | ma model, sma
+Exponential smoothing | Exponential smoothing | ets, ema, exponential moving average
+SARIMA | SARIMA | sarimax, sarima model
+Prophet | Prophet | facebook prophet, meta prophet
+LSTM | LSTM | long short-term memory, lstm network
+Holt-Winters | Holt-Winters | holt winters
+Lag | Lag | lags
+Differencing | Differencing | difference, first difference
+Autoregression | Autoregression | ar, ar model, autoregressive model, autoregressive
+White noise | White noise | 
+Random walk | Random walk | random walk with drift
+PACF | PACF | partial autocorrelation, partial autocorrelation function
+GARCH | GARCH | arch, arch/garch, garch model
+Kalman filter | Kalman filter | kalman, kalman filtering
+Decomposition | Decomposition | stl, stl decomposition, seasonal decomposition, time series decomposition
+VAR | VAR | var model, vector autoregression
+Dickey-Fuller test | Dickey-Fuller test | dickey fuller, adf, adf test, augmented dickey-fuller
+Cointegration | Cointegration | johansen test
+Granger causality | Granger causality | granger, granger test
+Box-Jenkins | Box-Jenkins | box jenkins, box-jenkins method
+ARMA | ARMA | arma model
+Residuals | Residuals | residual
+Forecast | Forecast | forecasting, prediction
+Rolling window | Rolling window | rolling
+Fourier transform | Fourier transform | fourier, fft, fast fourier transform
+Wavelet transform | Wavelet transform | wavelet, wavelets
+Ljung-Box test | Ljung-Box test | ljung box, q-test
+State space model | State space model | state space
+Cross-correlation | Cross-correlation | cross correlation
+ARIMAX | ARIMAX | arimax model
+Heteroscedasticity | Heteroscedasticity | heteroskedasticity
+Change point | Change point | change point detection, changepoint
+Dynamic time warping | Dynamic time warping | dtw
+Anomaly detection | Anomaly detection | anomalies, outlier detection
+TBATS | TBATS | 
+Theta method | Theta method | theta
+Croston's method | Croston's method | croston, croston method
+Hodrick-Prescott filter | Hodrick-Prescott filter | hp filter, hodrick prescott
+Periodogram | Periodogram | 
+Spectral density | Spectral density | power spectrum
+Hidden Markov model | Hidden Markov model | hmm
+N-BEATS | N-BEATS | nbeats, n beats
+Temporal Fusion Transformer | Temporal Fusion Transformer | tft
+Fractional differencing | Fractional differencing | fractional integration, arfima
+Long memory | Long memory | long range dependence
+Hurst exponent | Hurst exponent | hurst, hurst coefficient
+Naive forecast | Naive forecast | naive, seasonal naive
+MAPE | MAPE | mean absolute percentage error
+Volatility clustering | Volatility clustering | 
+Walk-forward validation | Walk-forward validation | walk forward, time series cross-validation
+Singular spectrum analysis | Singular spectrum analysis | ssa
+Empirical mode decomposition | Empirical mode decomposition | emd
+Resampling | Resampling | resample
+Interpolation | Interpolation | imputation
+
+## i20r3
+text: Name a self-driving car company or project
+note: Robotaxis, trucks or driver assistance, like Waymo
+hint: Count self-driving car companies and projects: robotaxis (Waymo, Cruise, Yandex), trucks (Aurora, TuSimple), driver-assistance systems (Tesla Autopilot, Super Cruise), research vehicles (Stanley, Boss, Navlab) and suppliers of autonomous systems (Mobileye, NVIDIA Drive). A company and its main product are one answer. Automakers without a separately named self-driving system and sensors (lidar) do not count. Russian and English names count the same.
+strip: company, project, self driving, self-driving, autonomous, the, a
+reject: car, drone, radar
+why: car = name a specific company or project
+why: drone = name a specific company or project
+why: lidar = a sensor, not a self-driving company
+why: radar = a sensor, not a self-driving company
+golden: a modified Volkswagen Touareg of the Stanford Racing Team led by Sebastian Thrun; in 2005 it won the DARPA Grand Challenge and the 2 million dollar prize
+Waymo | Waymo | google self-driving car, google car
+Tesla Autopilot | Tesla Autopilot | tesla, autopilot, tesla fsd, fsd, full self-driving
+Cruise | Cruise | gm cruise, cruise automation
+Uber ATG | Uber ATG | uber, uber self-driving, uber advanced technologies group
+Яндекс Беспилотники | Yandex Self-Driving | yandex, yandex sdc, yandex robotaxi
+Baidu Apollo | Baidu Apollo | apollo, baidu, apollo go
+Mobileye | Mobileye | intel mobileye
+Zoox | Zoox | amazon zoox
+Aurora | Aurora | aurora innovation
+Pony.ai | Pony.ai | pony ai, pony
+WeRide | WeRide | we ride
+Argo AI | Argo AI | argo, ford argo
+Nuro | Nuro | 
+Comma.ai | Comma.ai | openpilot, comma ai, comma
+Motional | Motional | hyundai motional
+NVIDIA Drive | NVIDIA Drive | nvidia, drive px, nvidia drive px
+Aptiv | Aptiv | delphi, nutonomy
+May Mobility | May Mobility | 
+TuSimple | TuSimple | tu simple
+Embark Trucks | Embark Trucks | embark
+Waabi | Waabi | 
+Wayve | Wayve | wayve ai
+Kodiak Robotics | Kodiak Robotics | kodiak
+Plus.ai | Plus.ai | plusai
+Einride | Einride | 
+Starsky Robotics | Starsky Robotics | starsky
+Otto | Otto | otto trucks
+Drive.ai | Drive.ai | drive ai
+Lyft Level 5 | Lyft Level 5 | lyft, lyft level five
+Apple Project Titan | Apple Project Titan | project titan, titan, apple car
+Mercedes Drive Pilot | Mercedes Drive Pilot | drive pilot
+GM Super Cruise | GM Super Cruise | super cruise
+Ford BlueCruise | Ford BlueCruise | bluecruise, blue cruise
+Volvo Pilot Assist | Volvo Pilot Assist | pilot assist
+Huawei ADS | Huawei ADS | huawei, huawei adsc
+XPeng XNGP | XPeng XNGP | xpeng, xpilot
+NIO Pilot | NIO Pilot | nio, navigate on pilot
+Momenta | Momenta | momenta ai
+AutoX | AutoX | auto x
+DeepRoute.ai | DeepRoute.ai | deeproute
+Oxbotica | Oxbotica | 
+Cognitive Pilot | Cognitive Pilot | cognitive technologies, cognitive
+SberAutoTech | SberAutoTech | sber autotech, sber self driving, sber
+KAMAZ autonomous | KAMAZ autonomous | kamaz autonomous truck
+Stanley | Stanley | stanford stanley, stanford racing team
+Boss | Boss (Tartan Racing) | carnegie mellon boss, tartan racing, tartan
+Navlab | Navlab | carnegie mellon navlab
+VaMP | VaMP | vamors, mercedes vamp
+Prometheus Project | Prometheus (EUREKA) | eureka prometheus
+Junior | Junior (Stanford) | stanford junior
+Zenseact | Zenseact | 
+Bosch | Bosch | bosch autonomous
+
+## i20r4
+text: Name the creator of a programming language
+note: Surname is enough, like van Rossum
+hint: Count people who created or led the design of a programming language; a surname is enough. Both the Russian and English spelling of a name count (ван Россум, van Rossum). Co-creators (Thompson and Pike for Go, Aho and Kernighan for AWK) are separate answers. Companies, language names and authors of only operating systems or libraries do not count. Russian and English names count the same.
+strip: creator, author, inventor, language creator, the, a
+reject: creator, developer, google
+why: creator = name a specific person
+why: developer = name a specific person
+why: google = a company, not a language creator
+why: microsoft = a company, not a language creator
+why: python = a language, not its creator
+why: java = a language, not its creator
+golden: the French computer scientist led the design of Ada from 1977 to 1983; the design was first called Green and became Ada after it was selected in 1978
+Гвидо ван Россум | Guido van Rossum | van rossum, guido
+Деннис Ритчи | Dennis Ritchie | ritchie
+Бьёрн Страуструп | Bjarne Stroustrup | stroustrup
+Брендан Эйх | Brendan Eich | eich
+Джеймс Гослинг | James Gosling | gosling
+Андерс Хейлсберг | Anders Hejlsberg | hejlsberg
+Ларри Уолл | Larry Wall | wall
+Юкихиро Мацумото | Yukihiro Matsumoto | matz, matsumoto
+Никлаус Вирт | Niklaus Wirth | wirth
+Кен Томпсон | Ken Thompson | thompson
+Роб Пайк | Rob Pike | pike
+Расмус Лердорф | Rasmus Lerdorf | lerdorf
+Грейдон Хоар | Graydon Hoare | hoare
+Джон Бэкус | John Backus | backus
+Грейс Хоппер | Grace Hopper | hopper
+Алан Кэй | Alan Kay | kay
+Крис Латтнер | Chris Lattner | lattner
+Мартин Одерски | Martin Odersky | odersky
+Рич Хикки | Rich Hickey | hickey
+Джо Армстронг | Joe Armstrong | armstrong
+Хосе Валим | José Valim | jose valim, valim
+Джон Маккарти | John McCarthy | mccarthy
+Кеннет Айверсон | Kenneth Iverson | iverson
+Брайан Керниган | Brian Kernighan | kernighan
+Жан Ишбиа | Jean Ichbiah | ichbiah
+Чарльз Мур | Charles Moore | chuck moore, moore
+Ален Колмероэ | Alain Colmerauer | colmerauer
+Сеймур Пейперт | Seymour Papert | papert
+Кристен Нюгор | Kristen Nygaard | nygaard
+Оле-Юхан Даль | Ole-Johan Dahl | dahl
+Бертран Мейер | Bertrand Meyer | meyer
+Робин Милнер | Robin Milner | milner
+Джереми Ашкенас | Jeremy Ashkenas | ashkenas
+Андрей Ершов | Andrey Ershov | ershov
+Андрей Бреслав | Andrey Breslav | breslav
+Джин Саммет | Jean Sammet | sammet
+Питер Наур | Peter Naur | naur
+Дональд Чемберлин | Donald Chamberlin | chamberlin
+Роберто Иерусалимски | Roberto Ierusalimschy | ierusalimschy
+Росс Ихака | Ross Ihaka | ihaka
+Роберт Джентльмен | Robert Gentleman | gentleman
+Эндрю Келли | Andrew Kelley | kelley
+Эван Чаплицки | Evan Czaplicki | czaplicki
+Джефф Безансон | Jeff Bezanson | bezanson
+Андреас Румпф | Andreas Rumpf | rumpf
+Урбан Мюллер | Urban Müller | urban muller
+Брайан Фокс | Brian Fox | fox
+Гэвин Вуд | Gavin Wood | wood
+Ларс Бак | Lars Bak | bak
+Саймон Пейтон Джонс | Simon Peyton Jones | peyton jones
+Джон Кемени | John Kemeny | kemeny
+Томас Куртц | Thomas Kurtz | kurtz
+Роберт Гриземер | Robert Griesemer | griesemer
+Альфред Ахо | Alfred Aho | aho
+
+## i20r5
+text: Name a Japanese tech or electronics company
+note: Game companies count too, like Sony
+hint: Count Japanese companies in electronics, IT, games, hardware and internet services: Sony, Nintendo, Toshiba, Hitachi, Fujitsu, Sega, Rakuten, Canon. Companies that changed their name (Matsushita and Panasonic) are one answer. Korean, Chinese and American companies do not count, even with a Japanese subsidiary. Russian and English names count the same.
+strip: company, japanese company, japanese, the, a
+reject: company
+why: samsung = a Korean company, not a Japanese one
+why: lg = a Korean company, not a Japanese one
+why: huawei = a Chinese company, not a Japanese one
+why: xiaomi = a Chinese company, not a Japanese one
+why: apple = an American company, not a Japanese one
+why: japan = name a specific company
+why: company = name a specific company
+golden: the company was founded in Japan in 1953 by Michael Kogan, its name 太東 combines the words for the Pacific Ocean and the Far East, and in 1978 it released Space Invaders
+Sony | Sony | sony corporation
+Nintendo | Nintendo | 
+Toshiba | Toshiba | 
+Panasonic | Panasonic | matsushita
+Hitachi | Hitachi | 
+Fujitsu | Fujitsu | 
+NEC | NEC | nippon electric company
+Sharp | Sharp | 
+Canon | Canon | 
+Nikon | Nikon | 
+Sega | Sega | 
+Capcom | Capcom | 
+Konami | Konami | 
+Bandai Namco | Bandai Namco | namco, bandai
+Square Enix | Square Enix | squaresoft, square
+Rakuten | Rakuten | 
+SoftBank | SoftBank | soft bank
+NTT | NTT | nippon telegraph and telephone
+Casio | Casio | 
+Seiko | Seiko | 
+Epson | Epson | seiko epson
+Ricoh | Ricoh | 
+Kyocera | Kyocera | 
+Murata | Murata | 
+Denso | Denso | 
+Olympus | Olympus | 
+Fujifilm | Fujifilm | fuji, fuji film
+Pioneer | Pioneer | 
+Yamaha | Yamaha | 
+Roland | Roland | 
+Korg | Korg | 
+JVC | JVC | jvc kenwood
+Kenwood | Kenwood | 
+Mitsubishi Electric | Mitsubishi Electric | mitsubishi
+Renesas | Renesas | renesas electronics
+Kioxia | Kioxia | toshiba memory
+Tokyo Electron | Tokyo Electron | 
+Omron | Omron | 
+Brother | Brother | brother industries
+Hudson Soft | Hudson Soft | hudson
+SNK | SNK | 
+Taito | Taito | taito corporation
+Cygames | Cygames | 
+LINE | LINE | line corporation
+Mercari | Mercari | 
+Preferred Networks | Preferred Networks | pfn
+DeNA | DeNA | 
+Yahoo Japan | Yahoo Japan | yahoo! japan
+Fanuc | Fanuc | 
+Yaskawa | Yaskawa | 
+Keyence | Keyence | 
+TDK | TDK | 
+Rohm | Rohm | 
+Elpida | Elpida | elpida memory
+Enix | Enix | 
+Irem | Irem | 
+Data East | Data East | 
+Jaleco | Jaleco | 
+Tomy | Tomy | takara tomy, takara
+Game Freak | Game Freak | 
+FromSoftware | FromSoftware | from software
+PlatinumGames | PlatinumGames | platinum games
+Atlus | Atlus | 
+Koei Tecmo | Koei Tecmo | tecmo, koei
+Sanyo | Sanyo | 
+Kawai | Kawai | 
+Alps Alpine | Alps Alpine | alps
+Sumitomo Electric | Sumitomo Electric | sumitomo
+Mitsumi | Mitsumi | 
+
+## i20r6
+text: Name a gadget that smartphones have mostly replaced
+note: A kind of device, like a pager
+hint: Count a kind of device whose function the smartphone took over: pager, MP3 player, PDA, digital camera, GPS navigator, calculator, alarm clock, voice recorder. A brand and its device type (iPod and MP3 player, Kindle and e-reader) are one answer. The smartphone itself, tablets and devices that smartphones have not replaced do not count. Russian and English names count the same.
+strip: gadget, device, replaced by smartphone, the, a
+reject: phone, smartphone, tablet, gadget, device
+why: phone = the smartphone is the replacement itself; name the displaced gadget
+why: smartphone = the smartphone is the replacement itself; name the displaced gadget
+why: iphone = the smartphone is the replacement itself; name the displaced gadget
+why: tablet = tablets are not displaced by smartphones
+why: gadget = name a specific type of device
+why: device = name a specific type of device
+golden: the pocket camcorder line of Pure Digital Technologies: Cisco bought the company on 21 May 2009 for 590 million dollars in stock and closed the line on 12 April 2011
+Пейджер | Pager | beeper, pagers
+MP3-плеер | MP3 player | mp3, mp3 players, portable media player
+КПК | PDA | personal digital assistant, palm pilot, pocket pc
+Цифровой фотоаппарат | Digital camera | point-and-shoot, point and shoot, compact camera, camera
+Видеокамера | Camcorder | video camera, handycam
+GPS-навигатор | GPS navigator | gps, satnav, garmin, tomtom, gps device
+Калькулятор | Calculator | pocket calculator
+Будильник | Alarm clock | alarm
+Фонарик | Flashlight | torch
+Диктофон | Voice recorder | dictaphone
+Портативная консоль | Handheld game console | psp, game boy, nintendo ds, handheld console
+Walkman | Walkman | cassette player, portable cassette player
+CD-плеер | CD player | discman, portable cd player
+Компас | Compass | 
+Наручные часы | Wristwatch | watch, watches
+Радиоприёмник | Radio | portable radio, transistor radio
+Стационарный телефон | Landline phone | landline, home phone
+Кнопочный телефон | Feature phone | dumb phone, flip phone, nokia, button phone
+Сканер | Scanner | portable scanner
+Факс | Fax machine | fax
+Автоответчик | Answering machine | 
+Тамагочи | Tamagotchi | digital pet, virtual pet
+BlackBerry | BlackBerry | black berry
+Нетбук | Netbook | 
+Портативный DVD-плеер | Portable DVD player | dvd player
+MiniDisc | MiniDisc | mini disc, minidisc player
+Polaroid | Polaroid | instant camera
+Электронный переводчик | Electronic translator | electronic dictionary
+Электронная книга | E-reader | kindle, ereader, e-book reader
+Электронный органайзер | Electronic organizer | organizer, personal organizer, filofax
+Zune | Zune | microsoft zune
+Flip Video | Flip Video | flip, flip mino, flip camera, flip camcorder, pure digital
+Карманное ТВ | Pocket TV | portable tv, handheld tv
+Радар-детектор | Radar detector | speed trap detector, anti-radar
+Bluetooth-гарнитура | Bluetooth headset | headset
+Пульт ДУ | Remote control | universal remote
+Бумажная карта | Paper map | road atlas, map
+Записная книжка | Address book | notepad, phone book
+Видеомагнитофон | VCR | video cassette recorder, videocassette recorder, vhs player
+Шагомер | Pedometer | 
+Таймер | Timer | stopwatch
+Таксофон | Payphone | phone card, pay phone, phone booth
+Портативная рация | Walkie-talkie | walkie talkie, two-way radio
+Лазерная указка | Laser pointer | pointer
+Дальномер | Rangefinder | range finder
+Светомер | Light meter | exposure meter
+Цифровые часы | Digital watch | casio watch
+Калькулятор-часы | Calculator watch | 
+
+## i20r7
+text: Name a video game cheat code
+note: A real code, like IDDQD
+hint: Count real cheat codes, console commands and button sequences that exist in games: IDDQD, Konami Code, HESOYAM, Motherlode, Power Overwhelming. A code and its Russian spelling or its button sequence count as one answer. General words (cheat, code), external cheat tools (Cheat Engine, aimbot) and invented combinations do not count. Russian and English names count the same.
+strip: cheat, cheat code, code, cheats, the, a
+reject: cheats, cheat, code
+why: cheats = a specific code is needed
+why: cheat = a specific code is needed
+why: code = a specific code is needed
+why: aimbot = a cheating program, not an in-game cheat code
+why: wallhack = a cheating program, not an in-game cheat code
+why: cheat engine = an external tool, not an in-game cheat code
+golden: in the game The Incredibles, typing this sequence on the cheats keyboard restores 25 percent health with unlimited uses; it is a variant of the Konami Code, created by Kazuhisa Hashimoto for the NES port of Gradius
+IDDQD | IDDQD | iddqd doom, doom god mode
+Konami Code | Konami Code | konami, up up down down, 30 lives, contra code
+HESOYAM | HESOYAM | hesoyam gta, gta sa hesoyam
+IDKFA | IDKFA | idkfa doom
+Motherlode | Motherlode | motherlode sims, mother lode
+Rosebud | Rosebud | rosebud sims
+Power Overwhelming | Power Overwhelming | power overwhelming starcraft
+Show Me the Money | Show Me the Money | show me the money starcraft
+Black Sheep Wall | Black Sheep Wall | black sheep wall starcraft
+Operation CWAL | Operation CWAL | cwal
+Whosyourdaddy | Whosyourdaddy | whos your daddy, who's your daddy
+Iseedeadpeople | Iseedeadpeople | i see dead people
+There is no cow level | There is no cow level | no cow level, cow level
+Greedisgood | Greedisgood | greed is good
+Noclip | noclip | no clip, idclip
+God mode | God mode | god, godmode
+Impulse 101 | Impulse 101 | half-life impulse 101
+sv_cheats 1 | sv_cheats 1 | sv_cheats, sv cheats
+tgm | tgm | tgm skyrim, toggle god mode
+tcl | tcl | toggle collision
+player.additem | player.additem | additem, player additem
+Rock On | Rock On | rock on aoe
+Coinage | Coinage | coinage aoe
+Big Daddy | Big Daddy | big daddy aoe
+Aegis | Aegis | aegis aoe
+ABACABB | ABACABB | abacabb mortal kombat, mortal kombat blood code
+Level Select | Level Select | sonic level select
+ASPIRINE | ASPIRINE | aspirine gta
+PANZER | PANZER | gta panzer
+PRECIOUSPROTECTION | PRECIOUSPROTECTION | precious protection
+BIGBANG | BIGBANG | big bang gta
+THUGSTOOLS | THUGSTOOLS | thugs tools
+PROFESSIONALTOOLS | PROFESSIONALTOOLS | professional tools
+NUTTERTOOLS | NUTTERTOOLS | nutter tools
+LEAVEMEALONE | LEAVEMEALONE | leave me alone
+UUDDLRLRBAS | UUDDLRLRBAS | incredibles cheat, the incredibles cheat, uudd lrlr bas
+IDSPISPOPD | IDSPISPOPD | idspispopd doom, noclip doom
+IDDT | IDDT | doom map cheat
+IDCLEV | IDCLEV | idclev doom, level warp doom

@@ -1,0 +1,469 @@
+# English layer for content/it/days/day30.json (written by scripts/it/gen_it_day30.py; format: see content/en/day0_en.txt).
+
+## i30r1
+text: Name a famous programmers' holy war
+note: A long-running debate, like tabs vs spaces
+hint: Count eternal programmer and IT debates of the form A versus B: tabs vs spaces, Vim vs Emacs, Windows vs Linux, iOS vs Android, static vs dynamic typing and rare ones (big endian vs little endian, CRLF vs LF). A debate in either order (Vim vs Emacs and Emacs vs Vim) is one answer. Version comparisons, methodologies and debates outside IT do not count. Russian and English names count the same.
+strip: holy war, debate, flame war, versus, vs, the
+reject: pizza with pineapple
+why: cats vs dogs = this is not a programming debate
+why: coke vs pepsi = this is not a programming debate
+why: coffee vs tea = this is not a programming debate
+why: pizza with pineapple = this is not a programming debate
+why: windows 10 vs windows 11 = a version comparison, not a holy war
+why: agile = a methodology, not a holy war
+golden: the terms big-endian and little-endian were introduced by Danny Cohen in a 1980 Internet Experiment Note, borrowed from Jonathan Swift's Gulliver's Travels
+Tabs vs spaces | Tabs vs spaces | tabs or spaces, tabs versus spaces
+Vim vs Emacs | Vim vs Emacs | vim or emacs, emacs vs vim, vi vs emacs
+Windows vs Linux | Windows vs Linux | linux vs windows, windows or linux
+iOS vs Android | iOS vs Android | android vs ios, iphone vs android
+Mac vs PC | Mac vs PC | pc vs mac
+Static vs dynamic typing | Static vs dynamic typing | static vs dynamic, dynamic vs static typing
+Python vs JavaScript | Python vs JavaScript | python vs js
+Java vs C# | Java vs C# | c# vs java
+Intel vs AMD | Intel vs AMD | amd vs intel
+Nvidia vs AMD | Nvidia vs AMD | amd vs nvidia
+Light vs dark theme | Light vs dark theme | light or dark theme, dark vs light
+Camel case vs snake case | Camel case vs snake case | camelcase vs snakecase, camel vs snake
+Python 2 vs 3 | Python 2 vs 3 | python2 vs python3, python 2 vs python 3
+Git vs SVN | Git vs SVN | svn vs git
+Merge vs rebase | Merge vs rebase | rebase vs merge
+Monolith vs microservices | Monolith vs microservices | microservices vs monolith
+SQL vs NoSQL | SQL vs NoSQL | nosql vs sql
+React vs Angular | React vs Angular | angular vs react
+Chrome vs Firefox | Chrome vs Firefox | firefox vs chrome
+PlayStation vs Xbox | PlayStation vs Xbox | xbox vs playstation, ps vs xbox
+Open source vs proprietary | Open source vs proprietary | free vs proprietary software
+Mouse vs keyboard | Mouse vs keyboard | keyboard vs mouse
+IDE vs text editor | IDE vs text editor | ide vs editor
+OOP vs functional programming | OOP vs functional programming | oop vs fp
+Semicolons in JavaScript | Semicolons in JavaScript | semicolons in js, semicolons or no semicolons
+Brace style | Brace style | brace placement, k&r vs allman, allman vs k&r
+GNOME vs KDE | GNOME vs KDE | kde vs gnome
+systemd vs init | systemd vs init | systemd vs sysvinit
+Arch vs Ubuntu | Arch vs Ubuntu | ubuntu vs arch
+Debian vs Ubuntu | Debian vs Ubuntu | ubuntu vs debian
+Linux vs BSD | Linux vs BSD | bsd vs linux
+x86 vs ARM | x86 vs ARM | arm vs x86
+RISC vs CISC | RISC vs CISC | cisc vs risc
+Rust vs C++ | Rust vs C++ | c++ vs rust
+Go vs Rust | Go vs Rust | rust vs go
+Zero-based vs one-based indexing | Zero-based vs one-based indexing | 0 vs 1 indexing, 0-based vs 1-based
+Mono repo vs poly repo | Monorepo vs polyrepo | mono repo vs poly repo
+REST vs GraphQL | REST vs GraphQL | graphql vs rest
+Vim vs Nano | Vim vs Nano | nano vs vim
+Vim vs VS Code | Vim vs VS Code | vscode vs vim
+CRLF vs LF | CRLF vs LF | lf vs crlf, line endings
+Spaces: 2 vs 4 | 2 vs 4 spaces | 2 or 4 spaces
+Trunk-based development vs Git Flow | Trunk-based development vs Git Flow | trunk based vs gitflow
+Goto considered harmful | Goto considered harmful | goto harmful, use of goto
+Null vs Option | Null vs Option | null or option
+Exceptions vs error codes | Exceptions vs error codes | exceptions or error codes
+Comma-first style | Comma-first style | comma first
+Big endian vs little endian | Big endian vs little endian | big-endian vs little-endian, little endian vs big endian, endianness, big endian
+Hungarian notation | Hungarian notation | 
+Emacs vs Sublime | Emacs vs Sublime | 
+Vi vs Vim | Vi vs Vim | vi vs vim
+Tcsh vs bash | Tcsh vs bash | csh vs bash
+Fortran vs C | Fortran vs C | 
+Pascal vs C | Pascal vs C | 
+
+## i30r2
+text: Name a website or online service that has shut down
+note: Any country; Google products do not count
+hint: Count closed websites and online services of any country, except Google products: Vine, MySpace, GeoCities, Napster, ICQ, Yahoo Answers, Skype and rare ones (Stage6, Joost, Seesmic). A service under its full and short name (AOL Instant Messenger and AIM) is one answer. Services still running and Google products (Google Reader, Google+, Stadia) do not count. Russian and English names count the same.
+strip: site, website, service, closed, shut down, the
+reject: google+
+why: google reader = this is a Google product, which the prompt excludes
+why: google+ = this is a Google product, which the prompt excludes
+why: stadia = this is a Google product, which the prompt excludes
+why: youtube = the service is running, not closed
+why: facebook = the service is running, not closed
+why: netflix = the service is running, not closed
+golden: Stage6 was a video-sharing site by DivX, Inc.; it was shut down on 29 February 2008
+Vine | Vine | 
+MySpace | MySpace | my space
+GeoCities | GeoCities | 
+Napster | Napster | 
+ICQ | ICQ | icq messenger
+Yahoo Answers | Yahoo Answers | 
+AOL Instant Messenger | AOL Instant Messenger | aim, aol messenger, aol im
+MSN Messenger | MSN Messenger | windows live messenger, msn, live messenger
+Skype | Skype | 
+Friendster | Friendster | 
+Digg | Digg | 
+Periscope | Periscope | 
+Megaupload | Megaupload | 
+Kazaa | Kazaa | 
+LimeWire | LimeWire | 
+Bebo | Bebo | 
+Grooveshark | Grooveshark | 
+Yahoo Messenger | Yahoo Messenger | yahoo mess
+Yahoo Groups | Yahoo Groups | yahoo group
+Altavista | AltaVista | alta vista
+Ask Jeeves | Ask Jeeves | jeeves
+Excite | Excite | 
+Quibi | Quibi | 
+Mixer | Mixer | mixer microsoft
+Meerkat | Meerkat | 
+Path | Path | path social
+Posterous | Posterous | 
+Pownce | Pownce | 
+Hi5 | Hi5 | 
+Xanga | Xanga | 
+Fotolog | Fotolog | 
+Friends Reunited | Friends Reunited | 
+Webshots | Webshots | 
+Rdio | Rdio | 
+Zune | Zune | 
+Houseparty | Houseparty | 
+Yik Yak | Yik Yak | 
+Lycos Europe | Lycos Europe | lycos
+Netscape | Netscape | netscape navigator
+RealPlayer | RealPlayer | 
+Windows Live Spaces | Windows Live Spaces | live spaces
+Encarta | Encarta | microsoft encarta
+Mail.ru Agent | Mail.ru Agent | mail.ru agent, agent mail.ru
+Мой Мир | Moi Mir | my world mail.ru
+Яндекс Народ | Yandex Narod | narod.ru, narod
+LiveInternet | LiveInternet | liveinternet.ru
+Рамблер Топ100 | Rambler Top100 | rambler top 100, top100
+Delicious | Delicious | del.icio.us, delicious bookmarks
+Magnolia | Ma.gnolia | magnolia
+Jaiku | Jaiku | 
+Stage6 | Stage6 | stage 6, divx stage6, divx stage 6, stage six
+Seesmic | Seesmic | 
+Joost | Joost | joost tv
+Veoh | Veoh | 
+MobileMe | MobileMe | mobile me
+Ping | Ping | apple ping
+Songbird | Songbird | 
+
+## i30r3
+text: Name a tool or library for building with LLMs
+note: Frameworks, inference engines or vector databases, like LangChain
+hint: Count tools and libraries for working with LLMs: frameworks (LangChain, LlamaIndex), inference engines (Ollama, llama.cpp, vLLM), vector databases (FAISS, Pinecone, Chroma), fine-tuning tools (PEFT, Unsloth) and rare ones (GGML, Outlines, SGLang). A tool under its full and short name (Hugging Face Transformers and Transformers) is one answer. The models themselves (GPT-4, Claude), finished chat products (ChatGPT) and general frameworks (PyTorch) do not count. Russian and English names count the same.
+strip: tool, library, llm, framework, the
+why: chatgpt = ChatGPT is a finished chat product, not a tool or library for working with LLMs
+why: claude = Claude is a model, not a library
+why: pytorch = PyTorch is a general deep learning framework, not an LLM-specific tool
+why: excel = Excel is not an LLM tool
+why: gpt 4 = GPT-4 is a model, not a tool or library
+why: midjourney = Midjourney is an image generator, not an LLM tool
+golden: GGML is a general-purpose tensor library alongside which llama.cpp was co-developed
+LangChain | LangChain | lang chain
+Hugging Face Transformers | Hugging Face Transformers | transformers, hugging face, huggingface transformers, huggingface
+LlamaIndex | LlamaIndex | llama index, gpt index
+Ollama | Ollama | 
+llama.cpp | llama.cpp | llamacpp, llama cpp
+vLLM | vLLM | 
+OpenAI API | OpenAI API | openai sdk, openai python, openai
+FAISS | FAISS | faiss facebook
+Pinecone | Pinecone | 
+Chroma | Chroma | chromadb, chroma db
+LM Studio | LM Studio | lmstudio
+Haystack | Haystack | haystack deepset
+DSPy | DSPy | 
+AutoGPT | AutoGPT | auto-gpt, auto gpt
+LangGraph | LangGraph | lang graph
+CrewAI | CrewAI | crew ai
+AutoGen | AutoGen | microsoft autogen
+Semantic Kernel | Semantic Kernel | 
+Weaviate | Weaviate | 
+Qdrant | Qdrant | 
+Milvus | Milvus | 
+pgvector | pgvector | pg vector
+Gradio | Gradio | 
+LiteLLM | LiteLLM | lite llm
+GPT4All | GPT4All | gpt 4 all
+Text Generation Inference | Text Generation Inference | tgi
+text-generation-webui | text-generation-webui | oobabooga
+Flowise | Flowise | 
+Dify | Dify | 
+Langfuse | Langfuse | 
+LangSmith | LangSmith | 
+Unsloth | Unsloth | 
+PEFT | PEFT | 
+TRL | TRL | transformer reinforcement learning
+Axolotl | Axolotl | 
+DeepSpeed | DeepSpeed | deep speed
+Guidance | Guidance | guidance microsoft
+Outlines | Outlines | 
+Instructor | Instructor | instructor python
+Ragas | Ragas | 
+TensorRT-LLM | TensorRT-LLM | tensorrt llm
+SGLang | SGLang | sg lang
+MLC LLM | MLC LLM | mlc-llm
+ExLlama | ExLlama | exllamav2
+Mirascope | Mirascope | 
+Marvin | Marvin | marvin ai
+Lance | LanceDB | lance
+Vespa | Vespa | 
+Rasa | Rasa | 
+spaCy | spaCy | spacy llm
+Cohere API | Cohere API | cohere
+Anthropic SDK | Anthropic SDK | anthropic api, anthropic
+GGML | GGML | ggml tensor library
+Candle | Candle | candle huggingface
+Llamafile | Llamafile | llama file
+Jan | Jan | jan ai, jan.ai
+KoboldCpp | KoboldCpp | kobold cpp, kobold
+Open WebUI | Open WebUI | openwebui, ollama webui
+
+## i30r4
+text: Name a clustering algorithm
+note: Like k-means
+hint: Count clustering algorithms: k-means, DBSCAN, hierarchical, Gaussian mixture, Mean shift, OPTICS, spectral, HDBSCAN and rare ones (Chinese whispers, CLARANS, SLINK). An algorithm under its full and short name (Gaussian mixture model and GMM) is one answer. Classifiers (kNN, SVM), dimensionality reduction (PCA, t-SNE) and regression do not count. Russian and English names count the same.
+strip: algorithm, clustering, method, the
+why: pca = PCA is dimensionality reduction, not clustering
+why: knn = kNN is a classifier, not a clustering algorithm
+why: svm = SVM is a classifier, not a clustering algorithm
+why: linear regression = regression is not clustering
+why: random forest = random forest is a classifier, not a clustering algorithm
+why: t sne = t-SNE is visualization and dimensionality reduction, not clustering
+golden: Chinese whispers is a clustering algorithm designed by Chris Biemann and Sven Teresniak in 2005
+K-means | K-means | k means, kmeans, k-means++, kmeans++
+DBSCAN | DBSCAN | db scan
+Hierarchical clustering | Hierarchical clustering | agglomerative clustering, hierarchical, agglomerative
+Gaussian mixture model | Gaussian mixture model | gmm, em, expectation maximization, expectation-maximization
+Mean shift | Mean shift | mean-shift, meanshift
+OPTICS | OPTICS | 
+Spectral clustering | Spectral clustering | 
+Affinity propagation | Affinity propagation | 
+HDBSCAN | HDBSCAN | 
+BIRCH | BIRCH | 
+K-medoids | K-medoids | k medoids, pam, partitioning around medoids
+Fuzzy c-means | Fuzzy c-means | fcm, c-means, fuzzy c means
+Mini-batch k-means | Mini-batch k-means | minibatch kmeans
+Ward's method | Ward's method | ward, ward linkage, ward method
+Divisive clustering | Divisive clustering | diana
+Bisecting k-means | Bisecting k-means | bisecting kmeans
+K-modes | K-modes | k modes
+K-prototypes | K-prototypes | k prototypes
+CLARA | CLARA | 
+CLARANS | CLARANS | 
+CURE | CURE | 
+ROCK | ROCK | 
+CHAMELEON | CHAMELEON | chameleon
+STING | STING | 
+CLIQUE | CLIQUE | 
+DENCLUE | DENCLUE | 
+Self-organizing map | Self-organizing map | som, kohonen map
+Louvain method | Louvain method | louvain
+Leiden algorithm | Leiden algorithm | leiden
+Markov clustering | Markov clustering | mcl
+X-means | X-means | x means
+G-means | G-means | g means
+Canopy clustering | Canopy clustering | canopy
+COBWEB | COBWEB | 
+Subspace clustering | Subspace clustering | 
+Single linkage | Single linkage | single-linkage
+Complete linkage | Complete linkage | complete-linkage
+Average linkage | Average linkage | upgma
+Consensus clustering | Consensus clustering | ensemble clustering
+Kernel k-means | Kernel k-means | kernel kmeans
+Agglomerative nesting | Agglomerative nesting | agnes
+Chinese whispers | Chinese whispers | chinese whispers algorithm
+Nearest-neighbor chain algorithm | Nearest-neighbor chain algorithm | nn chain, nearest neighbor chain
+SLINK | SLINK | 
+Minimum spanning tree clustering | Minimum spanning tree clustering | mst clustering
+Correlation clustering | Correlation clustering | 
+Information bottleneck | Information bottleneck | information bottleneck method
+Biclustering | Biclustering | co-clustering
+Dirichlet process mixture | Dirichlet process mixture | dp mixture, dpmm
+
+## i30r5
+text: Name a Vim command
+note: Like :wq; normal-mode keys count
+hint: Count Vim commands: colon commands (:wq, :q, :w, :set number, :help) and normal-mode keys (i, dd, yy, p, u, x, gg, G, /) and rare ones (:help uganda, ga, gUU). A command with and without the colon (:wq and wq) is one answer. Commands of other editors (nano, Emacs) and the shell (sudo) do not count. Russian and English names count the same.
+strip: command, vim, key, the
+why: ctrl+c = a copy command in ordinary editors, not Vim
+why: ctrl+s = in Vim Ctrl+S freezes the terminal, it does not save
+why: nano = nano is another editor, not a Vim command
+why: sudo = sudo is a shell command, not a Vim command
+why: alt+f4 = a Windows window close, not a Vim command
+why: emacs = another editor, not a Vim command
+golden: the Vim license includes charityware clauses encouraging users who enjoy Vim to donate to children in Uganda; the :help uganda command shows that text
+:wq | :wq | wq, :wq!, write quit, save and quit
+:q | :q | q, :q!, quit, :quit, :qa!, qa, quit without saving
+:w | :w | write, :write, :w!, save
+i | i | insert, insert mode
+dd | dd | delete line, delete a line
+yy | yy | yank line, yank
+p | p | paste, put
+u | u | undo
+Esc | Esc | escape, normal mode
+x | x | delete char, delete character
+o | o | open line
+gg | gg | go to top, top of file
+G | G | go to bottom, end of file
+/pattern | /pattern | search, find, slash
+v | v | visual, visual mode
+:set number | :set number | set number, :set nu, set nu, line numbers
+:%s | :%s/old/new/g | :%s, :s, substitute, search and replace
+ZZ | ZZ | save and exit
+dw | dw | delete word
+cw | cw | change word
+ciw | ciw | change inner word
+yiw | yiw | yank inner word
+diw | diw | delete inner word
+ci" | ci" | change inside quotes, ci quotes
+dap | dap | delete a paragraph, delete paragraph
+:help | :help | help
+:e | :e | edit, :edit, e
+:sp | :sp | split, :split
+:vsp | :vsp | vsplit, :vsplit
+Ctrl+w | Ctrl+w | ctrl w, ctrl-w, window commands
+Ctrl+r | Ctrl+r | ctrl r, redo
+Ctrl+v | Ctrl+v | ctrl v, visual block
+Ctrl+f | Ctrl+f | ctrl f, page down
+Ctrl+b | Ctrl+b | ctrl b, page up
+a | a | append
+. (dot command) | . (dot command) | repeat
+0 | 0 | beginning of line
+b | b | back word, previous word
+h | h | left
+j | j | down
+k | k | up
+l | l | right
+:!cmd | :!cmd | shell command
+:r | :r | read, :read
+:set paste | :set paste | set paste, paste mode
+:noh | :noh | nohlsearch, :nohlsearch
+:set hlsearch | :set hlsearch | set hlsearch
+:tabnew | :tabnew | tabnew
+:ls | :ls | list buffers, :buffers, buffers
+:bn | :bn | bnext, :bnext
+:cq | :cq | cq, quit with error
+:help uganda | :help uganda | help uganda, uganda, :h uganda, iccf, :help iccf
+:help 42 | :help 42 | help 42, :h 42
+:smile | :smile | smile
+:help holy-grail | :help holy-grail | holy grail, help holy-grail
+ga | ga | show ascii
+gUU | gUU | uppercase line
+
+## i30r6
+text: Name a video game store or launcher
+note: Like Steam; any platform
+hint: Count video game stores and launchers on any platform: Steam, Epic Games Store, GOG, Origin, Ubisoft Connect, Battle.net, itch.io, Humble Store, PlayStation Store and closed or rare ones (Impulse, Desura, Direct2Drive). A store under its old and new name (Uplay and Ubisoft Connect are one answer; Origin and EA app are separate answers). General stores (Amazon), streaming (Twitch) and games do not count. Russian and English names count the same.
+strip: store, launcher, platform, shop, the
+why: twitch = Twitch is a streaming service, not a game store
+why: youtube = YouTube is a video platform, not a game store
+why: amazon = Amazon is a general store, not a video game store or launcher
+why: minecraft = Minecraft is a game, not a store or launcher
+why: pirate bay = a torrent tracker, not a store or launcher
+why: ebay = eBay is a general marketplace, not a video game store
+golden: Impulse was a digital distribution platform by Stardock, bought by GameStop in March 2011; the client was discontinued in April 2014
+Steam | Steam | valve steam
+Epic Games Store | Epic Games Store | epic games, epic, egs, epic store, epic launcher
+GOG | GOG | gog.com, good old games, gog galaxy
+Origin | Origin | ea origin
+EA app | EA app | ea desktop
+Ubisoft Connect | Ubisoft Connect | uplay, ubisoft uplay, ubisoft launcher, ubisoft
+Battle.net | Battle.net | battlenet, battle net
+Xbox app | Xbox app | xbox store, microsoft store, xbox game pass, xbox pc, xbox
+PlayStation Store | PlayStation Store | ps store, psn store, playstation network, psn
+Nintendo eShop | Nintendo eShop | eshop
+itch.io | itch.io | itch, itchio
+Humble Store | Humble Store | humble bundle, humble
+App Store | App Store | apple app store
+Google Play | Google Play | play market, google play games, google play store
+Amazon Games | Amazon Games | amazon gaming
+Rockstar Games Launcher | Rockstar Games Launcher | rockstar launcher
+Bethesda Launcher | Bethesda Launcher | bethesda.net
+Green Man Gaming | Green Man Gaming | gmg
+Fanatical | Fanatical | bundle stars
+GamersGate | GamersGate | 
+Desura | Desura | 
+Games for Windows Live | Games for Windows Live | gfwl
+GameJolt | Game Jolt | gamejolt
+VK Play | VK Play | vkplay
+Wargaming Game Center | Wargaming Game Center | wgc
+Playkey | Playkey | 
+Lutris | Lutris | 
+Heroic Games Launcher | Heroic Games Launcher | heroic
+Playnite | Playnite | 
+Discord Store | Discord Store | discord game store
+Kartridge | Kartridge | 
+Zoom Platform | Zoom Platform | 
+Direct2Drive | Direct2Drive | d2d
+GameFly | GameFly | 
+GamesPlanet | GamesPlanet | 
+Stardock Central | Stardock Central | stardock
+Impulse | Impulse | impulse stardock, stardock impulse, gamestop impulse
+Nuuvem | Nuuvem | 
+Sega Channel | Sega Channel | 
+Meta Quest Store | Meta Quest Store | oculus store, quest store, oculus
+Indiegala | IndieGala | indie gala
+Nvidia GeForce Now | Nvidia GeForce Now | geforce now, gfn
+Newegg Games | Newegg Games | newegg
+
+## i30r7
+text: Name an emulator or virtual machine software
+note: Like VirtualBox or DOSBox
+hint: Count emulators and virtualization programs: VirtualBox, VMware, QEMU, Hyper-V, DOSBox, BlueStacks, MAME, Dolphin, PCSX2, RetroArch and rare ones (Hercules, SIMH, PCem). A program under its full and short name (VMware Workstation and VMware) is one answer. Containers (Docker), compatibility layers (Wine) and language virtual machines (JVM) do not count. Russian and English names count the same.
+strip: emulator, virtual machine, program, the
+why: docker = Docker is containers, not virtual machines or emulators
+why: wine = Wine is a compatibility layer, not an emulator (Wine Is Not an Emulator)
+why: jvm = the JVM is a language virtual machine, not a system virtualization or emulation program
+why: kubernetes = Kubernetes is a container orchestrator, not virtual machines
+why: steam = Steam is a game store, not an emulator
+why: photoshop = Photoshop is not an emulator
+golden: Hercules is an IBM mainframe emulator whose development started in 1999 by Roger Bowler
+VirtualBox | VirtualBox | virtual box, oracle virtualbox, vbox
+VMware | VMware | vmware workstation, vmware player, vmware fusion, esxi
+QEMU | QEMU | qemu kvm
+Hyper-V | Hyper-V | hyper v, microsoft hyper-v
+DOSBox | DOSBox | dos box, dosbox-x, dosbox staging
+BlueStacks | BlueStacks | blue stacks
+Parallels | Parallels | parallels desktop
+KVM | KVM | 
+MAME | MAME | 
+Dolphin | Dolphin | dolphin emulator
+PCSX2 | PCSX2 | pcsx 2
+RetroArch | RetroArch | 
+Proxmox | Proxmox | proxmox ve
+Xen | Xen | 
+Bochs | Bochs | 
+PPSSPP | PPSSPP | 
+RPCS3 | RPCS3 | 
+Yuzu | Yuzu | 
+Citra | Citra | 
+Ryujinx | Ryujinx | 
+Cemu | Cemu | 
+Genymotion | Genymotion | 
+Android Emulator | Android Emulator | android studio emulator, avd, android virtual device
+Nox Player | Nox Player | nox, nox app player
+LDPlayer | LDPlayer | 
+UTM | UTM | 
+ZSNES | ZSNES | 
+Snes9x | Snes9x | 
+Nestopia | Nestopia | 
+FCEUX | FCEUX | 
+Mesen | Mesen | 
+Project64 | Project64 | project 64
+DeSmuME | DeSmuME | 
+melonDS | melonDS | 
+Kega Fusion | Kega Fusion | kega
+Gens | Gens | 
+Stella | Stella | 
+Mednafen | Mednafen | 
+higan | higan | bsnes
+VICE | VICE | vice c64, vice emulator
+Xenia | Xenia | 
+OpenEmu | OpenEmu | 
+Basilisk II | Basilisk II | basilisk
+Mini vMac | Mini vMac | mini vmac
+SIMH | SIMH | 
+Fuse | Fuse | fuse zx spectrum
+Hercules | Hercules | hercules emulator, hercules s/390
+PCem | PCem | 
+86Box | 86Box | 86 box
+Hatari | Hatari | 
+WinUAE | WinUAE | winuae amiga, uae, fs-uae
+Windows Virtual PC | Windows Virtual PC | virtual pc, microsoft virtual pc
+Bhyve | bhyve | 
+Firecracker | Firecracker | 
+Multipass | Multipass | 
+Lima | Lima | 
+Ares | ares | 

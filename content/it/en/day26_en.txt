@@ -1,0 +1,701 @@
+# English layer for content/it/days/day26.json (written by scripts/it/gen_it_day26.py; format: see content/en/day0_en.txt).
+
+## i26r1
+text: Name a NumPy function
+note: Like np.array or np.mean
+hint: Count NumPy functions: array creation (array, zeros, arange), math (sqrt, exp, sin), statistics (mean, std, median), linear algebra (linalg.inv, dot, matmul), random numbers (random.rand, random.seed), sorting, shape and joining, input and output. With or without the np. or numpy. prefix it is one answer. Functions of submodules (np.linalg.inv, np.random.seed) count too; the bare module random counts as the answer random. Other libraries (pandas, SciPy), built-in Python functions (len, range) and the ndarray class do not count. Russian and English names count the same.
+strip: function, numpy, np, the
+reject: function
+why: pandas = a separate library, not a NumPy function
+why: scipy = a separate library, not a NumPy function
+why: matplotlib = a separate library, not a NumPy function
+why: ndarray = the array class, not a function
+why: tensor = a concept from other libraries, not a NumPy function
+why: list = a built-in Python type, not a NumPy function
+why: len = a built-in Python function, not NumPy
+why: range = a built-in Python function, not NumPy
+why: numpy = a specific function is needed, not the library name
+why: function = name a specific function
+golden: the Hann window function is named after the Austrian meteorologist Julius von Hann
+array | array | np.array, numpy.array, array()
+mean | mean | np.mean, numpy.mean, mean()
+zeros | zeros | np.zeros, numpy.zeros, zeros()
+arange | arange | a range, np.arange, numpy.arange, arange()
+reshape | reshape | np.reshape, numpy.reshape, reshape()
+sum | sum | np.sum, numpy.sum, sum()
+dot | dot | np.dot, numpy.dot, dot()
+linspace | linspace | np.linspace, numpy.linspace, linspace()
+ones | ones | np.ones, numpy.ones, ones()
+random | random | random.rand, np.random.rand, rand, np.random, numpy.random, random()
+matmul | matmul | np.matmul, numpy.matmul, matmul()
+max | max | np.max, numpy.max, max()
+min | min | np.min, numpy.min, min()
+std | std | np.std, numpy.std, std()
+sqrt | sqrt | np.sqrt, numpy.sqrt, sqrt()
+exp | exp | np.exp, numpy.exp, exp()
+log | log | np.log, numpy.log, log()
+where | where | np.where, numpy.where, where()
+unique | unique | np.unique, numpy.unique, unique()
+concatenate | concatenate | np.concatenate, numpy.concatenate, concatenate()
+transpose | transpose | np.transpose, numpy.transpose, transpose()
+argmax | argmax | np.argmax, numpy.argmax, argmax()
+argmin | argmin | np.argmin, numpy.argmin, argmin()
+sort | sort | np.sort, numpy.sort, sort()
+argsort | argsort | np.argsort, numpy.argsort, argsort()
+eye | eye | np.eye, numpy.eye, eye()
+identity | identity | np.identity, numpy.identity, identity()
+full | full | np.full, numpy.full, full()
+empty | empty | np.empty, numpy.empty, empty()
+copy | copy | np.copy, numpy.copy, copy()
+flatten | flatten | np.flatten, numpy.flatten, flatten()
+ravel | ravel | np.ravel, numpy.ravel, ravel()
+squeeze | squeeze | np.squeeze, numpy.squeeze, squeeze()
+expand_dims | expand_dims | expand dims, expanddims, np.expand_dims, numpy.expand_dims, expand_dims()
+stack | stack | np.stack, numpy.stack, stack()
+vstack | vstack | v stack, np.vstack, numpy.vstack, vstack()
+hstack | hstack | h stack, np.hstack, numpy.hstack, hstack()
+median | median | np.median, numpy.median, median()
+var | var | variance, np.var, numpy.var, var()
+cumsum | cumsum | cum sum, np.cumsum, numpy.cumsum, cumsum()
+cumprod | cumprod | cum prod, np.cumprod, numpy.cumprod, cumprod()
+prod | prod | np.prod, numpy.prod, prod()
+diff | diff | np.diff, numpy.diff, diff()
+clip | clip | np.clip, numpy.clip, clip()
+abs | abs | absolute, np.abs, numpy.abs, abs()
+round | round | np.round, numpy.round, round()
+floor | floor | np.floor, numpy.floor, floor()
+ceil | ceil | ceiling, np.ceil, numpy.ceil, ceil()
+sin | sin | np.sin, numpy.sin, sin()
+cos | cos | np.cos, numpy.cos, cos()
+tan | tan | np.tan, numpy.tan, tan()
+arctan2 | arctan2 | arctan 2, np.arctan2, numpy.arctan2, arctan2()
+pi | pi | np.pi, numpy.pi, pi()
+isnan | isnan | is nan, np.isnan, numpy.isnan, isnan()
+nan_to_num | nan_to_num | nan to num, np.nan_to_num, numpy.nan_to_num, nan_to_num()
+allclose | allclose | all close, np.allclose, numpy.allclose, allclose()
+isclose | isclose | is close, np.isclose, numpy.isclose, isclose()
+array_equal | array_equal | array equal, np.array_equal, numpy.array_equal, array_equal()
+any | any | np.any, numpy.any, any()
+all | all | np.all, numpy.all, all()
+meshgrid | meshgrid | mesh grid, np.meshgrid, numpy.meshgrid, meshgrid()
+tile | tile | np.tile, numpy.tile, tile()
+repeat | repeat | np.repeat, numpy.repeat, repeat()
+split | split | np.split, numpy.split, split()
+array_split | array_split | array split, np.array_split, numpy.array_split, array_split()
+percentile | percentile | np.percentile, numpy.percentile, percentile()
+quantile | quantile | np.quantile, numpy.quantile, quantile()
+histogram | histogram | np.histogram, numpy.histogram, histogram()
+bincount | bincount | bin count, np.bincount, numpy.bincount, bincount()
+corrcoef | corrcoef | corr coef, np.corrcoef, numpy.corrcoef, corrcoef()
+cov | cov | np.cov, numpy.cov, cov()
+convolve | convolve | np.convolve, numpy.convolve, convolve()
+einsum | einsum | np.einsum, numpy.einsum, einsum()
+tensordot | tensordot | tensor dot, np.tensordot, numpy.tensordot, tensordot()
+outer | outer | np.outer, numpy.outer, outer()
+cross | cross | np.cross, numpy.cross, cross()
+trace | trace | np.trace, numpy.trace, trace()
+diag | diag | np.diag, numpy.diag, diag()
+tril | tril | np.tril, numpy.tril, tril()
+triu | triu | np.triu, numpy.triu, triu()
+take | take | np.take, numpy.take, take()
+nonzero | nonzero | non zero, np.nonzero, numpy.nonzero, nonzero()
+argwhere | argwhere | arg where, np.argwhere, numpy.argwhere, argwhere()
+searchsorted | searchsorted | search sorted, np.searchsorted, numpy.searchsorted, searchsorted()
+polyfit | polyfit | poly fit, np.polyfit, numpy.polyfit, polyfit()
+polyval | polyval | poly val, np.polyval, numpy.polyval, polyval()
+interp | interp | np.interp, numpy.interp, interp()
+trapz | trapz | trapezoid, np.trapz, numpy.trapz, trapz()
+gradient | gradient | np.gradient, numpy.gradient, gradient()
+logspace | logspace | log space, np.logspace, numpy.logspace, logspace()
+zeros_like | zeros_like | zeros like, np.zeros_like, numpy.zeros_like, zeros_like()
+ones_like | ones_like | ones like, np.ones_like, numpy.ones_like, ones_like()
+full_like | full_like | full like, np.full_like, numpy.full_like, full_like()
+empty_like | empty_like | empty like, np.empty_like, numpy.empty_like, empty_like()
+loadtxt | loadtxt | load txt, np.loadtxt, numpy.loadtxt, loadtxt()
+genfromtxt | genfromtxt | gen from txt, np.genfromtxt, numpy.genfromtxt, genfromtxt()
+savetxt | savetxt | save txt, np.savetxt, numpy.savetxt, savetxt()
+load | load | np.load, numpy.load, load()
+save | save | np.save, numpy.save, save()
+vectorize | vectorize | np.vectorize, numpy.vectorize, vectorize()
+apply_along_axis | apply_along_axis | apply along axis, np.apply_along_axis, numpy.apply_along_axis, apply_along_axis()
+bitwise_and | bitwise_and | bitwise and, np.bitwise_and, numpy.bitwise_and, bitwise_and()
+left_shift | left_shift | left shift, np.left_shift, numpy.left_shift, left_shift()
+packbits | packbits | pack bits, np.packbits, numpy.packbits, packbits()
+unpackbits | unpackbits | unpack bits, np.unpackbits, numpy.unpackbits, unpackbits()
+fromfunction | fromfunction | from function, np.fromfunction, numpy.fromfunction, fromfunction()
+frombuffer | frombuffer | from buffer, np.frombuffer, numpy.frombuffer, frombuffer()
+nditer | nditer | nd iter, np.nditer, numpy.nditer, nditer()
+ndenumerate | ndenumerate | nd enumerate, np.ndenumerate, numpy.ndenumerate, ndenumerate()
+lexsort | lexsort | lex sort, np.lexsort, numpy.lexsort, lexsort()
+partition | partition | np.partition, numpy.partition, partition()
+ptp | ptp | peak to peak, np.ptp, numpy.ptp, ptp()
+nanmean | nanmean | nan mean, np.nanmean, numpy.nanmean, nanmean()
+nansum | nansum | nan sum, np.nansum, numpy.nansum, nansum()
+nanmax | nanmax | nan max, np.nanmax, numpy.nanmax, nanmax()
+average | average | np.average, numpy.average, average()
+hypot | hypot | hypotenuse, np.hypot, numpy.hypot, hypot()
+deg2rad | deg2rad | deg 2 rad, radians, np.deg2rad, numpy.deg2rad, deg2rad()
+rad2deg | rad2deg | rad 2 deg, degrees, np.rad2deg, numpy.rad2deg, rad2deg()
+sinc | sinc | np.sinc, numpy.sinc, sinc()
+i0 | i0 | bessel, np.i0, numpy.i0, i0()
+kaiser | kaiser | np.kaiser, numpy.kaiser, kaiser()
+hamming | hamming | np.hamming, numpy.hamming, hamming()
+blackman | blackman | np.blackman, numpy.blackman, blackman()
+bartlett | bartlett | np.bartlett, numpy.bartlett, bartlett()
+hanning | hanning | np.hanning, numpy.hanning, hanning()
+linalg.inv | linalg.inv | inv, inverse, np.linalg.inv, numpy.linalg.inv, linalg.inv()
+linalg.det | linalg.det | det, determinant, np.linalg.det, numpy.linalg.det, linalg.det()
+linalg.eig | linalg.eig | eig, np.linalg.eig, numpy.linalg.eig, linalg.eig()
+linalg.norm | linalg.norm | norm, np.linalg.norm, numpy.linalg.norm, linalg.norm()
+linalg.solve | linalg.solve | solve, np.linalg.solve, numpy.linalg.solve, linalg.solve()
+linalg.svd | linalg.svd | svd, np.linalg.svd, numpy.linalg.svd, linalg.svd()
+fft.fft | fft.fft | fft, np.fft.fft, numpy.fft.fft, fft.fft()
+random.seed | random.seed | seed, np.random.seed, numpy.random.seed, random.seed()
+random.randint | random.randint | randint, np.random.randint, numpy.random.randint, random.randint()
+random.randn | random.randn | randn, np.random.randn, numpy.random.randn, random.randn()
+random.choice | random.choice | choice, np.random.choice, numpy.random.choice, random.choice()
+random.shuffle | random.shuffle | shuffle, np.random.shuffle, numpy.random.shuffle, random.shuffle()
+random.normal | random.normal | normal, np.random.normal, numpy.random.normal, random.normal()
+random.uniform | random.uniform | uniform, np.random.uniform, numpy.random.uniform, random.uniform()
+random.permutation | random.permutation | permutation, np.random.permutation, numpy.random.permutation, random.permutation()
+
+## i26r2
+text: Name a term from data warehouse modeling
+note: Like fact table or star schema
+hint: Count terms from data warehouse modeling and design: fact and dimension tables, schemas (star, snowflake), slowly changing dimensions (SCD of every type), approaches (Kimball, Inmon, Data Vault, anchor modeling), Data Vault parts (Hub, Link, Satellite), layers and concepts (staging, ODS, data mart, grain, surrogate key), OLAP terms (cube, measure, drill down). SCD Type 1, 2, 3 and 6 are different answers; plain SCD and slowly changing dimension are one answer. Product names (Snowflake, Redshift, BigQuery), tools (dbt, Airflow) and general words (database) do not count. Russian and English names count the same.
+strip: term, modeling, modelling, the
+reject: a database, term
+why: sql = a query language, not a warehouse modeling term
+why: database = too general, not a warehouse modeling term
+why: a database = too general, not a warehouse modeling term
+why: snowflake db = a product, not a modeling term
+why: redshift = a product, not a modeling term
+why: bigquery = a product, not a modeling term
+why: clickhouse = a product, not a modeling term
+why: airflow = a tool, not a modeling term
+why: dbt = a tool, not a modeling term
+why: term = name a specific term
+golden: anchor modeling was created by Olle Regardt and Lars Ronnback in Sweden: the first data warehouse built with it was made in 2004 for an insurance company, and its tables end up mostly in sixth normal form
+Fact table | Fact table | fact, facts
+Dimension table | Dimension table | dimension, dimensions, dim, dim table
+Star schema | Star schema | star
+Snowflake schema | Snowflake schema | snowflake
+ETL | ETL | extract transform load
+Slowly Changing Dimension | Slowly changing dimension | scd
+SCD Type 2 | SCD Type 2 | scd2, scd 2
+Data mart | Data mart | datamart
+Data warehouse | Data warehouse | dwh, dw, edw
+Data vault | Data vault | data vault 2.0
+Surrogate key | Surrogate key | surrogate
+Natural key | Natural key | 
+Business key | Business key | 
+Grain | Grain | granularity
+ELT | ELT | 
+OLAP | OLAP | 
+OLTP | OLTP | 
+Cube | Cube | olap cube
+Measure | Measure | measures
+Metric | Metric | metrics
+Attribute | Attribute | attributes
+Hierarchy | Hierarchy | 
+Drill down | Drill down | drilldown
+Roll up | Roll up | rollup
+Slice and dice | Slice and dice | slice, dice
+Pivot | Pivot | pivot table
+Kimball | Kimball | ralph kimball
+Inmon | Inmon | bill inmon
+Staging area | Staging area | staging, staging layer, stage
+Operational data store | Operational data store | ods
+Conformed dimension | Conformed dimension | conformed dimensions
+Degenerate dimension | Degenerate dimension | degenerate
+Junk dimension | Junk dimension | junk
+Role-playing dimension | Role-playing dimension | role playing dimension
+Factless fact table | Factless fact table | factless table, factless fact
+Transaction fact table | Transaction fact table | transactional fact table
+Periodic snapshot fact table | Periodic snapshot fact table | periodic snapshot
+Accumulating snapshot fact table | Accumulating snapshot fact table | accumulating snapshot
+Bridge table | Bridge table | bridge
+Outrigger dimension | Outrigger dimension | outrigger
+Mini-dimension | Mini-dimension | mini dimension
+Bus matrix | Bus matrix | enterprise bus matrix, bus architecture
+Fact constellation | Fact constellation | galaxy schema
+Hub | Hub | 
+Satellite | Satellite | sat
+Link | Link | link table
+PIT table | PIT table | pit, point in time table
+Anchor modeling | Anchor modeling | anchor model, anchor
+Data lake | Data lake | datalake
+Lakehouse | Lakehouse | lake house, data lakehouse
+Medallion architecture | Medallion architecture | medallion, bronze silver gold
+Lookup table | Lookup table | lookup, reference table
+Late-arriving dimension | Late-arriving dimension | late arriving dimension, late arriving facts
+Inferred member | Inferred member | inferred dimension member
+Aggregate table | Aggregate table | aggregate, aggregates
+Materialized view | Materialized view | mview, mat view
+Denormalization | Denormalization | 
+Normalization | Normalization | 
+Third normal form | Third normal form | 3nf
+Data lineage | Data lineage | lineage
+Metadata | Metadata | 
+Change data capture | Change data capture | cdc
+Partitioning | Partitioning | partition
+Columnar storage | Columnar storage | column store, columnstore, columnar
+Dimensional modeling | Dimensional modeling | dimensional model
+Dimension hierarchy | Dimension hierarchy | 
+Conformed fact | Conformed fact | conformed facts
+Additive measure | Additive measure | additive fact, additivity, additive
+Semi-additive measure | Semi-additive measure | semi additive, semi-additive fact
+Non-additive measure | Non-additive measure | non additive
+Rapidly changing dimension | Rapidly changing dimension | rcd
+Slowly changing dimension type 1 | Slowly changing dimension type 1 | scd1, scd 1
+Slowly changing dimension type 3 | Slowly changing dimension type 3 | scd3, scd 3
+SCD Type 6 | SCD Type 6 | scd6, scd 6
+Snowflaking | Snowflaking | 
+Tombstone record | Tombstone record | tombstone
+Effective dating | Effective dating | effective date, valid from valid to
+Flag column | Flag column | is current, current flag
+Hash key | Hash key | hashkey, hash diff, hashdiff
+Business vault | Business vault | business data vault
+Raw vault | Raw vault | raw data vault
+Information mart | Information mart | information marts
+Reference data | Reference data | 
+Master data | Master data | mdm, master data management
+Calendar dimension | Calendar dimension | date dimension, dim date, time dimension
+
+## i26r3
+text: Name a type of neural network layer
+note: Like a convolutional layer
+hint: Count types of neural network layers: dense, convolutional, recurrent (RNN, LSTM, GRU), pooling, normalisation (BatchNorm, LayerNorm), attention and transformer blocks, embeddings, Dropout, residual blocks, graph and special layers. Layers with the same meaning under different names (Dense, Linear, Fully connected) are one answer; different kinds of convolution (transposed, dilated, depthwise) are separate. Activation functions (ReLU), losses, optimizers, whole architectures (ResNet, BERT) and models do not count. Russian and English names count the same.
+strip: layer, type of layer, neural network, the, a
+reject: layer, neuron
+why: relu = an activation function, not a layer with weights
+why: adam = an optimizer, not a layer
+why: mse = a loss function, not a layer
+why: cross entropy = a loss function, not a layer
+why: cnn = a type of network, not a type of layer
+why: transformer model = a whole architecture, not a type of layer
+why: resnet = a whole architecture, not a type of layer
+why: gpt = a model, not a type of layer
+why: bert = a model, not a type of layer
+why: layer = name a specific type of layer
+why: neuron = an element of a layer, not a type of layer
+golden: a capsule layer adds structures called capsules to a convolutional network; its output is a vector of the probability and pose of an observation, which addresses the Picasso problem of parts in the wrong spatial arrangement
+Convolutional layer | Convolutional layer | convolution, conv, conv2d, conv layer, cnn layer, convolutional
+Dense layer | Dense layer | fully connected, fully connected layer, fc, fc layer, linear, linear layer, dense
+Pooling layer | Pooling layer | max pooling, maxpool, maxpooling, pooling, average pooling, avg pool
+Dropout | Dropout | dropout layer
+Batch normalization | Batch normalization | batchnorm, batch norm, bn, batch normalisation
+LSTM | LSTM | lstm layer, long short term memory
+GRU | GRU | gru layer, gated recurrent unit
+Recurrent layer | Recurrent layer | rnn, rnn layer, simple rnn
+Embedding layer | Embedding layer | embedding, embeddings
+Attention layer | Attention layer | attention, self attention, attention head
+Multi-head attention | Multi-head attention | multi head attention, mha, multihead attention
+Transformer layer | Transformer layer | transformer block, transformer encoder, transformer decoder, encoder layer, decoder layer
+Flatten layer | Flatten layer | flatten
+Input layer | Input layer | input
+Output layer | Output layer | output
+Hidden layer | Hidden layer | hidden
+Softmax layer | Softmax layer | softmax
+Activation layer | Activation layer | activation, activation function
+Layer normalization | Layer normalization | layernorm, layer norm, ln
+Group normalization | Group normalization | groupnorm, group norm
+Instance normalization | Instance normalization | instancenorm, instance norm
+RMSNorm | RMSNorm | rms norm
+Residual block | Residual block | residual layer, resnet block, residual connection, skip connection, res block
+Transposed convolution | Transposed convolution | deconvolution, conv transpose, convtranspose2d, convtranspose
+Depthwise separable convolution | Depthwise separable convolution | depthwise convolution, separable convolution, depthwise conv, separable conv, depthwise, pointwise convolution, 1x1 convolution
+Dilated convolution | Dilated convolution | atrous convolution, dilated conv, atrous
+Upsampling layer | Upsampling layer | upsampling, upsample
+Padding layer | Padding layer | padding, zero padding
+Reshape layer | Reshape layer | reshape
+Concatenate layer | Concatenate layer | concatenate, concat
+Bidirectional layer | Bidirectional layer | bidirectional, bidirectional lstm, bilstm, bi lstm
+Positional encoding | Positional encoding | positional embedding, position encoding
+Cross-attention | Cross-attention | cross attention
+Graph convolution | Graph convolution | gcn, graph convolutional layer, graph conv, gcn layer
+Graph attention layer | Graph attention layer | gat, gat layer, graph attention
+Capsule layer | Capsule layer | capsule, capsnet, capsule network
+Highway layer | Highway layer | highway, highway network
+Maxout | Maxout | maxout layer
+Local response normalization | Local response normalization | lrn, local response norm
+Bottleneck layer | Bottleneck layer | bottleneck
+Squeeze-and-excitation block | Squeeze-and-excitation block | squeeze and excitation, se block, se layer, squeeze excitation
+Gated linear unit | Gated linear unit | glu, swiglu, geglu
+Mixture of experts layer | Mixture of experts layer | moe, moe layer, mixture of experts, sparse moe
+Mamba layer | Mamba layer | mamba, ssm layer, state space layer, s4, s4 layer, state space model
+Kolmogorov-Arnold layer | Kolmogorov-Arnold layer | kan, kan layer, kolmogorov arnold network
+ConvLSTM | ConvLSTM | conv lstm, convlstm2d
+Time-distributed layer | Time-distributed layer | time distributed, timedistributed
+Lambda layer | Lambda layer | lambda
+Identity layer | Identity layer | identity
+Bilinear layer | Bilinear layer | bilinear
+Pixel shuffle | Pixel shuffle | pixelshuffle, sub pixel convolution, subpixel convolution
+RBF layer | RBF layer | radial basis function layer, rbf, rbf network layer
+Spatial dropout | Spatial dropout | spatialdropout, dropout2d
+Gaussian noise layer | Gaussian noise layer | gaussian noise, gaussiannoise
+Global average pooling | Global average pooling | gap, global avg pool, global pooling
+Adaptive pooling | Adaptive pooling | adaptive avg pool, adaptiveavgpool2d, adaptive average pooling
+ROI pooling | ROI pooling | roi align, roipool, roi pool, region of interest pooling
+Cropping layer | Cropping layer | cropping, crop
+Add layer | Add layer | add, sum layer
+Multiply layer | Multiply layer | multiply
+Self-organizing map layer | Self-organizing map layer | som, som layer, kohonen layer, kohonen
+Hopfield layer | Hopfield layer | hopfield, hopfield network, modern hopfield
+Autoencoder layer | Autoencoder layer | autoencoder, encoder, decoder
+Sampling layer | Sampling layer | latent sampling, vae sampling layer, reparameterization layer
+Rotary embedding | Rotary embedding | rope, rotary positional embedding, rotary position embedding
+Alpha dropout | Alpha dropout | alphadropout
+
+## i26r4
+text: Name a back-end web framework
+note: Any language except JavaScript, like Django
+hint: Count back-end web frameworks in any language except JavaScript and TypeScript: Python (Django, Flask, FastAPI), Java and Kotlin (Spring, Quarkus, Ktor), Ruby (Rails, Sinatra), PHP (Laravel, Symfony), Go (Gin, Echo, Fiber), Rust (Actix, Axum), C# (ASP.NET), Elixir (Phoenix) and others. Spring and Spring Boot are one answer, and so are Django and Django REST Framework. Front-end frameworks (React, Angular, Vue), JavaScript and TypeScript frameworks (Express, NestJS), languages and CMSs (WordPress) do not count. Russian and English names count the same.
+strip: framework, back end, backend, web framework, the, a
+reject: node js, framework
+why: express = a JavaScript framework, and JavaScript is excluded here
+why: nestjs = a JavaScript framework, and JavaScript is excluded here
+why: node js = a JavaScript runtime, and JavaScript is excluded here
+why: koa = a JavaScript framework, and JavaScript is excluded here
+why: react = a front-end library, not a back-end framework
+why: angular = a front-end framework, not a back-end one
+why: vue = a front-end framework, not a back-end one
+why: bootstrap = a front-end style kit, not a back-end framework
+why: python = a language, not a framework
+why: java = a language, not a framework
+why: framework = name a specific framework
+golden: Zope stands for Z Object Publishing Environment and was the first system to use object publishing for the web; the company was formed in 1995 and the creators of Python joined it in 2000
+Django | Django | django rest framework, drf
+Flask | Flask | flask python
+Spring | Spring | spring boot, spring framework, spring mvc, springboot
+Ruby on Rails | Ruby on Rails | rails, ror, ruby rails
+Laravel | Laravel | 
+FastAPI | FastAPI | fast api
+ASP.NET | ASP.NET | asp net, aspnet, asp.net core, asp net core, dotnet, asp.net mvc
+Symfony | Symfony | 
+Gin | Gin | gin gonic
+Echo | Echo | labstack echo
+Fiber | Fiber | gofiber
+Phoenix | Phoenix | phoenix framework, phoenix elixir
+Actix | Actix | actix web
+Axum | Axum | 
+Rocket | Rocket | rocket rs
+Play Framework | Play Framework | play
+Ktor | Ktor | 
+Micronaut | Micronaut | 
+Quarkus | Quarkus | 
+Grails | Grails | 
+Sinatra | Sinatra | 
+CakePHP | CakePHP | cake php, cake
+CodeIgniter | CodeIgniter | code igniter, ci
+Yii | Yii | yii2, yii framework
+Slim | Slim | slim framework
+Zend Framework | Zend Framework | zend, laminas
+Pyramid | Pyramid | 
+Tornado | Tornado | 
+Bottle | Bottle | 
+Falcon | Falcon | 
+aiohttp | aiohttp | aio http
+Sanic | Sanic | 
+Starlette | Starlette | 
+Litestar | Litestar | lite star
+Masonite | Masonite | 
+web2py | web2py | web 2 py
+CherryPy | CherryPy | cherry py
+Zope | Zope | plone
+Vapor | Vapor | 
+Hanami | Hanami | 
+Padrino | Padrino | 
+Roda | Roda | 
+Javalin | Javalin | 
+Dropwizard | Dropwizard | 
+Vert.x | Vert.x | vertx, vert x
+Helidon | Helidon | 
+Struts | Struts | apache struts
+JSF | JSF | javaserver faces, java server faces
+Wicket | Wicket | apache wicket
+Vaadin | Vaadin | 
+Lift | Lift | lift framework
+Scalatra | Scalatra | 
+Akka HTTP | Akka HTTP | akka
+Yesod | Yesod | 
+Servant | Servant | 
+Compojure | Compojure | 
+Dancer | Dancer | dancer perl
+Mojolicious | Mojolicious | mojo
+Catalyst | Catalyst | catalyst perl
+Kemal | Kemal | 
+Genie | Genie | genie jl
+Beego | Beego | 
+Buffalo | Buffalo | 
+Revel | Revel | 
+Lumen | Lumen | lumen laravel
+Phalcon | Phalcon | phalcon php
+Fat-Free Framework | Fat-Free Framework | fat free framework, f3
+Bitrix Framework | Bitrix Framework | bitrix
+
+## i26r5
+text: Name an Amazon product or service
+note: Devices, apps or companies Amazon owns; not AWS services
+hint: Count products, services, devices, apps and companies that Amazon owns, except AWS services: Alexa, Kindle, Prime, Echo, Fire TV, Prime Video, Twitch, Audible, Ring, Whole Foods, Zoox, IMDb, Goodreads, Zappos, MGM, and closed or acquired ones too (Fire Phone, Diapers.com, LoveFilm). One thing under different names (Alexa and Amazon Alexa) is one answer. AWS cloud services (EC2, S3, Lambda), other companies and general words do not count. Russian and English names count the same.
+strip: product, service, amazon, the, a
+reject: product
+why: aws = Amazon Web Services cloud, which is excluded here
+why: amazon web services = AWS cloud, which is excluded here
+why: ec2 = an AWS service, which is excluded here
+why: s3 = an AWS service, which is excluded here
+why: lambda = an AWS service, which is excluded here
+why: dynamodb = an AWS service, which is excluded here
+why: sagemaker = an AWS service, which is excluded here
+why: mechanical turk = a service inside AWS, which is excluded here
+why: amazon = name a specific product or service
+why: walmart = another company, not Amazon
+why: alibaba = another company, not Amazon
+why: product = name a specific product
+golden: the diaper site Diapers.com belonged to Quidsi, which Amazon bought on 8 November 2010 for 545 million dollars
+Alexa | Alexa | amazon alexa, alexa+, alexa plus
+Kindle | Kindle | amazon kindle, kindle paperwhite, kindle oasis, kindle scribe
+Amazon Prime | Amazon Prime | prime, prime membership
+Echo | Echo | amazon echo, echo dot, echo show, echo studio
+Prime Video | Prime Video | amazon prime video, amazon video, amazon video on demand
+Twitch | Twitch | 
+Audible | Audible | audible audiobooks
+Ring | Ring | ring doorbell, ring video doorbell
+Whole Foods | Whole Foods | whole foods market
+Fire TV | Fire TV | fire tv stick, fire stick, firestick, fire tv cube, amazon fire tv
+Fire Tablet | Fire Tablet | amazon fire, kindle fire, fire hd, fire hd 8, fire hd 10
+IMDb | IMDb | imdb pro, imdbpro, imdb tv, internet movie database
+Zoox | Zoox | 
+Goodreads | Goodreads | 
+Zappos | Zappos | 
+Amazon Go | Amazon Go | amazon go store, go store
+Amazon Music | Amazon Music | amazon music unlimited, prime music
+Amazon Pay | Amazon Pay | 
+Amazon Fresh | Amazon Fresh | fresh, amazon fresh grocery
+Amazon Prime Air | Amazon Prime Air | prime air, amazon drone delivery, amazon drones
+Project Kuiper | Project Kuiper | kuiper, amazon kuiper, amazon leo, leo
+Blink | Blink | blink camera, blink cameras
+eero | eero | eero wifi, eero router
+MGM | MGM | metro goldwyn mayer, mgm studios, amazon mgm studios
+Amazon Studios | Amazon Studios | amazon original, amazon originals
+Amazon Luna | Amazon Luna | luna
+Amazon Appstore | Amazon Appstore | amazon app store
+Amazon Photos | Amazon Photos | amazon cloud drive, cloud drive, prime photos
+Amazon Business | Amazon Business | amazon for business
+Amazon Handmade | Amazon Handmade | handmade
+Amazon Dash | Amazon Dash | dash button, dash, amazon dash button, dash wand
+Fire Phone | Fire Phone | amazon fire phone
+Amazon Halo | Amazon Halo | halo, halo band, halo view
+Astro | Astro | amazon astro, astro robot
+AmazonBasics | AmazonBasics | amazon basics, basics
+Amazon Locker | Amazon Locker | amazon lockers, locker, hub locker
+Amazon Flex | Amazon Flex | flex, amazon flex driver
+Amazon Key | Amazon Key | key in home, in home delivery
+One Medical | One Medical | 1life healthcare, onemedical, amazon one medical
+PillPack | PillPack | pill pack, amazon pharmacy
+Souq | Souq | souq.com, souq com
+Book Depository | Book Depository | 
+ComiXology | ComiXology | comixology
+Shopbop | Shopbop | shop bop
+Diapers.com | Diapers.com | diapers, quidsi, diapers com
+Woot | Woot | woot.com
+Brilliance Audio | Brilliance Audio | brilliance
+Freevee | Freevee | amazon freevee
+LoveFilm | LoveFilm | love film
+Lab126 | Lab126 | lab 126
+Annapurna Labs | Annapurna Labs | annapurna
+Wondery | Wondery | 
+Amazon Games | Amazon Games | amazon game studios, amazon games studios
+New World | New World | new world mmo, new world aeternum
+Kindle Unlimited | Kindle Unlimited | ku
+Kindle Direct Publishing | Kindle Direct Publishing | kdp, amazon kdp, createspace, amazon publishing
+Amazon Smile | Amazon Smile | amazonsmile, smile
+Amazon Warehouse | Amazon Warehouse | warehouse deals, amazon warehouse deals, amazon renewed, renewed
+Amazon Sidewalk | Amazon Sidewalk | sidewalk
+Amazon Robotics | Amazon Robotics | kiva, kiva systems
+Amazon Echo Buds | Amazon Echo Buds | echo buds
+Amazon Cloud Cam | Amazon Cloud Cam | cloud cam
+Echo Look | Echo Look | 
+Amazon Tap | Amazon Tap | tap
+Alexa Internet | Alexa Internet | alexa.com, alexa rank, alexa traffic rank, alexa com
+A9.com | A9.com | a9, a9 com
+Amazon Care | Amazon Care | amazon clinic
+Amazon Prime Gaming | Amazon Prime Gaming | prime gaming, twitch prime, amazon gaming
+Amazon Dash Cart | Amazon Dash Cart | dash cart
+Amazon Scout | Amazon Scout | scout, amazon scout robot, scout robot
+Amazon Fire Stick Lite | Amazon Fire Stick Lite | fire stick lite
+Amazon Hub | Amazon Hub | hub counter, amazon hub counter
+
+## i26r6
+text: Name a display technology
+note: Like LCD or OLED; any era
+hint: Count display and screen technologies of any era: liquid crystal (LCD, TN, IPS, VA), LED and organic (LED, OLED, AMOLED, MicroLED), cathode-ray (CRT), plasma, electronic paper, projection (DLP, LCoS), gas-discharge (Nixie), segment and dot-matrix indicators, holographic and volumetric. One technology under several names (E-Ink and electronic paper) is one answer; LCD and its kinds (IPS, TN) are different answers. Resolutions (4K), formats (HDR), marketing names without a technology (Retina), interfaces and general words do not count. Russian and English names count the same.
+strip: technology, display, screen, display technology, panel, the, a
+reject: touch screen, monitor, screen, display
+why: retina = Apple's marketing name, not a display technology
+why: hdr = a dynamic-range format, not a display technology
+why: 4k = a resolution, not a display technology
+why: full hd = a resolution, not a display technology
+why: hdmi = a connection interface, not a display technology
+why: gorilla glass = protective glass, not a display technology
+why: touchscreen = an input method, not a display technology
+why: touch screen = an input method, not a display technology
+why: monitor = name a technology, not a device
+why: screen = name a specific technology
+why: display = name a specific technology
+golden: Nixie tubes for digits were introduced by Burroughs in 1955, and the name comes from NIX I, short for Numeric Indicator eXperimental No. 1
+LCD | LCD | liquid crystal display, liquid crystal, lcd screen
+OLED | OLED | organic led
+LED | LED | led display, led backlight
+CRT | CRT | cathode ray tube
+Plasma | Plasma | plasma display, plasma panel, pdp
+AMOLED | AMOLED | active matrix oled, super amoled
+IPS | IPS | in plane switching, ips lcd, super ips
+E-Ink | E-Ink | e ink, eink, e-paper, epaper, e paper, electronic paper
+QLED | QLED | quantum dot led, qled tv
+TN | TN | twisted nematic, tn lcd
+VA | VA | vertical alignment, mva, pva
+TFT | TFT | thin film transistor, tft lcd
+Mini-LED | Mini-LED | mini led, miniled
+MicroLED | MicroLED | micro led, microled
+Quantum dot | Quantum dot | quantum dots, qd, qd display
+QD-OLED | QD-OLED | qd oled, qdoled
+LTPO | LTPO | ltpo oled, low temperature polycrystalline oxide
+LTPS | LTPS | ltps lcd, low temperature polysilicon
+PMOLED | PMOLED | pm oled, passive matrix oled, passive matrix
+WOLED | WOLED | w oled, white oled
+Flexible OLED | Flexible OLED | flexible display, foldable display
+Transparent OLED | Transparent OLED | transparent display
+VFD | VFD | vacuum fluorescent display, vacuum fluorescent
+Nixie tube | Nixie tube | nixie, nixie display, nixie tubes
+Seven-segment display | Seven-segment display | seven segment display, 7 segment, 7 segment display, seven segment
+Fourteen-segment display | Fourteen-segment display | 14 segment display, 14 segment, sixteen segment display, 16 segment display
+Dot-matrix display | Dot-matrix display | dot matrix, dot matrix display
+LED matrix | LED matrix | led matrix display
+DLP | DLP | digital light processing, dlp projector
+LCoS | LCoS | liquid crystal on silicon, lcos projector
+Laser projection | Laser projection | laser display, laser projector, laser tv
+Holographic display | Holographic display | hologram display, holographic
+Light field display | Light field display | lightfield display
+Volumetric display | Volumetric display | 3d volumetric
+Stereoscopic 3D display | Stereoscopic 3D display | 3d display, stereoscopic display, 3d, active shutter
+Autostereoscopic display | Autostereoscopic display | glasses free 3d, lenticular display, lenticular
+Electrowetting display | Electrowetting display | electrowetting, electro wetting
+Interferometric modulator display | Interferometric modulator display | imod, mirasol, interferometric modulator
+Electrochromic display | Electrochromic display | electrochromic
+Gyricon | Gyricon | gyricon display
+Electroluminescent display | Electroluminescent display | eld, el display, electroluminescent
+Field emission display | Field emission display | fed
+SED | SED | surface conduction electron emitter display, sed tv
+Vector display | Vector display | vector monitor, vector scan
+Storage tube | Storage tube | storage tube display, tektronix storage tube, direct view storage tube, dvst
+Williams tube | Williams tube | williams kilburn tube
+Trinitron | Trinitron | aperture grille
+Shadow mask | Shadow mask | shadow mask crt
+Rear-projection TV | Rear-projection TV | rear projection, rear projection tv, rptv
+LCD projector | LCD projector | lcd projection
+CRT projector | CRT projector | crt projection
+STN | STN | super twisted nematic, stn lcd, dstn, double super twisted nematic
+FFS | FFS | fringe field switching, ffs lcd
+PLS | PLS | plane to line switching
+Transflective LCD | Transflective LCD | transflective
+Reflective LCD | Reflective LCD | reflective display, reflective
+Memory LCD | Memory LCD | memory in pixel, mip display, sharp memory lcd, mip
+Cholesteric LCD | Cholesteric LCD | cholesteric, ch lcd
+Ferroelectric LCD | Ferroelectric LCD | ferroelectric display, ferroelectric
+Crystal LED | Crystal LED | crystal led sony, sony crystal led
+QDLED | QDLED | qd led, electroluminescent quantum dot, quantum dot led display, eqled
+Local dimming | Local dimming | full array local dimming, fald
+Virtual retinal display | Virtual retinal display | vrd, retinal projection, retinal display
+Microdisplay | Microdisplay | oled on silicon, oled microdisplay, micro display
+Head-up display | Head-up display | hud, head up display
+Eidophor | Eidophor | 
+Panaplex | Panaplex | panaplex display, burroughs panaplex
+Blue phase LCD | Blue phase LCD | blue phase
+
+## i26r7
+text: Name a term that starts with e-
+note: Like e-mail or eBay; in English
+hint: Count English terms, names and services that start with the prefix e- or the letter e (e-mail, eBay, e-commerce, e-book, e-sports, eSIM, eMMC). With a hyphen, a space or neither (e-mail, email, e mail) it is one answer. Terms with other prefix letters (iPhone, m-commerce) and names without this prefix do not count. e-ink and e-paper are different answers. Russian and English names count the same.
+strip: term, word, the
+reject: electronic
+why: ebay.com = a web address, not a term
+why: ebay store = not a separate e- term
+why: e = a whole term is needed, not one letter
+why: e- = a whole term is needed, not the prefix
+why: electronic = name a specific term
+why: amazon = there is no e- prefix in the name
+why: google = there is no e- prefix in the name
+why: i-phone = the prefix is i, not e
+why: iphone = the prefix is i, not e
+why: m-commerce = the prefix is m, not e
+golden: the digital gold currency e-gold launched in 1996 and grew to five million accounts by 2009, when transfers were suspended because of legal trouble
+e-mail | e-mail | email, e mail
+eBay | eBay | ebay, e bay
+e-commerce | e-commerce | ecommerce, e commerce, ecom
+e-book | e-book | ebook, e book, ebooks
+e-sports | e-sports | esports, e sports, e-sport, esport
+e-learning | e-learning | elearning, e learning
+e-government | e-government | egovernment, e government, e-gov, egov
+e-reader | e-reader | ereader, e reader
+e-ink | e-ink | eink, e ink
+e-wallet | e-wallet | ewallet, e wallet
+e-signature | e-signature | esignature, e signature, esign, e-sign
+e-paper | e-paper | epaper, e paper
+e-banking | e-banking | ebanking, e banking, e-bank
+e-business | e-business | ebusiness, e business
+e-ticket | e-ticket | eticket, e ticket, e-tickets
+e-invoice | e-invoice | einvoice, e invoice, e-invoicing
+e-voting | e-voting | evoting, e voting
+e-health | e-health | ehealth, e health
+e-waste | e-waste | ewaste, e waste
+e-bike | e-bike | ebike, e bike
+e-scooter | e-scooter | escooter, e scooter
+e-zine | e-zine | ezine, e zine
+e-tailer | e-tailer | etailer, e tailer, e-tail, etail
+e-cash | e-cash | ecash, e cash
+e-money | e-money | emoney, e money
+e-gold | e-gold | egold, e gold
+e-prescription | e-prescription | eprescription, e prescription, erx, e-rx
+e-visa | e-visa | evisa, e visa
+e-passport | e-passport | epassport, e passport
+e-residency | e-residency | eresidency, e residency
+e-fax | e-fax | efax, e fax
+e-discovery | e-discovery | ediscovery, e discovery
+e-procurement | e-procurement | eprocurement, e procurement
+e-marketing | e-marketing | emarketing, e marketing
+e-publishing | e-publishing | epublishing, e publishing
+e-toll | e-toll | etoll, e toll
+e-card | e-card | ecard, e card, e-cards
+e-cigarette | e-cigarette | ecigarette, e cigarette, e-cig, ecig, vape
+e-marketplace | e-marketplace | emarketplace, e marketplace, e-market
+e-tutor | e-tutor | etutor, e tutor, e-tutoring
+e-library | e-library | elibrary, e library
+e-journal | e-journal | ejournal, e journal
+e-portfolio | e-portfolio | eportfolio, e portfolio
+e-conference | e-conference | econference, e conference
+e-democracy | e-democracy | edemocracy, e democracy
+e-participation | e-participation | eparticipation, e participation
+e-service | e-service | eservice, e service, e-services
+e-payment | e-payment | epayment, e payment, e-payments
+eSIM | eSIM | e-sim, e sim
+ePub | ePub | epub, e-pub, e pub
+eMule | eMule | emule, e mule
+eDonkey | eDonkey | edonkey, e donkey, edonkey2000
+eMachines | eMachines | emachines, e machines
+eToro | eToro | etoro
+eHarmony | eHarmony | eharmony
+E-Trade | E-Trade | etrade, e trade
+eMMC | eMMC | emmc, e mmc
+eSATA | eSATA | esata, e sata
+eFuse | eFuse | efuse, e fuse
+eGPU | eGPU | egpu, e gpu
+eVTOL | eVTOL | evtol, e vtol
+eDP | eDP | edp, embedded displayport
+eBPF | eBPF | ebpf, e bpf
+eMarketer | eMarketer | emarketer
+eDirectory | eDirectory | edirectory
+eTax | eTax | etax, e tax
+eCall | eCall | ecall, e call
+eID | eID | eid, e id
+eKYC | eKYC | ekyc, e kyc

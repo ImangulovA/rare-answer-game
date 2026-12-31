@@ -1,0 +1,664 @@
+# English layer for content/it/days/day17.json (written by scripts/it/gen_it_day17.py; format: see content/en/day0_en.txt).
+
+## i17r1
+text: Name an internet top-level domain
+note: The ending, like .com or .ru
+hint: Count top-level domains: country ones (.ru, .de), generic (.com, .org), sponsored (.edu, .museum), new ones (.app, .dev) and unused or technical ones (.bv, .arpa). The leading dot is optional: ru and .ru are one answer. Protocols, file extensions, full website addresses and general words do not count. Russian and English names count the same.
+strip: domain, top-level domain, tld, the, a
+reject: domain
+why: www = a part of a website address, not a top-level domain
+why: http = a protocol, not a domain
+why: https = a protocol, not a domain
+why: html = a format, not a domain
+why: google.com = a full second-level domain, not the ending
+why: domain = name a specific ending
+why: exe = a file extension, not a domain
+why: pdf = a file extension, not a domain
+golden: this domain is reserved for the uninhabited Norwegian territory of Bouvet Island but is not in use, because the authorities decided that .no is sufficient
+.com | .com | 
+.ru | .ru | 
+.org | .org | 
+.net | .net | 
+.io | .io | 
+.edu | .edu | 
+.gov | .gov | 
+.uk | .uk | 
+.de | .de | 
+.рф | .рф | 
+.ua | .ua | 
+.info | .info | 
+.biz | .biz | 
+.us | .us | 
+.fr | .fr | 
+.jp | .jp | 
+.cn | .cn | 
+.in | .in | 
+.br | .br | 
+.it | .it | 
+.es | .es | 
+.nl | .nl | 
+.ca | .ca | 
+.au | .au | 
+.eu | .eu | 
+.tv | .tv | 
+.me | .me | 
+.co | .co | 
+.ai | .ai | 
+.app | .app | 
+.dev | .dev | 
+.xyz | .xyz | 
+.online | .online | 
+.site | .site | 
+.shop | .shop | 
+.store | .store | 
+.tech | .tech | 
+.cloud | .cloud | 
+.mil | .mil | 
+.int | .int | 
+.mobi | .mobi | 
+.name | .name | 
+.pro | .pro | 
+.aero | .aero | 
+.coop | .coop | 
+.museum | .museum | 
+.travel | .travel | 
+.jobs | .jobs | 
+.cat | .cat | 
+.tel | .tel | 
+.asia | .asia | 
+.su | .su | 
+.by | .by | 
+.kz | .kz | 
+.pl | .pl | 
+.se | .se | 
+.no | .no | 
+.fi | .fi | 
+.ch | .ch | 
+.at | .at | 
+.be | .be | 
+.cz | .cz | 
+.kr | .kr | 
+.mx | .mx | 
+.ar | .ar | 
+.za | .za | 
+.tk | .tk | 
+.ly | .ly | 
+.fm | .fm | 
+.gg | .gg | 
+.sh | .sh | 
+.cc | .cc | 
+.ws | .ws | 
+.to | .to | 
+.vc | .vc | 
+.ac | .ac | 
+.ag | .ag | 
+.am | .am | 
+.ee | .ee | 
+.lv | .lv | 
+.lt | .lt | 
+.gr | .gr | 
+.tr | .tr | 
+.il | .il | 
+.ir | .ir | 
+.sa | .sa | 
+.pk | .pk | 
+.nz | .nz | 
+.sg | .sg | 
+.hk | .hk | 
+.tw | .tw | 
+.xxx | .xxx | 
+.arpa | .arpa | 
+.test | .test | 
+.localhost | .localhost | 
+.example | .example | 
+.invalid | .invalid | 
+.onion | .onion | 
+.bv | .bv | 
+.sj | .sj | 
+.eh | .eh | 
+.gb | .gb | 
+.yu | .yu | 
+.dd | .dd | 
+.cs | .cs | 
+.zr | .zr | 
+.tp | .tp | 
+.an | .an | 
+.vatican | .vatican | 
+
+## i17r2
+text: Name a computer scientist or engineer from the USSR or Russia
+note: Born or worked there; surname is enough, like Lebedev
+hint: Count scientists and engineers in computing, programming and AI who were born or worked in the USSR or Russia, including emigrants (Brin, Sutskever, Levin). A surname is enough. Namesakes are not distinguished when only a surname is given. Foreigners who did not work in the USSR or Russia and general words do not count. Russian and English names count the same.
+strip: scientist, engineer, computer scientist, surname, the, a
+reject: turing, gates, jobs, musk, torvalds, scientist, engineer
+why: turing = a British scientist, not from the USSR or Russia
+why: gates = an American, not from the USSR or Russia
+why: jobs = an American, not from the USSR or Russia
+why: musk = not a scientist from the USSR or Russia
+why: torvalds = a Finnish programmer, not from the USSR or Russia
+why: scientist = a specific surname is needed
+why: engineer = a specific surname is needed
+golden: under Nikolay Brusentsov and Sergei Sobolev, Moscow State University built Setun in 1958, the first modern ternary computer, using the balanced ternary numeral system
+Лебедев | Лебедев | 
+Ершов | Ершов | 
+Глушков | Глушков | 
+Бабаян | Бабаян | 
+Брусенцов | Брусенцов | 
+Рамеев | Рамеев | 
+Каляев | Каляев | 
+Мельников | Мельников | 
+Ляпунов | Ляпунов | 
+Берг | Берг | 
+Китов | Китов | 
+Брук | Брук | 
+Лукьянов | Лукьянов | 
+Левин | Левин | 
+Соболев | Соболев | 
+Пажитнов | Пажитнов | 
+Касперский | Касперский | 
+Дуров | Дуров | 
+Сергей Брин | Сергей Брин | 
+Илья Сутскевер | Илья Сутскевер | 
+Сегалович | Сегалович | 
+Дородницын | Дородницын | 
+Семёнихин | Семёнихин | 
+Прангишвили | Прангишвили | 
+Малашевич | Малашевич | 
+Бусленко | Бусленко | 
+Гаврилов | Гаврилов | 
+Поспелов | Поспелов | 
+Завалишин | Завалишин | 
+Мамиконов | Мамиконов | 
+Пиотровский | Пиотровский | 
+Шура-Бура | Шура-Бура | 
+Бурцев | Бурцев | 
+Юсупов | Юсупов | 
+Хорошевский | Хорошевский | 
+Карцев | Карцев | 
+Матюхин | Матюхин | 
+Евреинов | Евреинов | 
+Базилевский | Базилевский | 
+Пухов | Пухов | 
+
+## i17r3
+text: Name a researcher famous for work in AI or machine learning
+note: Surname is enough, like Hinton
+hint: Count researchers and scientists famous for work in AI and machine learning, including founders of the field (Turing, McCarthy) and lab heads (Altman, Amodei). A surname is enough. Products, models, companies and general words do not count. Russian and English names count the same.
+strip: researcher, scientist, surname, the, a
+reject: researcher, scientist
+why: chatgpt = a product, not a researcher
+why: gpt = a model, not a researcher
+why: openai = a company, not a researcher
+why: deepmind = a company, not a researcher
+why: skynet = a fictional system, not a researcher
+why: researcher = a specific surname is needed
+why: scientist = a specific surname is needed
+golden: in his 1970 master's thesis the Finnish researcher Seppo Linnainmaa first described the reverse mode of automatic differentiation, which underlies backpropagation
+Хинтон | Хинтон | 
+Лекун | Лекун | 
+Бенджио | Бенджио | 
+Ын | Ын | 
+Хассабис | Хассабис | 
+Суцкевер | Суцкевер | 
+Карпатый | Карпатый | 
+Шмидхубер | Шмидхубер | 
+Тьюринг | Тьюринг | 
+Маккарти | Маккарти | 
+Мински | Мински | 
+Розенблатт | Розенблатт | 
+Вапник | Вапник | 
+Гудфеллоу | Гудфеллоу | 
+Крижевский | Крижевский | 
+Ли Фэйфэй | Ли Фэйфэй | 
+Рассел | Рассел | 
+Норвиг | Норвиг | 
+Сильвер | Сильвер | 
+Саттон | Саттон | 
+Хохрайтер | Хохрайтер | 
+Вашвани | Вашвани | 
+Каплан | Каплан | 
+Амодеи | Амодеи | 
+Альтман | Альтман | 
+Мурати | Мурати | 
+Брокман | Брокман | 
+Миколов | Миколов | 
+Кингма | Кингма | 
+Бахданау | Бахданау | 
+Чо | Чо | 
+Фукусима | Фукусима | 
+Линнаинмаа | Линнаинмаа | 
+Румельхарт | Румельхарт | 
+Уильямс | Уильямс | 
+Хопфилд | Хопфилд | 
+Хебб | Хебб | 
+Маккалок | Маккалок | 
+Питтс | Питтс | 
+Заде | Заде | 
+Перл | Перл | 
+Вайценбаум | Вайценбаум | 
+Шеннон | Шеннон | 
+Ньюэлл | Ньюэлл | 
+Саймон | Саймон | 
+Бостром | Бостром | 
+Юдковский | Юдковский | 
+Курцвейл | Курцвейл | 
+Брукс | Брукс | 
+Бишоп | Бишоп | 
+Мерфи | Мерфи | 
+Хасти | Хасти | 
+Тибширани | Тибширани | 
+Брейман | Брейман | 
+Фридман | Фридман | 
+Кортес | Кортес | 
+Шапир | Шапир | 
+Фройнд | Фройнд | 
+Валиант | Валиант | 
+Радфорд | Радфорд | 
+Шульман | Шульман | 
+Левин Сергей | Левин Сергей | 
+Аббель | Аббель | 
+Финн | Финн | 
+Гебру | Гебру | 
+Бендер | Бендер | 
+Бьюоламвини | Бьюоламвини | 
+Дин | Дин | 
+Колмогоров | Колмогоров | 
+
+## i17r4
+text: Name a pandas method or function
+note: Like read_csv or groupby
+hint: Count methods and functions of the pandas library, including readers and writers (read_csv, to_csv) and the DataFrame and Series objects. Spelling with the pd. prefix and with parentheses is the same answer (pd.merge and merge). Functions of NumPy, scikit-learn and matplotlib, built-in Python functions and general words do not count. Russian and English names count the same.
+strip: method, function, pandas, the, a
+reject: np.array, matplotlib show, method, function
+why: np.array = a NumPy function, not pandas
+why: matplotlib show = a matplotlib function, not pandas
+why: train_test_split = a scikit-learn function, not pandas
+why: fit = a model method, not pandas
+why: print = a Python function, not pandas
+why: method = name a specific method
+why: function = name a specific function
+golden: this function reads text from the clipboard and passes it to read_csv, so you can copy a table from a spreadsheet and get a DataFrame at once
+read_csv | read_csv | 
+groupby | groupby | 
+merge | merge | 
+head | head | 
+DataFrame | DataFrame | 
+concat | concat | 
+apply | apply | 
+fillna | fillna | 
+dropna | dropna | 
+describe | describe | 
+info | info | 
+loc | loc | 
+iloc | iloc | 
+sort_values | sort_values | 
+value_counts | value_counts | 
+pivot_table | pivot_table | 
+tail | tail | 
+isnull | isnull | 
+drop | drop | 
+rename | rename | 
+astype | astype | 
+unique | unique | 
+nunique | nunique | 
+to_csv | to_csv | 
+read_excel | read_excel | 
+read_json | read_json | 
+read_sql | read_sql | 
+to_excel | to_excel | 
+to_json | to_json | 
+to_sql | to_sql | 
+to_dict | to_dict | 
+to_numpy | to_numpy | 
+Series | Series | 
+map | map | 
+applymap | applymap | 
+agg | agg | 
+transform | transform | 
+join | join | 
+melt | melt | 
+pivot | pivot | 
+stack | stack | 
+unstack | unstack | 
+reset_index | reset_index | 
+set_index | set_index | 
+sample | sample | 
+shape | shape | 
+columns | columns | 
+dtypes | dtypes | 
+cumsum | cumsum | 
+cumprod | cumprod | 
+rolling | rolling | 
+expanding | expanding | 
+ewm | ewm | 
+shift | shift | 
+diff | diff | 
+pct_change | pct_change | 
+rank | rank | 
+corr | corr | 
+cov | cov | 
+mean | mean | 
+median | median | 
+std | std | 
+sum | sum | 
+count | count | 
+min | min | 
+max | max | 
+nlargest | nlargest | 
+nsmallest | nsmallest | 
+query | query | 
+eval | eval | 
+where | where | 
+mask | mask | 
+isin | isin | 
+between | between | 
+clip | clip | 
+round | round | 
+duplicated | duplicated | 
+drop_duplicates | drop_duplicates | 
+replace | replace | 
+interpolate | interpolate | 
+ffill | ffill | 
+bfill | bfill | 
+get_dummies | get_dummies | 
+cut | cut | 
+qcut | qcut | 
+factorize | factorize | 
+crosstab | crosstab | 
+to_datetime | to_datetime | 
+date_range | date_range | 
+resample | resample | 
+to_period | to_period | 
+tz_localize | tz_localize | 
+read_parquet | read_parquet | 
+to_parquet | to_parquet | 
+read_html | read_html | 
+read_xml | read_xml | 
+read_pickle | read_pickle | 
+to_pickle | to_pickle | 
+read_sql_table | read_sql_table | 
+read_feather | read_feather | 
+read_hdf | read_hdf | 
+read_orc | read_orc | 
+read_stata | read_stata | 
+read_sas | read_sas | 
+read_spss | read_spss | 
+read_fwf | read_fwf | 
+read_table | read_table | 
+read_clipboard | read_clipboard | 
+to_clipboard | to_clipboard | 
+to_latex | to_latex | 
+to_markdown | to_markdown | 
+to_html | to_html | 
+to_string | to_string | 
+memory_usage | memory_usage | 
+sample_weight | sample_weight | 
+squeeze | squeeze | 
+explode | explode | 
+assign | assign | 
+pipe | pipe | 
+insert | insert | 
+pop | pop | 
+items | items | 
+iterrows | iterrows | 
+itertuples | itertuples | 
+swaplevel | swaplevel | 
+combine_first | combine_first | 
+update | update | 
+align | align | 
+reindex | reindex | 
+sort_index | sort_index | 
+nlevels | nlevels | 
+
+## i17r5
+text: Name a data type
+note: From any programming language, like integer or string
+hint: Count data types from any programming language, database or computer science (integer, string, boolean, array, nibble, varchar, UUID). Different names of one type (int and integer, bool and boolean) are one answer, while float and double are separate. Languages, programs and general words do not count. Russian and English names count the same.
+strip: type, data type, the, a
+reject: data type, data
+why: python = a programming language, not a data type
+why: javascript = a programming language, not a data type
+why: sql = a query language, not a data type
+why: excel = a program, not a data type
+why: data type = name a specific type
+why: data = name a specific type
+golden: a unit of four bits, half a byte; the name is a pun on byte, which sounds like the English word bite
+Integer | Integer | 
+String | String | 
+Boolean | Boolean | 
+Float | Float | 
+Array | Array | 
+List | List | 
+Char | Char | 
+Double | Double | 
+Dictionary | Dictionary | 
+Tuple | Tuple | 
+Set | Set | 
+Object | Object | 
+Null | Null | 
+Byte | Byte | 
+Long | Long | 
+Short | Short | 
+Decimal | Decimal | 
+Enum | Enum | 
+Struct | Struct | 
+Pointer | Pointer | 
+Date | Date | 
+DateTime | DateTime | 
+Timestamp | Timestamp | 
+Void | Void | 
+Complex | Complex | 
+Rational | Rational | 
+Fraction | Fraction | 
+Symbol | Symbol | 
+Function | Function | 
+Class | Class | 
+Interface | Interface | 
+Union | Union | 
+Variant | Variant | 
+Any | Any | 
+Tensor | Tensor | 
+Matrix | Matrix | 
+Vector | Vector | 
+Queue | Queue | 
+Stack | Stack | 
+Linked list | Linked list | 
+Tree | Tree | 
+Graph | Graph | 
+Hash | Hash | 
+Bit | Bit | 
+Nibble | Nibble | 
+Word | Word | 
+Octet | Octet | 
+BigInt | BigInt | 
+Unsigned integer | Unsigned integer | 
+Signed integer | Signed integer | 
+Number | Number | 
+Undefined | Undefined | 
+NaN | NaN | 
+Infinity | Infinity | 
+Float32 | Float32 | 
+Float64 | Float64 | 
+Int32 | Int32 | 
+Int64 | Int64 | 
+Int8 | Int8 | 
+Int16 | Int16 | 
+UInt8 | UInt8 | 
+UInt64 | UInt64 | 
+Half | Half | 
+Rune | Rune | 
+Slice | Slice | 
+Channel | Channel | 
+Option | Option | 
+Result | Result | 
+Maybe | Maybe | 
+Either | Either | 
+Unit | Unit | 
+Never | Never | 
+Bytes | Bytes | 
+Bytearray | Bytearray | 
+Range | Range | 
+Frozenset | Frozenset | 
+Counter | Counter | 
+Deque | Deque | 
+Lambda | Lambda | 
+Monad | Monad | 
+Bignum | Bignum | 
+Money | Money | 
+UUID | UUID | 
+JSON | JSON | 
+Blob | Blob | 
+Text | Text | 
+Varchar | Varchar | 
+Binary | Binary | 
+Memoryview | Memoryview | 
+
+## i17r6
+text: Name a tech product widely considered a flop
+note: A real product that failed, like Segway
+hint: Count real tech products that are widely considered failures: devices, software, services, consoles and social networks (Google Glass, Windows Vista, Zune, Google+). The product name is enough. Successful products, whole companies and general words do not count. Russian and English names count the same.
+strip: product, flop, failed product, the, a
+reject: flop, product
+why: iphone = a hugely successful product, not a flop
+why: windows 11 = not widely considered a flop
+why: tesla model 3 = not widely considered a flop
+why: airpods = a successful product, not a flop
+why: flop = name a specific product
+why: product = name a specific product
+golden: this Nintendo console launched in July 1995 in Japan and in August in North America, was discontinued in Japan in December 1995, and sold only about 770,000 units
+Google Glass | Google Glass | 
+Segway | Segway | 
+Windows Vista | Windows Vista | 
+Zune | Zune | 
+Apple Newton | Apple Newton | 
+Windows Phone | Windows Phone | 
+Google+ | Google+ | 
+Juicero | Juicero | 
+Fire Phone | Fire Phone | 
+Nokia N-Gage | Nokia N-Gage | 
+Virtual Boy | Virtual Boy | 
+Apple Lisa | Apple Lisa | 
+Apple Pippin | Apple Pippin | 
+Sega Saturn | Sega Saturn | 
+Sega Dreamcast | Sega Dreamcast | 
+Atari Jaguar | Atari Jaguar | 
+3DO | 3DO | 
+Wii U | Wii U | 
+Ouya | Ouya | 
+Stadia | Stadia | 
+Quibi | Quibi | 
+Clippy | Clippy | 
+Microsoft Bob | Microsoft Bob | 
+Microsoft Kin | Microsoft Kin | 
+Surface RT | Surface RT | 
+Windows ME | Windows ME | 
+Windows 8 | Windows 8 | 
+Internet Explorer | Internet Explorer | 
+Facebook Phone | Facebook Phone | 
+Google Wave | Google Wave | 
+Google Buzz | Google Buzz | 
+Google Allo | Google Allo | 
+Google Daydream | Google Daydream | 
+Google Nexus Q | Google Nexus Q | 
+Orkut | Orkut | 
+Friendster | Friendster | 
+MySpace | MySpace | 
+Vine | Vine | 
+Digg | Digg | 
+Yik Yak | Yik Yak | 
+BlackBerry Storm | BlackBerry Storm | 
+BlackBerry PlayBook | BlackBerry PlayBook | 
+HP TouchPad | HP TouchPad | 
+Amazon Dash Button | Amazon Dash Button | 
+Samsung Galaxy Note 7 | Samsung Galaxy Note 7 | 
+Samsung Galaxy Fold | Samsung Galaxy Fold | 
+Tesla Cybertruck | Tesla Cybertruck | 
+Humane AI Pin | Humane AI Pin | 
+Rabbit R1 | Rabbit R1 | 
+Apple Vision Pro | Apple Vision Pro | 
+Apple Butterfly Keyboard | Apple Butterfly Keyboard | 
+Apple Power Mac G4 Cube | Apple Power Mac G4 Cube | 
+Apple iPod Hi-Fi | Apple iPod Hi-Fi | 
+Apple Ping | Apple Ping | 
+Microsoft Band | Microsoft Band | 
+Windows Mixed Reality | Windows Mixed Reality | 
+Magic Leap | Magic Leap | 
+Theranos Edison | Theranos Edison | 
+Betamax | Betamax | 
+HD DVD | HD DVD | 
+Minidisc | Minidisc | 
+Laserdisc | Laserdisc | 
+DIVX | DIVX | 
+Pets.com | Pets.com | 
+Webvan | Webvan | 
+eToys | eToys | 
+Kozmo.com | Kozmo.com | 
+WebTV | WebTV | 
+Jawbone UP | Jawbone UP | 
+
+## i17r7
+text: Name a tech product, tool or company named after an animal
+note: Like Firefox or Tomcat
+hint: Count tech products, tools, languages, system versions and companies named after an animal or with an animal as their logo (Firefox, Python, Tomcat, Mailchimp, Docker). The name is enough. Names without an animal and general words do not count. Russian and English names count the same.
+strip: product, tool, company, animal, the, a
+reject: animal, product
+why: apple = a fruit, not an animal
+why: windows = not the name of an animal
+why: google = not the name of an animal
+why: amazon = a river and a region, not an animal
+why: animal = name a specific product or company
+why: product = name a specific product or company
+golden: the Gopher protocol takes its name from the mascot of the University of Minnesota, where it was created: the gopher
+Firefox | Firefox | 
+Python | Python | 
+Linux | Linux | 
+Tomcat | Tomcat | 
+Jaguar | Jaguar | 
+Puma | Puma | 
+Cheetah | Cheetah | 
+Panther | Panther | 
+Tiger | Tiger | 
+Leopard | Leopard | 
+Snow Leopard | Snow Leopard | 
+Lion | Lion | 
+Mountain Lion | Mountain Lion | 
+Twitter | Twitter | 
+Gopher | Gopher | 
+Go | Go | 
+Puffin | Puffin | 
+Duolingo | Duolingo | 
+Mailchimp | Mailchimp | 
+Octocat | Octocat | 
+Pidgin | Pidgin | 
+Thunderbird | Thunderbird | 
+Seamonkey | Seamonkey | 
+Kiwi | Kiwi | 
+Dolphin | Dolphin | 
+Gecko | Gecko | 
+Pandas | Pandas | 
+Panda | Panda | 
+Penguin | Penguin | 
+Hummingbird | Hummingbird | 
+Mongoose | Mongoose | 
+MongoDB | MongoDB | 
+Hadoop | Hadoop | 
+Hive | Hive | 
+Pig | Pig | 
+Zookeeper | Zookeeper | 
+Impala | Impala | 
+Kudu | Kudu | 
+Flink | Flink | 
+Squid | Squid | 
+Anaconda | Anaconda | 
+Mamba | Mamba | 
+Falcon | Falcon | 
+Phoenix | Phoenix | 
+Swift | Swift | 
+Evernote | Evernote | 
+Hootsuite | Hootsuite | 
+Octopus | Octopus | 
+Cockroach | Cockroach | 
+Honeybadger | Honeybadger | 
+Zebra | Zebra | 
+Rhino | Rhino | 
+Barracuda | Barracuda | 

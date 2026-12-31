@@ -1,0 +1,600 @@
+# English layer for content/it/days/day22.json (written by scripts/it/gen_it_day22.py; format: see content/en/day0_en.txt).
+
+## i22r1
+text: Name a cloud storage or file sharing service
+note: Like Dropbox; any era
+hint: Count cloud storage and file sharing services of any era and country: personal (Google Drive, Dropbox, Yandex Disk), corporate and object storage (Amazon S3, Azure Blob Storage), free file hosts of the past (RapidShare, Megaupload, Narod.ru) and closed services. One service under several names (SkyDrive and OneDrive) is one answer. Protocols (FTP), messengers, e-mail and physical media do not count. Russian and English names count the same.
+strip: service, cloud, cloud storage, storage, file sharing, file sharing service, the, a
+reject: usb stick, cloud, storage
+why: ftp = a file transfer protocol, not a service
+why: usb stick = a physical drive, not a cloud service
+why: telegram = a messenger, not a storage service
+why: whatsapp = a messenger, not a storage service
+why: email = e-mail, not a storage service
+why: github pages = website hosting, not file storage
+why: cloud = name a specific service
+why: storage = name a specific service
+golden: Canonical launched this cloud storage in May 2009, and in April 2014 announced that storage and sync would be shut down, leaving only the single sign-on
+Google Drive | Google Drive | gdrive, google disk
+Dropbox | Dropbox | drop box
+Яндекс Диск | Yandex Disk | yandex.disk, ya disk
+OneDrive | OneDrive | one drive, microsoft onedrive
+iCloud | iCloud | icloud drive
+Mega | Mega | mega.nz, mega nz
+Облако Mail.ru | Mail.ru Cloud | cloud mail.ru, mail ru cloud
+Amazon S3 | Amazon S3 | s3, aws s3
+WeTransfer | WeTransfer | we transfer
+Box | Box | box.com
+Mediafire | MediaFire | media fire
+Rapidshare | RapidShare | rapid share
+Megaupload | Megaupload | mega upload
+Torrent | BitTorrent | torrent, torrents
+Яндекс Облако | Yandex Cloud | yandex object storage
+pCloud | pCloud | p cloud
+Sync.com | Sync.com | sync, sync com
+Nextcloud | Nextcloud | next cloud
+ownCloud | ownCloud | own cloud
+Google Cloud Storage | Google Cloud Storage | gcs
+Azure Blob Storage | Azure Blob Storage | azure blob, azure storage
+Backblaze | Backblaze | backblaze b2
+Tresorit | Tresorit | 
+SpiderOak | SpiderOak | spider oak
+Syncthing | Syncthing | 
+Resilio Sync | Resilio Sync | resilio, btsync, bittorrent sync
+Seafile | Seafile | 
+Filen | Filen | 
+Proton Drive | Proton Drive | protondrive
+MEGAsync | MEGAsync | mega sync
+Файлы Mail.ru | Files.mail.ru | files mail ru
+Turbobit | Turbobit | turbo bit
+Depositfiles | DepositFiles | deposit files
+Letitbit | Letitbit | let it bit
+Narod.ru | Narod.ru | narod, narod ru
+Ifolder | iFolder | ifolder.ru, i folder
+Zalil.ru | Zalil.ru | zalil, zalil ru
+Uploaded | Uploaded | uploaded.to, uploaded.net
+4shared | 4shared | 4 shared
+Hotfile | Hotfile | hot file
+Fileserve | FileServe | file serve
+Filesonic | FileSonic | file sonic
+Sendspace | SendSpace | send space
+Dropmefiles | DropMeFiles | drop me files
+Файлы.рф | files.rf | 
+Transfer.sh | transfer.sh | transfersh
+Firefox Send | Firefox Send | ff send
+Smash | Smash | fromsmash
+Hightail | Hightail | yousendit, you send it
+Sugarsync | SugarSync | sugar sync
+Carbonite | Carbonite | 
+Idrive | IDrive | i drive
+Livedrive | Livedrive | live drive
+Egnyte | Egnyte | 
+Citrix ShareFile | Citrix ShareFile | sharefile
+Wuala | Wuala | 
+Ubuntu One | Ubuntu One | ubuntu 1
+Amazon Drive | Amazon Drive | amazon cloud drive
+Samsung Cloud | Samsung Cloud | 
+Huawei Cloud | Huawei Cloud | huawei drive
+Baidu Netdisk | Baidu Netdisk | baidu pan, baidu cloud
+Aliyun Drive | Aliyun Drive | alipan
+MS SharePoint | SharePoint | share point
+GitHub | GitHub | 
+Cloudflare R2 | Cloudflare R2 | r2
+Wasabi | Wasabi | 
+DigitalOcean Spaces | DigitalOcean Spaces | do spaces
+Storj | Storj | storj dcs
+
+## i22r2
+text: Name a venture capital firm or startup accelerator
+note: Like Y Combinator
+hint: Count venture capital firms and accelerators of any country, current and past, including corporate (SoftBank Vision Fund, Sber, MTS) and state ones (Skolkovo, Bortnik Fund). Different funds of one management firm (Sequoia Capital and Peak XV) count separately if they have different names. TV shows, crowdfunding, databases and investor platforms do not count. Russian and English names count the same.
+strip: fund, firm, venture capital, venture capital firm, accelerator, startup accelerator, the, a
+reject: venture, fund
+why: shark tank = a TV show, not a fund
+why: dragon's den = a TV show, not a fund
+why: kickstarter = crowdfunding, not a fund or an accelerator
+why: patreon = a donation platform, not a fund
+why: crunchbase = a company database, not a fund
+why: angellist = an investor platform, not a fund
+why: venture = name a specific fund or accelerator
+why: fund = name a specific fund or accelerator
+golden: it began as an office building in Palo Alto, and among the early tenants it invested in were Google and PayPal
+Y Combinator | Y Combinator | ycombinator, yc
+Sequoia Capital | Sequoia Capital | sequoia
+Andreessen Horowitz | Andreessen Horowitz | a16z, andreessen, a and h
+Techstars | Techstars | tech stars
+500 Startups | 500 Startups | 500 global, 500 startup
+Accel | Accel | accel partners
+Index Ventures | Index Ventures | index
+Kleiner Perkins | Kleiner Perkins | kleiner, kpcb
+Benchmark | Benchmark | benchmark capital
+Greylock | Greylock | greylock partners
+Lightspeed | Lightspeed | lightspeed venture partners
+Founders Fund | Founders Fund | founders
+SoftBank Vision Fund | SoftBank Vision Fund | softbank, vision fund
+Tiger Global | Tiger Global | tiger
+General Catalyst | General Catalyst | general catalyst partners
+Insight Partners | Insight Partners | insight
+NEA | NEA | new enterprise associates
+Bessemer Venture Partners | Bessemer Venture Partners | bessemer, bvp
+Khosla Ventures | Khosla Ventures | khosla
+Union Square Ventures | Union Square Ventures | usv
+First Round Capital | First Round Capital | first round
+Coatue | Coatue | 
+Battery Ventures | Battery Ventures | battery
+IVP | IVP | institutional venture partners
+Lux Capital | Lux Capital | lux
+Thrive Capital | Thrive Capital | thrive
+Redpoint | Redpoint | redpoint ventures
+Balderton | Balderton | balderton capital
+Atomico | Atomico | 
+Northzone | Northzone | 
+Creandum | Creandum | 
+Antler | Antler | 
+Entrepreneur First | Entrepreneur First | ef
+Seedcamp | Seedcamp | seed camp
+Station F | Station F | 
+Startupbootcamp | Startupbootcamp | startup bootcamp
+Alchemist Accelerator | Alchemist Accelerator | alchemist
+Plug and Play | Plug and Play | plug and play tech center, pnp
+Dreamit | Dreamit | 
+Capital Factory | Capital Factory | 
+Rocket Internet | Rocket Internet | rocket
+Betaworks | Betaworks | beta works
+Imagine K12 | Imagine K12 | imagine k 12
+AngelPad | AngelPad | angel pad
+Mucker | Mucker | 
+SOSV | SOSV | 
+HAX | HAX | 
+Surge | Surge | sequoia surge
+Sequoia Capital India | Peak XV Partners | peak xv, sequoia india
+Matrix Partners | Matrix Partners | matrix
+Mayfield | Mayfield | mayfield fund
+Draper Fisher Jurvetson | Draper Fisher Jurvetson | dfj, draper
+Draper University | Draper University | 
+Bain Capital Ventures | Bain Capital Ventures | bain capital
+Jungle Ventures | Jungle Ventures | jungle
+Fidelity | Fidelity | 
+Венчурный фонд Фонд развития интернет-инициатив | Internet Initiatives Development Fund | frii, iidf
+Фонд Бортника | Bortnik Fund | fasie, foundation for assistance to small innovative enterprises
+Сколково | Skolkovo | skolkovo foundation
+Starta Ventures | Starta Ventures | starta
+Runa Capital | Runa Capital | runa
+Almaz Capital | Almaz Capital | almaz
+Digital Future | Digital Future | digital future ventures
+Target Global | Target Global | target
+Sistema VC | Sistema VC | sistema
+Mail.ru Group Ventures | VK Ventures | mail.ru ventures
+Flint Capital | Flint Capital | flint
+Phystech Ventures | Phystech Ventures | phystech
+Венчурные инвестиции МТС | MTS Startup Hub | mts venture
+Sberbank Ventures | Sber Ventures | sberbank ventures
+
+## i22r3
+text: Name a problem that can go wrong when training or using an ML model
+note: Like overfitting
+hint: Count problems that arise when training, evaluating and using ML models: overfitting and underfitting, gradient problems, data leaks and biases, drift, attacks on models, problems of large language models (hallucination), lack of resources. Names of remedies (dropout, regularisation), metrics (accuracy) and methods (backpropagation) do not count. One problem under several names (data leak and leakage) is one answer. Russian and English names count the same.
+strip: problem, issue, ml problem, the, a
+reject: error, bug, precision, problem
+why: backpropagation = a training method, not a problem
+why: error = name a specific problem
+why: bug = name a specific problem
+why: accuracy = a metric, not a problem
+why: precision = a metric, not a problem
+why: regularization = a remedy, not a problem
+why: dropout = a remedy, not a problem
+why: early stopping = a remedy, not a problem
+why: problem = name a specific problem
+golden: the network abruptly forgets what it learned before when it learns something new; McCloskey and Cohen brought attention to it in 1989
+Overfitting | Overfitting | over fitting, overfit
+Underfitting | Underfitting | under fitting, underfit
+Vanishing gradient | Vanishing gradient | vanishing gradients
+Exploding gradient | Exploding gradient | exploding gradients
+Data leakage | Data leakage | data leak, target leakage, leakage
+Class imbalance | Class imbalance | imbalanced data, imbalance
+Bias | Bias | model bias, algorithmic bias
+Hallucination | Hallucination | hallucinations
+Concept drift | Concept drift | drift
+Data drift | Data drift | data shift
+Distribution shift | Distribution shift | covariate shift, domain shift
+Catastrophic forgetting | Catastrophic forgetting | catastrophic interference, forgetting
+Mode collapse | Mode collapse | collapse
+Dying ReLU | Dying ReLU | dead relu, dead neurons
+Curse of dimensionality | Curse of dimensionality | dimensionality curse
+Adversarial examples | Adversarial examples | adversarial attack, adversarial attacks
+Prompt injection | Prompt injection | prompt injections
+Jailbreak | Jailbreak | jailbreaking
+Training-serving skew | Training-serving skew | training serving skew, train serve skew
+Label noise | Label noise | noisy labels
+Sampling bias | Sampling bias | selection bias
+Survivorship bias | Survivorship bias | 
+Simpson's paradox | Simpson's paradox | simpsons paradox
+Multicollinearity | Multicollinearity | collinearity
+Outliers | Outliers | outlier
+Missing values | Missing values | missing data, nans
+Local minima | Local minima | local minimum
+Saddle point | Saddle point | saddle points
+Posterior collapse | Posterior collapse | 
+Reward hacking | Reward hacking | reward hack, specification gaming
+Sycophancy | Sycophancy | 
+Context window overflow | Context window overflow | context overflow
+Lost in the middle | Lost in the middle | lost in middle
+Model collapse | Model collapse | 
+Data poisoning | Data poisoning | data poison, poisoning
+Backdoor attack | Backdoor attack | backdoor
+Membership inference | Membership inference | membership inference attack
+Model inversion | Model inversion | model inversion attack
+Training instability | Training instability | divergence
+Loss spikes | Loss spikes | loss spike
+NaN loss | NaN loss | loss nan, nan in loss
+Slow convergence | Slow convergence | convergence
+Non-convergence | Non-convergence | does not converge, nonconvergence
+Memory leak | Out of memory | oom, cuda out of memory, memory leak
+Shortcut learning | Shortcut learning | shortcuts
+Clever Hans effect | Clever Hans effect | clever hans
+Spurious correlation | Spurious correlation | spurious correlations
+Goodhart's law | Goodhart's law | goodhart
+Cold start | Cold start | cold start problem
+Feedback loop | Feedback loop | feedback loops
+Fairness | Unfairness | fairness, discrimination
+Interpretability | Black box | interpretability, uninterpretability
+Data scarcity | Data scarcity | lack of data, not enough data
+Noisy data | Noisy data | noise, data noise
+Gradient noise | Gradient noise | 
+Ill-conditioning | Ill-conditioning | ill conditioned
+Numerical instability | Numerical instability | overflow, underflow
+Quantization error | Quantization error | 
+Latency | Latency | high latency
+Hardware failure | GPU failure | 
+Stale model | Model decay | model staleness, stale model
+Sparse rewards | Sparse rewards | sparse reward
+Exploration-exploitation dilemma | Exploration-exploitation dilemma | exploration exploitation tradeoff
+Bias-variance tradeoff | Bias-variance tradeoff | bias variance, bias variance dilemma
+Tokenization errors | Tokenization errors | tokenization issues
+
+## i22r4
+text: Name a feature engineering technique
+note: Like one-hot encoding
+hint: Count techniques of preparing and creating features for models: category encoding, scaling, transformations (log, Box-Cox), aggregations, lag and window features, dimensionality reduction, techniques for text, images and audio. The same method under a different name (one-hot and dummy variables) is one answer. Names of models, activation functions, problems and general words do not count. Russian and English names count the same.
+strip: technique, method, feature engineering, feature, features, the, a
+reject: feature engineering, technique, encoding
+why: feature engineering = the name of the field itself, not a technique
+why: gradient descent = optimization, not feature work
+why: relu = an activation function, not feature work
+why: overfitting = a problem, not a technique
+why: random forest = a model, not feature work
+why: technique = name a specific technique
+why: encoding = name a specific kind of encoding
+golden: it was proposed by the statisticians George Box and David Cox in 1964 and is named after them
+One-hot encoding | One-hot encoding | one hot, ohe, dummy variables, dummy encoding
+Label encoding | Label encoding | label encoder
+Normalization | Normalization | min max scaling, minmax, min-max scaling
+Standardization | Standardization | standard scaler, z score, z-score
+Target encoding | Target encoding | mean encoding, target mean encoding
+Binning | Binning | bucketing, discretization
+Polynomial features | Polynomial features | polynomial, polynomial expansion
+Log transform | Log transform | log transformation, logarithm
+Feature scaling | Feature scaling | scaling
+PCA | PCA | principal component analysis
+TF-IDF | TF-IDF | tf idf, tfidf
+Bag of words | Bag of words | bow, bag-of-words
+Word embeddings | Embeddings | word embeddings, embedding, word2vec
+Frequency encoding | Frequency encoding | count encoding
+Interaction features | Interaction features | feature cross, feature crossing
+Lag features | Lag features | lags, lag
+Rolling statistics | Rolling statistics | rolling mean, rolling window, moving average
+Date feature extraction | Date feature extraction | datetime features, date features
+Cyclical encoding | Cyclical encoding | sin cos encoding, cyclic encoding
+Imputation | Imputation | impute, mean imputation
+Feature selection | Feature selection | selection
+Outlier removal | Outlier clipping | outlier removal, clipping, winsorization
+Robust scaling | Robust scaling | robust scaler
+Box-Cox transformation | Box-Cox transformation | box cox, boxcox
+Yeo-Johnson transformation | Yeo-Johnson transformation | yeo johnson
+Quantile transformation | Quantile transformation | quantile transformer
+Feature hashing | Feature hashing | hashing trick, hash trick
+Weight of evidence | Weight of evidence | woe
+Ordinal encoding | Ordinal encoding | ordinal encoder
+Binary encoding | Binary encoding | binary encoder
+Leave-one-out encoding | Leave-one-out encoding | leave one out, loo encoding
+Helmert coding | Helmert coding | helmert encoding
+Feature extraction | Feature extraction | extraction
+Dimensionality reduction | Dimensionality reduction | reduction
+t-SNE | t-SNE | tsne
+UMAP | UMAP | 
+Autoencoder | Autoencoder | auto encoder
+Clustering features | Cluster features | clustering, cluster labels
+Aggregation | Aggregation | aggregate features, groupby, group by
+Ratios | Ratio features | ratio, ratios
+Differencing | Differencing | diff, differences
+Fourier transform | Fourier transform | fourier, fft
+Wavelet transform | Wavelet transform | wavelet, wavelets
+N-grams | N-grams | ngram, ngrams
+Stemming | Stemming | stemmer
+Lemmatization | Lemmatization | lemmatizer
+Tokenization | Tokenization | tokenizer
+Stop words removal | Stop words removal | stopwords, stop words
+Part-of-speech tags | Part-of-speech tags | pos tagging, pos
+Image augmentation | Data augmentation | augmentation, image augmentation
+Histogram of oriented gradients | Histogram of oriented gradients | hog
+SIFT | SIFT | scale invariant feature transform
+Mel-frequency cepstral coefficients | MFCC | mel frequency cepstral coefficients
+Spectrogram | Spectrogram | 
+Geohash | Geohash | geo hash
+Haversine distance | Haversine distance | haversine
+Zero-variance removal | Variance threshold | zero variance removal
+Rank transformation | Rank transformation | rank, ranking
+Power transform | Power transform | power transformer
+Square root transform | Square root transform | sqrt, square root
+Reciprocal transform | Reciprocal transform | reciprocal
+Missing indicator | Missing indicator | missing flag
+SMOTE | SMOTE | 
+Text length features | Text length | word count
+
+## i22r5
+text: Name a book about programming, computer science or data science
+note: Title or common nickname, like Clean Code
+hint: Count books about programming, computer science, software engineering, databases, machine learning and data analysis, by title or by common nickname (Dragon Book, K&R, SICP, Gang of Four). The Russian and the original title of one book are one answer. Books on other topics (business, history, fiction) and general words do not count. Books by different authors with the same title are not told apart. Russian and English names count the same.
+strip: book, textbook, book about programming, the, a
+reject: documentation, book, textbook
+why: harry potter = not a book about programming, computer science or data
+why: documentation = a titled book is needed
+why: stack overflow = a Q&A site, not a book
+why: w3schools = a website, not a book
+why: book = name a specific book
+why: textbook = name a specific book
+why: the lean startup = a business book, not about programming
+why: sapiens = a history book, not about programming
+golden: this 1969 book by Marvin Minsky and Seymour Papert is often thought to have caused a decline in neural net research in the 1970s and early 1980s
+Clean Code | Clean Code | clean code martin
+The Pragmatic Programmer | The Pragmatic Programmer | pragmatic programmer
+Design Patterns | Design Patterns | gang of four, gof, design patterns elements of reusable object-oriented software
+Code Complete | Code Complete | code complete 2
+Introduction to Algorithms | Introduction to Algorithms | clrs, cormen
+The Art of Computer Programming | The Art of Computer Programming | taocp, knuth
+Structure and Interpretation of Computer Programs | Structure and Interpretation of Computer Programs | sicp, wizard book
+The Mythical Man-Month | The Mythical Man-Month | mythical man month
+Refactoring | Refactoring | refactoring fowler
+Head First Design Patterns | Head First Design Patterns | head first
+Python Crash Course | Python Crash Course | python crash course matthes
+Fluent Python | Fluent Python | python to the heights of mastery
+Automate the Boring Stuff with Python | Automate the Boring Stuff with Python | automate the boring stuff
+The C Programming Language | The C Programming Language | k&r, k and r, kernighan and ritchie
+Effective Java | Effective Java | effective java bloch
+Eloquent JavaScript | Eloquent JavaScript | eloquent js
+You Don't Know JS | You Don't Know JS | ydkjs, you dont know js
+JavaScript: The Good Parts | JavaScript: The Good Parts | the good parts, good parts
+Hands-On Machine Learning | Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow | hands on machine learning, hands-on ml, geron
+The Elements of Statistical Learning | The Elements of Statistical Learning | esl
+Pattern Recognition and Machine Learning | Pattern Recognition and Machine Learning | prml, bishop
+Deep Learning | Deep Learning | deep learning book, goodfellow
+Python for Data Analysis | Python for Data Analysis | mckinney
+Designing Data-Intensive Applications | Designing Data-Intensive Applications | ddia, kleppmann
+Grokking Algorithms | Grokking Algorithms | grokking
+Cracking the Coding Interview | Cracking the Coding Interview | ctci
+Algorithms | Algorithms (Sedgewick) | algorithms sedgewick, sedgewick
+Algorithm Design Manual | The Algorithm Design Manual | skiena
+Compilers: Principles, Techniques, and Tools | Compilers: Principles, Techniques, and Tools | dragon book
+Modern Operating Systems | Modern Operating Systems | tanenbaum
+Computer Networks | Computer Networks | tanenbaum networks
+Computer Systems: A Programmer's Perspective | Computer Systems: A Programmer's Perspective | csapp
+Code: The Hidden Language of Computer Hardware and Software | Code: The Hidden Language of Computer Hardware and Software | petzold, code petzold
+Gödel, Escher, Bach | Gödel, Escher, Bach | godel escher bach, geb
+Domain-Driven Design | Domain-Driven Design | ddd, domain driven design, evans
+Patterns of Enterprise Application Architecture | Patterns of Enterprise Application Architecture | peaa
+Clean Architecture | Clean Architecture | clean architecture martin
+The Clean Coder | The Clean Coder | clean coder
+Working Effectively with Legacy Code | Working Effectively with Legacy Code | legacy code
+Test Driven Development: By Example | Test-Driven Development: By Example | tdd by example, tdd
+The Phoenix Project | The Phoenix Project | phoenix project
+Site Reliability Engineering | Site Reliability Engineering | sre book, sre
+The DevOps Handbook | The DevOps Handbook | devops handbook
+Release It! | Release It! | release it
+Peopleware | Peopleware | demarco
+Hackers & Painters | Hackers & Painters | hackers and painters
+The Soul of a New Machine | The Soul of a New Machine | soul of new machine
+Hacker's Delight | Hacker's Delight | hackers delight
+Programming Pearls | Programming Pearls | bentley
+The Unix Programming Environment | The Unix Programming Environment | unix programming environment
+The Practice of Programming | The Practice of Programming | practice of programming
+The Art of Unix Programming | The Art of Unix Programming | art of unix programming
+The Cathedral and the Bazaar | The Cathedral and the Bazaar | cathedral and bazaar
+Learn You a Haskell for Great Good! | Learn You a Haskell for Great Good! | learn you a haskell, lyah
+Real World Haskell | Real World Haskell | 
+Land of Lisp | Land of Lisp | 
+The Little Schemer | The Little Schemer | little schemer
+Programming in Lua | Programming in Lua | pil
+Programming Rust | Programming Rust | 
+The Rust Programming Language | The Rust Programming Language | rust book, the book
+The Go Programming Language | The Go Programming Language | gopl
+Learn Python the Hard Way | Learn Python the Hard Way | lpthw
+Think Python | Think Python | how to think like a computer scientist
+Introduction to Statistical Learning | An Introduction to Statistical Learning | islr, isl
+R for Data Science | R for Data Science | r4ds
+Storytelling with Data | Storytelling with Data | 
+The Visual Display of Quantitative Information | The Visual Display of Quantitative Information | tufte
+How to Lie with Statistics | How to Lie with Statistics | huff
+The Data Warehouse Toolkit | The Data Warehouse Toolkit | kimball
+Fundamentals of Data Engineering | Fundamentals of Data Engineering | reis housley
+Database System Concepts | Database System Concepts | silberschatz
+SQL Antipatterns | SQL Antipatterns | sql anti patterns
+High Performance MySQL | High Performance MySQL | 
+Artificial Intelligence: A Modern Approach | Artificial Intelligence: A Modern Approach | aima, russell and norvig
+Reinforcement Learning: An Introduction | Reinforcement Learning: An Introduction | sutton and barto
+Machine Learning Yearning | Machine Learning Yearning | yearning
+Bayesian Methods for Hackers | Bayesian Methods for Hackers | 
+Perceptrons | Perceptrons | minsky papert
+The Master Algorithm | The Master Algorithm | master algorithm
+Superintelligence | Superintelligence | 
+
+## i22r6
+text: Name a laptop brand or model line
+note: Like ThinkPad
+hint: Count laptop brands and model lines of any era (MacBook, ThinkPad, Toshiba Satellite, GRiD Compass), including gaming, school and netbooks. A manufacturer brand (MSI, Toshiba, Razer) counts if the company is known for laptops. Specific variants of a line (MacBook Air and MacBook Pro) count as MacBook. Phones, tablets, all-in-one and desktop computers do not count. Russian and English names count the same.
+strip: laptop, brand, line, model line, series, the, a
+reject: laptop, computer
+why: iphone = a phone, not a laptop
+why: ipad = a tablet, not a laptop
+why: pc = name a brand or a line
+why: laptop = name a brand or a line
+why: computer = name a brand or a line
+why: imac = an all-in-one desktop, not a laptop
+why: mac mini = a desktop, not a laptop
+why: steam deck = a handheld console, not a laptop
+golden: this 1982 laptop with the first clamshell design in a portable computer was used by NASA on the Space Shuttle in the early 1980s
+MacBook | MacBook | macbook pro, macbook air, mac book, apple macbook
+ThinkPad | ThinkPad | think pad, lenovo thinkpad, ibm thinkpad
+Dell XPS | Dell XPS | xps, xps 13
+Asus ROG | ASUS ROG | rog, republic of gamers, asus rog strix
+Lenovo Legion | Lenovo Legion | legion
+HP Pavilion | HP Pavilion | pavilion
+HP Spectre | HP Spectre | spectre, spectre x360
+HP EliteBook | HP EliteBook | elitebook
+HP ProBook | HP ProBook | probook
+Dell Latitude | Dell Latitude | latitude
+Dell Inspiron | Dell Inspiron | inspiron
+Dell Alienware | Alienware | dell alienware
+Acer Aspire | Acer Aspire | aspire
+Acer Predator | Acer Predator | predator
+Acer Swift | Acer Swift | swift
+Acer Nitro | Acer Nitro | nitro
+Asus ZenBook | ASUS ZenBook | zenbook, zen book
+Asus VivoBook | ASUS VivoBook | vivobook, vivo book
+Asus TUF | ASUS TUF Gaming | tuf, tuf gaming
+Lenovo IdeaPad | Lenovo IdeaPad | ideapad
+Lenovo Yoga | Lenovo Yoga | yoga
+Lenovo ThinkBook | Lenovo ThinkBook | thinkbook, think book
+Lenovo V15 | Lenovo V15 | v15
+Microsoft Surface | Microsoft Surface | surface, surface laptop, surface book
+MSI | MSI | msi gaming, msi stealth, msi katana
+Razer Blade | Razer Blade | razer
+Huawei MateBook | Huawei MateBook | matebook, mate book
+Honor MagicBook | Honor MagicBook | magicbook
+Xiaomi Mi Notebook | Xiaomi Mi Notebook | redmibook, redmi book, xiaomi notebook
+Samsung Galaxy Book | Samsung Galaxy Book | galaxy book
+Samsung Notebook | Samsung Notebook | 
+LG Gram | LG Gram | gram
+Toshiba Satellite | Toshiba Satellite | satellite, toshiba
+Sony VAIO | Sony VAIO | vaio
+Fujitsu Lifebook | Fujitsu Lifebook | lifebook, fujitsu
+Panasonic Toughbook | Panasonic Toughbook | toughbook, panasonic
+Dell Precision | Dell Precision | precision
+HP ZBook | HP ZBook | zbook
+HP Omen | HP Omen | omen
+HP Victus | HP Victus | victus
+HP Envy | HP Envy | envy
+HP Stream | HP Stream | stream
+Chromebook | Chromebook | chrome book, google chromebook
+Pixelbook | Pixelbook | pixel book
+Framework Laptop | Framework Laptop | framework
+System76 | System76 | system 76
+Purism Librem | Purism Librem | librem, purism
+Tuxedo | Tuxedo Computers | tuxedo
+Slimbook | Slimbook | 
+Gigabyte Aorus | Gigabyte Aorus | aorus, gigabyte aero, gigabyte
+Machenike | Machenike | 
+Hasee | Hasee | 
+Thunderobot | Thunderobot | thunder robot
+Tecno Megabook | Tecno Megabook | megabook
+Infinix Inbook | Infinix Inbook | inbook, infinix
+Chuwi | Chuwi | herobook
+Prestigio SmartBook | Prestigio SmartBook | smartbook, prestigio
+DEXP | DEXP | 
+Digma | Digma | 
+Irbis | Irbis | 
+Aquarius | Aquarius | 
+iRU | iRU | 
+Гравитон | Graviton | 
+Realme Book | Realme Book | realme
+Gateway | Gateway | 
+Packard Bell | Packard Bell | 
+eMachines | eMachines | e machines
+Medion | Medion | 
+Compaq Presario | Compaq Presario | presario, compaq
+Apple PowerBook | Apple PowerBook | powerbook, power book
+Apple iBook | Apple iBook | ibook, i book
+Toshiba Portege | Toshiba Portege | portege
+Toshiba Tecra | Toshiba Tecra | tecra
+Osborne 1 | Osborne 1 | osborne
+GRiD Compass | GRiD Compass | grid compass, grid
+Psion | Psion | psion netbook
+Asus Eee PC | ASUS Eee PC | eee pc, eeepc
+Netbook | Netbook | netbooks
+
+## i22r7
+text: Name a product or brand whose name starts with a lowercase i
+note: Like iPhone
+hint: Count products, services and brands whose official name is written with a lowercase i at the start (iPhone, iRobot, iTunes, iFixit), including non-Apple and discontinued ones. Different models of one line (iPhone 4, iPhone X, iPad Mini) count as the main product of the line (iPhone, iPad), while iPhone, iPad and iPod are different answers. Names without a lowercase i (Instagram, IBM, IKEA) and general words do not count. Russian and English names count the same.
+strip: product, brand, name, apple product, the, a
+reject: product
+why: apple = name a product that starts with i, not the company
+why: macbook = the name does not start with i
+why: android = the name does not start with i
+why: windows = the name does not start with i
+why: product = name a specific product
+golden: Intel's first 32-bit processor design, introduced in 1981; it was a commercial failure and was discontinued in 1986
+iPhone | iPhone | i phone
+iPad | iPad | i pad
+iPod | iPod | i pod
+iMac | iMac | i mac
+iTunes | iTunes | i tunes
+iCloud | iCloud | i cloud
+iOS | iOS | i os
+iBook | iBook | ibooks
+iMessage | iMessage | i message
+iWork | iWork | i work
+iLife | iLife | i life
+iMovie | iMovie | i movie
+iPhoto | iPhoto | i photo
+iTerm | iTerm | iterm2
+iRobot | iRobot | i robot, roomba
+iWatch | iWatch | i watch
+iHerb | iHerb | i herb
+iFixit | iFixit | i fixit
+iHeartRadio | iHeartRadio | i heart radio
+iQOO | iQOO | 
+iRiver | iRiver | 
+iPaq | iPAQ | ipaq
+iBuyPower | iBuyPower | 
+iAPX 432 | iAPX 432 | iapx
+iPlayer | iPlayer | bbc iplayer
+iMode | i-mode | imode
+iSight | iSight | i sight
+iTunes Store | iTunes Store | itunes store
+iAd | iAd | 
+iBeacon | iBeacon | 
+iPadOS | iPadOS | ipados
+iDVD | iDVD | 
+iWeb | iWeb | 
+iChat | iChat | 
+iSync | iSync | 
+iCal | iCal | 
+iDisk | iDisk | 
+iTools | iTools | 
+iA Writer | iA Writer | ia writer
+iCarly | iCarly | 
+iZotope | iZotope | 
+iStock | iStock | istock photo
+iFunny | iFunny | 
+iPay | iPay | 
+iFood | iFood | 
+iQiyi | iQiyi | 
+iFlytek | iFlytek | 
+iDrive | iDrive | bmw idrive
+iGoogle | iGoogle | i google
+iPlanet | iPlanet | i planet
+iRacing | iRacing | i racing
+iNaturalist | iNaturalist | 
+iMesh | iMesh | i mesh
+iQOS | IQOS | iqos
+iCab | iCab | 
+iHome | iHome | i home
+iFit | iFit | 
+iStat Menus | iStat Menus | istat
+iPage | iPage | 
+iDEAL | iDEAL | 
+iZettle | iZettle | 
+iBall | iBall | i ball
+iPod Hi-Fi | iPod Hi-Fi | ipod hifi
+iHealth | iHealth | 
+iAnywhere | iAnywhere | 

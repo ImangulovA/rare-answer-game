@@ -1,0 +1,480 @@
+# English layer for content/it/days/day21.json (written by scripts/it/gen_it_day21.py; format: see content/en/day0_en.txt).
+
+## i21r1
+text: Name a JavaScript framework or library
+note: Front end or back end
+hint: Count JavaScript frameworks and libraries, both front end and back end: React, Vue, Angular, jQuery, Express, Next.js, Svelte, Lodash, D3, Backbone. A name with and without .js (React and React.js) is one answer. The language itself (JavaScript, TypeScript), bundlers (Webpack), package managers, CSS frameworks and frameworks for other languages do not count. Russian and English names count the same.
+strip: framework, library, javascript framework, js framework, the, a
+reject: framework
+why: javascript = the language itself, not a framework or library
+why: typescript = a language, not a framework or library
+why: webpack = a bundler, not a framework or library
+why: npm = a package manager, not a framework
+why: bootstrap = a CSS framework, not a JavaScript one
+why: tailwind = a CSS framework, not a JavaScript one
+why: django = a Python framework, not a JavaScript one
+why: framework = name a specific framework or library
+golden: Jeremy Ashkenas created the library, the first release came out on 13 October 2010, and he is also known as the author of CoffeeScript and Underscore.js
+React | React | react.js, reactjs
+Vue.js | Vue.js | vue, vuejs, vue js
+Angular | Angular | angular 2, angular2
+jQuery | jQuery | jquery ui
+Node.js | Node.js | node, nodejs, node js
+Express | Express | express.js, expressjs
+Next.js | Next.js | next, nextjs
+Svelte | Svelte | sveltekit
+Nuxt | Nuxt | nuxt.js, nuxtjs
+Redux | Redux | redux toolkit
+Lodash | Lodash | lo-dash
+Axios | Axios | 
+AngularJS | AngularJS | angular.js, angular 1
+Ember.js | Ember.js | ember, emberjs
+Meteor | Meteor | meteor.js
+Preact | Preact | 
+Solid.js | Solid.js | solid, solidjs
+Alpine.js | Alpine.js | alpine, alpinejs
+Lit | Lit | lit-element, lit element, lit-html
+Astro | Astro | 
+Remix | Remix | 
+Gatsby | Gatsby | 
+NestJS | NestJS | nest.js, nest
+Koa | Koa | koa.js
+Fastify | Fastify | 
+Hapi | Hapi | hapi.js
+Mithril | Mithril | mithril.js
+Knockout | Knockout | knockout.js, knockoutjs
+D3.js | D3.js | d3, d3js
+Three.js | Three.js | three, threejs
+Moment.js | Moment.js | moment, momentjs
+Underscore.js | Underscore.js | underscore, underscorejs
+Backbone.js | Backbone.js | backbone, backbonejs
+Electron | Electron | 
+React Native | React Native | react-native
+Ionic | Ionic | ionic framework
+Zepto | Zepto | zepto.js
+Dojo | Dojo | dojo toolkit
+MooTools | MooTools | moo tools
+Prototype.js | Prototype.js | prototype, prototypejs
+YUI | YUI | yahoo user interface
+Ext JS | Ext JS | extjs, sencha ext js
+Polymer | Polymer | polymer.js
+Stencil | Stencil | stencil.js
+Qwik | Qwik | 
+htmx | htmx | 
+Quasar | Quasar | 
+RxJS | RxJS | rx.js, reactive extensions
+MobX | MobX | 
+Zustand | Zustand | 
+Socket.IO | Socket.IO | socket io, socketio
+Chart.js | Chart.js | chartjs
+Cheerio | Cheerio | 
+Puppeteer | Puppeteer | 
+Sails.js | Sails.js | sails
+AdonisJS | AdonisJS | adonis
+Feathers | Feathers | feathers.js
+Strapi | Strapi | 
+Apollo Client | Apollo Client | apollo
+Day.js | Day.js | dayjs
+date-fns | date-fns | date fns
+Ramda | Ramda | 
+Immer | Immer | 
+Marko | Marko | 
+Inferno | Inferno | 
+Hyperapp | Hyperapp | 
+
+## i21r2
+text: Name an HTTP request method
+note: Like GET; extensions like WebDAV count
+hint: Count HTTP request methods, including those from extensions: GET, POST, PUT, DELETE, PATCH, HEAD, OPTIONS, and also WebDAV (PROPFIND, MKCOL, LOCK), DeltaV (CHECKOUT, MERGE), CalDAV (MKCALENDAR) and the joke BREW from HTCPCP. Case does not matter. Architectural styles (REST), formats (JSON), protocols and browser functions (fetch) do not count. Russian and English names count the same.
+strip: method, http method, request method, verb, the, a
+reject: method
+why: rest = an architectural style, not a request method
+why: api = an interface, not a request method
+why: http = a protocol, not a request method
+why: json = a format, not a request method
+why: ajax = a technology, not a request method
+why: method = name a specific method
+why: fetch = a browser function, not an HTTP method
+golden: a method from the joke Hyper Text Coffee Pot Control Protocol (RFC 2324, published on 1 April 1998): it makes the server brew coffee
+GET | GET | 
+POST | POST | 
+PUT | PUT | 
+DELETE | DELETE | 
+PATCH | PATCH | 
+HEAD | HEAD | 
+OPTIONS | OPTIONS | 
+CONNECT | CONNECT | 
+TRACE | TRACE | 
+PROPFIND | PROPFIND | prop find
+PROPPATCH | PROPPATCH | prop patch
+MKCOL | MKCOL | mk col
+COPY | COPY | 
+MOVE | MOVE | 
+LOCK | LOCK | 
+UNLOCK | UNLOCK | 
+REPORT | REPORT | 
+SEARCH | SEARCH | 
+QUERY | QUERY | 
+PURGE | PURGE | 
+LINK | LINK | 
+UNLINK | UNLINK | 
+MKCALENDAR | MKCALENDAR | mk calendar
+MKACTIVITY | MKACTIVITY | mk activity
+CHECKOUT | CHECKOUT | 
+CHECKIN | CHECKIN | 
+UNCHECKOUT | UNCHECKOUT | 
+MERGE | MERGE | 
+VERSION-CONTROL | VERSION-CONTROL | version control
+BASELINE-CONTROL | BASELINE-CONTROL | baseline control
+ORDERPATCH | ORDERPATCH | order patch
+ACL | ACL | 
+BIND | BIND | 
+UNBIND | UNBIND | 
+REBIND | REBIND | 
+LABEL | LABEL | 
+UPDATE | UPDATE | 
+MKWORKSPACE | MKWORKSPACE | mk workspace
+SUBSCRIBE | SUBSCRIBE | 
+NOTIFY | NOTIFY | 
+M-SEARCH | M-SEARCH | m search, msearch
+BREW | BREW | brew coffee
+WHEN | WHEN | 
+
+## i21r3
+text: Name a way to turn text into numbers for machine learning
+note: Embeddings, tokenizers or encodings, like word2vec
+hint: Count ways to turn text into numbers or vectors for machine learning: embeddings (word2vec, GloVe, BERT), frequency features (TF-IDF, bag of words), encodings (one-hot, label encoding), tokenizers (BPE, SentencePiece) and character encodings (Unicode, ASCII). A model and its embeddings (BERT and BERT embeddings) are one answer. Encryption, compression and translation between languages do not count. Russian and English names count the same.
+strip: way, method, text to numbers, vectorization, text encoding, the, a
+reject: translation, neural network, encryption, method
+why: translation = name a way to turn text into numbers
+why: neural network = a general term, not a text encoding method
+why: encryption = data protection, not text preparation for ML
+why: base64 = an encoding for transfer, not for machine learning
+why: method = name a specific way
+golden: this contextual embedding model (embeddings from language model) was created by researchers at the Allen Institute for Artificial Intelligence and first released in February 2018
+word2vec | word2vec | word to vec, w2v, word 2 vec
+TF-IDF | TF-IDF | tf idf, tfidf, term frequency inverse document frequency
+Bag of words | Bag of words | bow, bag-of-words
+One-hot encoding | One-hot encoding | one hot, one-hot, ohe, onehot
+BERT | BERT | bert embeddings
+Tokenization | Tokenization | tokenizer, tokenizing
+GloVe | GloVe | glove embeddings
+fastText | fastText | fast text, fasttext
+Embeddings | Embeddings | embedding, word embeddings, vector embeddings
+BPE | BPE | byte pair encoding, byte-pair encoding
+WordPiece | WordPiece | word piece
+SentencePiece | SentencePiece | sentence piece
+Label encoding | Label encoding | label encoder
+Ordinal encoding | Ordinal encoding | ordinal encoder
+ELMo | ELMo | elmo embeddings
+doc2vec | doc2vec | doc to vec, paragraph vector, paragraph vectors
+LSA | LSA | latent semantic analysis, lsi, latent semantic indexing
+Hashing trick | Hashing trick | hashing vectorizer, feature hashing
+N-grams | N-grams | ngrams, bigrams
+Count Vectorizer | CountVectorizer | count vectorizer
+Sentence-BERT | Sentence-BERT | sbert, sentence bert
+OpenAI Embeddings | OpenAI Embeddings | openai embedding, text-embedding-ada-002
+Universal Sentence Encoder | Universal Sentence Encoder | use
+tiktoken | tiktoken | tik token
+Skip-gram | Skip-gram | skip gram, skipgram
+CBOW | CBOW | continuous bag of words
+GPT | GPT | gpt embeddings
+Unicode | Unicode | utf-8, utf8, utf
+ASCII | ASCII | 
+Target encoding | Target encoding | mean encoding, target encoder
+PPMI | PPMI | positive pointwise mutual information
+StarSpace | StarSpace | star space
+Flair embeddings | Flair embeddings | flair
+InferSent | InferSent | infer sent
+SimCSE | SimCSE | sim cse
+E5 | E5 | e5 embeddings
+BGE | BGE | bge embeddings, bge m3, bge-m3
+Cohere Embed | Cohere Embed | cohere
+RuBERT | RuBERT | ru bert
+Navec | Navec | natasha navec
+CoVe | CoVe | contextualized word vectors
+Byte-level BPE | Byte-level BPE | byte level bpe, bbpe
+Unigram tokenizer | Unigram tokenizer | unigram lm, unigram language model
+Character embeddings | Character embeddings | char embeddings, char-level embeddings
+Binary encoding | Binary encoding | binary encoder
+Random indexing | Random indexing | 
+Latent Dirichlet allocation | Latent Dirichlet allocation | lda
+NMF | NMF | non-negative matrix factorization, nonnegative matrix factorization
+
+## i21r4
+text: Name a product or business metric
+note: Like DAU or retention
+hint: Count product and business metrics: DAU, MAU, retention, churn, conversion, LTV, ARPU, CAC, NPS, MRR, revenue, profit, and metric frameworks (AARRR, HEART). A metric and its spelled-out name (LTV and lifetime value) are one answer. General words (metric, KPI), goal systems (OKR) and experiment methods (A/B test) do not count. Russian and English names count the same.
+strip: metric, product metric, business metric, kpi, the, a
+reject: metric, ab test
+why: metric = name a specific metric
+why: kpi = a general term for metrics, not a specific metric
+why: okr = a goals framework, not a metric
+why: ab test = an experiment method, not a metric
+why: sql = a query language, not a metric
+golden: in 2007 Dave McClure, in his Ignite Seattle talk Startup Metrics for Pirates, laid out a framework of five growth metrics: acquisition, activation, retention, referral and revenue, abbreviated AARRR, which sounds like a pirate's arr
+DAU | DAU | daily active users
+Retention | Retention | retention rate
+MAU | MAU | monthly active users
+Churn rate | Churn rate | churn, customer churn
+Conversion rate | Conversion rate | conversion, cr
+LTV | LTV | lifetime value, customer lifetime value, clv
+ARPU | ARPU | average revenue per user
+CAC | CAC | customer acquisition cost
+NPS | NPS | net promoter score
+MRR | MRR | monthly recurring revenue
+ARR | ARR | annual recurring revenue
+CTR | CTR | click through rate, click-through rate
+Bounce rate | Bounce rate | bounce
+GMV | GMV | gross merchandise value
+ROI | ROI | return on investment
+ARPPU | ARPPU | average revenue per paying user
+CSAT | CSAT | customer satisfaction
+WAU | WAU | weekly active users
+Average order value | Average order value | aov, average check
+Revenue | Revenue | income
+Profit | Profit | net profit, margin
+EBITDA | EBITDA | 
+Payback period | Payback period | 
+Burn rate | Burn rate | burn
+Runway | Runway | 
+Stickiness | Stickiness | dau/mau, dau mau
+Activation rate | Activation rate | activation
+Time to value | Time to value | ttv
+K-factor | K-factor | viral coefficient, virality
+Cohort retention | Cohort retention | cohort analysis
+CPA | CPA | cost per action
+CPC | CPC | cost per click
+CPM | CPM | cost per mille
+ROAS | ROAS | return on ad spend
+CPI | CPI | cost per install
+ACV | ACV | annual contract value
+NRR | NRR | net revenue retention
+GRR | GRR | gross revenue retention
+ARPA | ARPA | average revenue per account
+Rule of 40 | Rule of 40 | rule of forty
+North Star Metric | North Star Metric | north star
+AARRR | AARRR | aarrr, pirate metrics, pirate funnel
+HEART framework | HEART framework | heart, google heart
+Sean Ellis test | Sean Ellis test | product market fit score
+MQL | MQL | marketing qualified lead
+SQL (sales) | SQL (sales) | sales qualified lead
+Session length | Session length | average session duration, session duration
+Page views | Page views | pageviews, pv
+Customer effort score | Customer effort score | ces
+Uptime | Uptime | 
+MTTR | MTTR | mean time to repair, mean time to recovery
+Cycle time | Cycle time | lead time
+Velocity | Velocity | team velocity
+LTV/CAC | LTV/CAC | ltv cac
+
+## i21r5
+text: Name a payment or fintech service
+note: Like PayPal or Revolut; any country
+hint: Count payment and fintech services of any country: PayPal, Stripe, Revolut, Wise, Apple Pay, Visa, Mastercard, Sber, Tinkoff, YooMoney, Alipay, and discontinued services (DigiCash). A bank and its payment service (Sber and SberPay) are one answer. General words (bank, payment), cryptocurrencies and cash do not count. Russian and English names count the same.
+strip: service, payment service, fintech, payment, the, a
+reject: bank, bitcoin, btc, cash, payment
+why: bank = name a specific service
+why: bitcoin = a cryptocurrency, not a payment service
+why: btc = a cryptocurrency, not a payment service
+why: cash = a way to pay, not a service
+why: kassa = name a specific service
+why: payment = name a specific service
+golden: David Chaum founded the company in 1989 to build the eCash electronic cash system, and it declared bankruptcy in 1998
+PayPal | PayPal | pay pal
+Stripe | Stripe | 
+Revolut | Revolut | 
+Apple Pay | Apple Pay | apple wallet
+Google Pay | Google Pay | gpay, google wallet
+Visa | Visa | 
+Mastercard | Mastercard | master card
+Сбербанк | Sber | sberbank, sberpay
+Тинькофф | Tinkoff | t-bank, tinkoff bank
+ЮMoney | YooMoney | yandex money, yandex.money
+QIWI | QIWI | qiwi wallet
+WebMoney | WebMoney | web money
+Wise | Wise | transferwise
+Monzo | Monzo | 
+Payoneer | Payoneer | 
+Square | Square | block, cash app
+Venmo | Venmo | 
+Zelle | Zelle | 
+Alipay | Alipay | ali pay
+WeChat Pay | WeChat Pay | wechat, weixin pay
+Paytm | Paytm | 
+Klarna | Klarna | 
+Affirm | Affirm | 
+N26 | N26 | n 26
+Starling | Starling | starling bank
+Chime | Chime | 
+SoFi | SoFi | 
+Adyen | Adyen | 
+Checkout.com | Checkout.com | checkout
+Skrill | Skrill | 
+Neteller | Neteller | 
+Payeer | Payeer | 
+Perfect Money | Perfect Money | 
+Samsung Pay | Samsung Pay | 
+Amazon Pay | Amazon Pay | 
+Razorpay | Razorpay | 
+PhonePe | PhonePe | phone pe
+M-Pesa | M-Pesa | m pesa
+Paysafecard | Paysafecard | paysafe, paysafe card
+Sofort | Sofort | 
+iDEAL | iDEAL | ideal payment
+Bizum | Bizum | 
+BLIK | BLIK | 
+Мир Пэй | Mir Pay | mir
+СБП | Faster Payments System SBP | sbp, fast payment system
+ЮKassa | YooKassa | yandex kassa
+CloudPayments | CloudPayments | cloud payments
+Robokassa | Robokassa | 
+Kaspi | Kaspi | kaspi.kz, kaspi bank
+Райффайзен | Raiffeisen | raiffeisenbank
+Альфа-Банк | Alfa-Bank | alfa bank
+ВТБ | VTB | vtb bank
+Точка | Tochka | tochka bank
+Ozon Bank | Ozon Bank | ozon pay
+Coinbase | Coinbase | 
+Binance Pay | Binance Pay | binance
+DigiCash | DigiCash | ecash, digi cash
+Dwolla | Dwolla | 
+Braintree | Braintree | 
+Authorize.net | Authorize.net | authorize net
+Worldpay | Worldpay | world pay
+Mollie | Mollie | 
+Bunq | Bunq | 
+Nubank | Nubank | 
+Mercado Pago | Mercado Pago | 
+Pix | Pix | 
+Paysera | Paysera | 
+Payza | Payza | 
+CCBill | CCBill | 
+
+## i21r6
+text: Name an antivirus or cybersecurity product
+note: Like Kaspersky
+hint: Count antivirus and cybersecurity products: Kaspersky, Norton, Avast, ESET, Dr.Web, Windows Defender, as well as network and pentest tools (Wireshark, Nmap, Metasploit), endpoint protection platforms (CrowdStrike) and free scanners (ClamAV). A company and its main product are one answer. General words (antivirus, VPN, firewall without a name) do not count. Russian and English names count the same.
+strip: product, antivirus, cybersecurity, security, the, a
+reject: antivirus, brandmauer, password
+why: antivirus = name a specific product
+why: vpn = a service type, not a specific product
+why: firewall = a protection type, not a specific product
+why: brandmauer = a protection type, not a specific product
+why: password = not a cybersecurity product
+golden: a free open-source GPLv2 antivirus: Polish university student Tomasz Kojm released version 0.10 on 8 May 2002, Sourcefire acquired the project in 2007, and Cisco acquired Sourcefire in 2013
+Kaspersky | Kaspersky | kaspersky antivirus, kaspersky lab
+Norton | Norton | norton antivirus, norton 360
+McAfee | McAfee | mcafee antivirus
+Avast | Avast | avast antivirus
+AVG | AVG | avg antivirus
+Bitdefender | Bitdefender | bit defender
+ESET NOD32 | ESET NOD32 | eset, nod32
+Dr.Web | Dr.Web | drweb, dr web
+Windows Defender | Windows Defender | microsoft defender, defender
+Malwarebytes | Malwarebytes | malwarebytes anti-malware
+Avira | Avira | avira antivirus
+Sophos | Sophos | 
+Trend Micro | Trend Micro | trendmicro
+Panda | Panda Security | panda, panda antivirus
+F-Secure | F-Secure | f secure, fsecure
+Comodo | Comodo | comodo antivirus, comodo firewall
+Symantec | Symantec | symantec endpoint protection
+CrowdStrike | CrowdStrike | crowd strike, falcon, crowdstrike falcon
+Palo Alto Networks | Palo Alto Networks | palo alto
+Fortinet | Fortinet | fortigate
+Check Point | Check Point | checkpoint
+Wireshark | Wireshark | 
+Nmap | Nmap | 
+Metasploit | Metasploit | 
+Burp Suite | Burp Suite | burp, burpsuite
+Kali Linux | Kali Linux | kali
+Nessus | Nessus | 
+Snort | Snort | 
+Suricata | Suricata | 
+Splunk | Splunk | 
+Wazuh | Wazuh | 
+ClamAV | ClamAV | clam av, clam antivirus, clamwin
+Positive Technologies | Positive Technologies | ptsecurity, maxpatrol
+Group-IB | Group-IB | group ib
+Acronis | Acronis | 
+Cylance | Cylance | cylance protect
+SentinelOne | SentinelOne | sentinel one
+Carbon Black | Carbon Black | 
+Webroot | Webroot | 
+ZoneAlarm | ZoneAlarm | zone alarm
+Outpost Firewall | Outpost Firewall | outpost
+Emsisoft | Emsisoft | 
+Quick Heal | Quick Heal | 
+360 Total Security | 360 Total Security | 360 safe, qihoo 360
+Ad-Aware | Ad-Aware | adaware
+G Data | G Data | gdata
+Rapid7 | Rapid7 | rapid 7
+Qualys | Qualys | 
+Cisco Talos | Cisco Talos | talos
+Zscaler | Zscaler | 
+Cloudflare | Cloudflare | 
+Sandboxie | Sandboxie | 
+Ghidra | Ghidra | 
+Hashcat | Hashcat | 
+John the Ripper | John the Ripper | john, jtr
+Hydra | THC Hydra | hydra
+Aircrack-ng | Aircrack-ng | aircrack
+OpenVAS | OpenVAS | 
+Immunet | Immunet | 
+Vba32 | Vba32 | 
+Agnitum Outpost | Agnitum | agnitum outpost
+
+## i21r7
+text: Name a superhero or villain who is a tech genius
+note: Comics, films or cartoons, like Tony Stark
+hint: Count fictional characters whose main talent is invention or technology: Tony Stark, Reed Richards, Bruce Banner, Lex Luthor, Shuri, Q, Doc Brown. A character's name and alias (Tony Stark and Iron Man) are one answer. Characters with superpowers and no technical talent (Superman, Thor) and real people do not count. Russian and English names count the same.
+strip: superhero, villain, genius, tech genius, character, the, a
+reject: superhero, villain, genius, superman, thor, elon musk
+why: superhero = name a specific character
+why: villain = name a specific character
+why: genius = name a specific character
+why: superman = a super-strong hero, not a tech genius
+why: thor = not a tech genius
+why: elon musk = a real person, not a character
+golden: debuted in Tales to Astonish #27 in January 1962, became a founding Avenger and created the robotic villain Ultron
+Тони Старк | Tony Stark | iron man, stark, ironman
+Рид Ричардс | Reed Richards | mr fantastic, mister fantastic
+Брюс Бэннер | Bruce Banner | hulk, banner
+Бэтмен | Batman | bruce wayne
+Лекс Лютор | Lex Luthor | luthor
+Доктор Дум | Doctor Doom | dr doom, victor von doom, doom
+Шури | Shuri | shuri black panther
+Хэнк Пим | Hank Pym | pym, ant-man, ant man
+Кью | Q (Bond) | q bond, major boothroyd
+Док Браун | Doc Brown | emmett brown, dr brown, doc
+Декстер | Dexter | dexter's laboratory, dexter laboratory
+Феликс Смоак | Felicity Smoak | felicity
+Киборг | Cyborg | victor stone
+Мистер Террифик | Mister Terrific | mr terrific, michael holt
+Зверь | Beast | hank mccoy
+Форж | Forge | forge x-men
+Циско Рамон | Cisco Ramon | cisco, vibe
+Доктор Осьминог | Doctor Octopus | otto octavius, doc ock
+Доктор Эггман | Doctor Eggman | eggman, dr eggman, robotnik
+Рик Санчез | Rick Sanchez | rick, rick and morty
+Гаджет Хакренч | Gadget Hackwrench | gadget
+Профессор Фарнсворт | Professor Farnsworth | farnsworth, hubert farnsworth
+Питер Паркер | Peter Parker | spider-man, spiderman
+Барбара Гордон | Barbara Gordon | oracle, batgirl
+Рэй Палмер | Ray Palmer | atom, the atom
+Тед Корд | Ted Kord | blue beetle
+Люциус Фокс | Lucius Fox | fox
+Рири Уильямс | Riri Williams | ironheart, riri
+Синдром | Syndrome | buddy pine, buddy pine syndrome
+Доктор Нефарио | Doctor Nefario | dr nefario, nefario
+Хайнц Дуфеншмирц | Heinz Doofenshmirtz | doofenshmirtz, dr doofenshmirtz
+Джимми Нейтрон | Jimmy Neutron | neutron
+Профессор Юуглет | Professor Utonium | utonium
+Доктор Венчер | Doctor Venture | dr venture, rusty venture
+Доктор Вайли | Doctor Wily | dr wily, wily
+Доктор Лайт | Doctor Light | dr light, dr thomas light
+Гайро Шестерёнкин | Gyro Gearloose | gearloose
+Брэйниак | Brainiac | brainiac dc
+Игрушечник | Toyman | toy man
+Эдна Мод | Edna Mode | edna

@@ -1,0 +1,605 @@
+# English layer for content/it/days/day23.json (written by scripts/it/gen_it_day23.py; format: see content/en/day0_en.txt).
+
+## i23r1
+text: Name a file system
+note: Like NTFS or ext4
+hint: Count file systems of any era and platform: disk (NTFS, ext4, APFS), network (NFS, SMB), cluster and distributed (HDFS, Ceph), for flash memory (F2FS), old (FAT12, HPFS, Files-11) and virtual (procfs, tmpfs). Different versions (ext2, ext3, ext4; FAT16, FAT32) are different answers, and plain FAT counts as FAT32. Operating systems, volume managers, partition schemes and file transfer protocols do not count. Russian and English names count the same.
+strip: file system, filesystem, system, fs, the, a
+reject: file system
+why: linux = an operating system, not a file system
+why: windows = an operating system, not a file system
+why: ssd = a type of drive, not a file system
+why: raid = a way of combining disks, not a file system
+why: lvm = a volume manager, not a file system
+why: ftp = a file transfer protocol, not a file system
+why: mbr = a partition scheme, not a file system
+why: gpt = a partition scheme, not a file system
+why: file system = name a specific file system
+golden: the first journaling file system in the standard Linux kernel; its company Namesys went out of business in 2008 after founder Hans Reiser was convicted of murder
+NTFS | NTFS | ntfs windows
+ext4 | ext4 | ext 4, extfs4
+FAT32 | FAT32 | fat 32, fat
+exFAT | exFAT | ex fat
+APFS | APFS | apple file system
+HFS Plus | HFS Plus | mac os extended, mac os journaled
+Btrfs | Btrfs | butterfs, butter fs, btr fs
+ZFS | ZFS | zettabyte file system
+XFS | XFS | xfs linux
+ext3 | ext3 | ext 3
+ext2 | ext2 | ext 2
+FAT16 | FAT16 | fat 16
+FAT12 | FAT12 | fat 12
+ReFS | ReFS | resilient file system
+UFS | UFS | unix file system, ufs2
+JFS | JFS | journaled file system
+ReiserFS | ReiserFS | reiser fs, reiser4
+F2FS | F2FS | flash friendly file system, f2 fs
+HPFS | HPFS | high performance file system
+ISO 9660 | ISO 9660 | iso9660, cdfs
+UDF | UDF | universal disk format
+CIFS | CIFS | common internet file system
+SMB | SMB | samba, smb2, smb3
+NFS | NFS | network file system, nfs4
+AFS | AFS | andrew file system
+HDFS | HDFS | hadoop distributed file system, hadoop file system
+GFS | GFS | google file system
+Ceph | Ceph | cephfs
+GlusterFS | GlusterFS | gluster
+Lustre | Lustre | lustre fs
+OCFS2 | OCFS2 | ocfs, oracle cluster file system
+GFS2 | GFS2 | global file system 2
+SquashFS | SquashFS | squash fs
+OverlayFS | OverlayFS | overlay fs, overlay2
+tmpfs | tmpfs | tmp fs
+procfs | procfs | proc, /proc
+sysfs | sysfs | sys fs, /sys
+devtmpfs | devtmpfs | devfs
+FUSE | FUSE | filesystem in userspace, fuse fs
+NTFS-3G | NTFS-3G | ntfs 3g, ntfs3g
+EncFS | EncFS | enc fs
+eCryptfs | eCryptfs | ecrypt fs
+LUKS | LUKS | dm-crypt, dm crypt
+VFAT | VFAT | v fat
+UMSDOS | UMSDOS | 
+Minix | Minix FS | minix, minixfs
+ext | ext | ext1, extended file system
+VxFS | VxFS | veritas file system
+NSS | NSS | novell storage services
+NetWare File System | NetWare File System | netware
+ADFS | ADFS | advanced disc filing system
+Files-11 | Files-11 | files11, ods-5, ods5
+BeFS | BeFS | be file system, be fs
+AFFS | AFFS | amiga fast file system, ffs
+OFS | OFS | amiga old file system
+ProDOS | ProDOS | pro dos
+DOS 3.3 | Apple DOS 3.3 | dos 3.3
+CP/M | CP/M file system | cpm, cp m
+Fossil | Fossil | fossil plan 9
+9P | 9P | plan 9, 9p protocol
+WAFL | WAFL | write anywhere file layout
+bcachefs | bcachefs | bcache fs
+NILFS2 | NILFS2 | nilfs
+JFFS2 | JFFS2 | jffs
+UBIFS | UBIFS | ubi fs
+YAFFS | YAFFS | yaffs2, yet another flash file system
+CramFS | CramFS | cram fs
+ROMFS | ROMFS | rom fs
+EROFS | EROFS | erofs android
+ISO 13346 | ISO 13346 | iso13346, ecma 167
+HFS | HFS | hierarchical file system
+MFS | MFS | macintosh file system
+VMFS | VMFS | vmware file system
+GPFS | GPFS | ibm spectrum scale, spectrum scale
+OrangeFS | OrangeFS | pvfs, pvfs2
+SSHFS | SSHFS | ssh fs
+WebDAV | WebDAV | web dav
+
+## i23r2
+text: Name a graphics card or GPU
+note: A brand line or model, like GeForce
+hint: Count graphics card and GPU lines and models of any era and maker: desktop (GeForce, Radeon, RTX 4090), integrated (Intel UHD), mobile (Adreno, Mali), professional and compute (Quadro, A100, H100), old (Voodoo, S3 ViRGE, VGA). A model and its line are different answers. General-purpose CPUs, companies without a line (NVIDIA, AMD) and software interfaces do not count. Russian and English names count the same.
+strip: graphics card, gpu, graphics processor, video card, the, a
+reject: graphics card
+why: cpu = a CPU, not a graphics card
+why: ryzen = a CPU, not a graphics card
+why: core i7 = a CPU, not a graphics card
+why: cuda = a computing platform, not a graphics card
+why: nvidia = a line or a model is needed, not the company
+why: amd = a line or a model is needed, not the company
+why: directx = a software interface, not a graphics card
+why: graphics card = name a line or a model
+why: gpu = name a line or a model
+golden: one of the first mass-market 2D/3D accelerators, introduced in 1996; its 3D functionality was limited and slow, and with extra rendering operations its speed dropped to that of software rendering on an entry-level CPU
+GeForce | GeForce | nvidia geforce, geforce rtx, geforce gtx
+RTX 3060 | RTX 3060 | rtx3060, 3060
+RTX 4090 | RTX 4090 | rtx4090, 4090
+RTX 3080 | RTX 3080 | rtx3080, 3080
+GTX 1080 | GTX 1080 | gtx1080, 1080
+GTX 1060 | GTX 1060 | gtx1060, 1060
+Radeon | Radeon | amd radeon, radeon rx, ati radeon
+RX 580 | RX 580 | rx580, 580
+RX 6800 | RX 6800 | rx6800, 6800 xt
+Quadro | Quadro | nvidia quadro
+Tesla | Nvidia Tesla | tesla, tesla gpu, tesla v100
+A100 | A100 | nvidia a100
+H100 | H100 | nvidia h100
+H200 | H200 | nvidia h200
+B200 | B200 | nvidia b200, blackwell
+V100 | V100 | nvidia v100
+Titan | Titan | nvidia titan, titan x
+Intel Arc | Intel Arc | arc, arc a770, arc b580
+Intel UHD Graphics | Intel UHD Graphics | uhd graphics, intel uhd
+Intel Iris Xe | Intel Iris Xe | iris xe, intel iris
+Intel HD Graphics | Intel HD Graphics | hd graphics, intel hd
+Apple M1 | Apple M1 GPU | m1, apple silicon, m2, m3, m4
+Mali | Mali | arm mali, mali gpu
+Adreno | Adreno | qualcomm adreno
+PowerVR | PowerVR | power vr
+Voodoo | 3dfx Voodoo | voodoo, 3dfx, voodoo2, voodoo graphics
+Riva TNT | Riva TNT | tnt, tnt2
+GeForce 256 | GeForce 256 | geforce256
+Radeon 9700 | Radeon 9700 | 9700 pro, radeon 9700 pro
+ATI Rage | ATI Rage | rage, rage pro
+Matrox | Matrox Millennium | matrox, millennium, parhelia
+S3 Trio | S3 Trio | trio, trio64
+S3 ViRGE | S3 ViRGE | virge
+S3 Savage | S3 Savage | savage, savage 3d
+Trident | Trident TGUI | trident, tgui
+Cirrus Logic | Cirrus Logic GD | cirrus logic, cirrus
+Tseng ET4000 | Tseng ET4000 | tseng, et4000
+Oak Technology | Oak Technology | oak
+Number Nine | Number Nine Imagine 128 | number 9, imagine 128
+Hercules | Hercules Graphics Card | hercules, hgc
+CGA | CGA | color graphics adapter
+EGA | EGA | enhanced graphics adapter
+VGA | VGA | video graphics array
+MDA | MDA | monochrome display adapter
+Larrabee | Larrabee | intel larrabee, xeon phi
+Vega | Radeon Vega | vega, vega 64, radeon vii
+Fury | Radeon Fury | fury x, r9 fury
+Polaris | Polaris | radeon polaris
+Instinct | AMD Instinct | instinct, mi300, mi300x
+FirePro | FirePro | fire pro, amd firepro
+Radeon Pro | Radeon Pro | amd radeon pro
+Ryzen Graphics | Radeon Graphics | integrated graphics, igpu, vega graphics
+Radeon 780M | Radeon 780M | 780m
+GT 710 | GT 710 | gt710, gt 730
+GT 1030 | GT 1030 | gt1030
+GTX 1650 | GTX 1650 | gtx1650, 1650
+GTX 970 | GTX 970 | gtx970, 970
+GTX 980 | GTX 980 | gtx980, 980 ti
+GTX 750 Ti | GTX 750 Ti | gtx750ti, 750 ti
+GTX 480 | GTX 480 | gtx480, fermi
+GTX Titan | GTX Titan | 
+9800 GT | GeForce 9800 GT | 9800gt, 8800 gt, 8800gt
+GeForce 4 Ti | GeForce4 Ti | geforce 4 ti, ti 4200
+GeForce FX | GeForce FX | fx 5800, geforce fx 5800
+RTX 2080 | RTX 2080 | rtx2080, 2080
+RTX 5090 | RTX 5090 | rtx5090, 5090
+Jetson | Jetson | nvidia jetson, jetson nano
+Tegra | Tegra | nvidia tegra
+Hopper | Hopper | nvidia hopper
+Ampere | Ampere | nvidia ampere
+TPU | Google TPU | tpu, tensor processing unit
+Moore Threads | Moore Threads | mtt s80
+Baikal | Baikal GPU | baikal
+Elbrus | MCST Elbrus GPU | elbrus
+Imagination | Imagination GPU | imagination technologies
+
+## i23r3
+text: Name a company or product with "AI" in its name
+note: Where AI means artificial intelligence, like OpenAI
+hint: Count companies and products with AI as "artificial intelligence" in the name (OpenAI, Character.AI, Perplexity AI, Meta AI), with or without the dot. A name without the suffix (Mistral for Mistral AI) counts. Companies and products without AI in the name (ChatGPT, Claude, Gemini, Midjourney) and general words do not count. Russian and English names count the same.
+strip: company, product, ai, artificial intelligence, startup, the, a
+reject: artificial intelligence
+why: chatgpt = the name has no AI in it
+why: gemini = the name has no AI in it
+why: claude = the name has no AI in it
+why: midjourney = the name has no AI in it
+why: copilot = the name has no AI in it
+why: ai = name a specific company or product
+why: ии = name a specific company or product
+why: artificial intelligence = name a specific company or product
+why: kinder = not about artificial intelligence
+golden: this Japanese AI company, founded in 2023, takes its name from the Japanese word for fish, an analogy for a school of fish forming a coherent whole from simple rules
+OpenAI | OpenAI | open ai
+Character.AI | Character.AI | character ai, c.ai
+Stability AI | Stability AI | stability
+Mistral AI | Mistral AI | mistral
+Perplexity AI | Perplexity AI | perplexity
+xAI | xAI | x ai
+Inflection AI | Inflection AI | inflection
+AI21 Labs | AI21 Labs | ai21, ai 21
+Scale AI | Scale AI | scale
+Jasper AI | Jasper AI | jasper
+Copy.ai | Copy.ai | copy ai
+AI Dungeon | AI Dungeon | aidungeon
+Lensa AI | Lensa AI | lensa
+Suno AI | Suno AI | suno
+Microsoft AI | Microsoft AI | 
+Google AI | Google AI | google ai studio
+Meta AI | Meta AI | 
+NVIDIA AI | NVIDIA AI | nvidia ai enterprise
+SberAI | SberAI | sber ai
+Clarifai | Clarifai | 
+C3 AI | C3 AI | c3.ai, c3ai
+SoundHound AI | SoundHound AI | soundhound
+BigBear.ai | BigBear.ai | bigbear ai, big bear ai
+AssemblyAI | AssemblyAI | assembly ai
+H2O.ai | H2O.ai | h2o ai, h2o
+Replit AI | Replit AI | 
+Notion AI | Notion AI | 
+Otter.ai | Otter.ai | otter ai, otter
+Fireflies.ai | Fireflies.ai | fireflies ai, fireflies
+Beautiful.ai | Beautiful.ai | beautiful ai
+Gamma AI | Gamma AI | gamma
+Mem.ai | Mem.ai | mem ai
+Rewind AI | Rewind AI | rewind
+Humane AI Pin | Humane AI Pin | ai pin, humane
+Sakana AI | Sakana AI | sakana
+Liquid AI | Liquid AI | liquid
+Moonshot AI | Moonshot AI | moonshot, kimi
+Zhipu AI | Zhipu AI | zhipu
+Baichuan AI | Baichuan AI | baichuan
+Together AI | Together AI | together, together.ai
+Lightning AI | Lightning AI | lightning
+Ideogram AI | Ideogram AI | ideogram
+Leonardo.Ai | Leonardo.Ai | leonardo ai, leonardo
+Luma AI | Luma AI | luma
+Adept AI | Adept AI | adept
+Cognition AI | Cognition AI | cognition, devin
+Reka AI | Reka AI | reka
+Harvey AI | Harvey AI | harvey
+Hippocratic AI | Hippocratic AI | hippocratic
+Tempus AI | Tempus AI | tempus
+CarperAI | CarperAI | carper ai
+EleutherAI | EleutherAI | eleuther ai, eleuther
+LAION AI | LAION | laion ai
+Allen Institute for AI | Allen Institute for AI | ai2, allen ai
+Fetch.ai | Fetch.ai | fetch ai
+AI Sweden | AI Sweden | 
+Element AI | Element AI | 
+Palantir AIP | Palantir AIP | aip
+Azure AI | Azure AI | azure ai studio, azure openai
+Vertex AI | Vertex AI | vertex, google vertex ai
+Bing AI | Bing AI | microsoft bing ai
+Snapchat My AI | My AI | snapchat my ai
+AI Test Kitchen | AI Test Kitchen | 
+Craiyon AI | Craiyon | dall-e mini
+
+## i23r4
+text: Name a source of open data
+note: A portal or archive, like Kaggle or data.gov
+hint: Count portals, archives and repositories with openly available data from any country and field: government (data.gov, Rosstat), international (World Bank, Eurostat), scientific (Zenodo, CERN), dataset platforms (Kaggle, Hugging Face), famous datasets (ImageNet, MNIST, Titanic) and bulk archives (Common Crawl, Wikipedia dumps). File formats, databases without open access, search engines and general words do not count. Russian and English names count the same.
+strip: data source, source, open data, portal, dataset, data, the, a
+reject: open data, dataset, database
+why: google = a search engine, not an open data source
+why: yandex = a search engine, not an open data source
+why: excel = software, not a data source
+why: csv = a file format, not a data source
+why: json = a file format, not a data source
+why: sql = a query language, not a data source
+why: open data = name a specific source
+why: dataset = name a specific source
+why: database = name a specific source
+golden: a nonprofit that has crawled the web into an open archive since 2007; many language models were trained on its data, and by April 2023 it was capturing 3.1 billion webpages
+Kaggle | Kaggle | kaggle datasets
+data.gov | data.gov | datagov, data gov
+UCI Machine Learning Repository | UCI Machine Learning Repository | uci, uci ml repository
+Hugging Face Datasets | Hugging Face Datasets | hugging face, huggingface
+Google Dataset Search | Google Dataset Search | dataset search
+data.gov.uk | data.gov.uk | data gov uk
+data.europa.eu | data.europa.eu | european data portal
+Open Data Portal Moscow | Moscow Open Data Portal | data.mos.ru
+Росстат | Rosstat | rosstat data
+data.gov.ru | data.gov.ru | opendata.gov.ru
+World Bank Open Data | World Bank Open Data | world bank, data.worldbank.org
+Eurostat | Eurostat | eurostat database
+OECD Data | OECD Data | oecd, data.oecd.org
+IMF Data | IMF Data | imf
+UN Data | UN Data | data.un.org, united nations data
+Our World in Data | Our World in Data | owid, ourworldindata
+Wikipedia dumps | Wikipedia dumps | wikipedia dump, wikimedia dumps
+Wikidata | Wikidata | wiki data
+OpenStreetMap | OpenStreetMap | osm, open street map
+GH Archive | GH Archive | gharchive
+Common Crawl | Common Crawl | commoncrawl, common crawl corpus
+Internet Archive | Internet Archive | archive.org, wayback machine
+Zenodo | Zenodo | 
+figshare | figshare | 
+Dryad | Dryad | dryad digital repository
+Harvard Dataverse | Harvard Dataverse | dataverse
+OpenML | OpenML | open ml
+Papers with Code | Papers with Code | paperswithcode
+Awesome Public Datasets | Awesome Public Datasets | awesome datasets
+Data World | data.world | dataworld, data world
+AWS Open Data | AWS Open Data | aws public datasets, registry of open data on aws
+Google BigQuery Public Datasets | BigQuery Public Datasets | bigquery, bigquery datasets
+Azure Open Datasets | Azure Open Datasets | azure datasets
+NASA Open Data | NASA Open Data | nasa, data.nasa.gov, earthdata
+NOAA | NOAA | noaa data
+Copernicus | Copernicus | copernicus open access hub, sentinel
+USGS Earth Explorer | USGS Earth Explorer | usgs
+Landsat | Landsat | 
+ImageNet | ImageNet | image net
+MNIST | MNIST | mnist dataset
+CIFAR-10 | CIFAR-10 | cifar10, cifar, cifar-100
+COCO | COCO | ms coco, microsoft coco
+Open Images | Open Images | openimages
+LibriSpeech | LibriSpeech | libri speech
+Common Voice | Common Voice | mozilla common voice
+Project Gutenberg | Project Gutenberg | gutenberg
+Stack Exchange Data Dump | Stack Exchange Data Dump | stack exchange dump, stack overflow data dump
+Reddit Pushshift | Pushshift | reddit pushshift, pushshift reddit
+Yelp Open Dataset | Yelp Open Dataset | yelp dataset, yelp
+MovieLens | MovieLens | movie lens
+Netflix Prize | Netflix Prize dataset | netflix prize
+IMDb Datasets | IMDb Datasets | imdb, imdb dataset
+Titanic | Titanic dataset | titanic
+Iris | Iris dataset | iris, fisher iris
+Boston Housing | Boston Housing | boston, boston housing dataset
+Gapminder | Gapminder | 
+Statista | Statista | 
+Pew Research Center | Pew Research Center | pew
+Census Bureau | US Census Bureau | census, census.gov
+Data.gov.in | data.gov.in | data gov in
+Open Data Canada | Open Government Canada | open canada
+Data.gouv.fr | data.gouv.fr | data gouv
+GovData | GovData | govdata.de
+Data.gov.au | data.gov.au | data gov au
+NYC Open Data | NYC Open Data | opendata.cityofnewyork.us
+London Datastore | London Datastore | london data store
+Центральный банк РФ | Bank of Russia | cbr, cbr.ru
+Яндекс Датасеты | Yandex Datasets | yandex dataset search
+Open Data Science | Open Data Science | ods, ods.ai
+Data Hub | DataHub | datahub.io
+FiveThirtyEight data | FiveThirtyEight data | fivethirtyeight, 538
+Tidy Tuesday | TidyTuesday | tidy tuesday
+Google Trends | Google Trends | trends
+Data Is Plural | Data Is Plural | dataisplural
+CERN Open Data | CERN Open Data | cern, opendata.cern.ch
+Hubble Legacy Archive | Hubble Legacy Archive | hubble, mast
+Sloan Digital Sky Survey | Sloan Digital Sky Survey | sdss
+Gaia Archive | Gaia Archive | gaia, esa gaia
+NCBI GenBank | NCBI GenBank | ncbi, genbank, ensembl
+Protein Data Bank | Protein Data Bank | pdb, rcsb
+
+## i23r5
+text: Name a version control system
+note: Like Git; any era
+hint: Count version control systems of any era: distributed (Git, Mercurial), centralised (SVN, CVS, Perforce), ancient (SCCS, RCS) and for data (DVC). Repository hosting services (GitHub, GitLab, Bitbucket) and general words do not count. Extensions of a system (Git LFS) count as a separate answer. Russian and English names count the same.
+strip: system, version control, version control system, vcs, scm, the, a
+reject: version control, version control system
+why: github = a repository hosting service, not a version control system itself
+why: gitlab = a repository hosting service, not a version control system itself
+why: bitbucket = a repository hosting service, not a version control system itself
+why: docker = containers, not a version control system
+why: jira = an issue tracker, not a version control system
+why: jenkins = a build server, not a version control system
+why: dropbox = cloud storage, not a version control system
+why: version control = name a specific system
+why: version control system = name a specific system
+golden: one of the very first version control systems: Marc Rochkind began it at Bell Labs in 1972, first wrote it in SNOBOL4 and rewrote it in C in 1973
+Git | Git | git scm
+SVN | SVN | subversion, apache subversion
+Mercurial | Mercurial | hg
+CVS | CVS | concurrent versions system
+Perforce | Perforce | helix core, p4, perforce helix
+Team Foundation Version Control | Team Foundation Version Control | tfvc, tfs, team foundation server
+Visual SourceSafe | Visual SourceSafe | vss, sourcesafe
+BitKeeper | BitKeeper | bit keeper
+Bazaar | Bazaar | bzr
+Darcs | Darcs | 
+Fossil | Fossil | fossil scm
+Monotone | Monotone | 
+GNU Arch | GNU Arch | tla, arch
+Plastic SCM | Plastic SCM | plastic, unity version control
+ClearCase | ClearCase | clear case, ibm clearcase
+RCS | RCS | revision control system
+SCCS | SCCS | source code control system
+PVCS | PVCS | polytron version control system
+StarTeam | StarTeam | star team, borland starteam
+Synergy | Synergy | telelogic synergy
+Rational Team Concert | Rational Team Concert | rtc
+AccuRev | AccuRev | accu rev
+Vault | SourceGear Vault | vault
+Veracity | Veracity | sourcegear veracity
+CVSNT | CVSNT | cvs nt
+SVK | SVK | 
+Codeville | Codeville | 
+Surround SCM | Surround SCM | surround, seapine surround
+Alienbrain | Alienbrain | avid alienbrain
+Diversion | Diversion | diversion vcs
+CA Harvest | CA Harvest | harvest, harvest scm
+MKS Integrity | MKS Integrity | mks, mks source integrity
+Dimensions CM | Dimensions CM | serena dimensions
+Vesta | Vesta | vesta scm
+Pijul | Pijul | 
+Sapling | Sapling | sapling scm
+Jujutsu | Jujutsu | jj, jujutsu vcs
+Breezy | Breezy | breezy vcs
+Git LFS | Git LFS | git large file storage
+DVC | DVC | data version control
+lakeFS | lakeFS | lake fs
+Pachyderm | Pachyderm | 
+Dolt | Dolt | dolt db
+Git-annex | git-annex | git annex
+Google Piper | Google Piper | piper
+Git Virtual File System | VFS for Git | gvfs
+Microsoft Source Depot | Source Depot | microsoft source depot
+Sun TeamWare | TeamWare | sun teamware
+Code Co-op | Code Co-op | code co op
+Aegis | Aegis | aegis vcs
+
+## i23r6
+text: Name an online learning platform
+note: Courses or coding practice, like Coursera
+hint: Count online learning platforms of any country and era: courses (Coursera, Udemy, Stepik), coding practice (LeetCode, Codewars), schools (Skillbox, Yandex Practicum), university (MIT OpenCourseWare, CS50), learning systems (Moodle) and early ones (PLATO). Video hosts, encyclopedias, Q&A sites and general words do not count. Russian and English names count the same.
+strip: platform, courses, learning platform, online learning, online school, site, website, the, a
+reject: university, courses, platform
+why: youtube = a video host, not a learning platform
+why: ютуб = a video host, not a learning platform
+why: wikipedia = an encyclopedia, not a learning platform
+why: stack overflow = a Q&A site, not a learning platform
+why: github = code hosting, not a learning platform
+why: chatgpt = a chatbot, not a learning platform
+why: university = name a specific platform
+why: courses = name a specific platform
+why: platform = name a specific platform
+golden: a computer-based teaching system that ran on the ILLIAC I at the University of Illinois starting in 1960; it was the first generalized computer-assisted instruction system
+Coursera | Coursera | coursera org
+Udemy | Udemy | udemy courses
+Stepik | Stepik | stepik.org
+edX | edX | edx.org
+Khan Academy | Khan Academy | khan
+Codecademy | Codecademy | code academy
+Skillbox | Skillbox | skill box
+Яндекс Практикум | Yandex Practicum | practicum, yandex.practicum
+Нетология | Netology | netology courses
+GeekBrains | GeekBrains | geek brains
+Hexlet | Hexlet | hexlet.io
+Skyeng | Skyeng | sky eng
+Duolingo | Duolingo | duo
+LeetCode | LeetCode | leet code
+HackerRank | HackerRank | hacker rank
+Codewars | Codewars | code wars
+Codeforces | Codeforces | code forces
+freeCodeCamp | freeCodeCamp | free code camp, fcc
+Pluralsight | Pluralsight | plural sight
+LinkedIn Learning | LinkedIn Learning | lynda, lynda.com
+DataCamp | DataCamp | data camp
+Udacity | Udacity | 
+Skillshare | Skillshare | skill share
+MasterClass | MasterClass | master class
+Brilliant | Brilliant | brilliant.org
+Treehouse | Treehouse | team treehouse
+Frontend Masters | Frontend Masters | 
+Egghead | Egghead | egghead.io
+Laracasts | Laracasts | 
+Educative | Educative | educative.io
+Exercism | Exercism | exercism.io
+Kaggle Learn | Kaggle Learn | kaggle courses
+fast.ai | fast.ai | fastai, fast ai
+DeepLearning.AI | DeepLearning.AI | deeplearning ai, deeplearningai
+MIT OpenCourseWare | MIT OpenCourseWare | ocw, mit ocw
+Stanford Online | Stanford Online | stanford
+Harvard CS50 | CS50 | cs50, cs50x, harvard cs50
+Open University | Open University | the open university
+FutureLearn | FutureLearn | future learn
+Alison | Alison | alison.com
+Canvas | Canvas LMS | canvas
+Moodle | Moodle | moodle lms
+Blackboard | Blackboard | 
+Google Classroom | Google Classroom | 
+Microsoft Learn | Microsoft Learn | ms learn
+Google Cloud Skills Boost | Google Cloud Skills Boost | qwiklabs, skills boost
+AWS Skill Builder | AWS Skill Builder | skill builder
+Cisco Networking Academy | Cisco Networking Academy | netacad, cisco netacad
+Oracle Academy | Oracle University | oracle academy
+Coding Dojo | Coding Dojo | codingdojo
+Le Wagon | Le Wagon | lewagon
+General Assembly | General Assembly | ga
+Springboard | Springboard | 
+Thinkful | Thinkful | 
+Lambda School | Lambda School | bloomtech
+Hyperskill | Hyperskill | hyperskill.org
+JetBrains Academy | JetBrains Academy | jb academy
+Sololearn | SoloLearn | sololearn app
+Mimo | Mimo | 
+Grasshopper | Grasshopper | grasshopper google
+Code.org | Code.org | code org, hour of code
+Scratch | Scratch | scratch mit
+Tynker | Tynker | 
+Kodland | Kodland | 
+Алгоритмика | Algorithmics | algoritmika
+Учи.ру | Uchi.ru | uchi ru
+Фоксфорд | Foxford | foxford.ru
+Универсариум | Universarium | 
+Открытое образование | OpenEdu | openedu.ru
+Лекториум | Lektorium | lektorium.tv
+ИНТУИТ | INTUIT | intuit.ru
+Тинькофф Образование | T-Education | tinkoff education
+Skillfactory | SkillFactory | skill factory
+Eduson | Eduson | 
+Otus | Otus | 
+Rebrain | Rebrain | 
+SkyPro | SkyPro | sky pro
+Kata Academy | Kata Academy | kata
+Академия Яндекса | Yandex Academy | shad, yandex school of data analysis
+Школа 21 | School 21 | school21
+Tproger | Tproger | 
+Хабр Карьера | Habr Career | habr courses
+Mail.ru Technoatom | Technoatom | technopark
+PLATO | PLATO | plato iv
+
+## i23r7
+text: Name a word or name that contains "cyber"
+note: Like cybersecurity; English or Russian
+hint: Count words, terms, names of companies, products, games and characters that contain "cyber" or "кибер" (cybersecurity, Cyberpunk, Cybertruck, Cyborg, Киберспорт). Cyborg counts although it is a shortening of cybernetic organism. The prefix alone, words without cyber and general words do not count. One word in Russian and English is one answer. Russian and English names count the same.
+strip: word, name, word with cyber, cyber, the, a
+reject: кибер, cyber prefix, хакер, hack, интернет
+why: кибер = a whole word or name is needed, not the prefix alone
+why: cyber prefix = a whole word or name is needed, not the prefix alone
+why: хакер = the word does not contain cyber
+why: hack = the word does not contain cyber
+why: интернет = the word does not contain cyber
+why: robot = the word does not contain cyber
+why: termination = the word does not contain cyber
+golden: a Chilean project from 1971 to 1973 under President Salvador Allende: a computer network to manage the national economy, whose principal architect was the British scientist Stafford Beer
+Cybersecurity | Cybersecurity | cyber security
+Cyberpunk | Cyberpunk | cyber punk, cyberpunk 2077
+Cyberspace | Cyberspace | cyber space
+Cyborg | Cyborg | cyborgs
+Cybertruck | Cybertruck | cyber truck, tesla cybertruck
+Cyberbullying | Cyberbullying | cyber bullying
+Cybercrime | Cybercrime | cyber crime
+Cyberattack | Cyberattack | cyber attack
+Cybersport | Cybersport | esports, cybersports
+Cybernetics | Cybernetics | cybernetic
+Cyberdyne Systems | Cyberdyne Systems | cyberdyne
+Cyber Monday | Cyber Monday | cybermonday
+Cyberman | Cyberman | cybermen
+Cyberwar | Cyberwarfare | cyberwar, cyber war
+Cyberlocker | Cyberlocker | 
+Cybercafe | Cybercafe | cyber cafe
+Cybersex | Cybersex | cyber sex
+Cyberterrorism | Cyberterrorism | cyber terrorism
+Cyberlaw | Cyberlaw | cyber law
+Cyberstalking | Cyberstalking | cyber stalking
+Cyberculture | Cyberculture | cyber culture
+Cybersquatting | Cybersquatting | cyber squatting
+CyberGhost | CyberGhost | cyber ghost
+Cyberduck | Cyberduck | cyber duck
+CyberPower | CyberPower | cyber power
+Cyber Knife | CyberKnife | cyber knife
+Cyberia | Cyberia | cyberia game
+Cyberpatrol | Cyber Patrol | cyberpatrol
+Cyber Sleuth | Digimon Cyber Sleuth | cyber sleuth
+Cybertron | Cybertron | cyber tron
+Cyberlink | CyberLink | cyber link, powerdvd
+CyberArk | CyberArk | cyber ark
+Cyberoam | Cyberoam | 
+Cyberdog | Cyberdog | cyber dog
+Cyberiad | The Cyberiad | cyberiad
+Cyberdemon | Cyberdemon | cyber demon
+CyberLife | CyberLife | cyber life
+CyberConnect2 | CyberConnect2 | cyberconnect
+Cyberbully | Cyberbully | cyber bully
+Cybercriminal | Cybercriminal | cyber criminal
+Cyber-physical system | Cyber-physical system | cps, cyber physical system
+Cyber Resilience Act | Cyber Resilience Act | cra
+Cyber Essentials | Cyber Essentials | cyber essentials uk
+CyberSource | CyberSource | cyber source
+Cyber Command | Cyber Command | cybercom, us cyber command
+Cyberspace Administration | Cyberspace Administration of China | cac
+Cyberfeminism | Cyberfeminism | cyber feminism
+Cybersyn | Cybersyn | cybersyn project
+Cybertext | Cybertext | cyber text
+Cybergoth | Cybergoth | cyber goth
+Cyber threat intelligence | Cyber threat intelligence | cti, cyber threat
+Cyber range | Cyber range | cyber range
+Cyber kill chain | Cyber kill chain | kill chain
+Cyber insurance | Cyber insurance | cyber risk insurance
+Cyberbunker | CyberBunker | cyber bunker
+Кибердружина | Cyber militia | cyber druzhina
+Киберполиция | Cyber police | cyberpolice

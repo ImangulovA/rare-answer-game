@@ -1,0 +1,548 @@
+# English layer for content/it/days/day19.json (written by scripts/it/gen_it_day19.py; format: see content/en/day0_en.txt).
+
+## i19r1
+text: Name an AI coding assistant
+note: Like GitHub Copilot
+hint: Count AI coding assistants: plugins and editors with built-in AI (Copilot, Cursor, Windsurf), command-line and autonomous agents (Claude Code, Codex, Aider, Devin), general chatbots people use to write code (ChatGPT, Gemini, DeepSeek) and discontinued products (Kite, CodeWhisperer). A product and its older name (CodeWhisperer and Amazon Q Developer, Codota and Tabnine) are one answer. IDEs without AI, search engines and Q&A sites do not count. Company names (OpenAI, Anthropic) count as their main coding product. Russian and English names count the same.
+strip: assistant, ai assistant, coding assistant, ai, the, a
+reject: ai, neural network, stack overflow, vs code, autocomplete
+why: ai = name a specific assistant
+why: neural network = name a specific assistant
+why: stack overflow = a Q&A site, not an AI assistant
+why: google = a search engine, not an AI coding assistant
+why: visual studio = an IDE, not an AI assistant
+why: intellij = an IDE, not an AI assistant
+why: vs code = an editor, not an AI assistant
+why: autocomplete = name a specific assistant
+golden: this generative-AI code completion tool was founded in Tel Aviv in 2013 by Dror Weiss and Eran Yahav under the name Codota, and became Tabnine only in May 2021
+GitHub Copilot | GitHub Copilot | copilot, copilot chat
+Cursor | Cursor | cursor ide, cursor ai
+ChatGPT | ChatGPT | chat gpt, gpt, openai
+Claude Code | Claude Code | claude, claude ai, anthropic
+Gemini | Gemini | gemini ai, google gemini, bard
+Codex | Codex | openai codex, codex cli
+Windsurf | Windsurf | windsurf ide
+Codeium | Codeium | 
+JetBrains AI Assistant | JetBrains AI Assistant | ai assistant, jetbrains ai
+Junie | Junie | jetbrains junie
+Amazon Q Developer | Amazon Q Developer | amazon q, q developer, amazon codewhisperer, codewhisperer
+Gemini Code Assist | Gemini Code Assist | code assist, duet ai
+Gemini CLI | Gemini CLI | 
+Replit Agent | Replit Agent | replit, replit ghostwriter, ghostwriter
+Sourcegraph Cody | Sourcegraph Cody | cody, sourcegraph
+Aider | Aider | aider chat
+Cline | Cline | 
+Roo Code | Roo Code | roo, roocode
+Continue | Continue | continue dev, continue.dev
+Devin | Devin | cognition devin
+Bolt | Bolt | bolt.new, bolt new
+v0 | v0 | v0 vercel, v0.dev, vercel v0
+Lovable | Lovable | gpt engineer
+Kiro | Kiro | amazon kiro
+Trae | Trae | trae ide
+Zed | Zed AI | zed, zed editor
+Supermaven | Supermaven | super maven
+Qodo | Qodo | codiumai, codium, qodo gen
+DeepSeek | DeepSeek | deepseek coder, deep seek
+Grok | Grok | xai grok
+Tabnine | Tabnine | tab nine, codota
+Blackbox AI | Blackbox AI | blackbox
+Phind | Phind | 
+GigaCode | GigaCode | sber gigacode, gigacode sber
+GigaChat | GigaChat | giga chat
+YandexGPT | YandexGPT | yandex gpt
+Yandex Code Assistant | Yandex Code Assistant | yandex sourcecraft, sourcecraft
+GitLab Duo | GitLab Duo | duo, gitlab duo chat
+Kite | Kite | kite ai
+AlphaCode | AlphaCode | alpha code
+Code Llama | Code Llama | codellama
+StarCoder | StarCoder | star coder, starcoder2, bigcode
+Qwen Coder | Qwen Coder | qwen, qwen code, qwen2.5 coder
+Codestral | Codestral | mistral codestral
+Jules | Jules | google jules
+Google Antigravity | Google Antigravity | antigravity
+Firebase Studio | Firebase Studio | project idx, idx
+OpenHands | OpenHands | open hands, opendevin
+Goose | Goose | block goose
+Amp | Amp | sourcegraph amp
+OpenCode | OpenCode | open code, opencode ai
+Warp | Warp | warp terminal, warp ai
+Augment Code | Augment Code | augment
+Copilot Workspace | Copilot Workspace | 
+IntelliCode | IntelliCode | visual studio intellicode
+Sourcery | Sourcery | 
+Bito | Bito | bito ai
+Pieces | Pieces | pieces for developers
+CodeGPT | CodeGPT | code gpt
+Sweep | Sweep | sweep ai
+Mutable AI | Mutable AI | mutable
+Perplexity | Perplexity | perplexity ai
+Microsoft Copilot | Microsoft Copilot | bing chat, bing ai
+Llama | Llama | meta llama, llama 3
+Ollama | Ollama | 
+Mistral | Mistral | mistral ai, le chat
+
+## i19r2
+text: Name a regularization technique or another way to fight overfitting
+note: Like dropout
+hint: Count regularization techniques and other ways to fight overfitting: weight penalties (L1, L2, Elastic Net), dropout and its variants, early stopping, data augmentation, ensembles, pruning, model simplification, more data, normalisation (batch norm, as a regularising trick), feature selection, noise and label smoothing. The word regularization alone counts as the general answer. Optimizers, activation functions, hardware, the overfitting problem itself and things that make it worse (more epochs) do not count. Russian and English names count the same.
+strip: technique, method, regularization, way, the, a
+reject: overfitting, more epochs, method
+why: overfitting = the problem itself, not a way to fight it
+why: overfit = the problem itself, not a way to fight it
+why: adam = an optimizer, not a way to fight overfitting
+why: sgd = an optimizer, not a way to fight overfitting
+why: relu = an activation function, not a way to fight overfitting
+why: gpu = hardware, not a way to fight overfitting
+why: more epochs = more epochs make overfitting worse
+why: method = name a specific method
+golden: the method linearly combines the L1 and L2 penalties of lasso and ridge regression, and it was proposed in 2005 by Hui Zou and Trevor Hastie
+Dropout | Dropout | dropout layer
+L2 regularization | L2 regularization | l2, ridge, ridge regression, tikhonov regularization, tikhonov
+L1 regularization | L1 regularization | l1, lasso, lasso regression
+Early stopping | Early stopping | early stop
+Data augmentation | Data augmentation | augmentation
+Weight decay | Weight decay | 
+Batch normalization | Batch normalization | batch norm, batchnorm
+More data | More data | more training data, bigger dataset
+Ensembling | Ensembling | ensemble, bagging
+Pruning | Pruning | tree pruning, weight pruning
+Elastic net | Elastic net | elasticnet
+Model simplification | Simpler model | model simplification, smaller model, fewer parameters
+Feature selection | Feature selection | 
+Dimensionality reduction | Dimensionality reduction | pca
+Label smoothing | Label smoothing | 
+Mixup | Mixup | mix up
+CutMix | CutMix | cut mix
+Cutout | Cutout | cut out
+DropConnect | DropConnect | drop connect
+Stochastic depth | Stochastic depth | 
+Noise injection | Noise injection | gaussian noise, adding noise, input noise
+Gradient noise | Gradient noise | 
+Adversarial training | Adversarial training | adversarial
+Max-norm | Max-norm | max norm
+Bayesian priors | Bayesian priors | bayesian, prior, priors
+Parameter sharing | Parameter sharing | weight sharing
+Reduce model capacity | Reduce model capacity | fewer layers, fewer neurons
+DropBlock | DropBlock | drop block
+SpecAugment | SpecAugment | spec augment
+RandAugment | RandAugment | rand augment
+AutoAugment | AutoAugment | auto augment
+Shake-Shake | Shake-Shake | shake shake
+ShakeDrop | ShakeDrop | shake drop
+Manifold mixup | Manifold mixup | 
+Variational dropout | Variational dropout | 
+Spatial dropout | Spatial dropout | spatialdropout
+Gaussian dropout | Gaussian dropout | 
+Group lasso | Group lasso | 
+Fused lasso | Fused lasso | 
+L0 regularization | L0 regularization | l0
+Total variation regularization | Total variation regularization | total variation, tv regularization
+Entropy regularization | Entropy regularization | entropy bonus
+Orthogonal regularization | Orthogonal regularization | 
+Spectral normalization | Spectral normalization | spectral norm
+Weight tying | Weight tying | tied weights
+Knowledge distillation | Knowledge distillation | distillation
+Multi-task learning | Multi-task learning | multitask learning
+Snapshot ensembles | Snapshot ensembles | snapshot ensemble
+Регуляризация | Regularization | regularization term, regularizer
+
+## i19r3
+text: Name a term from linear algebra
+note: Like eigenvector or determinant
+hint: Count terms, theorems, operations and decompositions from linear algebra (eigenvector, determinant, rank, SVD, Gaussian elimination, Cayley-Hamilton theorem, Toeplitz matrix). Singular and plural are one answer. Calculus terms (derivative, gradient, integral), general words (algebra) and school algebra do not count. Russian and English names count the same.
+strip: term, linear algebra, concept, the, a
+reject: algebra, linear algebra, derivative, integral, gradient, limit, logarithm
+why: algebra = a specific linear algebra term is needed
+why: linear algebra = a specific term is needed
+why: derivative = a calculus term, not a linear algebra one
+why: integral = a calculus term, not a linear algebra one
+why: gradient = a calculus term, not a linear algebra one
+why: limit = a calculus term, not a linear algebra one
+why: logarithm = a school algebra term, not a linear algebra one
+golden: the pseudoinverse was independently described by E. H. Moore in 1920, Arne Bjerhammar in 1951 and Roger Penrose in 1955, and even earlier, in 1903, Erik Ivar Fredholm introduced a pseudoinverse for integral operators
+Eigenvector | Eigenvector | eigenvectors
+Eigenvalue | Eigenvalue | eigenvalues
+Determinant | Determinant | det
+Matrix | Matrix | matrices
+Vector | Vector | vectors
+Rank | Rank | matrix rank
+Transpose | Transpose | transposed matrix, matrix transpose
+Inverse matrix | Inverse matrix | inverse, matrix inverse
+Singular value decomposition | Singular value decomposition | svd
+Linear independence | Linear independence | linearly independent
+Basis | Basis | basis vectors
+Dot product | Dot product | dot, scalar product
+Cross product | Cross product | vector product
+Trace | Trace | matrix trace
+Identity matrix | Identity matrix | identity
+Orthogonality | Orthogonality | orthogonal
+Vector space | Vector space | linear space
+Linear transformation | Linear transformation | linear map, linear operator
+Span | Span | linear span
+Kernel | Kernel | null space
+Norm | Norm | vector norm
+Gaussian elimination | Gaussian elimination | gauss method, gauss
+LU decomposition | LU decomposition | lu factorization, lu
+QR decomposition | QR decomposition | qr factorization, qr
+Cholesky decomposition | Cholesky decomposition | cholesky, cholesky factorization
+Diagonalization | Diagonalization | diagonal matrix
+Gram-Schmidt process | Gram-Schmidt process | gram schmidt
+Symmetric matrix | Symmetric matrix | 
+Positive definite matrix | Positive definite matrix | positive definite
+Orthogonal matrix | Orthogonal matrix | 
+Unitary matrix | Unitary matrix | 
+Hermitian matrix | Hermitian matrix | hermitian
+Jordan normal form | Jordan normal form | jordan form, jordan canonical form
+Characteristic polynomial | Characteristic polynomial | 
+Cayley-Hamilton theorem | Cayley-Hamilton theorem | cayley hamilton
+Rank-nullity theorem | Rank-nullity theorem | rank nullity
+Projection | Projection | projector, orthogonal projection
+Least squares | Least squares | ols, ordinary least squares
+Tensor | Tensor | tensors
+Subspace | Subspace | 
+Row echelon form | Row echelon form | echelon form, rref
+Cramer's rule | Cramer's rule | cramer rule, cramer
+Cofactor | Cofactor | cofactors
+Minor | Minor | minors
+Adjugate | Adjugate | adjoint matrix, classical adjoint
+Condition number | Condition number | 
+Spectral theorem | Spectral theorem | spectral decomposition
+Eigendecomposition | Eigendecomposition | eigen decomposition
+Hadamard product | Hadamard product | hadamard, elementwise product, element-wise product
+Kronecker product | Kronecker product | kronecker
+Gram matrix | Gram matrix | gramian
+Toeplitz matrix | Toeplitz matrix | 
+Vandermonde matrix | Vandermonde matrix | vandermonde
+Circulant matrix | Circulant matrix | circulant
+Householder transformation | Householder transformation | householder reflection, householder
+Givens rotation | Givens rotation | givens
+Schur complement | Schur complement | schur
+Moore-Penrose pseudoinverse | Moore-Penrose pseudoinverse | pseudoinverse, moore penrose, pseudo inverse
+Sparse matrix | Sparse matrix | 
+Linear combination | Linear combination | 
+Linear equation system | System of linear equations | linear equations, linear system
+Affine transformation | Affine transformation | affine
+Quadratic form | Quadratic form | 
+Bilinear form | Bilinear form | 
+Dual space | Dual space | 
+Orthonormal basis | Orthonormal basis | orthonormal
+Singular values | Singular values | 
+Scalar | Scalar | scalars
+Block matrix | Block matrix | 
+Matrix multiplication | Matrix multiplication | 
+Matrix exponential | Matrix exponential | 
+Nilpotent matrix | Nilpotent matrix | nilpotent
+Idempotent matrix | Idempotent matrix | idempotent
+
+## i19r4
+text: Name a function or command that prints text to the screen
+note: Any language, like print or console.log
+hint: Count functions, macros, statements and commands of any language or shell that print text to the screen or console: print, printf, cout, echo, System.out.println, console.log, puts, Write-Host. Variants with different names (print and println in Kotlin, Write-Host and Write-Output) are different answers. A name with and without () is one answer. Input (scanf, cin), returning a value and logging to a file without screen output do not count. Russian and English names count the same.
+strip: function, command, output, print function, the, a
+reject: function, command
+why: input = that is input, not output
+why: scanf = that is input, not output
+why: cin = that is input, not output
+why: read = that is input, not output
+why: return = returns a value, does not print to the screen
+why: function = name a specific function or command
+why: command = name a specific function or command
+golden: this printf-like function of the Linux kernel formats and writes kernel log entries; the usual printf is not available inside the kernel, which is why the kernel has its own output function
+print | print | print(), python print
+console.log | console.log | console log, console.log()
+printf | printf | printf()
+echo | echo | echo php
+System.out.println | System.out.println | sout, system out println, system.out.print
+cout | cout | std::cout, std cout, c out
+puts | puts | 
+println | println | println!
+Console.WriteLine | Console.WriteLine | writeline
+fmt.Println | fmt.Println | fmt println, fmt.printf
+Write-Host | Write-Host | write host, write output, write-output
+writeln | writeln | write
+var_dump | var_dump | var dump
+print_r | print_r | print r
+document.write | document.write | document write
+say | say | say raku, say perl
+disp | disp | disp matlab, disp()
+cat | cat (R) | cat r
+message | message (R) | message r
+p | p (Ruby) | p ruby
+pp | pprint | pp, pretty print
+fputs | fputs | 
+putchar | putchar | 
+fwrite | fwrite | 
+fprintf | fprintf | 
+eprintln | eprintln | eprintln!
+dbg! | dbg! | dbg
+Debug.Log | Debug.Log | debug log, unity debug.log
+Serial.println | Serial.println | serial print, serial.print
+Log.d | Log.d | log d, android log
+NSLog | NSLog | ns log
+console.error | console.error | console error
+console.table | console.table | console table
+console.info | console.info | console info
+Debug.Print | Debug.Print | debug print
+Debug.WriteLine | Debug.WriteLine | debug writeline
+DISPLAY COBOL | DISPLAY (COBOL) | display cobol, cobol display
+WRITE Fortran | WRITE (Fortran) | write fortran, fortran write
+format | format (Lisp) | format lisp, format t
+princ | princ | princ lisp
+display Scheme | display (Scheme) | display scheme
+IO.puts | IO.puts | io puts, elixir puts
+putStrLn | putStrLn | putstr
+print_endline | print_endline | print endline
+Printf.printf | Printf.printf | ocaml printf
+io.write | io.write | io write
+println (Kotlin) | println (Kotlin) | kotlin println
+Console.Write | Console.Write | console write
+std::println | std::println | std println
+std::print | std::print | std print
+trace | trace (ActionScript) | trace actionscript, actionscript trace
+Print Mathematica | Print Mathematica | mathematica print
+printk | printk | printk linux, printk()
+Write-Information | Write-Information | write information
+logger.info | logger.info | logger info, logging.info
+type | type (DOS) | type dos
+Print Using | PRINT USING | print using
+
+## i19r5
+text: Name a cloud provider
+note: Like AWS; any country
+hint: Count companies that rent out cloud infrastructure or a platform: AWS, Azure, Google Cloud, Yandex Cloud, DigitalOcean, Hetzner, clouds from Russia, China and other countries, as well as PaaS hosts (Heroku, Vercel) and former providers (Joyent, Rackspace). A company name and the name of its cloud are one answer. Tools (Kubernetes, Docker, Terraform), personal file storage (Google Drive, iCloud) and code hosting (GitHub) do not count. Russian and English names count the same.
+strip: provider, cloud provider, cloud, the, a
+reject: cloud
+why: cloud = name a specific provider
+why: hosting = name a specific cloud provider
+why: kubernetes = an orchestration platform, not a cloud provider
+why: docker = a containerisation tool, not a cloud provider
+why: terraform = an infrastructure-as-code tool, not a cloud provider
+why: github = code hosting, not a cloud provider
+why: icloud = Apple personal storage, not a cloud provider for development
+why: google drive = file storage, not a cloud provider
+golden: Samsung acquired it on 15 June 2016, its Triton public cloud closed in November 2019, and today Joyent is an internal organisation of Samsung that no longer sells cloud services
+AWS | AWS | amazon web services, amazon, amazon cloud
+Microsoft Azure | Microsoft Azure | azure
+Google Cloud | Google Cloud | gcp, google cloud platform, gcloud
+Yandex Cloud | Yandex Cloud | yandex.cloud, yandex
+DigitalOcean | DigitalOcean | digital ocean
+Cloudflare | Cloudflare | cloudflare workers
+Oracle Cloud | Oracle Cloud | oci, oracle cloud infrastructure
+IBM Cloud | IBM Cloud | ibm, bluemix, softlayer
+Alibaba Cloud | Alibaba Cloud | aliyun, alibaba
+Tencent Cloud | Tencent Cloud | tencent
+Huawei Cloud | Huawei Cloud | huawei
+VK Cloud | VK Cloud | mail.ru cloud solutions, mcs
+Selectel | Selectel | 
+Timeweb Cloud | Timeweb Cloud | timeweb
+Cloud.ru | Cloud.ru | cloud ru, sbercloud, sber cloud
+MTS Cloud | MTS Cloud | mws, mts
+Linode | Linode | akamai linode, akamai cloud
+Vultr | Vultr | 
+Hetzner | Hetzner | hetzner cloud
+OVHcloud | OVHcloud | ovh, ovh cloud
+Scaleway | Scaleway | online.net
+UpCloud | UpCloud | up cloud
+Heroku | Heroku | 
+Rackspace | Rackspace | 
+Fly.io | Fly.io | fly io, flyio
+Render | Render | render.com
+Vercel | Vercel | zeit
+Netlify | Netlify | 
+Railway | Railway | railway.app
+Backblaze | Backblaze | backblaze b2
+Wasabi | Wasabi | wasabi cloud
+Equinix Metal | Equinix Metal | packet, equinix
+Contabo | Contabo | 
+Kamatera | Kamatera | 
+Leaseweb | Leaseweb | lease web
+IONOS | IONOS | 1&1, 1and1
+Exoscale | Exoscale | 
+Open Telekom Cloud | Open Telekom Cloud | otc, deutsche telekom cloud
+CloudSigma | CloudSigma | 
+Civo | Civo | 
+Koyeb | Koyeb | 
+CoreWeave | CoreWeave | core weave
+RunPod | RunPod | run pod
+Naver Cloud | Naver Cloud | naver
+NHN Cloud | NHN Cloud | nhn
+Baidu AI Cloud | Baidu AI Cloud | baidu, baidu cloud
+JD Cloud | JD Cloud | jd
+Kingsoft Cloud | Kingsoft Cloud | kingsoft
+Sakura Internet | Sakura Internet | sakura, sakura cloud
+Gcore | Gcore | gcore labs
+Beget | Beget | 
+Reg.ru | Reg.ru | reg.ru cloud, reg ru
+Ростелеком Облако | Rostelecom Cloud | rostelecom
+Aruba Cloud | Aruba Cloud | aruba
+Joyent | Joyent | samsung cloud, triton
+Engine Yard | Engine Yard | engineyard
+Lambda Labs | Lambda Labs | lambda cloud
+
+## i19r6
+text: Name a single-board computer or microcontroller
+note: Like Raspberry Pi or Arduino
+hint: Count single-board computers and microcontrollers (chips and boards built on them): Raspberry Pi, Arduino, ESP32, STM32, BeagleBone, Jetson, ATmega, PIC, 8051. Specific models (Arduino Uno, Raspberry Pi 4) count as the same answer as their family unless the list gives them a separate name. Manufacturer names, FPGAs, ordinary PCs and smartphones do not count. Russian and English names count the same.
+strip: board, single board computer, microcontroller, sbc, mcu, the, a
+reject: pc, laptop, smartphone, board, microcontroller, sbc
+why: pc = an ordinary computer, not a single-board computer or microcontroller
+why: laptop = an ordinary computer, not a single-board computer or microcontroller
+why: smartphone = neither a single-board computer nor a microcontroller
+why: intel = a maker, not a board or microcontroller
+why: fpga = programmable logic, not a microcontroller
+why: board = name a specific board
+why: microcontroller = name a specific microcontroller or board
+why: sbc = name a specific board
+golden: the architecture was conceived by two students of the Norwegian Institute of Technology, Alf-Egil Bogen and Vegard Wollan; Atmel says AVR stands for nothing in particular, but it is commonly accepted to mean Alf and Vegard's RISC processor
+Raspberry Pi | Raspberry Pi | rpi, raspberry, pi
+Arduino | Arduino | arduino uno, arduino nano, arduino mega
+ESP32 | ESP32 | esp 32, esp-32
+ESP8266 | ESP8266 | esp 8266, esp-01, nodemcu
+Raspberry Pi Pico | Raspberry Pi Pico | pico, rp2040, rp2350, pico w
+STM32 | STM32 | stm 32, stm, nucleo, blue pill, bluepill
+BeagleBone | BeagleBone | beaglebone black, beagleboard, beagle bone
+Orange Pi | Orange Pi | orange pi zero
+Banana Pi | Banana Pi | bananapi
+NVIDIA Jetson | NVIDIA Jetson | jetson, jetson nano, jetson orin
+micro:bit | micro:bit | microbit, bbc micro:bit, micro bit
+Teensy | Teensy | teensy 4.0, teensy 3.2
+ATmega328 | ATmega328 | atmega328p, atmega, atmega 328
+ATtiny | ATtiny | attiny85, attiny13
+PIC | PIC | pic16f84, microchip pic, pic16, pic18
+Odroid | Odroid | odroid xu4, odroid c2
+Pine64 | Pine64 | pine a64, rockpro64
+Rock Pi | Rock Pi | rock5, rock 5
+Radxa | Radxa | radxa zero
+Khadas | Khadas | khadas vim
+Libre Computer | Libre Computer | le potato, libre computer le potato
+Intel Galileo | Intel Galileo | galileo, galileo gen 2
+Intel Edison | Intel Edison | edison
+Particle Photon | Particle Photon | photon, particle
+Adafruit Feather | Adafruit Feather | feather, feather m0
+Digispark | Digispark | digispark attiny85
+Cubieboard | Cubieboard | cubietruck
+pcDuino | pcDuino | pc duino
+UDOO | UDOO | udoo quad, udoo x86
+Asus Tinker Board | Asus Tinker Board | tinker board, tinkerboard
+LattePanda | LattePanda | latte panda
+Onion Omega | Onion Omega | omega2, onion omega2
+Wemos D1 | Wemos D1 | wemos, d1 mini, wemos d1 mini
+MSP430 | MSP430 | msp 430, ti msp430, launchpad
+Cortex-M | Cortex-M | cortex m, cortex-m0, cortex-m3, cortex-m4
+nRF52 | nRF52 | nrf52840, nrf52832, nordic, nrf
+Pycom | Pycom | lopy, fipy
+Seeeduino | Seeeduino | seeed, xiao, seeeduino xiao
+Netduino | Netduino | 
+Parallax Propeller | Parallax Propeller | propeller, parallax
+BASIC Stamp | BASIC Stamp | stamp
+8051 | 8051 | intel 8051, mcs-51, mcs 51
+AVR | AVR | atmel avr, avr mcu
+Espruino | Espruino | espruino pico
+TI LaunchPad | TI LaunchPad | tm4c123, tiva c, stellaris
+Arduino Leonardo | Arduino Leonardo | pro micro, arduino pro micro
+Raspberry Pi Zero | Raspberry Pi Zero | pi zero, zero w, pi zero w
+OLinuXino | OLinuXino | olimex, a20-olinuxino
+Parallella | Parallella | adapteva parallella
+Lichee Pi | Lichee Pi | licheepi, sipeed lichee
+Milk-V | Milk-V | milk v, milkv duo, milk-v duo
+Sipeed Maix | Sipeed Maix | maix, maixduino, k210
+Arduino Nano 33 | Arduino Nano 33 | nano 33 ble, nano 33 iot
+Arduino Portenta | Arduino Portenta | portenta, portenta h7
+VisionFive | VisionFive | visionfive 2, starfive
+Zilog Z8 | Zilog Z8 | z8
+Renesas RX | Renesas RX | renesas, rl78
+Cypress PSoC | Cypress PSoC | psoc, psoc 4, psoc 5
+Microchip SAMD21 | Microchip SAMD21 | samd21, atsamd21, samd51
+HiFive1 | HiFive1 | hifive, sifive
+Pine Ox64 | Pine Ox64 | ox64
+
+## i19r7
+text: Name a famous internet meme
+note: A named meme, like Rickroll
+hint: Count memes with an established name: images, videos, phrases, dances and challenges (Rickroll, Doge, Nyan Cat, Distracted Boyfriend, Harlem Shake, Preved Medved). A meme name and the name of its hero (Pepe and Pepe the Frog, Harold and Hide the Pain Harold) are one answer. General words (meme, joke), platforms (TikTok), internet words without a meme (lol) and just cat do not count. Russian and English names count the same.
+strip: meme, internet meme, famous meme, the, a
+reject: meme, joke, lol, lmao, cat
+why: meme = name a specific meme
+why: joke = name a specific meme
+why: lol = an interjection, not a named meme
+why: lmao = name a specific meme
+why: tiktok = a social network, not a meme
+why: youtube = a platform, not a meme
+why: cat = a named meme is needed, not just a cat
+golden: a Canadian student, Deidre LaCarte, made the page on GeoCities in August 1997 after a bet with her sister and best friend over who could get the most web traffic; the name nodded to her pet hamster, Hampton
+Rickroll | Rickroll | rick roll, never gonna give you up, rickrolling, rick astley
+Doge | Doge | shiba inu, much wow, such wow
+Nyan Cat | Nyan Cat | nyan, poptart cat
+Trollface | Trollface | troll face, problem?
+Pepe the Frog | Pepe the Frog | pepe, sad frog, feels bad man
+Distracted Boyfriend | Distracted Boyfriend | distracted boyfriend meme
+Grumpy Cat | Grumpy Cat | tardar sauce, grumpy
+Success Kid | Success Kid | sandcastle kid
+Bad Luck Brian | Bad Luck Brian | blb
+Harambe | Harambe | dicks out for harambe
+Keyboard Cat | Keyboard Cat | fatso
+Charlie bit my finger | Charlie bit my finger | charlie bit me
+Dancing Baby | Dancing Baby | baby cha cha, oogachaka
+Hampster Dance | Hampster Dance | hamster dance, hampsterdance
+All your base are belong to us | All your base are belong to us | all your base, ayb
+Lolcat | Lolcat | lolcats, i can has cheezburger
+Chuck Norris facts | Chuck Norris facts | chuck norris
+Leeroy Jenkins | Leeroy Jenkins | leroy jenkins
+Rage comics | Rage comics | rage comic, rage guy
+Forever Alone | Forever Alone | 
+Philosoraptor | Philosoraptor | 
+Y U NO | Y U NO | y u no guy, why you no
+Scumbag Steve | Scumbag Steve | scumbag
+Good Guy Greg | Good Guy Greg | good guy greg
+Overly Attached Girlfriend | Overly Attached Girlfriend | oag, creepy girlfriend
+Ermahgerd | Ermahgerd | ermagerd
+Planking | Planking | 
+Harlem Shake | Harlem Shake | 
+Ice Bucket Challenge | Ice Bucket Challenge | ice bucket
+Salt Bae | Salt Bae | nusret
+Woman Yelling at a Cat | Woman Yelling at a Cat | woman yelling at cat, smudge the cat
+Drake Hotline Bling | Drake Hotline Bling | drake, drake meme, drake approves
+Two Buttons | Two Buttons | two buttons meme, daily struggle
+Change My Mind | Change My Mind | steven crowder
+This Is Fine | This Is Fine | dog in fire, fine dog
+Surprised Pikachu | Surprised Pikachu | shocked pikachu
+Stonks | Stonks | stonks guy
+Wojak | Wojak | wojack, feels guy
+Gigachad | Gigachad | giga chad, chad
+Big Chungus | Big Chungus | chungus
+Ugandan Knuckles | Ugandan Knuckles | do you know da wae
+Bongo Cat | Bongo Cat | 
+Crying Jordan | Crying Jordan | crying michael jordan
+Kermit Sipping Tea | But That's None of My Business | kermit, kermit sipping tea, kermit tea
+Expanding Brain | Expanding Brain | galaxy brain
+Disaster Girl | Disaster Girl | 
+Condescending Wonka | Condescending Wonka | wonka, creepy wonka
+Roll Safe | Roll Safe | think about it
+Ancient Aliens Guy | Ancient Aliens Guy | ancient aliens, giorgio tsoukalos
+Mocking SpongeBob | Mocking SpongeBob | spongebob meme, mocking spongebob meme
+Leonardo DiCaprio Pointing | Leonardo DiCaprio Pointing | dicaprio pointing, django dicaprio pointing
+Is This a Pigeon | Is This a Pigeon | pigeon meme, butterfly meme
+Hide the Pain Harold | Hide the Pain Harold | harold, pain harold
+First World Problems | First World Problems | fwp
+Spider-Man Pointing at Spider-Man | Spider-Man Pointing at Spider-Man | spider man pointing, spiderman pointing
+Numa Numa | Numa Numa | numa numa dance, dragostea din tei
+Badger Badger Badger | Badger Badger Badger | badgers, badger badger
+Star Wars Kid | Star Wars Kid | star wars kid, ghyslain raza
+Leave Britney Alone | Leave Britney Alone | leave britney alone
+Double Rainbow | Double Rainbow | double rainbow guy
+Dramatic Chipmunk | Dramatic Chipmunk | dramatic gopher, dramatic prairie dog
+Epic Sax Guy | Epic Sax Guy | epic sax, sax guy
+Peanut Butter Jelly Time | Peanut Butter Jelly Time | dancing banana
+Charlie the Unicorn | Charlie the Unicorn | candy mountain
+Zalgo | Zalgo | zalgo text
+Превед медвед | Preved Medved | preved, preved medved
+Упячка | Upyachka | upyachka
+Bernie Mittens | Bernie Mittens | bernie sanders mittens, bernie sanders meme
+Tuxedo Winnie the Pooh | Tuxedo Winnie the Pooh | tuxedo pooh, winnie the pooh meme
+Arthur's Fist | Arthur's Fist | arthur fist, arthur clenched fist
+Boardroom Suggestion | Boardroom Suggestion | boardroom meeting suggestion
+Kappa | Kappa | kappa emote
+Cheems | Cheems | bonk
+Shrek is love | Shrek is love | shrek is life, shrek
+Trololo | Trololo | trololo song, mr trololo, eduard khil
