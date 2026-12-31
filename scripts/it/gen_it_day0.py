@@ -28,6 +28,9 @@ Java | джава, жаба | 0.09 | Java |
 Си плюс плюс | плюсы, cpp, c plus plus, с плюс плюс, cplusplus | 0.07 | C++ | cpp, c plus plus, cplusplus
 C | си, язык си, с, c language, язык c | 0.05 | C | c language, plain c
 B | би, язык би, б, язык b, b language | 0.0008 | B | b language, b lang
+D | ди, язык ди, язык d, dlang, d language | 0.0008 | D | dlang, d language, d lang
+J | джей, язык джей, язык j, j language | 0.0004 | J | j language, j lang
+K | кей, язык кей, язык k, k language | 0.0004 | K | k language, k lang
 Си шарп | c sharp, csharp, си шарп, сишарп, с шарп | 0.05 | C# | c sharp, csharp, c-sharp
 SQL | эс кью эл, сиквел, скл, эскюэль | 0.04 | SQL | sequel, structured query language
 Go | голанг, golang, го | 0.03 | Go | golang
