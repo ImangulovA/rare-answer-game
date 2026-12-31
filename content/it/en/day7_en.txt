@@ -1,0 +1,623 @@
+# English layer for content/it/days/day7.json (written by scripts/it/gen_it_day7.py; format: see content/en/day0_en.txt).
+
+## i7r1
+text: Name a real robot
+note: A named robot or robot model that exists, like Roomba; not from fiction
+hint: Count robots and robot models that actually exist: household, industrial, humanoid, walking, space (Mars and Moon rovers), educational and toy ones. Models of one line (Roomba 980 and Roomba s9) are one answer. Fictional robots from books and films, voice assistants, chatbots, manufacturers and the bare word robot do not count. Russian and English names count the same.
+strip: robot, the, a
+reject: tesla, robot, robot vacuum, alice
+why: r2d2 = a fictional robot, not a real one
+why: c3po = a fictional robot, not a real one
+why: wall e = a fictional robot, not a real one
+why: terminator = a fictional robot, not a real one
+why: bender = a fictional robot, not a real one
+why: robocop = a fictional robot, not a real one
+why: t 800 = a fictional robot, not a real one
+why: hal 9000 = a fictional robot, not a real one
+why: johnny 5 = a fictional robot, not a real one
+why: baymax = a fictional robot, not a real one
+why: tars = a fictional robot, not a real one
+why: marvin = a fictional robot, not a real one
+why: optimus prime = a fictional robot, not a real one
+why: tesla = a company, not a robot
+why: boston dynamics = a company, not a robot
+why: honda = a company, not a robot
+why: robot = name a specific robot
+why: robot vacuum = name a specific model
+why: kuka = a company, not a specific robot
+why: chatgpt = not a robot
+why: alice = a voice assistant, not a robot
+why: siri = a voice assistant, not a robot
+golden: it was named because it shook badly while moving; the Shakey project produced the A* search algorithm, still widely used in pathfinding
+Roomba | Roomba | irobot roomba
+Spot | Spot | boston dynamics spot, robot dog
+Atlas | Atlas | boston dynamics atlas
+ASIMO | ASIMO | honda asimo
+Sophia | Sophia | sophia robot, hanson robotics sophia
+Optimus | Optimus | tesla optimus, tesla bot
+AIBO | AIBO | sony aibo
+Curiosity | Curiosity | curiosity rover, mars curiosity
+Pepper | Pepper | softbank pepper
+Perseverance | Perseverance | perseverance rover
+Unimate | Unimate | 
+NAO | NAO | nao robot, softbank nao
+Луноход | Lunokhod | lunokhod 1
+Opportunity | Opportunity | opportunity rover, oppy
+Spirit | Spirit | spirit rover
+Sojourner | Sojourner | sojourner rover
+Ingenuity | Ingenuity | mars helicopter
+Da Vinci | Da Vinci | da vinci surgical system, davinci
+Figure 01 | Figure 01 | figure, figure ai, figure 02
+Cozmo | Cozmo | anki cozmo
+Unitree | Unitree | unitree go1, unitree go2, unitree h1, unitree g1
+FEDOR | FEDOR | skybot f-850, skybot f850
+Digit | Digit | agility robotics digit
+BigDog | BigDog | big dog
+Kismet | Kismet | 
+Robonaut | Robonaut | robonaut 2, r2 nasa
+QRIO | QRIO | sony qrio
+Vector | Vector | anki vector
+Jibo | Jibo | 
+Ameca | Ameca | engineered arts ameca
+Paro | Paro | paro seal, therapeutic robot seal
+Валькирия | Valkyrie | nasa valkyrie, r5
+Stretch | Stretch | boston dynamics stretch
+Handle | Handle | boston dynamics handle
+Cheetah | Cheetah | mit cheetah
+Moxie | Moxie | embodied moxie
+Kuri | Kuri | 
+Elektro | Elektro | westinghouse elektro
+Zhurong | Zhurong | zhurong rover
+Yutu | Yutu | yutu 2, jade rabbit
+Cog | Cog | cog mit
+Cassie | Cassie | cassie agility
+Vision 60 | Vision 60 | ghost robotics, ghost robotics vision 60
+Promobot | Promobot | 
+Braava | Braava | irobot braava
+Scooba | Scooba | irobot scooba
+Pleo | Pleo | 
+Husqvarna Automower | Husqvarna Automower | automower
+hitchBOT | hitchBOT | hitchbot, hitch bot
+Aeolus | Aeolus | aeolus robotics
+Pioneer | Pioneer | pioneer 3-dx, pioneer 3dx
+Элмер и Элси | Elmer and Elsie | grey walter tortoise, tortoise grey walter
+Eric | Eric | eric robot
+NEO | 1X NEO | neo, neo gamma, 1x technologies neo
+Apollo | Apollo | apptronik apollo
+Phoenix | Phoenix | sanctuary phoenix
+Shakey | Shakey | shakey the robot
+TurtleBot | TurtleBot | turtle bot
+Baxter | Baxter | rethink baxter
+Sawyer | Sawyer | rethink sawyer
+PR2 | PR2 | willow garage pr2
+iCub | iCub | 
+Sphero | Sphero | sphero bolt
+UR5 | UR5 | ur10, ur3, universal robots ur5, ur5e
+Kiva | Kiva | amazon kiva, kiva systems
+Astro | Astro | amazon astro
+Starship | Starship | starship technologies, starship delivery robot
+Ozobot | Ozobot | 
+Walker | Walker | ubtech walker
+Roboy | Roboy | 
+Mindstorms | Mindstorms | lego mindstorms, lego nxt
+Dyson 360 Eye | Dyson 360 Eye | dyson 360
+
+## i7r2
+text: Name a loss function used in machine learning
+note: Like cross-entropy or MSE
+hint: Count loss (error) functions and close objective functions used in machine learning: for regression, classification, segmentation, ranking, representation learning and generative models. Binary and categorical cross-entropy, logistic loss and log loss are one answer; Smooth L1 counts as the Huber loss; MSE and RMSE count as different. Quality metrics (accuracy, F1, AUC), optimizers, activation functions and regularisation techniques do not count. Russian and English names count the same.
+strip: loss function, loss, function, the, a
+reject: gradient descent, l1 regularization, loss function
+why: adam = an optimizer, not a loss function
+why: sgd = an optimizer, not a loss function
+why: rmsprop = an optimizer, not a loss function
+why: adagrad = an optimizer, not a loss function
+why: momentum = an optimizer, not a loss function
+why: relu = an activation function, not a loss function
+why: sigmoid = an activation function, not a loss function
+why: softmax = an activation function, not a loss function
+why: tanh = an activation function, not a loss function
+why: gelu = an activation function, not a loss function
+why: accuracy = a metric, not a loss function
+why: f1 = a metric, not a loss function
+why: auc = a metric, not a loss function
+why: gradient descent = a training method, not a loss function
+why: l1 regularization = a regulariser, not a loss function
+why: dropout = a regularisation technique, not a loss function
+why: loss function = name a specific function
+golden: Peter Huber defined it in 1964: it is quadratic for small errors, like MSE, and linear for large ones, like MAE, so it is less afraid of outliers
+Cross-entropy | Cross-entropy | cross entropy, log loss, logloss, ce, bce, binary cross entropy, categorical cross entropy, logistic loss
+MSE | MSE | mean squared error, mean square error, l2 loss, squared error, quadratic loss
+MAE | MAE | mean absolute error, l1 loss, absolute error
+Hinge loss | Hinge loss | hinge, svm loss
+Huber loss | Huber loss | huber, smooth l1, smooth l1 loss, pseudo huber
+KL-дивергенция | KL divergence | kl, kullback leibler, relative entropy, kl-divergence
+Focal loss | Focal loss | focal
+Triplet loss | Triplet loss | triplet
+RMSE | RMSE | root mean squared error, root mean square error
+Dice loss | Dice loss | dice, dice coefficient loss
+Contrastive loss | Contrastive loss | contrastive
+Negative log-likelihood | Negative log-likelihood | nll, nll loss, negative log likelihood, log likelihood
+Log-cosh | Log-cosh | logcosh, log cosh, log cosh loss
+InfoNCE | InfoNCE | info nce, nt xent, nt-xent, simclr loss
+Quantile loss | Quantile loss | pinball loss, quantile
+Wasserstein loss | Wasserstein loss | wgan loss, earth mover's distance, wasserstein
+IoU loss | IoU loss | jaccard loss, iou, jaccard
+CTC loss | CTC loss | ctc, connectionist temporal classification
+MAPE | MAPE | mean absolute percentage error
+Exponential loss | Exponential loss | adaboost loss
+Squared hinge loss | Squared hinge loss | squared hinge
+Poisson loss | Poisson loss | poisson nll, poisson nll loss
+MSLE | MSLE | mean squared logarithmic error, mean squared log error
+Adversarial loss | Adversarial loss | gan loss, minimax loss
+Perceptual loss | Perceptual loss | perceptual
+Cosine embedding loss | Cosine embedding loss | cosine similarity loss, cosine proximity, cosine loss
+ELBO | ELBO | evidence lower bound, vae loss, elbo loss
+Margin ranking loss | Margin ranking loss | ranking loss, pairwise ranking loss, ranknet loss
+Tversky loss | Tversky loss | tversky
+Lovász loss | Lovász loss | lovasz loss, lovasz softmax, lovász-softmax
+GIoU loss | GIoU loss | giou, generalized iou, ciou, diou
+Zero-one loss | Zero-one loss | 0-1 loss, 0 1 loss
+Center loss | Center loss | 
+ArcFace loss | ArcFace loss | arcface, additive angular margin loss, aam softmax
+CosFace loss | CosFace loss | cosface, large margin cosine loss
+SphereFace loss | SphereFace loss | sphereface
+Chamfer distance | Chamfer distance | chamfer loss, chamfer
+Total variation loss | Total variation loss | tv loss, total variation
+SSIM loss | SSIM loss | ssim, structural similarity loss
+Barlow Twins loss | Barlow Twins loss | barlow twins
+VICReg loss | VICReg loss | vicreg
+BPR loss | BPR loss | bpr, bayesian personalized ranking
+ListNet loss | ListNet loss | listnet
+Itakura-Saito divergence | Itakura-Saito divergence | itakura saito
+Tweedie loss | Tweedie loss | tweedie, tweedie deviance
+Gamma deviance | Gamma deviance | gamma loss
+Mean bias error | Mean bias error | mbe
+Content loss | Content loss | style loss, gram matrix loss
+Noise-contrastive estimation | Noise-contrastive estimation | nce, nce loss, noise contrastive estimation
+Reconstruction loss | Reconstruction loss | reconstruction error, autoencoder loss
+Binary focal loss | Binary focal loss | bfl
+DiceBCE loss | DiceBCE loss | dice bce, dice bce loss
+Smoothed hinge loss | Smoothed hinge loss | smooth hinge
+SMAPE | SMAPE | symmetric mean absolute percentage error
+Cross-entropy with label smoothing | Label smoothing loss | label smoothing cross entropy
+Epsilon-insensitive loss | Epsilon-insensitive loss | svr loss, ε-insensitive loss
+Multi-margin loss | Multi-margin loss | multi margin loss, multimargin loss
+Soft margin loss | Soft margin loss | softmargin loss
+Hinge embedding loss | Hinge embedding loss | hinge embedding
+Gaussian NLL loss | Gaussian NLL loss | gaussian nll, gaussiannllloss
+Sigmoid loss for language image pre-training | SigLIP loss | siglip, sigmoid loss
+Wing loss | Wing loss | wing
+MMD loss | MMD loss | maximum mean discrepancy, mmd
+Jensen-Shannon divergence | Jensen-Shannon divergence | js divergence, jsd, jensen shannon
+CRPS | CRPS | continuous ranked probability score
+Brier score | Brier score | brier loss, brier
+Cycle-consistency loss | Cycle-consistency loss | cycle consistency loss, cyclegan loss
+Distillation loss | Distillation loss | knowledge distillation loss, distillation
+Generalized Dice loss | Generalized Dice loss | generalised dice loss, generalized dice
+Focal Tversky loss | Focal Tversky loss | focal tversky
+Boundary loss | Boundary loss | boundary loss segmentation
+MASE | MASE | mean absolute scaled error
+
+## i7r3
+text: Name a statistical bias, paradox or fallacy
+note: Like survivorship bias
+hint: Count named statistical biases, paradoxes and fallacies, including cognitive biases that concern data and probability (survivorship bias, Simpson's paradox, gambler's fallacy). One phenomenon under different names is one answer. The bare words bias and paradox, ordinary statistics concepts (p-value, confidence interval) and modelling issues (overfitting) do not count. Russian and English names count the same.
+strip: bias, paradox, fallacy, effect, the, a
+reject: bias, paradox, overfitting
+why: ноль гипотеза = a statistical concept, not a bias, paradox or fallacy
+why: null hypothesis = a statistical concept, not a bias, paradox or fallacy
+why: p value = a statistical concept, not a bias, paradox or fallacy
+why: p-значение = a statistical concept, not a bias, paradox or fallacy
+why: доверительный интервал = a statistical concept, not a bias, paradox or fallacy
+why: confidence interval = a statistical concept, not a bias, paradox or fallacy
+why: нормальное распределение = a statistical concept, not a bias, paradox or fallacy
+why: central limit theorem = a statistical concept, not a bias, paradox or fallacy
+why: закон больших чисел = a statistical concept, not a bias, paradox or fallacy
+why: law of large numbers = a statistical concept, not a bias, paradox or fallacy
+why: bayes theorem = a statistical concept, not a bias, paradox or fallacy
+why: теорема байеса = a statistical concept, not a bias, paradox or fallacy
+why: bias = name a specific bias
+why: paradox = name a specific paradox
+why: overfitting = a modelling issue, not a statistical bias
+golden: moving an observation from one group to another raises the average of both groups; it is named after the joke that when the Okies left Oklahoma for California, they raised the average intelligence of both states
+Ошибка выжившего | Survivorship bias | survivor bias, survivorship fallacy
+Парадокс Симпсона | Simpson's paradox | simpsons paradox, simpson paradox, yule simpson effect
+Корреляция не означает причинность | Correlation does not imply causation | correlation is not causation, spurious correlation, cum hoc ergo propter hoc
+Систематическая ошибка отбора | Selection bias | sampling bias
+Подтверждающее смещение | Confirmation bias | confirmation fallacy
+Ошибка игрока | Gambler's fallacy | gamblers fallacy, monte carlo fallacy
+Парадокс Монти Холла | Monty Hall problem | monty hall, monty hall paradox
+Ошибка базовой частоты | Base rate fallacy | base rate neglect
+Регрессия к среднему | Regression to the mean | regression toward the mean
+Ошибка прокурора | Prosecutor's fallacy | prosecutors fallacy
+P-hacking | P-hacking | p hacking, data dredging, data snooping
+Ошибка техасского стрелка | Texas sharpshooter fallacy | texas sharpshooter
+Парадокс Берксона | Berkson's paradox | berksons paradox, berkson bias
+Эффект Даннинга-Крюгера | Dunning-Kruger effect | dunning kruger, dunning kruger effect
+Смещение публикаций | Publication bias | file drawer problem, file drawer effect
+Ошибка экологического вывода | Ecological fallacy | ecological inference fallacy
+Закон Гудхарта | Goodhart's law | goodharts law, goodhart
+Ошибка якорения | Anchoring bias | anchoring, anchoring effect
+Эффект Хоторна | Hawthorne effect | observer effect hawthorne
+Парадокс дня рождения | Birthday paradox | birthday problem
+Ошибка смешения | Confounding | confounder, confounding variable, omitted variable bias
+Ошибка первого рода | Type I error | type 1 error, false positive
+Ошибка второго рода | Type II error | type 2 error, false negative
+Смещение наблюдателя | Observer bias | observer expectancy effect, experimenter bias
+Смещение добровольцев | Self-selection bias | volunteer bias
+Парадокс Лорда | Lord's paradox | lords paradox
+Эффект Уилла Роджерса | Will Rogers phenomenon | stage migration, will rogers effect
+Смещение времени опережения | Lead time bias | lead-time bias
+Смещение длительности | Length-time bias | length bias
+Смещение наблюдения вперёд | Look-ahead bias | lookahead bias
+Утечка данных | Data leakage | target leakage, leakage
+Парадокс Линдли | Lindley's paradox | lindleys paradox, jeffreys-lindley paradox
+Парадокс Штейна | Stein's paradox | steins paradox, james stein estimator
+Парадокс Бертрана | Bertrand's paradox | bertrands paradox
+Парадокс двух конвертов | Two envelopes problem | two envelope paradox
+Парадокс спящей красавицы | Sleeping Beauty problem | sleeping beauty paradox
+Парадокс Санкт-Петербурга | St. Petersburg paradox | petersburg paradox, saint petersburg paradox
+Парадокс Эллсберга | Ellsberg paradox | ellsberg
+Парадокс Аллэ | Allais paradox | allais
+Закон малых чисел | Law of small numbers | small sample fallacy, hasty generalization
+Эффект ореола | Halo effect | halo bias
+Ошибка планирования | Planning fallacy | 
+Ошибка невозвратных затрат | Sunk cost fallacy | sunk cost, sunk cost effect
+Ошибка доступности | Availability heuristic | availability bias
+Ошибка ретроспективы | Hindsight bias | hindsight fallacy
+Смещение недооценки риска | Optimism bias | 
+Ошибка условной вероятности | Conditional probability fallacy | inverse fallacy, transposed conditional
+Ошибка конъюнкции | Conjunction fallacy | linda problem
+Ошибка рамки | Framing effect | framing bias
+Эффект Лейк-Вобегон | Lake Wobegon effect | illusory superiority
+Парадокс воронов | Raven paradox | hempel's paradox, hempels paradox
+Парадокс точности | Accuracy paradox | 
+Парадокс дружбы | Friendship paradox | 
+Парадокс инспекции | Inspection paradox | waiting time paradox
+Смещение отсутствия ответов | Non-response bias | nonresponse bias
+Смещение воспоминаний | Recall bias | 
+Смещение бессмертного времени | Immortal time bias | immortal time
+Смещение коллайдера | Collider bias | collider, explaining away
+Выборочный отбор фактов | Cherry picking | cherry-picking
+Проблема множественных сравнений | Multiple comparisons problem | multiple comparisons, multiple testing
+Ошибка средних | Flaw of averages | fallacy of averages
+Фундаментальная ошибка атрибуции | Fundamental attribution error | attribution error, correspondence bias
+Смещение из-за выбывания | Attrition bias | 
+Смещение обнаружения | Detection bias | surveillance bias
+
+## i7r4
+text: Name a package manager
+note: For a language or an OS, like pip or apt
+hint: Count package and dependency managers for languages (pip, npm, Cargo), operating systems (apt, dnf, pacman, Homebrew) and platforms (Helm); Maven and Gradle count too, as Java dependency managers. Variants of one tool (apt and apt-get; conda and miniconda) are one answer. Repositories (PyPI), app stores, version managers (nvm, pyenv), containers (Docker), build systems (CMake) and version control systems do not count. Russian and English names count the same.
+strip: package manager, manager, the, a
+reject: package manager
+why: pypi = a package repository, not a manager
+why: npmjs = a package repository, not a manager
+why: docker = a container platform, not a package manager
+why: git = a version control system, not a package manager
+why: github = a code hosting site, not a package manager
+why: webpack = a bundler, not a package manager
+why: nodejs = a runtime, not a package manager
+why: node = a runtime, not a package manager
+why: make = a build tool, not a package manager
+why: cmake = a build tool, not a package manager
+why: apt store = a store, not a manager
+why: app store = an app store, not a package manager
+why: google play = an app store, not a package manager
+why: rustup = a toolchain installer, not a package manager
+why: nvm = a Node version manager, not a package manager
+why: pyenv = a Python version manager, not a package manager
+why: package manager = name a specific manager
+golden: Eelco Dolstra developed it in 2003, and his thesis was titled The Purely Functional Software Deployment Model; Nix is called a purely functional package manager
+pip | pip | pip3
+npm | npm | node package manager
+apt | apt | apt-get, apt get, aptitude
+Homebrew | Homebrew | brew
+yarn | yarn | yarn classic, yarn berry
+pnpm | pnpm | 
+Maven | Maven | apache maven
+Cargo | Cargo | rust cargo
+conda | conda | anaconda, miniconda
+Gradle | Gradle | 
+NuGet | NuGet | 
+Composer | Composer | php composer
+yum | yum | 
+dnf | dnf | dandified yum
+pacman | pacman | 
+Chocolatey | Chocolatey | choco
+winget | winget | windows package manager
+snap | snap | snapcraft, snapd
+Flatpak | Flatpak | 
+Poetry | Poetry | python poetry
+uv | uv | astral uv
+pipenv | pipenv | 
+RubyGems | RubyGems | gem, gem install
+Bundler | Bundler | ruby bundler
+rpm | rpm | red hat package manager
+dpkg | dpkg | 
+zypper | zypper | 
+apk | apk | alpine package keeper, apk add
+Scoop | Scoop | scoop installer
+MacPorts | MacPorts | mac ports
+CocoaPods | CocoaPods | pods, pod
+Swift Package Manager | Swift Package Manager | spm, swift pm
+Carthage | Carthage | 
+Helm | Helm | helm charts, kubernetes helm
+vcpkg | vcpkg | 
+Conan | Conan | conan c++
+Nix | Nix | nixpkgs, nix package manager, nix env
+Guix | Guix | gnu guix
+Portage | Portage | emerge, gentoo portage
+pkg | pkg | freebsd pkg, pkgng
+pkgsrc | pkgsrc | netbsd pkgsrc
+Bower | Bower | 
+CPAN | CPAN | perl cpan
+LuaRocks | LuaRocks | lua rocks
+Cabal | Cabal | haskell cabal
+Stack | Haskell Stack | stack, haskell stack
+opam | opam | ocaml opam
+Hex | Hex | hex pm, elixir hex
+Mix | Mix | elixir mix
+pub | pub | pub dev, dart pub, flutter pub
+Leiningen | Leiningen | lein
+mamba | mamba | micromamba
+Spack | Spack | 
+pipx | pipx | 
+easy_install | easy_install | easy install, easyinstall
+Paket | Paket | f# paket
+Nimble | Nimble | nim nimble
+DUB | DUB | dub package manager, d dub
+Julia Pkg | Julia Pkg | julia pkg, pkg julia, julia package manager
+Go modules | Go modules | go mod, go get, gomod
+Bun | Bun | bun install
+Deno | Deno | 
+XBPS | XBPS | xbps install
+slackpkg | slackpkg | pkgtool
+opkg | opkg | openwrt opkg
+Pamac | Pamac | manjaro pamac
+Ivy | Ivy | apache ivy
+
+## i7r5
+text: Name a search engine
+note: Any country, alive or shut down
+hint: Count web search engines of any country and era, working and shut down, including AI search engines (Perplexity) and early systems for FTP and Gopher (Archie, Veronica). Meta-search engines (Dogpile) count. Browsers, chatbots, encyclopedias, video sites, shops and engines for searching your own data (Elasticsearch, Lucene) do not count. Russian and English names count the same.
+strip: search engine, search, the, a
+reject: wikipedia, youtube, google chrome, yandex browser, search engine, amazon, alice
+why: chatgpt = a chatbot, not a search engine
+why: gemini = a chatbot, not a search engine
+why: wikipedia = an encyclopedia, not a search engine
+why: youtube = a video site, not a search engine
+why: chrome = a browser, not a search engine
+why: google chrome = a browser, not a search engine
+why: firefox = a browser, not a search engine
+why: safari = a browser, not a search engine
+why: opera = a browser, not a search engine
+why: yandex browser = a browser, not a search engine
+why: gmail = a mail service, not a search engine
+why: elasticsearch = an engine for searching your own data, not a web search engine
+why: lucene = a full-text search library, not a search engine
+why: search engine = name a specific engine
+why: amazon = a shop, not a search engine
+why: alice = a voice assistant, not a search engine
+golden: Alan Emtage, a McGill University student, wrote it in 1990 to index files on FTP servers; the name comes from the word archive without the v and has nothing to do with Archie Comics
+Google | Google | google search
+Яндекс | Yandex | yandex search
+Bing | Bing | microsoft bing, msn search
+DuckDuckGo | DuckDuckGo | ddg, duck duck go
+Yahoo | Yahoo | yahoo search
+Baidu | Baidu | baidu search
+Mail.ru | Mail.ru | mail ru, mailru
+Rambler | Rambler | rambler.ru
+AltaVista | AltaVista | alta vista
+Ask Jeeves | Ask Jeeves | ask.com, ask, jeeves
+Ecosia | Ecosia | 
+Brave Search | Brave Search | brave
+Lycos | Lycos | 
+Aport | Aport | aport.ru
+Gigablast | Gigablast | 
+Naver | Naver | 
+Seznam | Seznam | seznam.cz
+Sogou | Sogou | 
+Startpage | Startpage | ixquick
+Qwant | Qwant | qwant search
+Kagi | Kagi | 
+Searx | SearX | searxng
+Excite | Excite | 
+Infoseek | Infoseek | 
+HotBot | HotBot | hot bot
+WebCrawler | WebCrawler | web crawler
+Dogpile | Dogpile | 
+Archie | Archie | archie search
+Veronica | Veronica | veronica gopher
+Jughead | Jughead | 
+Magellan | Magellan | magellan search
+Northern Light | Northern Light | northernlight
+Inktomi | Inktomi | 
+AlltheWeb | AlltheWeb | all the web
+Yippy | Yippy | yippy.com
+Metacrawler | MetaCrawler | meta crawler
+Perplexity | Perplexity | perplexity ai
+Neeva | Neeva | 
+You.com | You.com | you com
+Mojeek | Mojeek | 
+Yacy | YaCy | yacy.net
+Swisscows | Swisscows | 
+Google Scholar | Google Scholar | google academia
+Nigma | Nigma | nigma.ru
+Gogo.ru | Gogo.ru | gogo
+Спутник | Sputnik | sputnik search
+Meta.ua | Meta.ua | meta
+Sapo | SAPO | sapo.pt
+Daum | Daum | 
+Coc Coc | Cốc Cốc | coc coc, coccoc
+Yahoo Japan | Yahoo Japan | yahoo! japan
+Goo | Goo | 
+Walla | Walla | 
+Cuil | Cuil | cuil search
+Powerset | Powerset | 
+Blekko | Blekko | 
+Lilo | Lilo | 
+Teoma | Teoma | 
+GoTo.com | GoTo.com | goto, overture
+LookSmart | LookSmart | 
+AOL Search | AOL Search | aol
+Mamma | Mamma | mamma.com
+Phind | Phind | 
+Marginalia | Marginalia | marginalia search
+Wiby | Wiby | 
+Presearch | Presearch | 
+MetaGer | MetaGer | 
+Gibiru | Gibiru | 
+360 Search | 360 Search | haosou
+Shenma | Shenma | 
+Info.com | Info.com | info com
+
+## i7r6
+text: Name a well-known network port number
+note: A standard TCP or UDP port, like 80 for HTTP
+hint: Count a port number on which a well-known service or protocol runs: standard ports (80, 443, 22), database ports (5432, 3306) and widely used default ports of popular tools (3000, 5000, 5173, 25565). A service name without digits (HTTP, SSH) counts as its port, but only when it has one generally used port. Random numbers, 0, numbers above 65535 and protocol names with no port do not count. Russian and English names count the same.
+strip: port, port number, number, the, a
+reject: port
+why: port = name a specific port number
+why: 1 = port 1 is not a well-known standard port
+why: 0 = port 0 is reserved and not used for services
+why: 65535 = just the upper limit of port numbers, not a standard service
+why: 65536 = no such port: the maximum is 65535
+why: 100 = not a standard port of a known service
+why: 1000 = not a standard port of a known service
+why: ip = a protocol, not a port number
+why: tcp = a protocol, not a port number
+why: udp = a protocol, not a port number
+golden: Doom, the first online first-person shooter, used it; and ports 7, 17 and 19 are still listed for the ancient Echo, Quote of the Day and Character Generator protocols
+80 | 80 | http, 80 tcp, 80/tcp
+443 | 443 | https, 443 tcp, ssl, tls
+22 | 22 | ssh, sftp, scp
+21 | 21 | ftp
+25 | 25 | smtp
+53 | 53 | dns
+3306 | 3306 | mysql, mariadb
+5432 | 5432 | postgres, postgresql
+8080 | 8080 | http alt, http-alt, http proxy, tomcat
+23 | 23 | telnet
+3389 | 3389 | rdp, remote desktop
+110 | 110 | pop3, pop
+143 | 143 | imap
+445 | 445 | smb, cifs, microsoft ds
+27017 | 27017 | mongodb, mongo
+6379 | 6379 | redis
+1433 | 1433 | sql server, mssql, ms sql
+8443 | 8443 | https alt, https-alt
+67 | 67 | dhcp, bootp, bootps
+123 | 123 | ntp, network time protocol
+161 | 161 | snmp
+389 | 389 | ldap
+993 | 993 | imaps, imap ssl
+995 | 995 | pop3s, pop3 ssl
+465 | 465 | smtps, smtp ssl
+587 | 587 | submission, smtp submission
+636 | 636 | ldaps, ldap ssl
+1521 | 1521 | oracle, oracle db, oracle listener
+9200 | 9200 | elasticsearch, elastic
+5672 | 5672 | amqp, rabbitmq
+9092 | 9092 | kafka
+2181 | 2181 | zookeeper
+5900 | 5900 | vnc
+69 | 69 | tftp
+111 | 111 | rpcbind, sunrpc, portmapper
+2049 | 2049 | nfs
+135 | 135 | rpc, msrpc, dcom
+139 | 139 | netbios, netbios ssn
+137 | 137 | netbios name, netbios ns
+514 | 514 | syslog
+88 | 88 | kerberos
+119 | 119 | nntp, usenet
+6667 | 6667 | irc
+873 | 873 | rsync
+3128 | 3128 | squid, squid proxy
+1080 | 1080 | socks, socks5, socks proxy
+5060 | 5060 | sip, session initiation protocol
+1194 | 1194 | openvpn
+51820 | 51820 | wireguard
+500 | 500 | ike, isakmp
+25565 | 25565 | minecraft, minecraft server
+27015 | 27015 | steam, source engine, srcds
+5222 | 5222 | xmpp, jabber
+5353 | 5353 | mdns, multicast dns, bonjour
+11211 | 11211 | memcached, memcache
+8086 | 8086 | influxdb, influx
+8000 | 8000 | django, django runserver
+3000 | 3000 | node, express, react, rails
+5000 | 5000 | flask, flask dev
+9000 | 9000 | php fpm, php-fpm, sonarqube
+5173 | 5173 | vite
+7 | 7 | echo, echo protocol
+9 | 9 | discard, discard protocol, wake on lan, wol
+13 | 13 | daytime, daytime protocol
+17 | 17 | qotd, quote of the day
+19 | 19 | chargen, character generator
+37 | 37 | time protocol
+43 | 43 | whois
+70 | 70 | gopher
+79 | 79 | finger
+666 | 666 | doom, number of the beast
+1337 | 1337 | leet, elite
+
+## i7r7
+text: Name an Easter egg hidden in software, a game or a website
+note: A real hidden joke or feature, like the Chrome dinosaur game
+hint: Count real Easter eggs: hidden jokes, games and features in software, games and websites that the developers did not announce (the Chrome dinosaur, barrel roll in Google, the flight simulator in Excel 97). Codes that unlock hidden things (Konami Code) count. Plain cheats, bugs, themed logos (Google Doodle), internet memes and pranks do not count. Russian and English names count the same.
+strip: easter egg, egg, hidden, the, a
+reject: bug, cheats, easter egg, easter, google doodle, meme, rickroll
+why: bug = a bug, not a hidden joke
+why: feature = a general term, not a specific Easter egg
+why: cheats = cheat codes are not hidden jokes; name a hidden joke or feature
+why: cheat code = name a hidden joke or feature, not cheat codes in general
+why: easter egg = name a specific Easter egg
+why: easter = a holiday, not an Easter egg
+why: doodle = a daily themed logo, not a hidden joke
+why: google doodle = a daily themed logo, not a hidden joke
+why: meme = an internet joke, not one hidden in software
+why: rickroll = an internet prank, not an Easter egg in software
+golden: in Atari's Adventure (1979) programmer Warren Robinett hid a message Created by Warren Robinett, and it appears only if the player carries a hidden one-pixel dot to the right place
+Динозаврик в Chrome | Chrome dinosaur game | chrome dino, dino game, t-rex runner, chrome://dino
+Konami Code | Konami Code | konami, up up down down left right left right b a
+Do a barrel roll | Do a barrel roll | barrel roll, google barrel roll
+Flight simulator в Excel 97 | Excel 97 flight simulator | excel flight simulator, flight simulator in excel
+Zerg Rush | Zerg Rush | zerg rush google
+Atari Breakout | Atari Breakout (Google Images) | google breakout, breakout
+Секретная комната в Adventure | Secret room in Adventure | adventure atari, atari adventure, warren robinett, robinett, secret room in atari adventure
+Python import this | Python import this | import this, zen of python, the zen of python
+import antigravity | import antigravity | antigravity, python antigravity
+apt moo | apt moo | apt-get moo, aptitude moo, super cow powers
+Google Recursion | Google recursion | recursion google, did you mean recursion
+God Mode в Windows | Windows God Mode | god mode, godmode
+Pinball в Word 97 | Word 97 pinball | word pinball, pinball in word
+Hall of Tortured Souls | Hall of Tortured Souls | excel hall of tortured souls
+Emacs M-x doctor | Emacs M-x doctor | m-x doctor, emacs doctor, emacs eliza
+Emacs Tetris | Emacs tetris | m-x tetris, tetris in emacs
+Colossal Cave xyzzy | xyzzy | plugh, colossal cave xyzzy
+about:mozilla | about:mozilla | book of mozilla, about mozilla
+Surf в Microsoft Edge | Edge Surf | edge://surf, edge surf game
+Dogcow | Dogcow | clarus, clarus the dogcow
+Askew | Askew (Google) | google askew
+Google Earth Flight Simulator | Google Earth flight simulator | google earth flight sim, flight simulator google earth
+Beatbox в Google Translate | Google Translate beatbox | beatbox google translate
+Ответ на всё 42 в Google | Google 42 calculator | 42 google, answer to life the universe and everything, 42
+Android Flappy Bird | Android version Easter egg | android easter egg, android egg, flappy bird android, android lollipop easter egg
+Cow Level | Secret Cow Level (Diablo II) | diablo cow level, secret cow level, diablo 2 cow level
+Голова Ромеро в Doom II | John Romero's head in Doom II | john romero head, romero head doom ii, romero in doom 2
+Hot Coffee | GTA Hot Coffee | gta hot coffee, gta san andreas hot coffee
+Йоши на крыше замка | Yoshi on the castle roof (Super Mario 64) | yoshi castle roof, yoshi super mario 64
+Gnome Chompski | Gnome Chompski | gnome chompski half life 2, half life 2 gnome, chompski
+Tesla Romance Mode | Tesla Romance Mode | romance mode, tesla fireplace, tesla easter egg
+Siri пасхалки | Siri Easter eggs | siri easter egg, siri jokes
+Vim help 42 | Vim :help 42 | :help 42, help 42, vim 42
+Python braces | from __future__ import braces | not a chance, python braces
+Firefox about:robots | about:robots | about robots, firefox about:robots
+Emacs M-x butterfly | Emacs M-x butterfly | m-x butterfly, emacs butterfly
+Emacs M-x zone | Emacs M-x zone | m-x zone, emacs zone
+Android Neko | Android Neko | neko android, android nougat neko
+Mortal Kombat Toasty | Mortal Kombat Toasty | toasty, dan forden
+Секретные уровни Wolfenstein в Doom II | Wolfenstein levels in Doom II | doom 2 wolfenstein levels, secret levels doom 2
+sudo insults | sudo insults | sudo insult

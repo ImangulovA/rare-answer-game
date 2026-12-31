@@ -1,0 +1,622 @@
+# English layer for content/it/days/day11.json (written by scripts/it/gen_it_day11.py; format: see content/en/day0_en.txt).
+
+## i11r1
+text: Name a keyboard shortcut
+note: Any OS or program, like Ctrl+C
+hint: Count keyboard shortcuts of any OS or program (Windows, macOS, Linux, browser, terminal, editor). Order and case do not matter: Ctrl+C, Control+C and "ctrl c" are one answer; on a Russian layout "ctrl с" counts too. Shortcuts with different OS keys (Ctrl+C and Cmd+C) are different. A single key counts only if it is a function key or Print Screen. Commands (:wq), codes (Konami) and a lone key like Ctrl do not count. Russian and English names count the same.
+strip: shortcut, keyboard shortcut, hotkey, key combination, the, a
+reject: keyboard shortcut, hotkey
+why: :wq = an editor command, not a keyboard shortcut
+why: ctrl = a combination is needed, one key is not enough
+why: keyboard shortcut = name a specific shortcut
+why: hotkey = name a specific shortcut
+why: konami code = a game cheat code, not an OS or program shortcut
+golden: on Linux this is a way to safely reboot a frozen computer: the letters R E I S U B in turn restore the keyboard, send SIGTERM and SIGKILL, sync the disks, remount them read-only and reboot
+Ctrl+C | Ctrl+C | ctrl c, control c, copy
+Ctrl+V | Ctrl+V | ctrl v, control v, paste
+Ctrl+Z | Ctrl+Z | ctrl z, control z, undo
+Ctrl+X | Ctrl+X | ctrl x, control x, cut
+Ctrl+A | Ctrl+A | ctrl a, control a, select all
+Ctrl+S | Ctrl+S | ctrl s, control s, save
+Ctrl+Alt+Delete | Ctrl+Alt+Delete | ctrl alt delete, control alt delete, ctrl alt del, cad
+Alt+F4 | Alt+F4 | alt f4, close window
+Alt+Tab | Alt+Tab | alt tab, switch window
+Ctrl+F | Ctrl+F | ctrl f, control f, find
+Ctrl+P | Ctrl+P | ctrl p, control p, print
+Ctrl+Y | Ctrl+Y | ctrl y, control y, redo
+Ctrl+Shift+Esc | Ctrl+Shift+Esc | ctrl shift esc, control shift esc, task manager
+Win+L | Win+L | win l, windows l, lock screen
+Win+D | Win+D | win d, windows d, show desktop
+Win+E | Win+E | win e, windows e, explorer
+Win+R | Win+R | win r, windows r, run
+Win+Tab | Win+Tab | win tab, windows tab
+Win+Shift+S | Win+Shift+S | win shift s, windows shift s, snipping tool
+Win+V | Win+V | win v, windows v, clipboard history
+Win+I | Win+I | win i, windows i, settings
+Print Screen | Print Screen | prtsc, prtscn, prt sc, screenshot
+Ctrl+N | Ctrl+N | ctrl n, control n, new window
+Ctrl+O | Ctrl+O | ctrl o, control o, open
+Ctrl+W | Ctrl+W | ctrl w, control w, close tab
+Ctrl+T | Ctrl+T | ctrl t, control t, new tab
+Ctrl+Shift+T | Ctrl+Shift+T | ctrl shift t, control shift t, reopen tab
+Ctrl+Tab | Ctrl+Tab | ctrl tab, control tab
+Ctrl+B | Ctrl+B | ctrl b, control b, bold
+Ctrl+I | Ctrl+I | ctrl i, control i, italic
+Ctrl+U | Ctrl+U | ctrl u, control u, underline
+Ctrl+R | Ctrl+R | ctrl r, control r
+F5 | F5 | refresh, reload
+F12 | F12 | devtools, developer tools
+F11 | F11 | fullscreen
+F2 | F2 | rename
+F1 | F1 | help
+Ctrl+Shift+N | Ctrl+Shift+N | ctrl shift n, control shift n, incognito window
+Ctrl+Shift+I | Ctrl+Shift+I | ctrl shift i, control shift i
+Ctrl+L | Ctrl+L | ctrl l, control l, clear terminal
+Ctrl+D | Ctrl+D | ctrl d, control d, bookmark, eof
+Ctrl+H | Ctrl+H | ctrl h, control h, history
+Ctrl+K | Ctrl+K | ctrl k, control k
+Ctrl+E | Ctrl+E | ctrl e, control e
+Ctrl+Shift+P | Ctrl+Shift+P | ctrl shift p, control shift p, command palette
+Ctrl+Shift+V | Ctrl+Shift+V | ctrl shift v, control shift v, paste without formatting, paste plain text
+Ctrl+Shift+C | Ctrl+Shift+C | ctrl shift c, control shift c
+Ctrl+Home | Ctrl+Home | ctrl home, control home
+Ctrl+End | Ctrl+End | ctrl end, control end
+Ctrl+Backspace | Ctrl+Backspace | ctrl backspace, control backspace
+Ctrl+Enter | Ctrl+Enter | ctrl enter, control enter
+Ctrl+Insert | Ctrl+Insert | ctrl insert, control insert
+Shift+Insert | Shift+Insert | shift insert
+Shift+Delete | Shift+Delete | shift delete
+Alt+Enter | Alt+Enter | alt enter
+Alt+Shift | Alt+Shift | alt shift, switch layout
+Alt+Left | Alt+Left | alt left, back
+Ctrl+Alt+T | Ctrl+Alt+T | ctrl alt t, control alt t, open terminal
+Ctrl+Alt+L | Ctrl+Alt+L | ctrl alt l, control alt l
+Ctrl+Shift+Delete | Ctrl+Shift+Delete | ctrl shift delete, control shift delete, clear browsing data
+Cmd+C | Cmd+C | cmd c, command c, mac copy
+Cmd+V | Cmd+V | cmd v, command v
+Cmd+Q | Cmd+Q | cmd q, command q, quit app
+Cmd+Space | Cmd+Space | cmd space, command space, spotlight
+Cmd+Tab | Cmd+Tab | cmd tab, command tab
+Cmd+Z | Cmd+Z | cmd z, command z
+Cmd+W | Cmd+W | cmd w, command w
+Cmd+S | Cmd+S | cmd s, command s
+Cmd+Shift+4 | Cmd+Shift+4 | cmd shift 4, command shift 4, mac screenshot
+Cmd+Shift+3 | Cmd+Shift+3 | cmd shift 3, command shift 3
+Cmd+Option+Esc | Cmd+Option+Esc | cmd option esc, command option esc, force quit
+Win+Ctrl+Shift+B | Win+Ctrl+Shift+B | win ctrl shift b, windows ctrl shift b, restart graphics driver
+Alt+SysRq+REISUB | Alt+SysRq+REISUB | alt sysrq reisub, reisub, magic sysrq, sysrq
+
+## i11r2
+text: Name a supercomputer
+note: A specific machine, any era, like Deep Blue
+hint: Count specific supercomputers and purpose-built machines of any era and country: from the TOP500 list (Fugaku, Frontier, Summit), historic ones (Cray-1, CDC 6600, BESM-6), Russian ones (Lomonosov, Chervonenkis, Christofari), plus Deep Blue and Watson as famous IBM machines. A machine name with its maker (IBM Summit) is the same answer. Companies (Cray, IBM), distributed computing projects, early non-supercomputers like ENIAC and fictional machines do not count. Russian and English names count the same.
+strip: supercomputer, computer, machine, the, a
+reject: supercomputer, cluster
+why: eniac = ENIAC (1945) is an early general-purpose computer, not a supercomputer
+why: cray = a company, name a specific machine
+why: ibm = a company, name a specific machine
+why: supercomputer = name a specific machine
+why: skynet = a fictional AI system, not a real machine
+why: folding home = a distributed computing project, not a single machine
+why: cluster = name a specific machine
+why: colossus 1944 = an early codebreaking machine, not a supercomputer
+golden: this Los Alamos and IBM machine was the first in the world to pass one petaflop: on 25 May 2008 it reached 1.026 petaflops in LINPACK, running on 12,960 PowerXCell 8i processors and 6,480 dual-core AMD Opteron processors
+Deep Blue | Deep Blue | ibm deep blue
+Watson | Watson | ibm watson
+Fugaku | Fugaku | 
+Frontier | Frontier | oak ridge frontier
+Summit | Summit | ibm summit
+Cray-1 | Cray-1 | cray 1, cray1
+Sunway TaihuLight | Sunway TaihuLight | taihulight, taihu light
+Tianhe-2 | Tianhe-2 | tianhe 2, milkyway 2, milky way 2
+Blue Gene | Blue Gene | blue gene l, blue gene p, blue gene q, bluegene
+El Capitan | El Capitan | 
+Titan | Titan | cray titan
+Earth Simulator | Earth Simulator | earth simulator 2
+Lomonosov | Lomonosov | lomonosov supercomputer
+Lomonosov-2 | Lomonosov-2 | lomonosov 2
+Aurora | Aurora | argonne aurora
+Colossus | Colossus | xai colossus
+Jaguar | Jaguar | cray jaguar
+Tianhe-1A | Tianhe-1A | tianhe 1a, tianhe 1
+K computer | K computer | kei, k supercomputer
+Sierra | Sierra | ibm sierra
+LUMI | LUMI | 
+ASCI Red | ASCI Red | asci red intel
+Cray-2 | Cray-2 | cray 2
+Sequoia | Sequoia | ibm sequoia
+CDC 6600 | CDC 6600 | cdc6600, control data 6600
+БЭСМ-6 | BESM-6 | besm 6, besm6
+Piz Daint | Piz Daint | 
+Mira | Mira | ibm mira
+Червоненкис | Chervonenkis | yandex chervonenkis
+Ляпунов | Lyapunov | yandex lyapunov
+Галушкин | Galushkin | yandex galushkin
+Кристофари | Christofari | sber christofari
+Christofari Neo | Christofari Neo | christofari neo
+МТС GROM | MTS GROM | grom
+Эльбрус-2 | Elbrus-2 | elbrus 2
+Blue Waters | Blue Waters | 
+Stampede | Stampede | 
+Pleiades | Pleiades | nasa pleiades
+Columbia | Columbia | nasa columbia
+Leonardo | Leonardo | cineca leonardo
+Eagle | Eagle | microsoft eagle, azure eagle
+Perlmutter | Perlmutter | 
+Selene | Selene | nvidia selene
+Eos | Eos | nvidia eos
+Dojo | Dojo | tesla dojo
+Research SuperCluster | Research SuperCluster | meta rsc, rsc
+Condor Galaxy | Condor Galaxy | 
+Gyoukou | Gyoukou | zettascaler gyoukou
+MareNostrum | MareNostrum | mare nostrum
+SuperMUC | SuperMUC | super muc
+JUWELS | JUWELS | 
+Jean Zay | Jean Zay | 
+Hawk | Hawk | hlrs hawk
+Red Storm | Red Storm | 
+Sunway OceanLight | Sunway OceanLight | oceanlight
+ILLIAC IV | ILLIAC IV | illiac 4
+Connection Machine | Connection Machine | cm-5, cm 5, cm5
+Intel Paragon | Intel Paragon | paragon
+ASCI White | ASCI White | asci white ibm
+Cray X-MP | Cray X-MP | cray xmp, x mp
+Cray Y-MP | Cray Y-MP | cray ymp, y mp
+Anton | Anton | d e shaw anton
+Cheyenne | Cheyenne | 
+Roadrunner | Roadrunner | roadrunner ibm, los alamos roadrunner
+
+## i11r3
+text: Name a metric for evaluating machine learning models
+note: Like accuracy
+hint: Count numeric metrics for evaluating machine learning models: classification (accuracy, precision, recall, F1, ROC AUC), regression (MSE, MAE, R-squared), ranking (NDCG, MRR), clustering (silhouette), text (BLEU, ROUGE, perplexity) and images (IoU, FID). One metric under several names (recall and sensitivity, F1 and F-measure) is one answer. Loss functions as a general idea, the confusion matrix and curves (ROC curve) do not count. Russian and English names count the same.
+strip: metric, evaluation metric, score, the, a
+reject: матрица ошибок, error matrix, loss function, cost function, metric
+why: матрица ошибок = a table, not a numeric metric
+why: error matrix = a table, not a numeric metric
+why: loss function = a general word, a specific metric is needed
+why: cost function = a general word, a specific metric is needed
+why: metric = name a specific metric
+why: roc curve = a curve, not a number; the number is ROC AUC
+golden: the metric was proposed by Glenn W. Brier in 1950 in the paper "Verification of Forecasts Expressed in Terms of Probability"
+Accuracy | Accuracy | accuracy score
+Precision | Precision | precision score, positive predictive value, ppv
+Recall | Recall | sensitivity, true positive rate, tpr
+F1 score | F1 score | f1, f1-score, f measure, f score, f1 measure
+ROC AUC | ROC AUC | auc, roc-auc, auc roc, auc-roc
+MSE | MSE | mean squared error
+RMSE | RMSE | root mean squared error
+MAE | MAE | mean absolute error
+R-squared | R-squared | r2, r squared, r2 score, coefficient of determination
+Log loss | Log loss | logloss, cross entropy, binary cross entropy, log-loss
+MAPE | MAPE | mean absolute percentage error
+BLEU | BLEU | bleu score
+Perplexity | Perplexity | ppl
+mAP | mAP | mean average precision, map
+ROUGE | ROUGE | rouge score, rouge-l, rouge l
+Specificity | Specificity | true negative rate, tnr
+Balanced accuracy | Balanced accuracy | balanced accuracy score
+Cohen's kappa | Cohen's kappa | cohen kappa, kappa
+Matthews correlation coefficient | Matthews correlation coefficient | mcc, matthews correlation
+IoU | IoU | intersection over union, jaccard index, miou, mean iou
+Dice coefficient | Dice coefficient | dice score, dice, sorensen dice
+Gini coefficient | Gini coefficient | gini, gini index, normalized gini
+KS statistic | KS statistic | ks, kolmogorov smirnov
+Silhouette score | Silhouette score | silhouette, silhouette coefficient
+Davies-Bouldin index | Davies-Bouldin index | davies bouldin
+Calinski-Harabasz index | Calinski-Harabasz index | calinski harabasz
+Adjusted Rand index | Adjusted Rand index | ari, adjusted rand score
+Normalized mutual information | Normalized mutual information | nmi
+NDCG | NDCG | dcg, ndcg score, normalized discounted cumulative gain
+MRR | MRR | mean reciprocal rank
+Precision at k | Precision at k | precision@k, p@k
+Recall at k | Recall at k | recall@k, r@k
+Top-k accuracy | Top-k accuracy | top 5 accuracy, top 1 accuracy
+Average precision | Average precision | ap, pr auc, auc pr, pr-auc
+Macro F1 | Macro F1 | macro f1, macro-f1, f1 macro
+Micro F1 | Micro F1 | micro f1, micro-f1, f1 micro
+F-beta score | F-beta score | fbeta, f beta, f2 score
+Explained variance | Explained variance | explained variance score
+SMAPE | SMAPE | symmetric mape
+MSLE | MSLE | mean squared logarithmic error, rmsle
+Median absolute error | Median absolute error | medae
+Word error rate | Word error rate | wer
+Character error rate | Character error rate | cer
+FID | FID | frechet inception distance, fid score
+Inception score | Inception score | is score
+PSNR | PSNR | peak signal to noise ratio
+SSIM | SSIM | structural similarity, ssim index
+BERTScore | BERTScore | bert score
+METEOR | METEOR | meteor score
+Exact match | Exact match | em
+Hamming loss | Hamming loss | hamming distance
+Pearson correlation | Pearson correlation | pearson, pearson r
+Spearman correlation | Spearman correlation | spearman, spearman rho
+Concordance index | Concordance index | c-index, c index
+Expected calibration error | Expected calibration error | ece
+Lift | Lift | lift chart
+Youden's index | Youden's index | youden, youden j
+Fowlkes-Mallows index | Fowlkes-Mallows index | fowlkes mallows
+Hit rate | Hit rate | hr, hit rate at k
+CLIP score | CLIP score | clipscore
+Log-likelihood | Log-likelihood | log likelihood, loglikelihood
+Brier score | Brier score | brier, brier score loss
+
+## i11r4
+text: Name an R package
+note: Anything on CRAN or Bioconductor, like ggplot2
+hint: Count real R packages from CRAN or Bioconductor (ggplot2, dplyr, data.table, shiny, DESeq2). A package name with or without dots and spaces (data.table and datatable) is one answer. Python libraries, the RStudio IDE, base R and general words (package) do not count. Invented names do not count. Russian and English names count the same.
+strip: package, r package, library, the, a
+reject: package
+why: python = another language, an R package is needed
+why: pandas = a Python library, not an R package
+why: numpy = a Python library, not an R package
+why: rstudio = an IDE, not a package
+why: base = the core of the language, not a separate CRAN package
+why: package = name a specific package
+golden: an R package for dynamic report generation: written by Yihui Xie, first released on 17 January 2012, and inspired by Sweave
+ggplot2 | ggplot2 | ggplot, ggplot 2
+dplyr | dplyr | 
+tidyverse | tidyverse | tidy verse
+data.table | data.table | datatable, data table
+shiny | shiny | 
+tidyr | tidyr | 
+caret | caret | 
+stringr | stringr | 
+lubridate | lubridate | 
+rmarkdown | rmarkdown | r markdown
+purrr | purrr | 
+readr | readr | 
+tibble | tibble | 
+lme4 | lme4 | 
+devtools | devtools | dev tools
+randomForest | randomForest | random forest
+plotly | plotly | 
+MASS | MASS | 
+magrittr | magrittr | 
+xgboost | xgboost | xg boost
+forcats | forcats | 
+Rcpp | Rcpp | r cpp
+plyr | plyr | 
+reshape2 | reshape2 | reshape
+glmnet | glmnet | 
+e1071 | e1071 | 
+survival | survival | 
+igraph | igraph | 
+leaflet | leaflet | 
+jsonlite | jsonlite | json lite
+rvest | rvest | 
+sf | sf | simple features
+forecast | forecast | 
+broom | broom | 
+testthat | testthat | test that
+tidymodels | tidymodels | tidy models
+readxl | readxl | read xl
+rpart | rpart | r part
+reticulate | reticulate | 
+foreach | foreach | 
+ranger | ranger | 
+DT | DT | dt
+httr | httr | 
+zoo | zoo | 
+mgcv | mgcv | 
+nlme | nlme | 
+car | car | 
+scales | scales | 
+patchwork | patchwork | 
+lattice | lattice | 
+roxygen2 | roxygen2 | roxygen
+renv | renv | 
+janitor | janitor | 
+glue | glue | 
+bookdown | bookdown | 
+openxlsx | openxlsx | open xlsx
+haven | haven | 
+DBI | DBI | dbi
+mice | mice | 
+brms | brms | 
+Seurat | Seurat | 
+DESeq2 | DESeq2 | deseq
+quantmod | quantmod | 
+xts | xts | 
+raster | raster | 
+Hmisc | Hmisc | 
+psych | psych | 
+cowplot | cowplot | 
+gridExtra | gridExtra | grid extra
+RColorBrewer | RColorBrewer | color brewer
+viridis | viridis | 
+Matrix | Matrix | 
+usethis | usethis | use this
+here | here | 
+limma | limma | 
+boot | boot | 
+tm | tm | text mining
+tidytext | tidytext | 
+mlr3 | mlr3 | 
+keras | keras | 
+torch | torch | 
+h2o | h2o | 
+rstan | rstan | 
+doParallel | doParallel | do parallel
+plumber | plumber | 
+dbplyr | dbplyr | 
+RSQLite | RSQLite | rsqlite
+BiocManager | BiocManager | bioc manager
+skimr | skimr | 
+sp | sp | 
+terra | terra | 
+foreign | foreign | 
+tensorflow | tensorflow | 
+writexl | writexl | write xl
+flexdashboard | flexdashboard | 
+blogdown | blogdown | 
+xaringan | xaringan | 
+pkgdown | pkgdown | pkg down
+rlang | rlang | 
+future | future | 
+lightgbm | lightgbm | light gbm
+XML | XML | 
+clusterProfiler | clusterProfiler | cluster profiler
+edgeR | edgeR | edger
+tseries | tseries | 
+parsnip | parsnip | 
+recipes | recipes | 
+RPostgres | RPostgres | r postgres
+Biostrings | Biostrings | 
+GenomicRanges | GenomicRanges | genomic ranges
+text2vec | text2vec | text 2 vec
+MCMCpack | MCMCpack | mcmc pack
+vctrs | vctrs | 
+ComplexHeatmap | ComplexHeatmap | complex heatmap
+yardstick | yardstick | 
+bench | bench | 
+microbenchmark | microbenchmark | 
+profvis | profvis | 
+covr | covr | 
+knitr | knitr | knit r
+
+## i11r5
+text: Name a built-in Python function
+note: Works without import, like len()
+hint: Count built-in Python 3 functions and constructor types that work without import (print, len, range, int, str, list, dict, open, sorted, enumerate, zip). With or without brackets (len() and len) is one answer. Keywords (import, def, lambda), object methods (append) and module functions (math.sqrt, os.path) do not count. Russian and English names count the same.
+strip: function, built-in function, builtin, the, a
+reject: function
+why: import = a statement, not a function
+why: def = a keyword, not a function
+why: lambda = a keyword, not a built-in function
+why: append = a list method, not a built-in function
+why: numpy = a third-party library, not a built-in
+why: function = name a specific function
+golden: the function checks whether an object can be called; it was removed in Python 3.0 and brought back in Python 3.2
+print | print | print()
+len | len | len()
+range | range | range()
+input | input | input()
+int | int | int()
+str | str | str()
+list | list | list()
+dict | dict | dict()
+type | type | type()
+open | open | open()
+sum | sum | sum()
+max | max | max()
+min | min | min()
+sorted | sorted | sorted()
+enumerate | enumerate | enumerate()
+zip | zip | zip()
+map | map | map()
+filter | filter | filter()
+float | float | float()
+set | set | set()
+isinstance | isinstance | isinstance()
+tuple | tuple | tuple()
+bool | bool | bool()
+abs | abs | abs()
+round | round | round()
+eval | eval | eval()
+any | any | any()
+all | all | all()
+id | id | id()
+help | help | help()
+dir | dir | dir()
+exec | exec | exec()
+chr | chr | chr()
+ord | ord | ord()
+reversed | reversed | reversed()
+super | super | super()
+repr | repr | repr()
+hex | hex | hex()
+bin | bin | bin()
+format | format | format()
+hash | hash | hash()
+iter | iter | iter()
+next | next | next()
+property | property | property()
+getattr | getattr | getattr()
+divmod | divmod | divmod()
+pow | pow | pow()
+bytes | bytes | bytes()
+frozenset | frozenset | frozenset()
+object | object | object()
+oct | oct | oct()
+staticmethod | staticmethod | staticmethod()
+classmethod | classmethod | classmethod()
+setattr | setattr | setattr()
+hasattr | hasattr | hasattr()
+bytearray | bytearray | bytearray()
+complex | complex | complex()
+globals | globals | globals()
+locals | locals | locals()
+delattr | delattr | delattr()
+slice | slice | slice()
+vars | vars | vars()
+compile | compile | compile()
+breakpoint | breakpoint | breakpoint()
+issubclass | issubclass | issubclass()
+ascii | ascii | ascii()
+memoryview | memoryview | memoryview()
+aiter | aiter | aiter()
+anext | anext | anext()
+callable | callable | callable()
+
+## i11r6
+text: Name a Yandex product or service
+note: Current or closed, like Yandex Maps
+hint: Count Yandex products, services and technologies, current and closed: Yandex Maps, Taxi, Music, Alice, Kinopoisk, Zen, plus open-source work (CatBoost, ClickHouse). With or without a dot (Yandex.Maps and Yandex Maps) and with the word Yandex dropped (Maps) is one answer. Plain Yandex counts as search. Other companies' services and general words do not count. Russian and English names count the same.
+strip: service, product, yandex, the, a
+reject: vk, service, search engine
+why: google = not a Yandex service
+why: mail.ru = not a Yandex service
+why: vk = not a Yandex service
+why: service = name a specific service
+why: search engine = name a specific service
+golden: Yandex open-sourced this gradient boosting library in July 2017; it is used in search, Zen and weather forecasts
+Яндекс Карты | Yandex Maps | yandex.maps, ya maps, yandex maps app
+Яндекс Поиск | Yandex Search | yandex.search, ya search, yandex, yandex search engine, ya.ru
+Яндекс Музыка | Yandex Music | yandex.music, ya music, yandex music
+Яндекс Такси | Yandex Taxi | yandex.taxi, ya taxi, yandex go
+Алиса | Alice | yandex alice, alice assistant
+Яндекс Диск | Yandex Disk | yandex.disk, ya disk, yandex disk
+Яндекс Браузер | Yandex Browser | yandex.browser, ya browser, yandex browser, yabrowser
+Яндекс Почта | Yandex Mail | yandex.mail, ya mail, yandex mail, yamail
+Яндекс Маркет | Yandex Market | yandex.market, ya market, yandex market
+Яндекс Еда | Yandex Eats | yandex.eats, ya eats, yandex food, yandex eda
+Кинопоиск | Kinopoisk | kinopoisk hd, yandex kinopoisk
+Яндекс Дзен | Yandex Zen | yandex.zen, ya zen, zen, yandex zen
+Яндекс Плюс | Yandex Plus | yandex.plus, ya plus, yandex plus, plus
+Яндекс Переводчик | Yandex Translate | yandex.translate, ya translate, yandex translator, yandex translate
+Яндекс Навигатор | Yandex Navigator | yandex.navigator, ya navigator, yandex navigator, yandex navi, yandex navigation
+Яндекс Станция | Yandex Station | yandex.station, ya station, yandex station, yandex smart speaker
+Яндекс Погода | Yandex Weather | yandex.weather, ya weather, yandex weather
+Яндекс Лавка | Yandex Lavka | yandex.lavka, ya lavka, lavka, yandex lavka
+Яндекс Метрика | Yandex Metrica | yandex.metrica, ya metrica, yandex metrica, yandex metrika, metrika
+Яндекс Директ | Yandex Direct | yandex.direct, ya direct, yandex direct, direct
+Яндекс Облако | Yandex Cloud | yandex.cloud, ya cloud, yandex cloud
+Яндекс Деньги | Yandex Money | yandex.money, ya money, yandex money, yoomoney, yoomoney
+Яндекс Картинки | Yandex Images | yandex.images, ya images, yandex images, yandex pictures
+Яндекс Новости | Yandex News | yandex.news, ya news, yandex news
+Яндекс Практикум | Yandex Practicum | yandex.practicum, ya practicum, yandex practicum, practicum
+Яндекс Драйв | Yandex Drive | yandex.drive, ya drive, yandex drive, drive
+YandexGPT | YandexGPT | yandex gpt, yagpt
+Яндекс Игры | Yandex Games | yandex.games, ya games, yandex games
+Яндекс Авто.ру | Yandex Auto.ru | yandex.auto.ru, ya auto.ru, auto ru, autoru, yandex auto
+Яндекс Толока | Yandex Toloka | yandex.toloka, ya toloka, toloka, yandex toloka
+Яндекс Услуги | Yandex Services | yandex.services, ya services, yandex uslugi, yandex services
+Яндекс Телемост | Yandex Telemost | yandex.telemost, ya telemost, telemost, yandex telemost
+Яндекс Расписания | Yandex Schedules | yandex.schedules, ya schedules, yandex rasp, yandex schedules
+Яндекс Недвижимость | Yandex Realty | yandex.realty, ya realty, yandex realty, yandex real estate
+Яндекс Путешествия | Yandex Travel | yandex.travel, ya travel, yandex travel
+Яндекс Вордстат | Yandex Wordstat | yandex.wordstat, ya wordstat, wordstat, yandex wordstat
+Яндекс Видео | Yandex Video | yandex.video, ya video, yandex video
+Яндекс Афиша | Yandex Afisha | yandex.afisha, ya afisha, afisha, yandex afisha
+Яндекс Фотки | Yandex Fotki | yandex.fotki, ya fotki, fotki, yandex fotki
+Яндекс Радио | Yandex Radio | yandex.radio, ya radio, yandex radio
+Яндекс Книги | Yandex Books | yandex.books, ya books, yandex books
+Яндекс Вебмастер | Yandex Webmaster | yandex.webmaster, ya webmaster, webmaster, yandex webmaster
+Яндекс 360 | Yandex 360 | yandex.360, ya 360, yandex 360
+ClickHouse | ClickHouse | click house
+Яндекс Учебник | Yandex Uchebnik | yandex.uchebnik, ya uchebnik, yandex uchebnik, uchebnik
+Яндекс Доставка | Yandex Delivery | yandex.delivery, ya delivery, yandex delivery
+Яндекс Пробки | Yandex Traffic | yandex.traffic, ya traffic, yandex traffic, yandex probki
+Яндекс Кью | Yandex Q | yandex.q, ya q, yandex q
+Яндекс Эфир | Yandex Efir | yandex.efir, ya efir, efir, yandex efir
+Яндекс Касса | Yandex Kassa | yandex.kassa, ya kassa, yandex kassa, kassa
+Шедеврум | Shedevrum | yandex shedevrum
+Яндекс Лицей | Yandex Lyceum | yandex.lyceum, ya lyceum, yandex lyceum, lyceum
+Яндекс Телефон | Yandex Phone | yandex.phone, ya phone, yandex phone
+Яндекс Модуль | Yandex Module | yandex.module, ya module, yandex module
+Яндекс Дом | Yandex Home | yandex.home, ya home, yandex home, yandex smart home
+Яндекс Диалоги | Yandex Dialogs | yandex.dialogs, ya dialogs, yandex dialogs
+Яндекс Сплит | Yandex Split | yandex.split, ya split, yandex split
+Яндекс Календарь | Yandex Calendar | yandex.calendar, ya calendar, yandex calendar
+Яндекс Трекер | Yandex Tracker | yandex.tracker, ya tracker, yandex tracker
+Нейро | Neuro | yandex neuro
+Яндекс Народ | Yandex Narod | yandex.narod, ya narod, narod, narod ru
+Элементы Яндекса | Yandex Elements | yandex.elements, ya elements, yandex elements
+Яндекс Блоги | Yandex Blogs | yandex.blogs, ya blogs, yandex blogs
+Яндекс Автобусы | Yandex Buses | yandex.buses, ya buses, yandex buses
+YaLM | YaLM | yalm 100b
+Яндекс Бар | Yandex Bar | yandex.bar, ya bar, yandex bar
+YDB | YDB | yandex database
+MatrixNet | MatrixNet | matrix net
+CatBoost | CatBoost | cat boost
+
+## i11r7
+text: Name an IT term that is also a food or drink
+note: Like cookie or Java; product names count
+hint: Count IT terms, names of languages, OSes, libraries, products and releases that match the name of a food or drink (cookie, Java, Pickle, Spam, Wine, Raspberry Pi, Android dessert names). The name must be an IT term, and the food or drink is the same word or literally part of the name. Python, Rust and other words that are not a food or drink do not count. Russian and English names count the same.
+strip: term, it term, food, drink, the, a
+reject: coffee, food
+why: python = a snake, not a food or drink
+why: rust = rust is not a food or a drink
+why: coffee = an IT term that matches a food or drink is needed
+why: food = a specific IT term is needed
+golden: this is the language Cucumber uses to define test cases, designed to be non-technical and human readable
+Cookie | Cookie | cookies, http cookie
+Java | Java | 
+Raspberry Pi | Raspberry Pi | raspberry, raspberry pi
+Apple | Apple | 
+BlackBerry | BlackBerry | black berry
+Spam | Spam | 
+Wine | Wine | 
+Spaghetti code | Spaghetti code | spaghetti, spaghetti-code
+Pickle | Pickle | 
+Homebrew | Homebrew | brew
+Hamburger menu | Hamburger menu | hamburger
+Kebab case | Kebab case | kebab-case, kebab
+Date | Date | 
+Port | Port | 
+Mocha | Mocha | mocha js, mochajs
+Cocoa | Cocoa | 
+Android Pie | Android Pie | pie, android 9
+Pie chart | Pie chart | pie graph
+Donut | Donut | donut chart, android donut, doughnut
+Breadcrumbs | Breadcrumbs | breadcrumb
+KitKat | KitKat | kit kat, android kitkat
+Oreo | Oreo | android oreo
+Cupcake | Cupcake | android cupcake
+Eclair | Eclair | android eclair
+Froyo | Froyo | frozen yogurt, android froyo
+Gingerbread | Gingerbread | android gingerbread
+Honeycomb | Honeycomb | android honeycomb
+Ice Cream Sandwich | Ice Cream Sandwich | android ice cream sandwich, ics
+Jelly Bean | Jelly Bean | android jelly bean
+Lollipop | Lollipop | android lollipop
+Marshmallow | Marshmallow | android marshmallow
+Nougat | Nougat | android nougat
+Tiramisu | Tiramisu | android tiramisu
+Snow Cone | Snow Cone | android snow cone
+Upside Down Cake | Upside Down Cake | android upside down cake
+Vanilla Ice Cream | Vanilla Ice Cream | android vanilla ice cream
+Red Velvet Cake | Red Velvet Cake | android red velvet cake
+Mint | Mint | linux mint
+Cinnamon | Cinnamon | 
+MATE | MATE | mate desktop
+Beautiful Soup | Beautiful Soup | bs4, beautifulsoup
+Cucumber | Cucumber | 
+Honeypot | Honeypot | honey pot
+Squid | Squid | squid proxy
+Chai | Chai | chai js, chaijs
+Jasmine | Jasmine | jasmine js
+Espresso | Espresso | android espresso
+Latte | Latte | 
+Cappuccino | Cappuccino | 
+Sage | Sage | sagemath
+Ginger | Ginger | 
+Sprite | Sprite | 
+Gin | Gin | gin framework
+Rum | Rum | real user monitoring
+Salt | Salt | saltstack
+Toast | Toast | toast notification
+Chocolatey | Chocolatey | choco
+CakePHP | CakePHP | cake php, cake
+Banana Pi | Banana Pi | 
+Orange Pi | Orange Pi | 
+Orange | Orange | 
+Cherry | Cherry | 
+Fig | Fig | 
+Raspbian | Raspbian | 
+Tab | Tab | 
+Pizza box | Pizza box | pizza box case
+Gherkin | Gherkin | gherkin language

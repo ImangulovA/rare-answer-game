@@ -1,0 +1,602 @@
+# English layer for content/it/days/day8.json (written by scripts/it/gen_it_day8.py; format: see content/en/day0_en.txt).
+
+## i8r1
+text: Name an Excel function
+note: Russian names count too, like ВПР
+hint: Count Microsoft Excel worksheet functions, including new ones (XLOOKUP, LET, LAMBDA). The English name and its Russian localisation (VLOOKUP and ВПР) are one answer. VBA functions, Google Sheets functions absent from Excel, program features (pivot tables, Power Query, macros) and generic words do not count. Russian and English names count the same.
+strip: function, excel function, excel, formula, the, a
+reject: formula, function, autosum
+why: power query = an Excel feature, not a worksheet function
+why: power pivot = an Excel feature, not a worksheet function
+why: pivot = an Excel feature, not a worksheet function
+why: сводная таблица = an Excel feature, not a worksheet function
+why: pivot table = an Excel feature, not a worksheet function
+why: макрос = an Excel feature, not a worksheet function
+why: macro = an Excel feature, not a worksheet function
+why: vba = an Excel feature, not a worksheet function
+why: formula = name a specific function
+why: function = name a specific function
+why: excel = the name of the program, not a function
+why: select = an SQL command, not an Excel function
+why: copilot = an assistant, not a worksheet function
+why: autosum = a button, not a worksheet function
+golden: after it was introduced in December 2020, Excel became Turing complete: it lets you write your own recursive functions right in cells
+VLOOKUP | VLOOKUP | v lookup
+SUM | SUM | sum function
+IF | IF | if function
+COUNTIF | COUNTIF | 
+SUMIF | SUMIF | 
+INDEX | INDEX | 
+MATCH | MATCH | 
+XLOOKUP | XLOOKUP | x lookup
+AVERAGE | AVERAGE | avg
+HLOOKUP | HLOOKUP | 
+CONCATENATE | CONCATENATE | 
+IFERROR | IFERROR | 
+SUMIFS | SUMIFS | 
+COUNTIFS | COUNTIFS | 
+MAX | MAX | 
+MIN | MIN | 
+COUNT | COUNT | 
+ROUND | ROUND | 
+LEFT | LEFT | 
+RIGHT | RIGHT | 
+MID | MID | 
+LEN | LEN | 
+TRIM | TRIM | 
+TODAY | TODAY | 
+NOW | NOW | 
+SUMPRODUCT | SUMPRODUCT | 
+FILTER | FILTER | 
+UNIQUE | UNIQUE | 
+SORT | SORT | 
+TEXTJOIN | TEXTJOIN | text join
+CONCAT | CONCAT | 
+IFS | IFS | 
+SWITCH | SWITCH | 
+AND | AND | 
+OR | OR | 
+NOT | NOT | 
+OFFSET | OFFSET | 
+INDIRECT | INDIRECT | 
+CHOOSE | CHOOSE | 
+TEXT | TEXT | 
+VALUE | VALUE | 
+LOWER | LOWER | 
+UPPER | UPPER | 
+PROPER | PROPER | 
+SUBSTITUTE | SUBSTITUTE | 
+REPLACE | REPLACE | 
+FIND | FIND | 
+SEARCH | SEARCH | 
+DATE | DATE | 
+YEAR | YEAR | 
+MONTH | MONTH | 
+DAY | DAY | 
+WEEKDAY | WEEKDAY | 
+EOMONTH | EOMONTH | 
+DATEDIF | DATEDIF | 
+NETWORKDAYS | NETWORKDAYS | 
+WORKDAY | WORKDAY | 
+RAND | RAND | 
+RANDBETWEEN | RANDBETWEEN | 
+MEDIAN | MEDIAN | 
+MODE | MODE | 
+STDEV | STDEV | stdev.s
+CORREL | CORREL | 
+RANK | RANK | 
+LARGE | LARGE | 
+SMALL | SMALL | 
+TRANSPOSE | TRANSPOSE | 
+SEQUENCE | SEQUENCE | 
+LET | LET | 
+XMATCH | XMATCH | 
+SUBTOTAL | SUBTOTAL | 
+AGGREGATE | AGGREGATE | 
+PMT | PMT | 
+NPV | NPV | 
+IRR | IRR | 
+FV | FV | 
+HYPERLINK | HYPERLINK | 
+ISBLANK | ISBLANK | 
+ISNUMBER | ISNUMBER | 
+ISERROR | ISERROR | 
+COUNTA | COUNTA | 
+AVERAGEIF | AVERAGEIF | 
+MAXIFS | MAXIFS | 
+MINIFS | MINIFS | 
+ROW | ROW | 
+COLUMN | COLUMN | 
+TEXTSPLIT | TEXTSPLIT | 
+MMULT | MMULT | 
+EUROCONVERT | EUROCONVERT | 
+ROMAN | ROMAN | 
+LAMBDA | LAMBDA | lambda function
+GROWTH | GROWTH | 
+TRUE | TRUE | 
+FACT | FACT | 
+MOD | MOD | 
+INT | INT | 
+ABS | ABS | 
+SQRT | SQRT | 
+PI | PI | 
+
+## i8r2
+text: Name a distance or similarity measure
+note: For vectors, strings or distributions, like Euclidean distance
+hint: Count distance and similarity measures for vectors, sets, strings, distributions and graphs (Euclidean, cosine, Levenshtein, Jaccard, KL divergence). A distance and the similarity of the same kind (cosine distance and cosine similarity) are one answer. Generic words (distance, metric), model quality metrics (accuracy, F1) and algorithms (k-means) do not count. Russian and English names count the same.
+strip: distance, metric, measure, similarity, the, a
+reject: k means, distance, metric
+why: accuracy = a model quality metric, not a distance or similarity measure
+why: f1 = a model quality metric, not a distance or similarity measure
+why: rmse = a prediction error metric, not a distance between objects
+why: mse = a prediction error metric, not a distance between objects
+why: bleu = a translation quality metric, not a distance measure
+why: rouge = a text quality metric, not a distance measure
+why: perplexity = a language model metric, not a distance measure
+why: k means = a clustering algorithm, not a distance measure
+why: knn = a classification algorithm, not a distance measure
+why: pca = a dimensionality reduction method, not a distance measure
+why: distance = name a specific measure
+why: metric = name a specific measure
+golden: on a chessboard it is the minimum number of moves a king needs to go between two squares, so it is also called the chessboard distance
+Евклидово расстояние | Euclidean distance | euclidean, l2 distance, l2, squared euclidean, sqeuclidean, seuclidean
+Косинусное сходство | Cosine similarity | cosine, cosine distance, cosine proximity
+Манхэттенское расстояние | Manhattan distance | manhattan, l1 distance, l1, cityblock, city block, taxicab distance, taxicab
+Расстояние Левенштейна | Levenshtein distance | levenshtein, edit distance
+Расстояние Хэмминга | Hamming distance | hamming
+Коэффициент Жаккара | Jaccard index | jaccard similarity, jaccard, jaccard distance, tanimoto
+Расстояние Махаланобиса | Mahalanobis distance | mahalanobis
+Расстояние Минковского | Minkowski distance | minkowski, lp distance, lp norm
+Корреляция Пирсона | Pearson correlation | pearson, correlation, correlation distance
+Расстояние Чебышёва | Chebyshev distance | chebyshev, chessboard distance, l infinity, linf
+Скалярное произведение | Dot product | dot, inner product
+Коэффициент Дайса | Dice coefficient | dice, sorensen dice, sørensen dice, sorensen, sørensen
+Расстояние Вассерштейна | Wasserstein distance | wasserstein, earth mover's distance, emd
+KL-дивергенция | KL divergence | kl, kullback leibler, relative entropy
+Дивергенция Йенсена-Шеннона | Jensen-Shannon divergence | js divergence, jsd, jensen shannon, jensenshannon
+Расстояние Дамерау-Левенштейна | Damerau-Levenshtein distance | damerau levenshtein
+Расстояние Джаро-Винклера | Jaro-Winkler distance | jaro winkler, jaro
+Гаверсинус | Haversine distance | haversine, great circle distance, great-circle distance
+Спирмен | Spearman correlation | spearman, spearman rho
+Расстояние Брея-Кёртиса | Bray-Curtis dissimilarity | bray curtis, braycurtis
+Расстояние Канберра | Canberra distance | canberra
+Расстояние Хеллингера | Hellinger distance | hellinger
+Расстояние Бхаттачарьи | Bhattacharyya distance | bhattacharyya, bhattacharyya coefficient
+Расстояние Хаусдорфа | Hausdorff distance | hausdorff
+Динамическая трансформация временной шкалы | Dynamic time warping | dtw
+Расстояние Фреше | Fréchet distance | frechet distance, frechet
+Fréchet Inception Distance | Fréchet Inception Distance | fid, frechet inception distance
+Коэффициент перекрытия | Overlap coefficient | szymkiewicz simpson, simpson coefficient
+Расстояние Говера | Gower distance | gower
+Хи-квадрат расстояние | Chi-square distance | chi squared distance, chi2 distance
+Расстояние Рэнда | Rand index | adjusted rand index, ari
+Взаимная информация | Mutual information | mi, normalized mutual information, nmi
+Расстояние Рогерса-Танимото | Rogers-Tanimoto distance | rogers tanimoto, rogerstanimoto
+Расстояние Рассела-Рао | Russell-Rao distance | russell rao, russellrao
+Расстояние Сокала-Снита | Sokal-Sneath distance | sokal sneath, sokalsneath
+Расстояние Сокала-Михенера | Sokal-Michener distance | sokal michener, simple matching coefficient, simple matching
+Расстояние Кульчинского | Kulczynski distance | kulsinski
+Расстояние Юла | Yule distance | yule
+Расстояние перемещения слов | Word Mover's Distance | wmd, word movers distance
+Расстояние Прокруста | Procrustes distance | procrustes
+Нормализованное расстояние сжатия | Normalized compression distance | ncd
+Энергетическое расстояние | Energy distance | 
+Максимальное среднее расхождение | Maximum mean discrepancy | mmd
+Расстояние полной вариации | Total variation distance | tv distance
+Расстояние Колмогорова-Смирнова | Kolmogorov-Smirnov distance | kolmogorov smirnov, ks statistic, ks distance
+LCS | Longest common subsequence | lcs
+Расстояние Тверски | Tversky index | tversky similarity, tversky
+Коэффициент Отиаи | Ochiai coefficient | ochiai
+Расстояние Шамфера | Chamfer distance | chamfer
+Расстояние Улама | Ulam distance | ulam
+Расстояние Кендалла | Kendall tau distance | kendall tau, kendall
+SSIM | SSIM | structural similarity, ssim index
+Расстояние Ли | Lee distance | lee
+Расстояние Фишера-Рао | Fisher-Rao distance | fisher rao distance
+Расстояние Лэнса-Уильямса | Lance-Williams dissimilarity | lance williams
+
+## i8r3
+text: Name an AI tool that generates images, video or music
+note: A neural network or service, like Midjourney
+hint: Count neural networks and services that create images, video or music from a description (Midjourney, DALL-E, Sora, Suno). Different versions of one tool (DALL-E 2 and DALL-E 3) are one answer. Chatbots that only write text, editors without generation (Photoshop without a neural network) and generic words (neural network, AI) do not count. Russian and English names count the same.
+strip: ai, tool, generator, the, a
+reject: neural network, ai
+why: chatgpt = a chatbot; name the generator itself
+why: gpt = a language model, not an image, video or music generator
+why: claude = a language model, not an image, video or music generator
+why: photoshop = a graphics editor, not an AI generator
+why: canva = a design service, not an AI generator
+why: gan = an architecture type, not a ready service or model
+why: neural network = name a specific service or model
+why: ai = name a specific service or model
+why: shazam = music recognition, not generation
+why: spotify = a music service, not an AI generator
+why: youtube = a video site, not an AI generator
+golden: it used to be called DALL-E Mini until OpenAI asked for a name change in June 2022
+Midjourney | Midjourney | mid journey, midjorney
+DALL-E | DALL-E | dalle, dall e, dall-e 2, dall-e 3, dalle 3, dalle 2
+Stable Diffusion | Stable Diffusion | sd, sdxl, stable diffusion xl, stablediffusion, sd 1.5, sd3, stable diffusion 3
+Sora | Sora | openai sora, sora 2
+Suno | Suno | suno ai
+Kandinsky | Kandinsky | kandinsky 3, kandinsky 2
+Runway | Runway | runway ml, runwayml, gen-2, gen 2, gen-3, gen 3
+Adobe Firefly | Adobe Firefly | firefly
+Bing Image Creator | Bing Image Creator | image creator, bing creator
+Leonardo AI | Leonardo AI | leonardo, leonardo.ai
+Flux | Flux | black forest labs flux, flux dev, flux.1, flux schnell
+Шедеврум | Shedevrum | yandex shedevrum
+Fusion Brain | Fusion Brain | fusionbrain
+Imagen | Imagen | imagen 2, imagen 3, google imagen
+Veo | Veo | veo 2, veo 3, google veo
+Kling | Kling | kling ai
+Pika | Pika | pika labs, pika art
+Luma Dream Machine | Luma Dream Machine | dream machine, luma, luma ai
+Udio | Udio | udio ai
+Ideogram | Ideogram | ideogram ai
+Higgsfield | Higgsfield | higgsfield ai
+Hailuo | Hailuo | hailuo ai, minimax hailuo
+Stable Video Diffusion | Stable Video Diffusion | svd, stable video
+Craiyon | Craiyon | dall-e mini, dalle mini, dall e mini
+Lensa | Lensa | lensa ai, magic avatars
+Dream by WOMBO | Dream by WOMBO | wombo dream, wombo
+NightCafe | NightCafe | nightcafe creator
+Playground AI | Playground AI | playground
+DreamStudio | DreamStudio | dream studio
+Artbreeder | Artbreeder | 
+Deep Dream Generator | Deep Dream Generator | deepdream, deep dream
+DeepAI | DeepAI | deep ai
+StarryAI | StarryAI | starry ai
+Recraft | Recraft | 
+Krea | Krea | krea ai
+Nano Banana | Nano Banana | gemini image, gemini 2.5 flash image, gemini flash image
+GPT Image | GPT Image | gpt image 1, gpt-image-1, gpt-4o image, 4o image generation
+ruDALL-E | ruDALL-E | rudalle, ru-dalle
+Seedance | Seedance | bytedance seedance
+Seedream | Seedream | bytedance seedream
+Wan | Wan | wan 2.1, wan 2.2, alibaba wan
+HunyuanVideo | HunyuanVideo | hunyuan video, hunyuan
+CogVideo | CogVideo | cogvideox
+Make-A-Video | Make-A-Video | make a video
+Imagen Video | Imagen Video | 
+Phenaki | Phenaki | 
+Lumiere | Lumiere | google lumiere
+PixVerse | PixVerse | pixverse ai, pix verse
+Vidu | Vidu | vidu ai
+Synthesia | Synthesia | synthesia io
+HeyGen | HeyGen | hey gen
+D-ID | D-ID | did, d id
+MusicGen | MusicGen | meta musicgen, audiocraft
+MusicLM | MusicLM | google musiclm
+Jukebox | Jukebox | openai jukebox
+AIVA | AIVA | aiva ai
+Amper Music | Amper Music | amper
+Riffusion | Riffusion | 
+Mubert | Mubert | 
+Soundraw | Soundraw | 
+Boomy | Boomy | 
+Stable Audio | Stable Audio | stable audio open
+ElevenLabs | ElevenLabs | eleven labs, 11labs
+Kaiber | Kaiber | 
+Genmo | Genmo | genmo mochi
+Domo | DomoAI | domo, domo ai
+
+## i8r4
+text: Name a type of software testing
+note: Like unit testing
+hint: Count types and techniques of software testing: by level (unit, integration), by goal (load, regression, security), by code knowledge (white and black box) and special techniques (fuzzing, mutation). Manual and automated testing are different types. Methodologies (TDD, BDD), tools (pytest, Selenium) and the bare word testing do not count. Russian and English names count the same.
+strip: testing, test, tests, the, a
+reject: debugging, test, testing
+why: tdd = a development methodology, not a type of testing
+why: bdd = a development methodology, not a type of testing
+why: pytest = a testing tool, not a type
+why: junit = a testing tool, not a type
+why: selenium = a testing tool, not a type
+why: jenkins = a build server, not a type of testing
+why: ci cd = a delivery practice, not a type of testing
+why: debugging = debugging, not testing
+why: code coverage = a coverage metric, not a type of testing
+why: test = name a specific type
+why: testing = name a specific type
+golden: Richard Lipton proposed it as a student in 1971: small bugs are inserted into the code on purpose to see whether the tests notice them
+Модульное тестирование | Unit testing | unit test, unit tests, unit
+Интеграционное тестирование | Integration testing | integration test, integration tests, integration
+Нагрузочное тестирование | Load testing | load test, load
+Регрессионное тестирование | Regression testing | regression test, regression
+Дымовое тестирование | Smoke testing | smoke test, smoke
+Сквозное тестирование | End-to-end testing | end to end, e2e, e2e testing
+Стресс-тестирование | Stress testing | stress test, stress
+Приёмочное тестирование | Acceptance testing | uat, user acceptance testing, acceptance
+Функциональное тестирование | Functional testing | functional, functional test
+Тестирование белого ящика | White box testing | white box, whitebox
+Тестирование чёрного ящика | Black box testing | black box, blackbox
+Тестирование серого ящика | Gray box testing | gray box, grey box
+Исследовательское тестирование | Exploratory testing | exploratory
+Тестирование производительности | Performance testing | performance test, performance
+Тестирование безопасности | Security testing | penetration testing, pentest, security
+Юзабилити-тестирование | Usability testing | usability
+Тестирование совместимости | Compatibility testing | compatibility, cross browser testing, cross-browser testing
+Санитарное тестирование | Sanity testing | sanity test, sanity
+Системное тестирование | System testing | system test
+Тестирование API | API testing | api test
+Ручное тестирование | Manual testing | manual
+Автоматизированное тестирование | Automated testing | automation testing, test automation
+Тестирование доступности | Accessibility testing | a11y testing, a11y
+Тестирование локализации | Localization testing | l10n testing, localisation testing
+Мутационное тестирование | Mutation testing | mutation, mutation test
+Фаззинг | Fuzzing | fuzz testing, fuzz
+Property-based тестирование | Property-based testing | property based testing, property based
+Снапшот-тестирование | Snapshot testing | snapshot, snapshot test
+Контрактное тестирование | Contract testing | consumer driven contract testing, cdc, pact
+Хаос-тестирование | Chaos testing | chaos engineering, chaos monkey
+Тестирование на выносливость | Soak testing | endurance testing, stability testing
+Тестирование всплесков нагрузки | Spike testing | spike test, spike
+Тестирование масштабируемости | Scalability testing | scalability
+Объёмное тестирование | Volume testing | volume, flood testing
+Тестирование восстановления | Recovery testing | recovery
+Тестирование установки | Installation testing | install testing
+Альфа-тестирование | Alpha testing | alpha, alpha test
+Бета-тестирование | Beta testing | beta, beta test
+Обезьянье тестирование | Monkey testing | monkey, random testing
+Ad hoc тестирование | Ad hoc testing | adhoc testing, ad hoc
+Анализ граничных значений | Boundary value analysis | bva, boundary testing
+Классы эквивалентности | Equivalence partitioning | equivalence class testing
+Попарное тестирование | Pairwise testing | pairwise, combinatorial testing
+Статическое тестирование | Static testing | static analysis, static
+Динамическое тестирование | Dynamic testing | dynamic
+Негативное тестирование | Negative testing | negative
+Позитивное тестирование | Positive testing | positive
+GUI-тестирование | GUI testing | ui testing, user interface testing
+Тестирование баз данных | Database testing | db testing
+Тестирование конфигурации | Configuration testing | config testing
+Тестирование отказоустойчивости | Failover testing | reliability testing
+Тестирование на соответствие | Compliance testing | conformance testing
+Тестирование взаимодействия | Interoperability testing | interoperability
+Мобильное тестирование | Mobile testing | mobile app testing
+Визуальное регрессионное тестирование | Visual regression testing | visual testing, screenshot testing
+Characterization testing | Characterization testing | golden master, approval testing
+Дифференциальное тестирование | Differential testing | 
+Метаморфическое тестирование | Metamorphic testing | 
+A/B тестирование | A/B testing | ab testing, a/b testing, split testing
+Канареечное тестирование | Canary testing | canary
+Тестирование в продакшене | Testing in production | tip
+Параллельное тестирование | Parallel testing | parallel
+Тестирование требований | Requirements testing | requirement testing
+Тестирование совместимости версий | Backward compatibility testing | backwards compatibility testing
+Тестирование документации | Documentation testing | doc testing
+Конкурентное тестирование | Concurrency testing | race condition testing
+
+## i8r5
+text: Name a tech conference
+note: Any, like Google I/O
+hint: Count tech conferences, summits and expos devoted to technology: company events (WWDC, Build), industry ones (HighLoad++, KubeCon), academic ones (NeurIPS) and hacker ones (DEF CON). Different years and cities of one conference are one answer. Hackathons, meetups, webinars, the bare word conference and non-tech events (TED) do not count. Russian and English names count the same.
+strip: conference, conf, summit, the, a
+reject: hackathon, meetup, webinar, conference, olympiad
+why: tedx = a general ideas conference, not an IT conference
+why: ted = a general ideas conference, not an IT conference
+why: hackathon = a contest format, not a recurring conference
+why: meetup = a meeting format, not a recurring conference
+why: webinar = an online lecture, not a conference
+why: conference = name a specific event
+why: comic con = a comics and film convention, not an IT conference
+why: olympiad = not a conference
+golden: it is run by the German Chaos Computer Club and has taken place regularly at the end of the year since 1984
+WWDC | WWDC | apple wwdc, worldwide developers conference
+Google I/O | Google I/O | google io, google i o, io, i/o
+CES | CES | ces las vegas, consumer electronics show
+Microsoft Build | Microsoft Build | build, ms build
+AWS re:Invent | AWS re:Invent | reinvent, re invent, aws reinvent
+DEF CON | DEF CON | defcon
+Mobile World Congress | Mobile World Congress | mwc, mwc barcelona
+Black Hat | Black Hat | black hat usa, blackhat
+Web Summit | Web Summit | websummit
+KubeCon | KubeCon | kubecon cloudnativecon, kubecon eu, kubecon na
+HighLoad++ | HighLoad++ | highload, high load
+TechCrunch Disrupt | TechCrunch Disrupt | disrupt, techcrunch
+PyCon | PyCon | pycon us, pycon ru, pycon uk
+SXSW | SXSW | south by southwest
+FOSDEM | FOSDEM | 
+NVIDIA GTC | NVIDIA GTC | gtc, gpu technology conference
+Computex | Computex | computex taipei
+IFA | IFA | ifa berlin
+Dreamforce | Dreamforce | dream force
+GitHub Universe | GitHub Universe | universe
+NeurIPS | NeurIPS | nips, neural information processing systems
+ICML | ICML | international conference on machine learning
+CVPR | CVPR | cvpr conference
+ICLR | ICLR | international conference on learning representations
+ACL | ACL | acl conference
+SIGGRAPH | SIGGRAPH | 
+RSA Conference | RSA Conference | rsa, rsac
+Positive Hack Days | Positive Hack Days | phd, positive technologies phd
+Яндекс YaC | Yet another Conference | yac, yandex yac
+Heisenbug | Heisenbug | 
+JPoint | JPoint | jpoint conf
+Joker | Joker | joker conf
+Mobius | Mobius | mobius conf
+DevOops | DevOops | devoops conf
+SmartData | SmartData | smart data
+РИФ | RIF | russian internet forum, rif+ki
+AI Journey | AI Journey | sber ai journey, ai journey sber
+DUMP | DUMP | dump ekaterinburg
+Moscow Python Conf | Moscow Python Conf | moscow python, mpc
+London Tech Week | London Tech Week | tech week london, london tech
+Slush | Slush | slush helsinki
+Collision | Collision | collision toronto
+Chaos Communication Congress | Chaos Communication Congress | ccc, c3, 36c3, 37c3, 38c3, 39c3, 40c3, chaos computer club congress
+CCC Camp | Chaos Communication Camp | ccc camp, cc camp
+GDC | GDC | game developers conference
+E3 | E3 | electronic entertainment expo, e3 expo
+Gamescom | Gamescom | gamescom cologne
+Cisco Live | Cisco Live | cisco live!
+Oracle CloudWorld | Oracle CloudWorld | oracle openworld, oracle open world, openworld
+VMware Explore | VMware Explore | vmworld, vm world
+Data + AI Summit | Data + AI Summit | spark summit, databricks summit, data ai summit
+Snowflake Summit | Snowflake Summit | 
+Strata Data Conference | Strata Data Conference | strata
+QCon | QCon | qcon london, qcon san francisco
+OSCON | OSCON | o'reilly oscon
+Open Source Summit | Open Source Summit | linuxcon, oss summit, linux foundation open source summit
+EuroPython | EuroPython | europython conference
+PyData | PyData | pydata conference
+SciPy Conference | SciPy Conference | scipy, scipy conf
+GopherCon | GopherCon | gophercon uk, gophercon eu
+RubyConf | RubyConf | ruby conf
+JSConf | JSConf | js conf
+React Conf | React Conf | reactconf
+DockerCon | DockerCon | docker con
+Strange Loop | Strange Loop | 
+DevOpsDays | DevOpsDays | devops days
+Money20/20 | Money20/20 | money 20/20, money2020
+Hackaday Supercon | Hackaday Supercon | supercon
+Maker Faire | Maker Faire | 
+Re:publica | re:publica | republica
+Devoxx | Devoxx | devoxx belgium
+NDC | NDC | ndc oslo, ndc london
+GOTO | GOTO Conference | goto, goto chicago
+
+## i8r6
+text: Name a processor maker or family
+note: Phones and servers count, like Intel
+hint: Count processor makers and processor families: desktop, server, mobile and embedded (Intel, Ryzen, Snapdragon, Z80). NVIDIA and AMD Radeon graphics chips are accepted too. Models of one family (Core i5 and Core i7) are one answer. Operating systems, computer makers, foundries (TSMC) and the bare word processor do not count. Russian and English names count the same.
+strip: processor, cpu, chip, maker, family, the, a
+reject: processor
+why: windows = an operating system, not a processor
+why: android = an operating system, not a processor
+why: linux = an operating system, not a processor
+why: dell = a computer maker, not a processor maker
+why: hp = a computer maker, not a processor maker
+why: lenovo = a computer maker, not a processor maker
+why: asus = a board and computer maker, not a processor maker
+why: tsmc = a foundry making other firms' chips, not a processor designer
+why: asml = a chip equipment maker, not a processor maker
+why: ddr5 = memory, not a processor
+why: ssd = a drive, not a processor
+why: processor = name a specific maker or family
+why: cpu = name a specific maker or family
+golden: its first processor Crusoe launched in January 2000: inside was a VLIW core and Code Morphing Software translated x86 instructions on the fly; Linus Torvalds worked at the company
+Intel | Intel | intel corporation
+AMD | AMD | advanced micro devices
+Apple Silicon | Apple Silicon | apple m1, m1, m2, m3, m4, apple m series, apple m
+Qualcomm Snapdragon | Qualcomm Snapdragon | snapdragon, qualcomm
+ARM | ARM | arm holdings, cortex, arm cortex
+NVIDIA | NVIDIA | nvidia geforce, geforce, rtx
+Core i7 | Intel Core | core i3, core i5, core i7, core i9, core ultra
+Ryzen | Ryzen | amd ryzen, ryzen 5, ryzen 7, ryzen 9
+Samsung Exynos | Samsung Exynos | exynos, samsung
+MediaTek | MediaTek | mediatek dimensity, dimensity, helio, mtk
+Huawei Kirin | Huawei Kirin | kirin, hisilicon
+Pentium | Pentium | intel pentium, pentium 4
+Celeron | Celeron | intel celeron
+Xeon | Xeon | intel xeon
+Intel Atom | Intel Atom | atom
+Itanium | Itanium | intel itanium, ia-64, ia64
+Athlon | Athlon | amd athlon
+Threadripper | Threadripper | amd threadripper
+EPYC | EPYC | amd epyc
+Opteron | Opteron | amd opteron
+Phenom | Phenom | amd phenom
+Sempron | Sempron | 
+IBM POWER | IBM POWER | power, power9, power10
+PowerPC | PowerPC | power pc, ppc
+Motorola 68000 | Motorola 68000 | motorola, 68000, m68k, 68k, motorola 68k
+Zilog Z80 | Zilog Z80 | z80, zilog
+MOS 6502 | MOS 6502 | 6502, mos technology
+Intel 4004 | Intel 4004 | 4004
+Intel 8086 | Intel 8086 | 8086, 8088, 80286, 80386, 80486
+SPARC | SPARC | sun sparc, ultrasparc, sun microsystems
+MIPS | MIPS | mips technologies
+RISC-V | RISC-V | risc v, riscv, risc five
+Эльбрус | Elbrus | mcst, mcst elbrus, elbrus-8c
+Байкал | Baikal | baikal electronics, baikal-t1, baikal-m
+Texas Instruments | Texas Instruments | ti
+Broadcom | Broadcom | 
+Marvell | Marvell | 
+Fujitsu A64FX | Fujitsu A64FX | a64fx, fujitsu
+Loongson | Loongson | godson, loongson 3a
+Zhaoxin | Zhaoxin | kaixian
+Cyrix | Cyrix | cyrix 6x86
+VIA | VIA | via technologies, via c3, via nano
+Transmeta | Transmeta | transmeta crusoe, crusoe, efficeon
+NEC | NEC | nec v20
+Hitachi SuperH | Hitachi SuperH | superh, hitachi, sh-4
+Atmel AVR | Atmel AVR | avr, atmel, atmega
+STM32 | STM32 | stm, stmicroelectronics, stmicro
+ESP32 | ESP32 | espressif, esp8266
+RP2040 | RP2040 | raspberry pi pico, pico, rp2350
+Microchip PIC | Microchip PIC | pic, microchip, pic16
+Cell | Cell | cell broadband engine, cell be, ibm cell
+DEC Alpha | DEC Alpha | alpha, dec, alpha axp
+PA-RISC | PA-RISC | pa risc, hp pa-risc
+Google Tensor | Google Tensor | tensor, google tpu, tpu
+AWS Graviton | AWS Graviton | graviton, graviton3, graviton2
+Ampere Altra | Ampere Altra | ampere, ampere computing, altra
+Cerebras | Cerebras | cerebras wse, wafer scale engine, wse
+Groq | Groq | groq lpu, lpu
+Tenstorrent | Tenstorrent | 
+Graphcore | Graphcore | graphcore ipu, ipu
+Cortex-M | Cortex-M | cortex m, cortex-m0, cortex-m4
+NVIDIA Tegra | NVIDIA Tegra | tegra
+Intel Core 2 | Intel Core 2 | core 2 duo, core2duo, core 2 quad
+AMD Radeon | AMD Radeon | radeon, ati
+Apple A-series | Apple A-series | a15, a16, a17, apple a15, apple a17
+Intel Arc | Intel Arc | arc, intel arc gpu
+Intel Pentium Pro | Intel Pentium Pro | 
+Zen | Zen | zen 2, zen 3, zen 4, zen 5
+Mali | Mali | arm mali
+Adreno | Adreno | qualcomm adreno
+Cortex-A | Cortex-A | cortex a, cortex-a53, cortex-a72
+Unisoc | Unisoc | spreadtrum
+Rockchip | Rockchip | rk3588
+Allwinner | Allwinner | 
+Amlogic | Amlogic | 
+
+## i8r7
+text: Name the mascot of a language, OS or tech product
+note: By name or description, like the Linux penguin
+hint: Count mascots and characters that represent a programming language, OS or tech product: by name (Tux) or by description (Linux penguin). One character under different names is one answer. Logos without a character, voice assistants, game heroes and the bare word mascot do not count. Russian and English names count the same.
+strip: mascot, character, the, a
+reject: logo, mascot, apple logo
+why: logo = name a specific character
+why: mascot = name a specific character
+why: талисман = name a specific character
+why: alexa = a voice assistant, not a mascot
+why: siri = a voice assistant, not a mascot
+why: mario = a game character, not a tech mascot
+why: pikachu = a game character, not a tech mascot
+why: apple logo = a logo, not a character
+why: windows = the name of an OS, not a mascot
+golden: a bunny in a space suit, the mascot of the Plan 9 operating system from Bell Labs; drawn by Renée French
+Тукс | Tux | penguin, linux penguin, linux mascot
+Гофер | Gopher | go gopher, golang gopher
+Октокот | Octocat | github octocat, github mascot
+Андроид | Android robot | bugdroid, android, green robot
+Beastie | Beastie | bsd daemon, freebsd daemon
+Моби Дик | Moby | moby dick, docker whale, docker whale mascot
+Ферис | Ferris | rust crab, crab
+Слоник | Slonik | postgresql elephant
+elePHPant | elePHPant | elephpant, php elephant
+Вилбер | Wilber | gimp mascot
+Конки | Konqi | kde dragon, kde mascot
+Дюк | Duke | java duke, java mascot
+Пафи | Puffy | openbsd puffy, openbsd pufferfish
+Гекко | Geeko | suse chameleon, opensuse chameleon
+Снуу | Snoo | reddit alien, reddit mascot
+Тануки | Tanuki | gitlab tanuki, gitlab raccoon dog
+Ларри-корова | Larry the Cow | larry cow, gentoo cow
+Дживс Дженкинс | Jenkins | jenkins butler, butler
+Коди | Kodee | kodee kotlin
+Скретч-кот | Scratch Cat | scratch mascot
+Ящерица Mozilla | Mozilla lizard | mozilla dino, mozilla dinosaur
+Файрфокс лис | Firefox fox | firefox, firefox mascot, fox
+Питон | Python snakes | python snake, python, snake
+Глэнда | Glenda | glenda plan 9, plan 9 bunny, plan 9 mascot
+Скрепыш | Clippy | clippit, office assistant, paperclip, paperclip office
+Мастодонт | Mastodon | mastodon elephant, mastodon mascot
+Твиттер птица | Twitter bird | larry bird, twitter, blue bird, twitter blue bird
+Кролик Rabbit | RabbitMQ rabbit | rabbitmq, rabbit
+Дельфин MySQL | Sakila | mysql dolphin, dolphin
+Тюлень MariaDB | MariaDB seal | mariadb sea lion, mariadb sea otter, seal
+Слон Hadoop | Hadoop elephant | hadoop, yellow elephant, hadoop yellow elephant
+Сова Duolingo | Duo | duolingo owl, owl
+Зеленый динозавр Chrome | Chrome dino | t-rex chrome, dino

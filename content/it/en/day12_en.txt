@@ -1,0 +1,521 @@
+# English layer for content/it/days/day12.json (written by scripts/it/gen_it_day12.py; format: see content/en/day0_en.txt).
+
+## i12r1
+text: Name a text emoticon or kaomoji
+note: Typed with symbols, like :) or ^_^
+hint: Count text emoticons and kaomoji: Western (:), :(, ;), XD), Japanese (^_^, orz, UwU) and composite ones (shrug, lenny, table flip). The game compares answers with punctuation removed, so a symbol emoticon also counts when the player names it in words (smile, wink, shrug) or types only its letter part (XD, UwU, orz, ツ). Emoji pictures, stickers, gifs and memes do not count. The same emoticon with and without a nose (:-) and :)) is one answer. Russian and English names count the same.
+strip: emoticon, kaomoji, smiley, the, a
+reject: emoji, sticker, gif, meme, ascii art, lol
+why: emoji = Unicode pictures, not text emoticons
+why: sticker = a picture, not a string of symbols
+why: gif = an animation, not a string of symbols
+why: meme = a picture joke, not an emoticon
+why: ascii art = a character set, not a specific emoticon
+why: lol = an interjection, not an emoticon
+golden: this three-letter combination depicts a person kneeling or bowing: o is the head, r the arms and torso, z the legs, when you look at it sideways
+Улыбка :) | Smiley :) | smile, smiley face, happy face, smiley
+Грустный смайлик :( | Sad face :( | sad, sad smiley, frown
+Подмигивание ;) | Wink ;) | winking face
+XD | XD | xdd, laughing face
+Шраг ¯\_(ツ)_/¯ | Shrug ¯\_(ツ)_/¯ | shrug, shruggie, shrugging
+Ленни ( ͡° ͜ʖ ͡°) | Lenny face ( ͡° ͜ʖ ͡°) | lenny, lenny face
+Переворот стола (╯°□°)╯︵ ┻━┻ | Table flip (╯°□°)╯︵ ┻━┻ | table flip, tableflip, flip table
+Скобки ))) | Parentheses laugh ))) | 
+UwU | UwU | 
+OwO | OwO | 
+o_O | o_O | o_o, o o, confused face
+Плачущий T_T | Crying T_T | t_t, tt, t t, cry, crying
+Большая улыбка :D | Big grin :D | grin, big smile, laughing
+Язык :P | Tongue out :P | tongue, playful face
+Сердечко <3 | Heart <3 | heart, love, sideways heart
+Круто B) | Cool B) | cool face, sunglasses
+Нейтральный смайлик | Neutral face | meh, straight face
+Недоумение :/ | Skeptical :/ | skeptical, unsure
+Ангел O:) | Angel O:) | angel
+Дьявол >:) | Devil >:) | devil, evil grin
+Удивление :O | Surprised :O | surprised, shocked
+Поцелуй :* | Kiss :* | kiss
+Мордочка кота :3 | Cat face :3 | cat face, w face
+Каомодзи ^_^ | Kaomoji ^_^ | kaomoji, anime smile
+Недовольство -_- | Unamused -_- | unamused, tired face
+Зажмуренный >_< | Squint >_< | squint, frustrated
+Танцующий <(^.^)> | Dancing <(^.^)> | dancing, dance
+Объятие (>^_^)> | Hug (>^_^)> | hug
+Осуждение ಠ_ಠ | Look of disapproval ಠ_ಠ | disapproval
+Злой переворот стола (ノಠ益ಠ)ノ彡┻━┻ | Angry table flip (ノಠ益ಠ)ノ彡┻━┻ | rage flip, angry table flip
+Медвежонок ʕ•ᴥ•ʔ | Bear ʕ•ᴥ•ʔ | bear, bear face
+orz | orz | otz, kneeling person, bowing
+Приветствие o/ | Waving o/ | wave
+Подозрение (¬_¬) | Suspicious (¬_¬) | suspicious
+Фейспалм | Facepalm | face palm
+Сонный (-_-)zzz | Sleepy (-_-)zzz | sleepy, zzz
+Головокружение @_@ | Dizzy @_@ | dizzy
+Мёртвый x_x | Dead x_x | dead, xx
+Обнимашка (づ｡◕‿‿◕｡)づ | Hug (づ｡◕‿‿◕｡)づ | hug づ
+Блёстки (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧ | Sparkle (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧ | sparkle, magic
+Кот =^.^= | Cat =^.^= | cat, kitty
+Паника Σ(°△° | )︴ | паника, ужас, panic
+Смущённый (〃ω〃) | Blush (〃ω〃) | blush, blushing
+Бедняга (╥_╥) | Sobbing (╥_╥) | sobbing, sob
+Ура ٩(◕‿◕｡)۶ | Yay ٩(◕‿◕｡)۶ | yay, victory
+Крутые очки (•_•) ( •_•)>⌐■-■ (⌐■_■) | Deal with it | deal with it
+Злой :( >:( | Angry >:( | angry, grr
+Сомнение :S | Confused :S | confused
+Стеснение :$ | Embarrassed :$ | embarrassed
+Молчание :X | Sealed lips :X | sealed lips
+Обезьянка :o) | Monkey :o) | monkey
+Усы :{ | Moustache :{ | mustache
+Слёзы ;_; | Tears ;_; | tears
+
+## i12r2
+text: Name a video game about hacking, programming or AI
+note: Where it is a main theme, like Watch Dogs
+hint: Count video games where hacking, programming or artificial intelligence is the main theme or the core of the gameplay: hacking simulators (Hacknet, Uplink), programmable puzzles (TIS-100, Human Resource Machine), games about AI and robots (Detroit: Become Human, The Talos Principle, SOMA). Entries of one series (Watch Dogs, Watch Dogs 2) are one answer. Games where hacking is only an episode (GTA), training platforms (HackTheBox), films and books do not count. Russian and English names count the same.
+strip: game, video game, the, a
+reject: матрица, game
+why: gta = hacking there is a side episode, not the theme
+why: minecraft = programming is not its main theme
+why: scratch = a learning environment, not a video game
+why: hackthebox = a training platform, not a video game
+why: hack the box = a training platform, not a video game
+why: hackerrank = a coding-task platform, not a video game
+why: leetcode = a coding-task platform, not a video game
+why: матрица = a film, not a video game
+why: game = name a specific game
+golden: in this 2015 puzzle by Zachtronics the player writes code in a made-up assembly language to repair a corrupted 1970s-style computer
+Watch Dogs | Watch Dogs | watch dogs 2, watch dogs legion
+Cyberpunk 2077 | Cyberpunk 2077 | cyberpunk
+Detroit: Become Human | Detroit: Become Human | detroit, detroit become human
+Hacknet | Hacknet | 
+Uplink | Uplink | uplink hacker elite
+Deus Ex | Deus Ex | deus ex human revolution, deus ex mankind divided
+System Shock | System Shock | system shock 2
+The Talos Principle | The Talos Principle | talos principle
+SOMA | SOMA | 
+Human Resource Machine | Human Resource Machine | 
+7 Billion Humans | 7 Billion Humans | seven billion humans
+Shenzhen I/O | Shenzhen I/O | shenzhen io
+EXAPUNKS | EXAPUNKS | exa punks
+SpaceChem | SpaceChem | space chem
+Infinifactory | Infinifactory | 
+Else Heart.Break() | Else Heart.Break() | else heart break, else heartbreak
+Hack 'n' Slash | Hack 'n' Slash | hack n slash
+Hacker Evolution | Hacker Evolution | 
+Digital: A Love Story | Digital: A Love Story | digital a love story
+Orwell | Orwell | orwell keeping an eye on you
+Quadrilateral Cowboy | Quadrilateral Cowboy | 
+Duskers | Duskers | 
+Replica | Replica | replica game
+Hackmud | Hackmud | 
+Bitburner | Bitburner | 
+Screeps | Screeps | 
+CodeCombat | CodeCombat | code combat
+Colobot | Colobot | 
+Core War | Core War | corewar
+Grey Hack | Grey Hack | gray hack
+Observation | Observation | 
+Neuromancer | Neuromancer | 
+Hacker | Hacker | hacker 1985
+Darwinia | Darwinia | 
+Tron 2.0 | Tron 2.0 | tron 2
+while True: learn() | while True: learn() | while true learn
+Midnight Protocol | Midnight Protocol | 
+NITE Team 4 | NITE Team 4 | nite team
+Turing Complete | Turing Complete | 
+Last Call BBS | Last Call BBS | last call
+Robot Odyssey | Robot Odyssey | 
+Robocode | Robocode | 
+The Turing Test | The Turing Test | turing test
+Event[0] | Event[0] | event 0
+Pony Island | Pony Island | 
+Gunpoint | Gunpoint | 
+Molek-Syntez | Molek-Syntez | molek syntez
+Lightbot | Lightbot | light bot
+GladiaBots | GladiaBots | gladia bots
+Autonauts | Autonauts | 
+TIS-100 | TIS-100 | tis 100
+
+## i12r3
+text: Name a chess engine or chess computer
+note: A program or machine that plays chess, like Stockfish
+hint: Count chess programs and machines of any era: modern engines (Stockfish, Leela Chess Zero), neural ones (AlphaZero, MuZero), historical ones (Deep Blue, Kaissa, Belle) and handheld chess computers (Fidelity Chess Challenger, Mephisto). Versions of one engine (Stockfish 16 and 17) are one answer, and Fritz and Deep Fritz are one too. Websites (chess.com, Lichess), players, game databases (ChessBase) and general chatbots do not count. Russian and English names count the same.
+strip: engine, chess engine, program, the, a
+reject: alphago, lichess, magnus carlsen, kasparov, ватсон
+why: alphago = a Go program, not a chess one
+why: chess.com = a website, not a chess engine
+why: lichess = a website, not a chess engine
+why: chessbase = a database and interface, not an engine
+why: magnus carlsen = a player, not a program
+why: kasparov = a player, not a program
+why: ватсон = not a chess program
+why: chatgpt = not a chess engine
+golden: the Soviet program Kaissa won the first world computer chess championship in Stockholm in 1974, winning all four games
+Stockfish | Stockfish | stockfish 16, stockfish nnue
+Deep Blue | Deep Blue | deep blue ibm
+AlphaZero | AlphaZero | alpha zero
+Leela Chess Zero | Leela Chess Zero | lc0, leela, leela zero
+Fritz | Fritz | deep fritz, chessbase fritz
+Komodo | Komodo | 
+Houdini | Houdini | 
+Rybka | Rybka | 
+Deep Thought | Deep Thought | 
+Shredder | Shredder | 
+Chessmaster | Chessmaster | 
+GNU Chess | GNU Chess | gnuchess
+Crafty | Crafty | 
+Junior | Junior | deep junior
+Hydra | Hydra | hydra chess
+Belle | Belle | bell
+Sargon | Sargon | 
+Mephisto | Mephisto | 
+Fidelity Chess Challenger | Fidelity Chess Challenger | chess challenger, fidelity
+Fat Fritz | Fat Fritz | 
+MuZero | MuZero | mu zero
+Hiarcs | Hiarcs | 
+Critter | Critter | 
+Fruit | Fruit | 
+Glaurung | Glaurung | 
+Toga II | Toga II | toga
+Zappa | Zappa | 
+Ruffian | Ruffian | 
+Naum | Naum | 
+Booot | Booot | 
+Arasan | Arasan | 
+Ethereal | Ethereal | 
+Berserk | Berserk | 
+RubiChess | RubiChess | 
+Igel | Igel | 
+Seer | Seer | 
+Torch | Torch | 
+Maia | Maia | maia chess
+Sunfish | Sunfish | 
+Kaissa | Kaissa | caissa
+Mac Hack | Mac Hack | mac hack vi
+Cray Blitz | Cray Blitz | 
+HiTech | HiTech | hi tech
+ChipTest | ChipTest | chip test
+Turochamp | Turochamp | turing chess
+El Ajedrecista | El Ajedrecista | ajedrecista
+Los Alamos Chess | Los Alamos Chess | los alamos
+Chess 4.7 | Chess 4.7 | chess 4, chess 4.x
+Chess Titans | Chess Titans | 
+Boris | Boris | boris chess computer
+Genius | Genius | chess genius
+Rebel | Rebel | 
+Dragon | Dragon | dragon by komodo
+Ippolit | Ippolit | 
+Robbolito | Robbolito | 
+Gull | Gull | 
+Spike | Spike | 
+Loop | Loop | 
+
+## i12r4
+text: Name a data visualization or BI tool
+note: Software or library, like Tableau
+hint: Count software, services and libraries whose main job is charts, dashboards and reports: BI systems (Tableau, Power BI, Qlik, Metabase), monitoring panels (Grafana, Kibana) and chart libraries (Matplotlib, D3.js, Plotly, ggplot2). Versions and editions of one product (Tableau Public and Desktop; Looker and Looker Studio) are one answer. Spreadsheets (Excel), data-processing libraries (pandas), notebook environments (Jupyter), design editors and languages do not count. Russian and English names count the same.
+strip: tool, library, software, bi, the, a
+reject: excel
+why: excel = a spreadsheet, not a visualization or BI tool
+why: google sheets = a spreadsheet, not a visualization or BI tool
+why: pandas = a data-processing library, not a visualization one
+why: jupyter = a notebook environment, not a visualization tool
+why: sql = a query language, not a visualization tool
+why: python = a programming language, not a visualization tool
+why: canva = a graphic design editor, not a data tool
+why: figma = a design editor, not a data tool
+why: powerpoint = a slide editor, not a data tool
+why: splunk = a log search platform, not a visualization tool
+golden: it started as a hackathon project by Maxime Beauchemin at Airbnb; the same author created Apache Airflow
+Tableau | Tableau | tableau public, tableau desktop
+Power BI | Power BI | power bi desktop, powerbi
+Matplotlib | Matplotlib | pyplot, matplotlib pyplot
+Grafana | Grafana | 
+Looker | Looker | looker studio, google data studio, data studio
+Qlik | Qlik | qlik sense, qlikview
+Metabase | Metabase | 
+Plotly | Plotly | plotly dash, plotly express
+D3.js | D3.js | d3, d3 js
+Seaborn | Seaborn | 
+Kibana | Kibana | 
+Redash | Redash | 
+Apache Superset | Apache Superset | superset
+Yandex DataLens | Yandex DataLens | datalens
+Sisense | Sisense | 
+MicroStrategy | MicroStrategy | 
+SAP BusinessObjects | SAP BusinessObjects | business objects, businessobjects
+IBM Cognos | IBM Cognos | cognos
+Domo | Domo | 
+ThoughtSpot | ThoughtSpot | 
+Spotfire | Spotfire | tibco spotfire
+Zoho Analytics | Zoho Analytics | zoho
+Chart.js | Chart.js | chartjs
+Highcharts | Highcharts | 
+ggplot2 | ggplot2 | ggplot
+Bokeh | Bokeh | 
+Altair | Altair | 
+Dash | Dash | 
+Observable | Observable | observable plot
+Datawrapper | Datawrapper | 
+Flourish | Flourish | 
+RAWGraphs | RAWGraphs | raw graphs
+Gephi | Gephi | 
+Apache ECharts | Apache ECharts | echarts
+Vega-Lite | Vega-Lite | vega lite, vega
+Lightdash | Lightdash | 
+Evidence | Evidence | evidence dev
+Preset | Preset | 
+Holistics | Holistics | 
+Amazon QuickSight | Amazon QuickSight | quicksight
+Visiology | Visiology | 
+Luxms BI | Luxms BI | luxms
+Mode | Mode | mode analytics
+Chartio | Chartio | 
+Periscope Data | Periscope Data | periscope
+Birst | Birst | 
+Pentaho | Pentaho | 
+JasperReports | JasperReports | jasper, jaspersoft
+BIRT | BIRT | 
+Infogram | Infogram | 
+Google Charts | Google Charts | google chart
+Recharts | Recharts | 
+Nivo | Nivo | 
+FusionCharts | FusionCharts | 
+amCharts | amCharts | am charts
+Gnuplot | Gnuplot | gnu plot
+Origin | Origin | originlab
+Plotnine | Plotnine | 
+HoloViews | HoloViews | 
+Shiny | Shiny | r shiny
+Folium | Folium | 
+Kepler.gl | Kepler.gl | kepler, kepler gl
+
+## i12r5
+text: Name a command-line shell or terminal app
+note: Like bash or Windows Terminal
+hint: Count command-line shells (bash, zsh, fish, PowerShell, cmd), terminal emulators (iTerm2, Alacritty, Windows Terminal, PuTTY) and multiplexers (tmux, GNU Screen). Versions of one shell (bash 5) are one answer; Git Bash counts together with bash. Operating systems, editors, protocols (SSH), languages and tools like Docker and Git do not count, nor do the bare words console and terminal. Russian and English names count the same.
+strip: shell, terminal, command line, the, a
+reject: console, terminal
+why: linux = an operating system, not a shell or terminal
+why: ubuntu = a distribution, not a shell or terminal
+why: python = a programming language, not a shell
+why: vim = an editor, not a shell
+why: vscode = an editor, not a terminal
+why: ssh = a protocol, not a shell or terminal
+why: docker = a container platform, not a shell
+why: git = a version control system, not a shell
+why: console = name a specific program
+why: terminal = name a specific program
+golden: Ken Thompson wrote it for the first version of Unix in 1971; even its goto was an external program, and file-name globbing was done by a separate glob command
+bash | bash | bourne again shell, git bash
+PowerShell | PowerShell | powershell core, pwsh
+Windows Terminal | Windows Terminal | windows terminal app
+cmd | cmd | command prompt, cmd exe
+zsh | zsh | z shell, oh my zsh
+Terminal (macOS) | Terminal (macOS) | macos terminal
+iTerm2 | iTerm2 | iterm
+fish | fish | friendly interactive shell
+sh | sh | bourne shell
+PuTTY | PuTTY | putty
+tmux | tmux | 
+Alacritty | Alacritty | 
+kitty | kitty | 
+GNOME Terminal | GNOME Terminal | gnome terminal
+Konsole | Konsole | konsole kde
+xterm | xterm | 
+Warp | Warp | warp terminal
+Hyper | Hyper | 
+Cygwin | Cygwin | 
+tcsh | tcsh | tc shell
+csh | csh | c shell
+ksh | ksh | korn shell
+Nushell | Nushell | nu, nu shell
+Terminator | Terminator | 
+Tilix | Tilix | 
+Guake | Guake | 
+Yakuake | Yakuake | 
+ConEmu | ConEmu | conemu
+Cmder | Cmder | 
+MobaXterm | MobaXterm | 
+Termius | Termius | 
+SecureCRT | SecureCRT | secure crt
+rxvt | rxvt | rxvt-unicode, urxvt
+WezTerm | WezTerm | wez term
+Ghostty | Ghostty | 
+Elvish | Elvish | 
+xonsh | xonsh | 
+Oils | Oils | oil shell, oilshell, ysh
+dash | dash | debian almquist shell
+Almquist shell | Almquist shell | ash, busybox ash
+Eshell | Eshell | emacs shell
+COMMAND.COM | COMMAND.COM | command com
+Thompson shell | Thompson shell | thompson
+GNU Screen | GNU Screen | screen
+Cool Retro Term | Cool Retro Term | cool-retro-term, cool retro
+Termux | Termux | 
+Zellij | Zellij | 
+Tabby | Tabby | 
+Wave Terminal | Wave Terminal | wave
+Rio | Rio | rio terminal
+foot | foot | 
+st | st | simple terminal, suckless terminal
+Terminology | Terminology | 
+Fluent Terminal | Fluent Terminal | 
+Windows Console Host | Windows Console Host | conhost, conhost exe
+Ion shell | Ion shell | ion
+Kermit | Kermit | c-kermit
+HyperTerminal | HyperTerminal | hyperterminal windows
+Mintty | Mintty | 
+
+## i12r6
+text: Name a company bought by Google, Apple, Microsoft, Amazon or Meta
+note: A completed acquisition, like YouTube
+hint: Count companies and products that were bought by one of the five named companies (Google/Alphabet, Apple, Microsoft, Amazon, Meta/Facebook) in a completed deal. The name of the company itself or of its main product works (Mojang or Minecraft, Beats). Collapsed deals (Arm, Figma), purchases by other companies (Slack, Twitter) and the five companies' own products (Gmail, iPhone) do not count. Russian and English names count the same.
+strip: company, startup, acquired, the, a
+reject: tesla, twitter
+why: tesla = none of the five named companies bought it
+why: openai = none of the five companies bought it
+why: twitter = bought by a buyer outside the five named
+why: tiktok = none of the five companies bought it
+why: slack = bought by Salesforce, not one of the five
+why: figma = the deal was never completed
+why: arm = the deal was never completed
+why: netflix = none of the five companies bought it
+golden: an Israeli maker of flash memory controllers; Apple bought it in 2012 and never disclosed the price: Bloomberg reported about $390 million
+YouTube | YouTube | you tube
+Instagram | Instagram | insta
+WhatsApp | WhatsApp | whats app
+GitHub | GitHub | git hub
+LinkedIn | LinkedIn | linked in
+Skype | Skype | 
+DeepMind | DeepMind | deep mind
+Android | Android | android inc
+Twitch | Twitch | 
+Oculus | Oculus | oculus vr
+Mojang | Mojang | minecraft
+Beats | Beats | beats electronics, beats by dre
+Nest | Nest | nest labs
+Fitbit | Fitbit | 
+Waze | Waze | 
+Whole Foods | Whole Foods | whole foods market
+Activision Blizzard | Activision Blizzard | activision, blizzard
+ZeniMax | ZeniMax | zenimax media, bethesda
+Motorola Mobility | Motorola Mobility | motorola
+Nokia | Nokia | nokia devices
+Mandiant | Mandiant | 
+Shazam | Shazam | 
+Siri | Siri | 
+NeXT | NeXT | next computer
+Zappos | Zappos | 
+Audible | Audible | 
+IMDb | IMDb | imdb com
+Ring | Ring | ring doorbell
+MGM | MGM | mgm studios, metro goldwyn mayer
+Kaggle | Kaggle | 
+Giphy | Giphy | 
+Goodreads | Goodreads | 
+DoubleClick | DoubleClick | double click
+Picasa | Picasa | 
+Blogger | Blogger | blogger com, blogspot
+Hotmail | Hotmail | hotmail com
+Yammer | Yammer | 
+Xamarin | Xamarin | 
+Nuance | Nuance | nuance communications
+Dark Sky | Dark Sky | dark sky weather
+PrimeSense | PrimeSense | prime sense
+Texture | Texture | 
+Anobit | Anobit | 
+P.A. Semi | P.A. Semi | pa semi
+Beluga | Beluga | 
+Onavo | Onavo | 
+Kustomer | Kustomer | 
+CTRL-labs | CTRL-labs | ctrl labs
+Parse | Parse | 
+LiveRail | LiveRail | 
+Face.com | Face.com | face com
+Mapillary | Mapillary | 
+Keyhole | Keyhole | google earth
+Applied Semantics | Applied Semantics | 
+ITA Software | ITA Software | ita
+Zagat | Zagat | 
+Titan Aerospace | Titan Aerospace | 
+Looker | Looker | 
+Quidsi | Quidsi | diapers com
+Woot | Woot | 
+Kiva Systems | Kiva Systems | kiva
+Annapurna Labs | Annapurna Labs | annapurna
+Zoox | Zoox | 
+Eero | Eero | 
+PillPack | PillPack | 
+Souq | Souq | souq com
+Wickr | Wickr | 
+ComiXology | ComiXology | comixology
+Workflow | Workflow | 
+Turi | Turi | 
+Pixelmator | Pixelmator | 
+Emagic | Emagic | 
+Metaio | Metaio | 
+npm | npm | 
+
+## i12r7
+text: Name a unit of digital information
+note: Like byte or gigabyte
+hint: Count units of the amount of information: bit, byte and its prefixes (kilobyte, megabyte, ..., quettabyte), binary prefixes (kibibyte, mebibyte), units in bits (megabit), as well as nibble, word, nat, shannon, hartley, trit and qubit. Each unit is a separate answer (kilobyte and kibibyte differ); abbreviations (GB) count together with the full name. Speed units (baud, bit/s), frequency (hertz), pixels and general words do not count. Russian and English names count the same.
+strip: unit, unit of information, the, a
+reject: hertz, hz, baud, bits per second, mbps, megahertz, pixel, volt, watt
+why: hertz = a unit of frequency, not of information
+why: hz = a unit of frequency, not of information
+why: baud = a symbol-rate unit, not an amount of information
+why: bits per second = a transfer rate, not a unit of amount
+why: mbps = a transfer rate, not a unit of amount
+why: megahertz = a unit of frequency, not of information
+why: pixel = an image unit, not an information unit
+why: volt = a unit of voltage, not of information
+why: watt = a unit of power, not of information
+golden: it is an information unit based on the base-10 logarithm, named after Ralph Hartley; it is also called a ban or a dit; one hartley is about 3.322 bits
+Байт | Byte | bytes
+Гигабайт | Gigabyte | gb, gig, gigabytes
+Мегабайт | Megabyte | mb, megabytes
+Килобайт | Kilobyte | kb, kilobytes
+Терабайт | Terabyte | tb, terabytes
+Бит | Bit | bits
+Петабайт | Petabyte | pb
+Экзабайт | Exabyte | eb
+Зеттабайт | Zettabyte | zb, zetabyte
+Йоттабайт | Yottabyte | yb, yotabyte
+Ниббл | Nibble | nybble, half byte
+Слово | Word | machine word
+Гибибайт | Gibibyte | gib
+Мебибайт | Mebibyte | mib
+Кибибайт | Kibibyte | kib
+Тебибайт | Tebibyte | tib
+Пебибайт | Pebibyte | pib
+Эксбибайт | Exbibyte | eib
+Зебибайт | Zebibyte | zib
+Йобибайт | Yobibyte | yib
+Ронабайт | Ronnabyte | ronabyte
+Кветтабайт | Quettabyte | quettabyte
+Килобит | Kilobit | kbit
+Мегабит | Megabit | mbit
+Гигабит | Gigabit | gbit
+Терабит | Terabit | tbit
+Шеннон | Shannon | sh
+Нат | Nat | nit
+Хартли | Hartley | hart, ban, dit
+Трит | Trit | ternary digit
+Кубит | Qubit | qbit
+Кутрит | Qutrit | qutrit
+Октет | Octet | octets
+Двойное слово | Double word | dword
+Четверное слово | Quad word | qword
+Кибибит | Kibibit | kibit
+Мебибит | Mebibit | mibit
+Гибибит | Gibibit | gibit
+Эксабит | Exabit | ebit
+Петабит | Petabit | pbit
+Зеттабит | Zettabit | zbit
+Йоттабит | Yottabit | ybit
+Ронабит | Ronnabit | ronnabit
+Кветтабит | Quettabit | quettabit
+Тебибит | Tebibit | tibit
+Пебибит | Pebibit | pibit
+Эксбибит | Exbibit | eibit

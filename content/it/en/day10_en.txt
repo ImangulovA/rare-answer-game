@@ -1,0 +1,693 @@
+# English layer for content/it/days/day10.json (written by scripts/it/gen_it_day10.py; format: see content/en/day0_en.txt).
+
+## i10r1
+text: Name a streaming service
+note: Video, music or games, any country
+hint: Count video, music and game streaming services from any country, including live streaming (Twitch, YouTube) and closed services (Quibi, Google Stadia). One service under several names (Max and HBO Max) is one answer, while Netflix and Disney+ count as different. Game stores (Steam), social networks, messengers, torrents and general words do not count. Russian and English names count the same.
+strip: service, streaming service, streaming, platform, the, a
+reject: cinema, streaming
+why: steam = a game store and client, not a streaming service
+why: tiktok = a social network for short videos, not a streaming service
+why: instagram = a social network, not a streaming service
+why: telegram = a messenger, not a streaming service
+why: torrent = a way to download files, not a streaming service
+why: cinema = name a specific service
+why: streaming = name a specific service
+golden: it launched on 6 April 2020 and raised 1.75 billion dollars from investors, then closed in under eight months: the closure was announced in October 2020 and the service shut down around 1 December
+Netflix | Netflix | 
+Spotify | Spotify | 
+YouTube | YouTube | you tube, yt
+Amazon Prime Video | Amazon Prime Video | prime video, amazon prime
+Disney+ | Disney+ | disney plus, disney
+Twitch | Twitch | 
+HBO Max | HBO Max | max, hbo
+Apple TV+ | Apple TV+ | apple tv plus, apple tv
+Apple Music | Apple Music | 
+Hulu | Hulu | 
+Кинопоиск | Kinopoisk | kinopoisk hd
+Яндекс Музыка | Yandex Music | ya music
+ivi | ivi | ivi.ru
+Okko | Okko | 
+Wink | Wink | 
+YouTube Music | YouTube Music | 
+Paramount+ | Paramount+ | paramount plus, paramount
+Peacock | Peacock | 
+Crunchyroll | Crunchyroll | 
+SoundCloud | SoundCloud | sound cloud
+Tidal | Tidal | 
+Deezer | Deezer | 
+VK Видео | VK Video | vk video, vkvideo
+VK Музыка | VK Music | vk music, boom
+Rutube | Rutube | 
+Premier | Premier | premier one
+START | START | start.ru
+KION | KION | mts kion
+GeForce Now | GeForce Now | nvidia geforce now
+Xbox Cloud Gaming | Xbox Cloud Gaming | xcloud, xbox game pass, game pass
+PlayStation Now | PlayStation Now | ps now, playstation plus, ps plus
+Google Stadia | Google Stadia | stadia
+Amazon Luna | Amazon Luna | luna
+Amazon Music | Amazon Music | 
+Pandora | Pandora | 
+Звук | Zvuk | sber zvuk, sberzvuk
+Bilibili | Bilibili | bili bili
+iQIYI | iQIYI | aiqiyi
+Tencent Video | Tencent Video | wetv
+Youku | Youku | 
+Niconico | Niconico | nico nico
+DAZN | DAZN | 
+BBC iPlayer | BBC iPlayer | iplayer
+ITVX | ITVX | itv hub, itv player
+Showtime | Showtime | showtime anytime
+Starz | Starz | 
+Discovery+ | Discovery+ | discovery plus, discovery
+Plex | Plex | 
+Pluto TV | Pluto TV | pluto
+Tubi | Tubi | 
+Roku Channel | Roku Channel | roku
+fuboTV | fuboTV | fubo
+Sling TV | Sling TV | sling
+Vimeo | Vimeo | 
+Dailymotion | Dailymotion | 
+Rumble | Rumble | 
+Kick | Kick | 
+Trovo | Trovo | 
+Mixer | Mixer | microsoft mixer
+MUBI | MUBI | 
+Criterion Channel | Criterion Channel | criterion
+Kanopy | Kanopy | 
+Viki | Viki | rakuten viki
+Crave | Crave | 
+Stan | Stan | 
+BritBox | BritBox | 
+Disney+ Hotstar | Disney+ Hotstar | hotstar, jiohotstar
+JioCinema | JioCinema | jio cinema
+Funimation | Funimation | 
+HIDIVE | HIDIVE | 
+Qobuz | Qobuz | 
+Napster | Napster | 
+Last.fm | Last.fm | lastfm, last fm
+Anghami | Anghami | 
+JioSaavn | JioSaavn | saavn
+NetEase Cloud Music | NetEase Cloud Music | netease music
+QQ Music | QQ Music | 
+Melon | Melon | 
+Boomplay | Boomplay | 
+more.tv | more.tv | more tv
+Quibi | Quibi | 
+
+## i10r2
+text: Name the stock ticker of a tech company
+note: The letters, like AAPL; any exchange, past or present
+hint: Count stock tickers of tech companies on any exchange (Nasdaq, NYSE, Moscow Exchange and others), current and past, including changed ones (FB and META, TWTR). One-letter tickers count too. Company names instead of letters, exchanges, indexes, funds and tickers of non-tech companies do not count. Different tickers of one company (GOOG and GOOGL) are different answers. Russian and English names count the same.
+strip: ticker, stock ticker, symbol, stock symbol, the, a
+reject: stock ticker
+why: apple = the ticker letters are needed, not the company name
+why: microsoft = the ticker letters are needed, not the company name
+why: google = the ticker letters are needed, not the company name
+why: nasdaq = an exchange, not a company ticker
+why: nyse = an exchange, not a company ticker
+why: sp500 = an index, not a company ticker
+why: spy = an exchange-traded fund, not a tech company
+why: qqq = an exchange-traded fund, not a tech company
+why: ticker = name a specific ticker
+why: stock ticker = name a specific ticker
+golden: the name Cisco comes from San Francisco, the city where the company was founded; shares with the ticker CSCO have traded on Nasdaq since 1990
+AAPL | AAPL | 
+MSFT | MSFT | 
+GOOGL | GOOGL | googl
+GOOG | GOOG | 
+NVDA | NVDA | 
+AMZN | AMZN | 
+TSLA | TSLA | 
+META | META | 
+FB | FB | 
+NFLX | NFLX | 
+INTC | INTC | 
+AMD | AMD | 
+IBM | IBM | 
+ORCL | ORCL | 
+ADBE | ADBE | 
+CRM | CRM | 
+QCOM | QCOM | 
+AVGO | AVGO | 
+TSM | TSM | 
+ASML | ASML | 
+SAP | SAP | 
+UBER | UBER | 
+PYPL | PYPL | 
+PLTR | PLTR | 
+SNAP | SNAP | 
+SHOP | SHOP | 
+SPOT | SPOT | 
+TWTR | TWTR | 
+YNDX | YNDX | 
+YDEX | YDEX | 
+VKCO | VKCO | 
+POSI | POSI | 
+NBIS | NBIS | 
+BABA | BABA | 
+BIDU | BIDU | 
+JD | JD | 
+PDD | PDD | 
+NTES | NTES | 
+SONY | SONY | 
+HPQ | HPQ | 
+DELL | DELL | 
+MU | MU | 
+TXN | TXN | 
+ARM | ARM | 
+SMCI | SMCI | 
+SNOW | SNOW | 
+DDOG | DDOG | 
+NET | NET | 
+CRWD | CRWD | 
+PANW | PANW | 
+ZM | ZM | 
+DOCU | DOCU | 
+ROKU | ROKU | 
+COIN | COIN | 
+RBLX | RBLX | 
+U | U | 
+TTD | TTD | 
+EA | EA | 
+ATVI | ATVI | 
+TTWO | TTWO | 
+NOK | NOK | 
+ERIC | ERIC | 
+BB | BB | 
+RIMM | RIMM | 
+BBRY | BBRY | 
+YHOO | YHOO | 
+SUNW | SUNW | 
+AOL | AOL | 
+MOT | MOT | 
+MSI | MSI | 
+CPQ | CPQ | 
+NOVL | NOVL | 
+CRAY | CRAY | 
+LU | LU | 
+VMW | VMW | 
+NOW | NOW | 
+WDAY | WDAY | 
+INTU | INTU | 
+ADSK | ADSK | 
+TEAM | TEAM | 
+OKTA | OKTA | 
+TWLO | TWLO | 
+MDB | MDB | 
+PINS | PINS | 
+LYFT | LYFT | 
+EBAY | EBAY | 
+ETSY | ETSY | 
+CSCO | CSCO | 
+
+## i10r3
+text: Name an optimizer used to train neural networks
+note: Like Adam or SGD
+hint: Count optimization algorithms used to train neural networks: the gradient descent family (SGD, Momentum, Nesterov), adaptive ones (Adagrad, RMSprop, Adam, AdamW and their descendants), second-order methods (L-BFGS, K-FAC, Shampoo) and evolutionary ones. Plain gradient descent counts as a separate answer, SGD with momentum and Momentum are one answer. Loss functions, activation functions, regularisation, learning-rate schedulers and backpropagation do not count. Russian and English names count the same.
+strip: optimizer, algorithm, optimization, the, a
+reject: backprop, optimizer
+why: backpropagation = a way of computing gradients, not an optimizer
+why: backprop = a way of computing gradients, not an optimizer
+why: mse = a loss function, not an optimizer
+why: cross entropy = a loss function, not an optimizer
+why: relu = an activation function, not an optimizer
+why: dropout = a regulariser, not an optimizer
+why: batch norm = a normalisation layer, not an optimizer
+why: learning rate = a hyperparameter, not an optimizer
+why: optimizer = name a specific algorithm
+golden: it was created by Martin Riedmiller and Heinrich Braun in 1992 and uses only the sign of the partial derivative, not its size
+Adam | Adam | 
+SGD | SGD | stochastic gradient descent
+AdamW | AdamW | adam w
+RMSprop | RMSprop | rms prop
+Adagrad | Adagrad | ada grad
+Gradient Descent | Gradient descent | gd, batch gradient descent, mini batch gradient descent
+Momentum | Momentum | sgd with momentum, sgd momentum
+Adadelta | Adadelta | ada delta
+Nesterov Accelerated Gradient | Nesterov accelerated gradient | nag, nesterov, nesterov momentum
+L-BFGS | L-BFGS | lbfgs, bfgs
+Nadam | Nadam | 
+Adamax | Adamax | 
+AMSGrad | AMSGrad | ams grad
+RAdam | RAdam | rectified adam
+LAMB | LAMB | lamb optimizer
+LARS | LARS | lars optimizer
+Lion | Lion | lion optimizer, evolved sign momentum
+Adafactor | Adafactor | 
+Lookahead | Lookahead | lookahead optimizer
+Ranger | Ranger | ranger optimizer
+AdaBelief | AdaBelief | 
+Shampoo | Shampoo | shampoo optimizer
+Sophia | Sophia | sophia optimizer
+Muon | Muon | muon optimizer
+Yogi | Yogi | yogi optimizer
+NovoGrad | NovoGrad | novo grad
+AdaHessian | AdaHessian | ada hessian
+Rprop | Rprop | resilient backpropagation, resilient propagation
+Adan | Adan | 
+Prodigy | Prodigy | prodigy optimizer
+AdaBound | AdaBound | ada bound
+QHAdam | QHAdam | qh adam
+DiffGrad | DiffGrad | diff grad
+AdaMod | AdaMod | ada mod
+signSGD | signSGD | sign sgd
+Schedule-Free | Schedule-Free | schedule free, schedule free adamw
+SOAP | SOAP | soap optimizer
+MADGRAD | MADGRAD | mad grad
+SM3 | SM3 | sm3 optimizer
+FTRL | FTRL | follow the regularized leader, ftrl proximal
+ASGD | ASGD | averaged sgd
+SparseAdam | SparseAdam | sparse adam
+Conjugate Gradient | Conjugate gradient | cg, conjugate gradient method
+Levenberg-Marquardt | Levenberg-Marquardt | levenberg marquardt, lm
+Newton's Method | Newton's method | newton, newton method
+Gauss-Newton | Gauss-Newton | gauss newton
+K-FAC | K-FAC | kfac, k fac
+Natural Gradient | Natural gradient | natural gradient descent
+Hessian-Free | Hessian-free | hessian free, hessian free optimization
+Evolution Strategies | Evolution strategies | es, evolution strategy
+Genetic Algorithm | Genetic algorithm | ga, neuroevolution
+Simulated Annealing | Simulated annealing | annealing
+Particle Swarm Optimization | Particle swarm optimization | pso
+Fromage | Fromage | 
+Apollo | Apollo | apollo optimizer
+Adai | Adai | adai optimizer
+Adam-mini | Adam-mini | adam mini
+Padam | Padam | partially adaptive momentum
+AMSBound | AMSBound | ams bound
+Ranger21 | Ranger21 | ranger 21
+SWATS | SWATS | swats optimizer
+Quickprop | Quickprop | quick prop
+Tiger | Tiger | tiger optimizer
+Delta-Bar-Delta | Delta-Bar-Delta | delta bar delta
+
+## i10r4
+text: Name an SQL function
+note: Something you call with brackets, like COUNT(); any dialect
+hint: Count SQL functions of any dialect (PostgreSQL, MySQL, SQL Server, Oracle, BigQuery and others): aggregate (COUNT, SUM), window (ROW_NUMBER, LAG), string, numeric, date and time, conditional (COALESCE, NULLIF). Functions with different names in different dialects (IFNULL, ISNULL, NVL) each count as a separate answer. Keywords and operators (SELECT, JOIN, WHERE, CASE, GROUP BY) do not count. Russian and English names count the same.
+strip: function, sql function, sql, the, a
+reject: function
+why: select = a statement, not a function
+why: where = a clause, not a function
+why: join = a join clause, not a function
+why: group by = a query clause, not a function
+why: case = an expression, not a function
+why: distinct = a query modifier, not a function
+why: having = a query clause, not a function
+why: over = part of a window function, not a function of its own
+why: function = name a specific function
+golden: this function for comparing words by sound was patented in 1918 and 1922 by Robert Russell and Margaret Odell, long before SQL existed
+COUNT | COUNT | 
+SUM | SUM | 
+AVG | AVG | average
+MAX | MAX | 
+MIN | MIN | 
+COALESCE | COALESCE | 
+CONCAT | CONCAT | 
+SUBSTRING | SUBSTRING | substr
+LENGTH | LENGTH | len, char length
+UPPER | UPPER | 
+LOWER | LOWER | 
+TRIM | TRIM | 
+ROUND | ROUND | 
+NOW | NOW | 
+CAST | CAST | 
+CONVERT | CONVERT | 
+ROW_NUMBER | ROW_NUMBER | row number, rownumber
+RANK | RANK | 
+DENSE_RANK | DENSE_RANK | dense rank, denserank
+LAG | LAG | 
+LEAD | LEAD | 
+NTILE | NTILE | n tile
+FIRST_VALUE | FIRST_VALUE | first value, firstvalue
+LAST_VALUE | LAST_VALUE | last value, lastvalue
+NTH_VALUE | NTH_VALUE | nth value
+NULLIF | NULLIF | 
+IFNULL | IFNULL | if null
+ISNULL | ISNULL | is null
+NVL | NVL | 
+NVL2 | NVL2 | nvl 2
+IF | IF | 
+IIF | IIF | 
+DECODE | DECODE | 
+DATEDIFF | DATEDIFF | date diff, date_diff
+DATEADD | DATEADD | date add, date_add
+DATE_TRUNC | DATE_TRUNC | date trunc, datetrunc
+EXTRACT | EXTRACT | 
+DATEPART | DATEPART | date part, date_part
+DATENAME | DATENAME | date name
+DATE_FORMAT | DATE_FORMAT | date format, dateformat
+STR_TO_DATE | STR_TO_DATE | str to date
+TO_CHAR | TO_CHAR | to char, tochar
+TO_DATE | TO_DATE | to date, todate
+TO_NUMBER | TO_NUMBER | to number
+TO_TIMESTAMP | TO_TIMESTAMP | to timestamp
+GETDATE | GETDATE | get date
+SYSDATE | SYSDATE | sys date
+CURRENT_DATE | CURRENT_DATE | current date
+CURRENT_TIMESTAMP | CURRENT_TIMESTAMP | current timestamp
+EOMONTH | EOMONTH | eo month
+ADD_MONTHS | ADD_MONTHS | add months
+MONTHS_BETWEEN | MONTHS_BETWEEN | months between
+YEAR | YEAR | 
+MONTH | MONTH | 
+DAY | DAY | 
+AGE | AGE | 
+REPLACE | REPLACE | 
+LEFT | LEFT | 
+RIGHT | RIGHT | 
+LTRIM | LTRIM | 
+RTRIM | RTRIM | 
+CHARINDEX | CHARINDEX | char index
+POSITION | POSITION | 
+INSTR | INSTR | 
+LOCATE | LOCATE | 
+STRING_AGG | STRING_AGG | string agg, stringagg
+GROUP_CONCAT | GROUP_CONCAT | group concat, groupconcat
+LISTAGG | LISTAGG | list agg
+ARRAY_AGG | ARRAY_AGG | array agg, arrayagg
+JSON_EXTRACT | JSON_EXTRACT | json extract
+JSON_VALUE | JSON_VALUE | json value
+ABS | ABS | 
+CEIL | CEIL | ceiling
+FLOOR | FLOOR | 
+POWER | POWER | pow
+SQRT | SQRT | 
+MOD | MOD | 
+RAND | RAND | random
+GREATEST | GREATEST | 
+LEAST | LEAST | 
+SIGN | SIGN | 
+TRUNC | TRUNC | truncate
+EXP | EXP | 
+LN | LN | 
+LOG | LOG | 
+PI | PI | 
+STDDEV | STDDEV | std, stdev
+VARIANCE | VARIANCE | var
+MEDIAN | MEDIAN | 
+PERCENTILE_CONT | PERCENTILE_CONT | percentile cont
+PERCENT_RANK | PERCENT_RANK | percent rank
+CUME_DIST | CUME_DIST | cume dist
+CORR | CORR | 
+LPAD | LPAD | 
+RPAD | RPAD | 
+INITCAP | INITCAP | init cap
+TRANSLATE | TRANSLATE | 
+REVERSE | REVERSE | 
+REPEAT | REPEAT | 
+ASCII | ASCII | 
+REGEXP_REPLACE | REGEXP_REPLACE | regexp replace
+REGEXP_LIKE | REGEXP_LIKE | regexp like
+STRING_SPLIT | STRING_SPLIT | string split
+UNNEST | UNNEST | 
+GENERATE_SERIES | GENERATE_SERIES | generate series
+FORMAT | FORMAT | 
+TRY_CAST | TRY_CAST | try cast
+TRY_CONVERT | TRY_CONVERT | try convert
+NEWID | NEWID | new id
+HASHBYTES | HASHBYTES | hash bytes
+MD5 | MD5 | 
+LAST_INSERT_ID | LAST_INSERT_ID | last insert id
+SCOPE_IDENTITY | SCOPE_IDENTITY | scope identity
+ROW_COUNT | ROW_COUNT | row count
+BIT_AND | BIT_AND | bit and
+BOOL_AND | BOOL_AND | bool and
+CHECKSUM | CHECKSUM | check sum
+REGR_SLOPE | REGR_SLOPE | regr slope
+DIFFERENCE | DIFFERENCE | 
+SOUNDEX | SOUNDEX | soundex function
+
+## i10r5
+text: Name an error or exception
+note: A named error from any language or OS, like Segmentation fault
+hint: Count named errors and exceptions from any language, OS, database or protocol (HTTP 404, BSOD, NullPointerException, ORA-00942, Kernel panic). One error under several names (segfault and Segmentation fault, BSOD and blue screen) is one answer; similar errors of different languages (IndexError in Python, IndexOutOfRangeException in C#) are different. General words (bug, error), viruses and bug classes do not count. Russian and English names count the same.
+strip: error, exception, the, a
+reject: bug, error, exception, virus
+why: bug = a general word for a defect, not a named error
+why: error = a specific named error is needed
+why: exception = a specific named error is needed
+why: heisenbug = a class of bugs, not a named error
+why: virus = malware, not an error
+golden: this is what the Amiga showed on a crash; the name comes from an in-house joke: developers sat cross-legged like a guru on the Atari 2600 Joyboard and lost if they moved too much
+Segmentation fault | Segmentation fault | segfault, sigsegv
+NullPointerException | NullPointerException | npe, null pointer exception, null pointer
+404 Not Found | 404 Not Found | 404, 404 error, not found
+Blue Screen of Death | Blue Screen of Death | bsod, blue screen, stop error
+Stack overflow | Stack overflow | stackoverflowerror, stack overflow error
+Kernel panic | Kernel panic | 
+OutOfMemoryError | OutOfMemoryError | out of memory, oom, memoryerror
+TypeError | TypeError | type error
+IndexError | IndexError | index error, list index out of range
+KeyError | KeyError | key error
+ValueError | ValueError | value error
+AttributeError | AttributeError | attribute error
+ZeroDivisionError | ZeroDivisionError | zero division error, division by zero
+SyntaxError | SyntaxError | syntax error
+IndentationError | IndentationError | indentation error
+NameError | NameError | name error
+ImportError | ImportError | import error
+ModuleNotFoundError | ModuleNotFoundError | module not found error, no module named
+FileNotFoundError | FileNotFoundError | file not found error, file not found, filenotfoundexception
+RecursionError | RecursionError | recursion error, maximum recursion depth exceeded
+KeyboardInterrupt | KeyboardInterrupt | keyboard interrupt
+StopIteration | StopIteration | stop iteration
+AssertionError | AssertionError | assertion error
+RuntimeError | RuntimeError | runtime error
+NotImplementedError | NotImplementedError | not implemented error, notimplementedexception
+UnboundLocalError | UnboundLocalError | unbound local error
+OverflowError | OverflowError | overflow error, integer overflow
+PermissionError | PermissionError | permission error
+TimeoutError | TimeoutError | timeout error, timeout
+UnicodeDecodeError | UnicodeDecodeError | unicode decode error, unicodeencodeerror
+ArrayIndexOutOfBoundsException | ArrayIndexOutOfBoundsException | array index out of bounds, out of bounds
+ClassCastException | ClassCastException | class cast exception
+NumberFormatException | NumberFormatException | number format exception
+IllegalArgumentException | IllegalArgumentException | illegal argument exception
+IllegalStateException | IllegalStateException | illegal state exception
+ConcurrentModificationException | ConcurrentModificationException | concurrent modification exception
+NoSuchElementException | NoSuchElementException | no such element exception
+IOException | IOException | io exception
+ClassNotFoundException | ClassNotFoundException | class not found exception
+NoClassDefFoundError | NoClassDefFoundError | no class def found error
+InterruptedException | InterruptedException | interrupted exception
+UnsupportedOperationException | UnsupportedOperationException | unsupported operation exception
+NullReferenceException | NullReferenceException | null reference exception, object reference not set to an instance of an object
+InvalidCastException | InvalidCastException | invalid cast exception
+IndexOutOfRangeException | IndexOutOfRangeException | index out of range exception, index out of range
+StackOverflowException | StackOverflowException | stack overflow exception
+DivideByZeroException | DivideByZeroException | divide by zero exception, divide by zero
+KeyNotFoundException | KeyNotFoundException | key not found exception
+ArgumentNullException | ArgumentNullException | argument null exception
+InvalidOperationException | InvalidOperationException | invalid operation exception
+FormatException | FormatException | format exception
+SQLException | SQLException | sql exception
+undefined is not a function | undefined is not a function | is not a function
+Cannot read properties of undefined | Cannot read properties of undefined | cannot read property of undefined, cannot read property
+ReferenceError | ReferenceError | reference error, is not defined
+RangeError | RangeError | range error, maximum call stack size exceeded
+Bus error | Bus error | sigbus
+General protection fault | General protection fault | gpf, gp fault
+Page fault | Page fault | page fault in nonpaged area
+Access violation | Access violation | 0xc0000005
+Stack smashing detected | Stack smashing detected | stack smashing
+Double free | Double free | double free or corruption
+Buffer overflow | Buffer overflow | 
+Illegal instruction | Illegal instruction | sigill
+Floating point exception | Floating point exception | sigfpe
+Broken pipe | Broken pipe | epipe, sigpipe
+Permission denied | Permission denied | access denied, eacces
+No such file or directory | No such file or directory | enoent
+Connection refused | Connection refused | econnrefused
+Connection reset by peer | Connection reset by peer | econnreset, connection reset
+Connection timed out | Connection timed out | etimedout, connection timeout
+Address already in use | Address already in use | eaddrinuse, port already in use
+Too many open files | Too many open files | emfile
+500 Internal Server Error | 500 Internal Server Error | 500, 500 error, internal server error
+502 Bad Gateway | 502 Bad Gateway | 502, bad gateway
+503 Service Unavailable | 503 Service Unavailable | 503, service unavailable
+504 Gateway Timeout | 504 Gateway Timeout | 504, gateway timeout
+403 Forbidden | 403 Forbidden | 403, forbidden
+401 Unauthorized | 401 Unauthorized | 401, unauthorized
+418 I'm a teapot | 418 I'm a teapot | 418, i'm a teapot, im a teapot
+Deadlock | Deadlock | deadlock detected
+Race condition | Race condition | data race
+Kernel oops | Kernel oops | oops, linux oops
+Sad Mac | Sad Mac | 
+Red Screen of Death | Red Screen of Death | rsod
+Abort, Retry, Fail? | Abort, Retry, Fail? | abort retry ignore
+Aw, Snap! | Aw, Snap! | aw snap chrome
+ERR_NAME_NOT_RESOLVED | ERR_NAME_NOT_RESOLVED | err name not resolved
+ORA-00942 | ORA-00942 | ora 00942, table or view does not exist
+ERROR 1064 | ERROR 1064 | 1064, mysql 1064
+ERROR 1045 | ERROR 1045 | 1045, access denied for user
+nil pointer dereference | nil pointer dereference | nil pointer, go nil pointer
+Go panic | Go panic | panic, runtime panic
+Core dumped | Core dumped | core dump
+Heap corruption | Heap corruption | 
+Guru Meditation | Guru Meditation | guru meditation error
+
+## i10r6
+text: Name a type of cable or connector
+note: Like USB-C or HDMI; any era
+hint: Count types of cables and connectors for data, video, audio and power of any era: USB (A, B, C, Micro, Mini), video (HDMI, VGA, DVI, DisplayPort), network (Ethernet, RJ45, optical fibre, coaxial), disk drives (SATA, IDE, SCSI), old ports (PS/2, COM, LPT). Plain USB counts as USB-A. Cable categories (Cat5e, Cat6) count as their own answers. Wireless links, buses (PCIe) and general words (cable) do not count. Russian and English names count the same.
+strip: cable, connector, port, type of cable, the, a
+reject: cable, wire, connector, usb stick
+why: wifi = wireless, not a cable or a connector
+why: wi fi = wireless, not a cable or a connector
+why: bluetooth = wireless, not a cable or a connector
+why: cable = name a specific type
+why: wire = name a specific type
+why: connector = name a specific type
+why: usb stick = a storage stick, not a cable or a connector
+why: pcie = a bus, not a cable or a connector
+golden: Toshiba created this optical connector to link its CD players to its receivers, and the name comes from Toshiba Link
+USB-C | USB-C | usb c, type c, usb type c
+HDMI | HDMI | hdmi cable
+USB-A | USB-A | usb, type a, usb 2.0, usb 3.0
+Ethernet | Ethernet | ethernet cable, twisted pair, patch cord, patch cable, lan cable
+RJ45 | RJ45 | rj 45, 8p8c
+VGA | VGA | d sub, dsub, db15
+DVI | DVI | dvi d, dvi i
+DisplayPort | DisplayPort | display port, dp
+Lightning | Lightning | 
+Micro USB | Micro USB | micro-usb, microusb, micro b
+Mini USB | Mini USB | mini-usb, miniusb
+USB-B | USB-B | usb b, type b
+Thunderbolt | Thunderbolt | thunderbolt 3, thunderbolt 4
+FireWire | FireWire | ieee 1394, i link, ilink
+SATA | SATA | serial ata
+eSATA | eSATA | 
+IDE | IDE | pata, parallel ata
+SCSI | SCSI | scsi cable
+PS/2 | PS/2 | ps2, ps 2
+RS-232 | RS-232 | rs232, rs 232, serial port, serial, com port
+DB-9 | DB-9 | db9, db 9
+DB-25 | DB-25 | db25, db 25
+Parallel port | Parallel port | lpt, lpt1
+Centronics | Centronics | 
+3.5 mm jack | 3.5 mm jack | jack, 3.5 jack, mini jack, minijack, aux, trs, 3.5mm
+6.35 mm jack | 6.35 mm jack | 6.35 jack, quarter inch jack
+XLR | XLR | xlr cable
+RCA | RCA | rca cable, rca connector
+S-Video | S-Video | s video, svideo
+Composite video | Composite video | composite
+Component video | Component video | component, ypbpr
+SCART | SCART | euroconnector
+TOSLINK | TOSLINK | optical audio, optical cable
+Coaxial cable | Coaxial cable | coax, coaxial
+BNC | BNC | bnc connector
+F connector | F connector | f-connector
+RJ11 | RJ11 | rj 11, 6p2c
+Optical fiber | Optical fiber | fiber optic, fiber optic cable
+LC connector | LC connector | lc
+SC connector | SC connector | sc
+ST connector | ST connector | st
+MPO | MPO | mpo connector, mtp
+Molex | Molex | molex connector
+ATX 24-pin | ATX 24-pin | atx, 24 pin
+PCIe power | PCIe power | pci e power, 8 pin, 12vhpwr
+EPS12V | EPS12V | eps, cpu power
+SFP | SFP | sfp+, qsfp
+Cat5e | Cat5e | cat 5e, cat5, cat 5
+Cat6 | Cat6 | cat 6, cat6a, cat7, cat8
+Twinax | Twinax | twinaxial
+AUI | AUI | aui cable
+Thinnet | Thinnet | 10base2, thin ethernet
+Thicknet | Thicknet | 10base5, thick ethernet
+Apple 30-pin | Apple 30-pin | 30 pin, dock connector
+MagSafe | MagSafe | mag safe
+ADB | ADB | apple desktop bus
+Mini-DIN | Mini-DIN | mini din
+DIN connector | DIN connector | din, din 5, midi din, midi
+Micro HDMI | Micro HDMI | micro-hdmi
+Mini HDMI | Mini HDMI | mini-hdmi
+Mini DisplayPort | Mini DisplayPort | mini dp, minidp
+OCuLink | OCuLink | 
+Barrel jack | Barrel jack | dc jack, dc connector, barrel plug
+IEC C13 | IEC C13 | c13, iec 60320, kettle lead
+Banana plug | Banana plug | banana, banana connector
+Token Ring | Token Ring | ibm token ring
+
+## i10r7
+text: Name a fictional tech company from a film, series, book or game
+note: Like Cyberdyne Systems from Terminator
+hint: Count fictional technology companies, corporations and laboratories (robots, AI, software, electronics, biotech) from films, series, books and games. A short name without the suffix (Cyberdyne, Weyland) counts. AI systems (Skynet, HAL 9000), real companies, sample companies from documentation (Contoso) and non-tech fictional companies do not count. Russian and English names count the same.
+strip: company, corporation, fictional company, the, a
+reject: company
+why: skynet = an AI system, not a company
+why: hal 9000 = a computer, not a company
+why: contoso = a sample company from Microsoft docs, not from a film, series, book or game
+why: acme = a fictional company, but not a tech one
+why: google = a real company
+why: company = name a specific company
+golden: in the series Mr. Robot it is the largest conglomerate in the world, and the hero Elliot reads its name as Evil Corp
+Cyberdyne Systems | Cyberdyne Systems | cyberdyne
+Umbrella Corporation | Umbrella Corporation | umbrella, umbrella corp
+Aperture Science | Aperture Science | aperture, aperture laboratories
+Weyland-Yutani | Weyland-Yutani | weyland yutani, weyland corp
+Hooli | Hooli | 
+Pied Piper | Pied Piper | piedpiper
+Stark Industries | Stark Industries | stark
+Initech | Initech | 
+Tyrell Corporation | Tyrell Corporation | tyrell, tyrell corp
+Black Mesa | Black Mesa | black mesa research facility
+Wayne Enterprises | Wayne Enterprises | wayne tech
+Arasaka | Arasaka | arasaka corporation
+Buy n Large | Buy n Large | bnl, buy and large
+Abstergo Industries | Abstergo Industries | abstergo
+Vault-Tec | Vault-Tec | vault tec
+OsCorp | OsCorp | oscorp industries
+Omni Consumer Products | Omni Consumer Products | ocp
+LexCorp | LexCorp | lex corp, luthorcorp
+ENCOM | ENCOM | encom corporation
+InGen | InGen | international genetic technologies
+Shinra Electric Power Company | Shinra Electric Power Company | shinra, shinra inc
+Hyperion Corporation | Hyperion Corporation | hyperion, hyperion corp
+Militech | Militech | militech international
+Massive Dynamic | Massive Dynamic | massive dynamics
+Delos Incorporated | Delos Incorporated | delos, delos inc
+RobCo Industries | RobCo Industries | robco
+Sirius Cybernetics Corporation | Sirius Cybernetics Corporation | sirius cybernetics
+MomCorp | MomCorp | mom corp, mom's friendly robot company
+Wallace Corporation | Wallace Corporation | wallace corp
+Metacortex | Metacortex | meta cortex
+Bluebook | Bluebook | blue book
+Innovative Online Industries | Innovative Online Industries | ioi, ioi corporation
+Rekall | Rekall | rekall incorporated
+Pym Technologies | Pym Technologies | pym tech, pym
+Veridian Dynamics | Veridian Dynamics | 
+Zorg Industries | Zorg Industries | zorg
+Tessier-Ashpool | Tessier-Ashpool | tessier ashpool
+Cardiff Electric | Cardiff Electric | cardiff
+Rossum Corporation | Rossum Corporation | rossum, rossum's universal robots
+Fontaine Futuristics | Fontaine Futuristics | fontaine
+TriOptimum | TriOptimum | trioptimum corporation
+Versalife | Versalife | 
+Sarif Industries | Sarif Industries | sarif
+Smithereen | Smithereen | 
+E Corp | E Corp | evil corp, ecorp, e-corp
+Allsafe | Allsafe | allsafe cybersecurity
+Raviga | Raviga | raviga capital
+Mutiny | Mutiny | 
+Callister Inc | Callister Inc | callister
+Hosaka | Hosaka | hosaka corporation
+Ono-Sendai | Ono-Sendai | ono sendai
+Biotechnica | Biotechnica | 
+Kang Tao | Kang Tao | 
+Tricell | Tricell | tricell inc
+Ellingson Mineral Corporation | Ellingson Mineral Corporation | ellingson, ellingson mineral
+Pharmakom | Pharmakom | 
+Protovision | Protovision | 
+Element Software | Element Software | element
+Armadyne | Armadyne | armadyne corporation
+Cybertronics | Cybertronics | cybertronics manufacturing
+Tetravaal | Tetravaal | 
+Nova Robotics | Nova Robotics | nova
+Yoyodyne Propulsion Systems | Yoyodyne Propulsion Systems | yoyodyne
+Gregarious Games | Gregarious Games | gregarious
+Jupiter Mining Corporation | Jupiter Mining Corporation | jmc, jupiter mining
+Eurocorp | Eurocorp | euro corp
+Ryan Industries | Ryan Industries | 

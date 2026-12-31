@@ -1,0 +1,619 @@
+# English layer for content/it/days/day9.json (written by scripts/it/gen_it_day9.py; format: see content/en/day0_en.txt).
+
+## i9r1
+text: Name an HTML tag
+note: Any version, obsolete ones too, like div
+hint: Count HTML tags (elements) of any version, including obsolete ones (center, font, marquee). The tags h1-h6 are one answer. Attributes (class, href), CSS properties, names of languages and libraries and the bare word tag do not count. Russian and English names count the same.
+strip: tag, html tag, element, the
+reject: tag
+why: css = a style language, not an HTML tag
+why: javascript = a programming language, not an HTML tag
+why: php = a programming language, not an HTML tag
+why: class = an attribute, not a tag
+why: id = an attribute, not a tag
+why: href = an attribute, not a tag
+why: src = an attribute, not a tag
+why: doctype = a document type declaration, not a tag
+why: grid = a CSS feature, not an HTML tag
+why: flex = a CSS feature, not an HTML tag
+why: react = a library, not an HTML tag
+why: tag = name a specific tag
+golden: blinking text was not planned by a standard: by Lou Montulli's account, after a joke at a bar about blinking text, one of the engineers went to the office past midnight and implemented the blink tag overnight
+div | div | div tag, divs
+span | span | span tag
+a | a | anchor, a tag, anchor tag
+p | p | paragraph, p tag
+img | img | image, img tag
+h1 | h1 | h2, h3, h4, h5, h6, heading, headings
+ul | ul | unordered list, list
+li | li | list item
+ol | ol | ordered list
+table | table | table tag
+tr | tr | table row
+td | td | table cell, table data
+th | th | table header
+form | form | form tag
+input | input | input tag, input field
+button | button | button tag
+select | select | dropdown, select tag
+option | option | option tag
+textarea | textarea | text area
+label | label | label tag
+br | br | line break, br tag
+hr | hr | horizontal rule, hr tag
+html | html | html tag
+head | head | head tag
+body | body | body tag
+title | title | title tag
+meta | meta | meta tag
+link | link | link tag
+script | script | script tag
+style | style | style tag
+nav | nav | navigation, nav tag
+header | header | header tag
+footer | footer | footer tag
+section | section | section tag
+article | article | article tag
+aside | aside | aside tag, sidebar
+main | main | main tag
+iframe | iframe | iframe tag, inline frame
+canvas | canvas | canvas tag
+video | video | video tag
+audio | audio | audio tag
+source | source | source tag
+svg | svg | svg tag
+strong | strong | strong tag, bold strong
+b | b | bold, b tag
+em | em | em tag, emphasis
+i | i | italic, i tag
+u | u | underline, u tag
+pre | pre | preformatted text, pre tag
+code | code | code tag
+blockquote | blockquote | block quote, blockquote tag
+center | center | center tag, centre
+font | font | font tag
+marquee | marquee | scrolling text, marquee tag
+blink | blink | blinking text, blink tag
+frame | frame | frame tag
+frameset | frameset | frameset tag
+big | big | big tag
+strike | strike | strikethrough, strike tag
+tt | tt | teletype, tt tag
+acronym | acronym | acronym tag
+applet | applet | applet tag
+basefont | basefont | basefont tag
+dir | dir | dir tag, directory list
+isindex | isindex | isindex tag
+noframes | noframes | noframes tag
+bgsound | bgsound | background sound, bgsound tag
+nobr | nobr | nobr tag, no break
+plaintext | plaintext | plaintext tag
+xmp | xmp | xmp tag
+listing | listing | listing tag
+details | details | details tag
+summary | summary | summary tag
+dialog | dialog | dialog tag
+template | template | template tag
+slot | slot | slot tag
+figure | figure | figure tag
+figcaption | figcaption | figure caption
+picture | picture | picture tag
+progress | progress | progress bar, progress tag
+meter | meter | meter tag
+mark | mark | highlight, mark tag
+time | time | time tag
+abbr | abbr | abbreviation, abbr tag
+address | address | address tag
+cite | cite | cite tag
+dl | dl | description list, definition list
+dt | dt | description term
+dd | dd | description details
+fieldset | fieldset | fieldset tag
+legend | legend | legend tag
+map | map | image map
+area | area | area tag
+object | object | object tag
+embed | embed | embed tag
+param | param | param tag
+noscript | noscript | noscript tag
+base | base | base tag
+sub | sub | subscript
+sup | sup | superscript
+small | small | small tag
+del | del | deleted text, del tag
+ins | ins | inserted text, ins tag
+kbd | kbd | keyboard input
+datalist | datalist | datalist tag
+output | output | output tag
+colgroup | colgroup | column group
+col | col | column
+caption | caption | table caption
+thead | thead | table head
+tbody | tbody | table body
+tfoot | tfoot | table foot
+menu | menu | menu tag
+hgroup | hgroup | heading group
+keygen | keygen | keygen tag
+spacer | spacer | spacer tag
+layer | layer | layer tag
+
+## i9r2
+text: Name an esoteric programming language
+note: Made as a joke or a challenge, like Brainfuck
+hint: Count esoteric programming languages made as a joke, a puzzle or for minimalism (Brainfuck, Whitespace, LOLCODE, Piet, Malbolge). Code golf languages (GolfScript, Jelly) are accepted too. Ordinary languages (Python, Perl) do not count, and dialects of one language are one answer. Russian and English names count the same.
+strip: language, programming language, esoteric, the, a
+why: python = an ordinary programming language, not an esoteric one
+why: javascript = an ordinary programming language, not an esoteric one
+why: perl = an ordinary programming language, not an esoteric one
+why: perl6 = an ordinary programming language, not an esoteric one
+golden: it is named after the eighth circle of hell in Dante's Inferno and was invented in 1998 to be almost impossible to program in; the first program took two years to appear
+Brainfuck | Brainfuck | bf, brainf*ck
+Whitespace | Whitespace | whitespace language
+Malbolge | Malbolge | malbolge language
+LOLCODE | LOLCODE | lol code
+Piet | Piet | piet language
+Befunge | Befunge | befunge 93, befunge-98
+INTERCAL | INTERCAL | intercal-72
+Shakespeare | Shakespeare | shakespeare programming language, spl
+Chef | Chef | chef programming language
+ArnoldC | ArnoldC | arnold c
+Rockstar | Rockstar | rockstar language
+JSFuck | JSFuck | js fuck
+Ook! | Ook! | 
+Unlambda | Unlambda | unlambda language
+Thue | Thue | thue language
+FALSE | FALSE | false language
+Cow | COW | cow language
+Var'aq | Var'aq | varaq
+Velato | Velato | 
+Beatnik | Beatnik | beatnik language
+Hodor | Hodor | hodor language
+Emojicode | Emojicode | emoji code
+Folders | Folders | folders language
+Deadfish | Deadfish | deadfish language
+Aheui | Aheui | aheui language
+Chicken | Chicken | chicken language
+Fractran | FRACTRAN | fractran language
+Lazy K | Lazy K | lazy k language
+Iota | Iota and Jot | iota, jot
+Glypho | Glypho | glypho language
+Underload | Underload | underload language
+BlooP | BlooP | bloop, floop
+Binary Lambda Calculus | Binary Lambda Calculus | blc
+Homespring | Homespring | homespring language
+Dreamberd | Dreamberd | dreamberd language
+Brainloller | Brainloller | brainloller language
+Trefunge | Trefunge | trefunge language
+GolfScript | GolfScript | golfscript language
+Jelly | Jelly | jelly language
+05AB1E | 05AB1E | 05ab1e language
+Vyxal | Vyxal | vyxal language
+Pikachu | Pikalang | pikachu, pikachu language
+Grass | Grass | grass language
+SNUSP | SNUSP | snusp language
+Wierd | Wierd | wierd language
+Befreak | Befreak | befreak language
+Orthogonal | Orthogonal | orthogonal language
+Hexagony | Hexagony | hexagony language
+Labyrinth | Labyrinth | labyrinth language
+Cubix | Cubix | cubix language
+Fish | Fish | fish language, ><>
+Pyth | Pyth | pyth language
+CJam | CJam | cjam language
+Mornington Crescent | Mornington Crescent | mornington crescent language
+Lenguage | Lenguage | lenguage language
+Rail | Rail | rail language
+Whirl | Whirl | whirl language
+ShapeScript | ShapeScript | shapescript language
+Cubically | Cubically | cubically language
+Retina | Retina | retina language
+Whenever | Whenever | whenever language
+
+## i9r3
+text: Name a natural language processing task
+note: Like sentiment analysis
+hint: Count natural language processing (NLP) tasks and related speech tasks: sentiment analysis, translation, named entity recognition, classification, summarization, question answering. One task under different names (NER and named entity recognition) is one answer. Names of models (BERT, GPT), libraries (spaCy), architectures and generic words (task, NLP) do not count. Russian and English names count the same.
+strip: task, nlp task, the, a
+reject: natural language processing, task
+why: nlp = the name of the field, not a single task
+why: natural language processing = the name of the field, not a single task
+why: bert = a model, not a task
+why: gpt = a model, not a task
+why: transformer = an architecture, not a task
+why: word2vec = an embedding method, not a task
+why: embedding = a representation, not a task
+why: task = name a specific task
+why: nltk = a library, not a task
+why: spacy = a library, not a task
+golden: Warren Weaver first posed it in a computational form in his 1949 memorandum on translation: how to tell which meaning of a word is meant
+Анализ тональности | Sentiment analysis | sentiment, opinion mining, sentiment classification
+Машинный перевод | Machine translation | translation, mt, neural machine translation
+Распознавание именованных сущностей | Named entity recognition | ner, named entity extraction, entity recognition
+Классификация текстов | Text classification | document classification, text categorization
+Суммаризация | Summarization | text summarization, summarisation
+Вопросно-ответные системы | Question answering | qa, question-answering
+Генерация текста | Text generation | language generation, nlg, natural language generation
+Частеречная разметка | Part-of-speech tagging | pos tagging, pos tagger
+Токенизация | Tokenization | tokenisation
+Лемматизация | Lemmatization | lemmatisation
+Стемминг | Stemming | stemmer
+Распознавание речи | Speech recognition | asr, speech to text, stt
+Синтез речи | Speech synthesis | tts, text to speech
+Синтаксический разбор | Syntactic parsing | parsing, dependency parsing, constituency parsing
+Разрешение кореференции | Coreference resolution | coreference, anaphora resolution
+Тематическое моделирование | Topic modeling | topic modelling, lda
+Языковое моделирование | Language modeling | language modelling, next word prediction
+Извлечение отношений | Relation extraction | relation classification
+Извлечение информации | Information extraction | ie
+Обнаружение спама | Spam detection | spam filtering
+Определение языка | Language identification | language detection, langid
+Определение перефразирования | Paraphrase detection | paraphrase identification
+Логический вывод в тексте | Natural language inference | nli, textual entailment, rte
+Семантическое сходство | Semantic similarity | sts, semantic textual similarity
+Извлечение ключевых слов | Keyword extraction | keyphrase extraction, keyword
+Машинное чтение | Machine reading comprehension | mrc, reading comprehension
+Диалоговые системы | Dialogue systems | dialog systems, chatbots, conversational ai
+Классификация намерений | Intent classification | intent detection, intent recognition
+Заполнение слотов | Slot filling | slot extraction
+Разметка семантических ролей | Semantic role labeling | srl, semantic role labelling
+Связывание сущностей | Entity linking | entity disambiguation, wikification
+Упрощение текста | Text simplification | simplification
+Исправление грамматических ошибок | Grammatical error correction | gec, grammar correction, grammar checking
+Исправление опечаток | Spelling correction | spell checking, spell check, autocorrect
+Сегментация предложений | Sentence segmentation | sentence boundary detection, sentence splitting
+Удаление стоп-слов | Stop word removal | stopword removal, stop words removal
+Кластеризация текстов | Text clustering | document clustering
+Определение авторства | Authorship attribution | authorship identification, stylometry
+Обнаружение фейковых новостей | Fake news detection | fake news
+Обнаружение языка вражды | Hate speech detection | hate speech, toxicity detection
+Обнаружение сарказма | Sarcasm detection | irony detection
+Распознавание эмоций | Emotion detection | emotion recognition, emotion classification
+Анализ аргументации | Argument mining | argumentation mining
+Генерация кода | Code generation | text to code, code completion
+Text-to-SQL | Text-to-SQL | nl2sql, text2sql
+Морфологический анализ | Morphological analysis | morphological tagging, morphology
+Сегментация слов | Word segmentation | chinese word segmentation
+Транслитерация | Transliteration | translit
+Рассуждение на здравом смысле | Commonsense reasoning | common sense reasoning
+Многошаговые вопросы | Multi-hop question answering | multi-hop qa, multihop qa
+Предсказание маскированных слов | Masked language modeling | mlm, cloze task, masked language modelling
+Семантический поиск | Semantic search | dense retrieval, vector search, information retrieval
+Обнаружение плагиата | Plagiarism detection | plagiarism checking
+Оценка читаемости | Readability assessment | readability, readability scoring
+Извлечение событий | Event extraction | event detection
+Нормализация текста | Text normalization | text normalisation, text preprocessing
+Генерация текста по данным | Data-to-text generation | data to text, data-to-text
+Определение смысла слова | Word-sense disambiguation | word sense disambiguation, wsd
+Классификация по темам | Topic classification | topic categorization
+Перефразирование | Paraphrase generation | paraphrasing
+Анализ тональности по аспектам | Aspect-based sentiment analysis | absa, aspect based sentiment analysis
+Вопросы по таблицам | Table question answering | tableqa
+Вопросы по изображениям | Visual question answering | vqa
+Подпись к изображению | Image captioning | captioning
+Восстановление диакритики | Diacritics restoration | 
+Выравнивание текстов | Sentence alignment | text alignment, word alignment, bitext alignment
+Извлечение терминов | Terminology extraction | term extraction
+Генерация вопросов | Question generation | qg
+Определение возраста автора | Author profiling | author profile
+Выбор ответа из вариантов | Multiple-choice question answering | multiple choice qa
+
+## i9r4
+text: Name a file format for storing data
+note: Tables, logs or datasets, like CSV
+hint: Count file formats and storage formats that hold data: tables, logs, datasets and serialized objects (CSV, JSON, Parquet, HDF5, Pickle). Versions of one format (XLS and XLSX; HDF and HDF5) are one answer. Image, audio and document formats, databases as programs and the bare word format do not count. Russian and English names count the same.
+strip: format, file format, file, the, a
+reject: database, file, format
+why: database = a kind of store, not a file format
+why: postgresql = a database server, not a file format
+why: mysql = a database server, not a file format
+why: mongodb = a database server, not a file format
+why: file = name a specific format
+why: format = name a specific format
+why: jpg = an image format, not a data format
+why: mp3 = an audio format, not a data format
+why: pdf = a document format, not a data format
+why: docx = a document format, not a data format
+golden: it was developed within Apache's Hadoop project, and its original logo was an aircraft of the British firm Avro
+CSV | CSV | comma separated values, csv file
+JSON | JSON | json file
+Excel | Excel | xlsx, xls, excel file, microsoft excel
+XML | XML | xml file
+Parquet | Parquet | apache parquet, parquet file
+SQL | SQL dump | sql, sql file, sql script
+YAML | YAML | yml, yaml file
+SQLite | SQLite | sqlite3, sqlite file, sqlite db
+TSV | TSV | tab separated values, tsv file
+Текстовый файл | Plain text | txt, text file, text
+Лог-файл | Log file | log, logs, .log
+HDF5 | HDF5 | hdf, h5, hierarchical data format
+ORC | ORC | apache orc, orc file, optimized row columnar
+Avro | Avro | apache avro, avro file
+Feather | Feather | arrow feather, feather file
+Arrow | Arrow | apache arrow, arrow ipc
+Pickle | Pickle | pkl, pickle file
+TOML | TOML | toml file
+INI | INI | ini file, .ini
+NDJSON | JSON Lines | jsonl, ndjson, newline delimited json
+MessagePack | MessagePack | msgpack, message pack
+BSON | BSON | binary json
+Protobuf | Protocol Buffers | protobuf, protocol buffer, proto
+ODS | ODS | opendocument spreadsheet, ods file
+DBF | DBF | dbase, dbf file
+MATLAB MAT | MAT-file | mat, mat file, matlab file
+RData | RData | rds, r data
+SAS7BDAT | SAS7BDAT | sas, sas dataset
+Stata DTA | Stata DTA | dta, stata
+SPSS SAV | SPSS SAV | sav, spss
+NetCDF | NetCDF | netcdf4, nc
+Zarr | Zarr | zarr store
+LMDB | LMDB | lightning memory mapped database
+TFRecord | TFRecord | tf record, tfrecords
+Delta Lake | Delta Lake | delta, delta table
+Apache Iceberg | Apache Iceberg | iceberg, iceberg table
+Apache Hudi | Apache Hudi | hudi
+GeoJSON | GeoJSON | geo json
+Shapefile | Shapefile | shp, shape file, esri shapefile
+KML | KML | keyhole markup language, kml file
+GeoPackage | GeoPackage | gpkg
+ARFF | ARFF | arff file, weka arff
+LIBSVM | LIBSVM | svmlight, svm light
+Common Log Format | Common Log Format | clf, apache log, access log, nginx log
+Syslog | Syslog | syslog file
+PCAP | PCAP | pcapng, pcap file, wireshark capture
+EVTX | EVTX | evtx file, windows event log
+Thrift | Apache Thrift | thrift
+FlatBuffers | FlatBuffers | flat buffers
+Cap'n Proto | Cap'n Proto | capnp, capn proto
+CBOR | CBOR | concise binary object representation
+Excel XLSB | XLSB | excel binary workbook
+Apple Numbers | Apple Numbers | numbers, numbers file
+Access | Microsoft Access | ms access, mdb, accdb
+RDF | RDF | turtle, ttl, n-triples, json-ld
+Lance | Lance | lance format, lancedb
+WebDataset | WebDataset | web dataset, wds
+Safetensors | Safetensors | safetensors file
+ONNX | ONNX | onnx file, onnx model
+Berkeley DB | Berkeley DB | bdb
+Redis RDB | Redis RDB | rdb, redis dump
+
+## i9r5
+text: Name a smartphone brand
+note: Alive or gone, like Nokia
+hint: Count smartphone and phone brands, alive and gone (Samsung, Nokia, BlackBerry). Series and models of one brand (Galaxy, iPhone, Redmi) are one answer with the maker. Operating systems, chip makers, carriers and generic words (phone) do not count. Russian and English names count the same.
+strip: brand, phone, smartphone, the, a
+reject: mts, beeline, phone, smartphone
+why: android = an operating system, not a phone brand
+why: ios = an operating system, not a phone brand
+why: windows phone = an operating system, not a phone brand
+why: qualcomm = a chip maker, not a phone maker
+why: mediatek = a chip maker, not a phone maker
+why: mts = a carrier, not a phone maker
+why: beeline = a carrier, not a phone maker
+why: phone = name a specific brand
+why: smartphone = name a specific brand
+golden: a Russian smartphone with two screens: a regular one on the front and an e-ink one on the back; it was first shown in December 2012
+Apple | Apple | iphone, apple iphone
+Samsung | Samsung | galaxy, samsung galaxy
+Xiaomi | Xiaomi | redmi, mi, xiaomi mi
+Huawei | Huawei | huawei p
+Honor | Honor | 
+Oppo | Oppo | oppo reno
+Vivo | Vivo | 
+OnePlus | OnePlus | one plus, 1+
+Realme | Realme | real me
+Google Pixel | Google Pixel | pixel, google, nexus, google nexus
+Sony Xperia | Sony Xperia | xperia, sony
+Nokia | Nokia | nokia lumia, lumia, nokia 3310
+Motorola | Motorola | motorola razr, razr, moto, moto g
+LG | LG | lg mobile, lg electronics
+HTC | HTC | htc one, htc desire
+BlackBerry | BlackBerry | black berry
+Asus | Asus | zenfone, asus zenfone, rog phone
+Lenovo | Lenovo | lenovo phab
+ZTE | ZTE | zte axon, nubia, zte nubia
+Nothing | Nothing | nothing phone
+Fairphone | Fairphone | fair phone
+Meizu | Meizu | meizu mx
+Tecno | Tecno | tecno mobile
+Infinix | Infinix | infinix mobile
+itel | itel | itel mobile
+Poco | Poco | pocophone
+Alcatel | Alcatel | alcatel one touch
+Sharp | Sharp | sharp aquos, aquos
+Panasonic | Panasonic | panasonic eluga
+Fujitsu | Fujitsu | fujitsu arrows
+Kyocera | Kyocera | kyocera dura
+Micromax | Micromax | micromax mobile
+Lava | Lava | lava mobile
+Gionee | Gionee | gionee elife
+Coolpad | Coolpad | coolpad mobile
+TCL | TCL | tcl mobile, tcl phone
+Wiko | Wiko | wiko mobile
+Archos | Archos | archos phone
+Palm | Palm | palm pre, treo, palm treo, palm pixi
+Siemens | Siemens | siemens mobile, benq-siemens
+Sagem | Sagem | sagem mobile
+Sony Ericsson | Sony Ericsson | sonyericsson, sony ericsson walkman, ericsson
+Philips | Philips | philips mobile, philips xenium, xenium
+Sendo | Sendo | sendo mobile
+Vertu | Vertu | vertu constellation
+Nextbit | Nextbit | nextbit robin
+Essential | Essential Phone | essential, essential products
+Razer Phone | Razer Phone | razer, razer phone 2
+Caterpillar | Cat | caterpillar, cat phones, cat s60
+Doogee | Doogee | doogee mobile
+Ulefone | Ulefone | ulefone mobile
+Blackview | Blackview | blackview mobile
+Oukitel | Oukitel | oukitel mobile
+Umidigi | Umidigi | umidigi mobile
+Cubot | Cubot | cubot mobile
+Elephone | Elephone | elephone mobile
+Leagoo | Leagoo | leagoo mobile
+Highscreen | Highscreen | highscreen mobile, high screen
+Explay | Explay | explay mobile
+Fly | Fly | fly mobile, fly phone
+teXet | teXet | texet mobile
+BQ | BQ | bq mobile, bq aquaris
+DEXP | DEXP | dexp mobile
+YotaPhone | YotaPhone | yota, yota phone, yotaphone
+Jolla | Jolla | jolla phone
+Amazon Fire Phone | Amazon Fire Phone | fire phone, amazon phone
+Danger Sidekick | Danger Sidekick | sidekick, hiptop, t-mobile sidekick
+Neonode | Neonode | neonode n2
+Openmoko | Openmoko | openmoko freerunner, freerunner
+Pantech | Pantech | pantech mobile
+Sanyo | Sanyo | sanyo mobile
+Casio G'zOne | Casio G'zOne | casio, gzone
+NEC | NEC | nec mobile
+Hisense | Hisense | hisense mobile
+Gigaset | Gigaset | gigaset mobile
+Light Phone | Light Phone | light phone ii
+Punkt | Punkt | punkt mp02
+Librem | Librem 5 | librem, purism
+PinePhone | PinePhone | pine phone, pine64
+Volla | Volla | volla phone
+
+## i9r6
+text: Name a computer, processor or calculator made in the USSR or Russia
+note: Like BESM or Elbrus
+hint: Count computers (EVM), processors and calculators designed in the USSR or Russia: BESM, Elbrus, MK-61, BK-0010. Families and models of one line (BESM-2 and BESM-6) are one answer. Foreign computers, clones of foreign computers without a name of their own and generic words (computer) do not count. Russian and English names count the same.
+strip: computer, processor, calculator, the, a
+reject: zenit, tetris, computer, calculator, evm
+why: zenit = a camera brand, not a computer
+why: ibm = an American company, not a Soviet or Russian one
+why: sinclair = a British computer, not a Soviet one
+why: zx spectrum = a British computer, not a Soviet one
+why: commodore = an American computer, not a Soviet one
+why: tetris = a game, not a computer
+why: computer = name a specific model
+why: calculator = name a specific model
+why: evm = name a specific model
+golden: the first modern ternary computer: it was built at Moscow State University in 1958, and only 50 machines were made
+БЭСМ-6 | BESM-6 | besm, besm 6, besm-1, besm-2
+Эльбрус | Elbrus | elbrus-1, elbrus-2, elbrus-8s, mcst, elbrus-2000
+Электроника МК-61 | Elektronika MK-61 | mk-61, mk 61
+Электроника Б3-34 | Elektronika B3-34 | b3-34, b3 34, b3-21
+Электроника МК-52 | Elektronika MK-52 | mk-52, mk 52
+Электроника МК-54 | Elektronika MK-54 | mk-54, mk 54, mk-56
+Электроника МК-85 | Elektronika MK-85 | mk-85, mk 85
+Электроника МК-90 | Elektronika MK-90 | mk-90, mk 90
+БК-0010 | BK-0010 | bk-0010, bk 0010, bk-0011, электроника бк
+Электроника 60 | Elektronika 60 | ms-1201
+Искра | Iskra | iskra 1030, iskra 226
+Агат | Agat | agat-7, agat-9
+Корвет | Korvet | korvet pk 8020
+Радио-86РК | Radio-86RK | radio 86rk, radio-86rk
+Микроша | Mikrosha | microsha
+Микро-80 | Micro-80 | micro 80
+Орион-128 | Orion-128 | orion 128, orion-128
+Специалист | Specialist | spetsialist
+Вектор-06Ц | Vector-06C | vector-06c, vector 06c, vector-06
+Партнёр 01.01 | Partner 01.01 | partner
+Апогей БК-01 | Apogee BK-01 | apogee, apogee bk 01
+Поиск | Poisk | poisk-1
+ДВК | DVK | dvk-1, dvk-2, dvk-3, elektronika dvk
+УКНЦ | UKNC | ukncs, ukntz, elektronika ms 0511
+Урал | Ural | ural-1, ural-2, ural-11
+Минск | Minsk | minsk-1, minsk-22, minsk-32
+Мир | MIR | mir-1, mir-2, mir-3
+Наири | Nairi | nairi-2, nairi-3
+Днепр | Dnepr | dnepr-1, dnepr-2
+МЭСМ | MESM | mesm-1, small electronic calculating machine
+Стрела | Strela | strela computer
+М-20 | M-20 | m-20, m 20
+М-1 | M-1 | m-1, m 1
+Киев | Kiev | kiev computer
+Проминь | Promin | promin-m
+Сетунь | Setun | setun-70, setun ternary computer
+ЕС ЭВМ | ES EVM | es computers, unified system, es-1020, es-1840
+СМ ЭВМ | SM EVM | sm evm, sm-4, sm-1420
+Байкал | Baikal | baikal-t1, baikal-m, baikal electronics
+НейроМатрикс | NeuroMatrix | nm6403, nm6407
+Комдив | Komdiv | komdiv-64, 1890vm
+Скиф | SKIF | skif-k, skif k
+Ломоносов | Lomonosov | lomonosov-2, lomonosov supercomputer
+КР580ВМ80А | KR580VM80A | kr580, kr580ik80, 580ik80
+К1810ВМ86 | K1810VM86 | k1810, 1810vm86
+К1801ВМ1 | K1801VM1 | k1801, k1801vm2
+М-10 | M-10 | m 10
+
+## i9r7
+text: Name a piece of programmer slang
+note: English or Russian, like kludge
+hint: Count programmer slang words and expressions in Russian and English: kludge, bug, legacy, spaghetti code, rubber duck debugging. One word in different forms and languages (костыль and kludge; мерж and merge) is one answer. Ordinary terms (function, algorithm) and generic words (slang) do not count. Russian and English names count the same.
+strip: slang, word, term, the, a
+reject: programming, algorithm, function, variable, slang, word
+why: programming = the name of an activity, not a slang word
+why: algorithm = an ordinary term, not slang
+why: function = an ordinary term, not slang
+why: variable = an ordinary term, not slang
+why: slang = name a specific word
+why: сленг = name a specific word
+why: word = name a specific word
+golden: a bug that disappears or changes behaviour when you try to study it; the name is a pun on Heisenberg's uncertainty principle
+Костыль | Kludge | kluge, hack, workaround, crutch
+Велосипед | Reinventing the wheel | reinvent the wheel, wheel reinvention
+Легаси | Legacy code | legacy
+Говнокод | Shitcode | bad code, crap code
+Спагетти-код | Spaghetti code | spaghetti
+Фича | Feature | its not a bug its a feature
+Баг | Bug | bugs, glitch
+Деплой | Deploy | deploy to prod, ship it, roll out
+Прод | Prod | production
+Копипаст | Copy paste | copypaste, copy-paste programming
+Джун | Junior | jun, junior developer
+Мидл | Middle | mid, mid-level, middle developer
+Сеньор | Senior | senior developer, sr
+Тимлид | Team lead | tech lead, tl
+Хотфикс | Hotfix | hot fix
+Мёрж | Merge | merging
+Пушить | Push | git push, force push
+Коммитить | Commit | git commit
+Форкнуть | Fork | forking
+Хардкод | Hardcode | hard code, magic number
+Юзер | User | luser, end user
+Ламер | Noob | lamer, newbie, n00b
+Прогер | Coder | programmer
+Кодовая обезьяна | Code monkey | codemonkey
+Фрилансер | Freelancer | 
+Вкатун | Vkatun | vkatyvatsya
+Утёнок | Rubber duck debugging | rubber duck, rubber ducking, rubber duck method
+Yak shaving | Yak shaving | yak shave, yak
+Bikeshedding | Bikeshedding | bike shedding, bikeshed
+Bit rot | Bit rot | bitrot, software rot
+Code smell | Code smell | code smells
+Bus factor | Bus factor | truck factor, lottery factor
+Технический долг | Technical debt | tech debt
+Бойлерплейт | Boilerplate | boilerplate code
+Карго-культ | Cargo cult | cargo cult programming
+Works on my machine | Works on my machine | it works on my machine, wfm
+Foobar | Foobar | foo, bar, fubar, foo bar
+RTFM | RTFM | read the manual, read the f manual
+LGTM | LGTM | looks good to me
+WONTFIX | WONTFIX | wont fix, won't fix
+Cruft | Cruft | cruft code
+Zombie process | Zombie process | zombie, zombies
+Dogfooding | Dogfooding | dog fooding, eat your own dog food
+Scope creep | Scope creep | feature creep
+Vaporware | Vaporware | vapourware
+Bloatware | Bloatware | bloat
+Greenfield | Greenfield | greenfield project
+Brownfield | Brownfield | brownfield project
+Монкипатч | Monkey patch | monkeypatch, monkey patching
+Ninja | Ninja | rockstar, guru, ninja developer
+10x developer | 10x developer | 10x engineer, 10x dev
+Heisenbug | Heisenbug | heisenberg bug
+Bohrbug | Bohrbug | bohr bug
+Mandelbug | Mandelbug | mandel bug
+Schrödinbug | Schrödinbug | schrodinbug, schroedinbug
+Hello World | Hello World | hello, hello world program
+Пуллреквест | Pull request | pr, merge request, mr
+Лаги | Lag | lags, laggy
+Упало | Down | it's down, went down, crashed, is down
+Фиксить | Fix | fix it, patch
+Дебажить | Debug | debugging, debugger
+Тестить | Test | testing, test it
+Рефакторить | Refactor | refactoring
+Хакер | Hacker | hackers, haxor
+Сисадмин | Sysadmin | admin, sys admin
+Васян | Vasyan | vasyan coder

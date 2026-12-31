@@ -1,0 +1,579 @@
+# English layer for content/it/days/day13.json (written by scripts/it/gen_it_day13.py; format: see content/en/day0_en.txt).
+
+## i13r1
+text: Name a word or term used when talking about large language models
+note: Like token or hallucination
+hint: Count terms used to describe how large language models are built, trained, used and fail: token, context window, prompt, fine-tuning, embedding, temperature, RAG, hallucination and so on. Names of methods (LoRA, RLHF) and of parts (transformer, attention) count. Product and company names (ChatGPT, OpenAI) and general words about AI and neural networks do not count. The Russian and English forms (дообучение and fine-tuning) are one answer. Russian and English names count the same.
+strip: term, word, concept, the, a
+reject: neural network, artificial intelligence, ai, bot, algorithm
+why: neural network = a general word for neural networks, not a term specific to large language models
+why: artificial intelligence = a name of the whole field, not a term about large language models
+why: ai = a name of the whole field, not a term about large language models
+why: bot = a general word, not a term about large language models
+why: chatgpt = a product name, not a term
+why: openai = a company name, not a term
+why: algorithm = too general a word
+why: python = a programming language, not a term about large language models
+why: data science = a name of a field, not a term about large language models
+golden: the phrase comes from the 2021 paper "On the Dangers of Stochastic Parrots" by Timnit Gebru, Emily Bender, Angelina McMillan-Major and Margaret Mitchell; the word parrot points to mimicking human speech without understanding
+Токен | Token | tokens
+Галлюцинация | Hallucination | hallucinations
+Промпт | Prompt | prompts
+Контекстное окно | Context window | context, context length
+Трансформер | Transformer | transformers
+Дообучение | Fine-tuning | finetuning, fine tuning
+Эмбеддинг | Embedding | embeddings
+Внимание | Attention | self-attention, self attention
+Температура | Temperature | temperature
+RAG | RAG | retrieval augmented generation
+Параметры | Parameters | parameter count
+Веса | Weights | model weights
+LoRA | LoRA | low rank adaptation
+RLHF | RLHF | reinforcement learning from human feedback
+Инференс | Inference | inference
+Предобучение | Pretraining | pre-training, pre training
+Промпт-инжиниринг | Prompt engineering | prompt engineer
+Цепочка рассуждений | Chain of thought | cot, chain-of-thought
+Zero-shot | Zero-shot | zero shot
+Few-shot | Few-shot | few shot
+Обучение в контексте | In-context learning | in context learning, icl
+Выравнивание | Alignment | alignment
+Джейлбрейк | Jailbreak | jail break
+Токенизатор | Tokenizer | tokenization
+BPE | BPE | byte pair encoding
+Квантизация | Quantization | quantisation
+Дистилляция | Distillation | knowledge distillation
+Mixture of Experts | Mixture of Experts | moe
+Законы масштабирования | Scaling laws | scaling law
+Эмерджентные способности | Emergent abilities | emergence
+Top-p | Top-p | top p, nucleus sampling
+Top-k | Top-k | top k
+Beam search | Beam search | beam
+Softmax | Softmax | 
+Логиты | Logits | logit
+Перплексия | Perplexity | perplexity
+Агент | Agent | ai agent, agentic
+Вызов функций | Function calling | tool use, tool calling
+MCP | MCP | model context protocol
+Системный промпт | System prompt | system message
+Ограничители | Guardrails | guardrails
+Угодничество | Sycophancy | sycophancy
+Стохастический попугай | Stochastic parrot | stochastic parrots
+Грокинг | Grokking | grok
+KV-кэш | KV cache | kv-cache
+Flash Attention | Flash Attention | flashattention
+Позиционное кодирование | Positional encoding | rope, positional embeddings
+GPT | GPT | gpt-4, gpt4
+LLM | LLM | large language model
+Базовая модель | Foundation model | foundation models
+Инструктивная настройка | Instruction tuning | instruction-tuning
+SFT | SFT | supervised fine-tuning
+DPO | DPO | direct preference optimization
+Модель вознаграждения | Reward model | reward
+Конституционный ИИ | Constitutional AI | constitutional ai
+Red teaming | Red teaming | red team
+Бенчмарк | Benchmark | benchmarks
+Open weights | Open weights | openweights
+Рассуждающая модель | Reasoning model | reasoning
+Test-time compute | Test-time compute | inference-time compute
+Длинный контекст | Long context | long-context
+Needle in a haystack | Needle in a haystack | 
+Спекулятивное декодирование | Speculative decoding | speculative decoding
+Векторная база данных | Vector database | vector db
+Чанкинг | Chunking | chunk, chunks
+Промпт-инъекция | Prompt injection | prompt injection
+Коллапс модели | Model collapse | model collapse
+Катастрофическое забывание | Catastrophic forgetting | catastrophic forgetting
+Переобучение | Overfitting | over fitting
+Функция потерь | Loss | loss function
+Эпоха | Epoch | epoch
+Размер батча | Batch size | batch
+Скорость обучения | Learning rate | lr
+Градиент | Gradient | gradients
+Мультимодальность | Multimodal | multimodality
+Жадное декодирование | Greedy decoding | greedy
+Атака на промпт | Prompt leaking | prompt leak
+Мир-модель | World model | world models
+Chinchilla | Chinchilla | chinchilla scaling
+
+## i13r2
+text: Name an AI system made by DeepMind
+note: Like AlphaGo
+hint: Count AI systems, models and agents made by DeepMind (including Google DeepMind): AlphaGo, AlphaFold, AlphaZero, Gemini, WaveNet, DQN and others. Versions of one system (AlphaFold 2 and 3, AlphaGo Zero and AlphaGo) are one answer, while AlphaGo and AlphaZero differ. Systems of other companies (ChatGPT, Watson, BERT), libraries and general words do not count. Russian and English names count the same.
+strip: system, model, ai, deepmind, the, a
+reject: дип блю, ватсон
+why: chatgpt = a product of OpenAI, not of DeepMind
+why: gpt = models of OpenAI, not of DeepMind
+why: дип блю = an IBM chess computer, not DeepMind
+why: ватсон = an IBM system, not DeepMind
+why: bard = a Google chatbot, not a DeepMind system
+why: llama = a Meta model, not a DeepMind one
+why: claude = an Anthropic model, not a DeepMind one
+why: bert = a Google AI model, not a DeepMind one
+why: palm = a Google Research model, not a DeepMind one
+why: tensorflow = a library, not an AI system
+golden: this system found a way to multiply two 4 by 4 matrices over a two-element field with 47 multiplications, where recursive Strassen needs 49; the paper appeared in Nature in October 2022
+AlphaGo | AlphaGo | alpha go, alphago zero, alphago master
+AlphaFold | AlphaFold | alpha fold, alphafold 2, alphafold 3
+AlphaZero | AlphaZero | alpha zero
+Gemini | Gemini | google gemini, gemini ultra, gemini pro
+AlphaStar | AlphaStar | alpha star
+AlphaCode | AlphaCode | alpha code, alphacode 2
+MuZero | MuZero | mu zero
+AlphaGeometry | AlphaGeometry | alpha geometry
+AlphaProof | AlphaProof | alpha proof
+AlphaEvolve | AlphaEvolve | alpha evolve
+Gato | Gato | 
+Chinchilla | Chinchilla | 
+Gopher | Gopher | 
+WaveNet | WaveNet | wave net
+DQN | DQN | deep q network, deep q-network
+Flamingo | Flamingo | 
+Perceiver | Perceiver | 
+Genie | Genie | 
+Veo | Veo | 
+Gemma | Gemma | 
+GraphCast | GraphCast | graph cast
+GNoME | GNoME | gnome
+AlphaDev | AlphaDev | alpha dev
+AlphaMissense | AlphaMissense | alpha missense
+AlphaTensor | AlphaTensor | alpha tensor
+AlphaProteo | AlphaProteo | alpha proteo
+AlphaChip | AlphaChip | alpha chip
+AlphaQubit | AlphaQubit | alpha qubit
+Agent57 | Agent57 | agent 57
+Differentiable Neural Computer | Differentiable Neural Computer | dnc
+Neural Turing Machine | Neural Turing Machine | ntm
+SIMA | SIMA | sima agent
+RT-2 | RT-2 | rt2, robotic transformer 2
+Sparrow | Sparrow | 
+SynthID | SynthID | synth id
+Ithaca | Ithaca | 
+DeepNash | DeepNash | deep nash
+Lyria | Lyria | 
+FunSearch | FunSearch | fun search
+TacticAI | TacticAI | tactic ai
+GenCast | GenCast | gen cast
+IMPALA | IMPALA | 
+Rainbow | Rainbow | 
+PonderNet | PonderNet | ponder net
+Project Astra | Project Astra | astra
+Gemini Robotics | Gemini Robotics | gemini robotics
+RETRO | RETRO | 
+DeepMind Health Streams | Streams | streams app
+Ape-X | Ape-X | ape x
+R2D2 | R2D2 | r2d2
+
+## i13r3
+text: Name a term from probability theory
+note: Like expected value; not a distribution name
+hint: Count concepts, theorems, inequalities, paradoxes and quantities of probability theory and its close neighbour mathematical statistics (expected value, variance, law of large numbers, Bayes' theorem, martingale, p-value). Distribution names (normal, Poisson, binomial) do not count; general names of fields (statistics, combinatorics) and terms of other branches of mathematics do not either. The Russian and English forms are one answer. Russian and English names count the same.
+strip: term, concept, the, a
+reject: normal distribution, poisson distribution, binomial distribution, gaussian, uniform distribution, statistics, mathematical statistics, integral, derivative, combinatorics
+why: normal distribution = a distribution name, which the prompt excludes
+why: poisson distribution = a distribution name, which the prompt excludes
+why: binomial distribution = a distribution name, which the prompt excludes
+why: gaussian = a distribution name, which the prompt excludes
+why: uniform distribution = a distribution name, which the prompt excludes
+why: statistics = the name of a field, not a term of probability theory
+why: mathematical statistics = the name of a field, not a term of probability theory
+why: integral = a calculus term, not probability theory
+why: derivative = a calculus term, not probability theory
+why: combinatorics = the name of a field, not a term of probability theory
+golden: the word originally meant a family of betting strategies popular in 18th-century France; Paul Levy introduced the idea in 1934 without naming it, and Jean Ville gave it the name in 1939
+Математическое ожидание | Expected value | expectation, mean, expected
+Дисперсия | Variance | var
+Условная вероятность | Conditional probability | conditional probability
+Теорема Байеса | Bayes' theorem | bayes theorem, bayes rule, bayes
+Вероятность | Probability | chance
+Независимость | Independence | independent events
+Закон больших чисел | Law of large numbers | lln
+Центральная предельная теорема | Central limit theorem | clt
+Случайная величина | Random variable | rv
+Стандартное отклонение | Standard deviation | std, sigma
+Событие | Event | random event
+Ковариация | Covariance | covariance
+Корреляция | Correlation | correlation
+Функция распределения | Cumulative distribution function | cdf, distribution function
+Плотность вероятности | Probability density function | pdf, density
+Марковская цепь | Markov chain | markov process
+Квантиль | Quantile | percentile
+Пространство элементарных исходов | Sample space | outcome space
+Сигма-алгебра | Sigma-algebra | sigma algebra
+Формула полной вероятности | Law of total probability | total probability
+Неравенство Чебышёва | Chebyshev's inequality | chebyshev inequality, chebyshev
+Неравенство Маркова | Markov's inequality | markov inequality
+Неравенство Йенсена | Jensen's inequality | jensen inequality, jensen
+Мартингал | Martingale | martingale
+Энтропия | Entropy | entropy
+Момент | Moment | moments
+Асимметрия | Skewness | skewness
+Эксцесс | Kurtosis | kurtosis
+Характеристическая функция | Characteristic function | characteristic function
+Производящая функция | Generating function | probability generating function, moment generating function, mgf
+Схема Бернулли | Bernoulli trials | bernoulli process, bernoulli scheme
+Урновая схема | Urn model | urn problem
+Парадокс дней рождения | Birthday paradox | birthday problem
+Парадокс Монти Холла | Monty Hall problem | monty hall
+Задача о разорении игрока | Gambler's ruin | gamblers ruin
+Лемма Бореля-Кантелли | Borel-Cantelli lemma | borel cantelli lemma, borel cantelli
+Закон нуля и единицы Колмогорова | Kolmogorov's zero-one law | kolmogorov zero one law, zero-one law
+Сходимость по вероятности | Convergence in probability | convergence in probability
+Сходимость почти наверное | Almost sure convergence | almost surely
+Слабая сходимость | Convergence in distribution | weak convergence
+Эргодичность | Ergodicity | ergodic
+Стационарное распределение | Stationary distribution | invariant distribution
+Правдоподобие | Likelihood | likelihood function
+Априорная вероятность | Prior probability | prior, prior distribution
+Апостериорная вероятность | Posterior probability | posterior, posterior distribution
+Совместное распределение | Joint distribution | joint probability
+Маргинальное распределение | Marginal distribution | marginal probability
+Несовместные события | Mutually exclusive events | disjoint events
+Полная группа событий | Exhaustive events | partition
+Вероятностная мера | Probability measure | probability measure
+Аксиомы Колмогорова | Kolmogorov axioms | kolmogorov axioms
+Теорема Муавра-Лапласа | De Moivre-Laplace theorem | de moivre laplace theorem
+Неравенство Хёфдинга | Hoeffding's inequality | hoeffding inequality
+Закон повторного логарифма | Law of the iterated logarithm | lil
+Броуновское движение | Brownian motion | wiener process
+Случайное блуждание | Random walk | random walk
+Процесс Пуассона | Poisson process | poisson process
+Мода | Mode | mode
+Медиана | Median | median
+Размах | Range | range
+Доверительный интервал | Confidence interval | confidence interval
+Гипотеза | Null hypothesis | hypothesis
+P-значение | P-value | p value
+Выборочное среднее | Sample mean | sample mean
+Равновозможные исходы | Equally likely outcomes | classical probability
+Геометрическая вероятность | Geometric probability | geometric probability
+Формула включений-исключений | Inclusion-exclusion principle | inclusion exclusion
+Информация по Шеннону | Self-information | shannon information
+Взаимная информация | Mutual information | mutual information
+Расхождение Кульбака-Лейблера | Kullback-Leibler divergence | kl divergence, kullback leibler
+Санкт-Петербургский парадокс | St. Petersburg paradox | petersburg paradox
+Парадокс Бертрана | Bertrand paradox | bertrand's paradox
+
+## i13r4
+text: Name a network protocol
+note: Any layer, like HTTP or TCP
+hint: Count network protocols of any layer: application (HTTP, DNS, SMTP), transport (TCP, UDP, QUIC), network (IP, ICMP, BGP), link (Ethernet, ARP), as well as device protocols (MQTT, Zigbee) and VPN ones (WireGuard, IPsec). Versions of one protocol (HTTP/1.1, HTTP/2, HTTP/3; IPv4, IPv6) are one answer, while HTTP and HTTPS differ. Models (OSI), formats (JSON), styles (REST), technologies (Wi-Fi, Bluetooth) and the bare word protocol do not count. Russian and English names count the same.
+strip: protocol, network protocol, the, a
+reject: кабель, wi-fi, блютуз, protocol
+why: кабель = a cable, not a protocol
+why: wi-fi = a technology name, not a protocol
+why: блютуз = a technology, not a network protocol
+why: rest = an architectural style, not a protocol
+why: graphql = a query language, not a network protocol
+why: json = a data format, not a protocol
+why: api = a general concept, not a protocol
+why: osi = a model, not a protocol
+why: vpn = a way of connecting, not a specific protocol
+why: protocol = name a specific protocol
+golden: a joke standard, RFC 1149 of 1 April 1990, about carrying packets by pigeon; in 2001 the Linux user group in Bergen, Norway tested it with nine pigeons, four replies came back, 55 percent packet loss
+HTTP | HTTP | http/1.1, http/2, http2, http/3, http3
+TCP | TCP | tcp/ip, tcp ip
+IP | IP | ipv4, ipv6, internet protocol
+HTTPS | HTTPS | 
+UDP | UDP | 
+DNS | DNS | domain name system
+FTP | FTP | 
+SSH | SSH | secure shell
+SMTP | SMTP | 
+TLS | TLS | ssl, ssl/tls
+DHCP | DHCP | 
+ICMP | ICMP | 
+ARP | ARP | 
+POP3 | POP3 | pop
+IMAP | IMAP | 
+WebSocket | WebSocket | websockets, ws, web socket
+MQTT | MQTT | 
+BGP | BGP | 
+OSPF | OSPF | 
+RIP | RIP | routing information protocol
+SNMP | SNMP | 
+NTP | NTP | 
+Telnet | Telnet | 
+TFTP | TFTP | 
+SFTP | SFTP | 
+LDAP | LDAP | 
+Kerberos | Kerberos | 
+QUIC | QUIC | 
+gRPC | gRPC | grpc
+AMQP | AMQP | 
+CoAP | CoAP | 
+RTP | RTP | 
+RTSP | RTSP | 
+SIP | SIP | 
+BitTorrent | BitTorrent | torrent
+WireGuard | WireGuard | 
+OpenVPN | OpenVPN | open vpn
+IPsec | IPsec | ip sec
+L2TP | L2TP | 
+PPTP | PPTP | 
+PPP | PPP | point to point protocol
+Ethernet | Ethernet | 
+Modbus | Modbus | 
+NFS | NFS | 
+SMB | SMB | samba, cifs
+RDP | RDP | remote desktop protocol
+VNC | VNC | 
+XMPP | XMPP | jabber
+IRC | IRC | internet relay chat
+Gopher | Gopher | 
+NNTP | NNTP | usenet
+UUCP | UUCP | 
+X.25 | X.25 | x25
+Frame Relay | Frame Relay | 
+ATM | ATM | asynchronous transfer mode
+MPLS | MPLS | 
+STP | STP | spanning tree, spanning tree protocol
+LACP | LACP | 
+HSRP | HSRP | 
+VRRP | VRRP | 
+IGMP | IGMP | 
+SCTP | SCTP | 
+DCCP | DCCP | 
+RADIUS | RADIUS | 
+TACACS+ | TACACS+ | tacacs
+SOAP | SOAP | 
+WebRTC | WebRTC | web rtc
+Matrix | Matrix protocol | matrix
+Signal Protocol | Signal Protocol | signal
+Zigbee | Zigbee | 
+LoRaWAN | LoRaWAN | lora
+Z-Wave | Z-Wave | z wave
+BACnet | BACnet | 
+OPC UA | OPC UA | opc ua
+NetBIOS | NetBIOS | 
+AppleTalk | AppleTalk | 
+IPX/SPX | IPX/SPX | ipx, ipx spx
+DECnet | DECnet | 
+IP over Avian Carriers | IP over Avian Carriers | ipoac, rfc 1149, avian carriers
+Gemini | Gemini protocol | gemini
+
+## i13r5
+text: Name an email service or email app
+note: Like Gmail or Outlook; any era
+hint: Count email services and mail programs of any era: webmail (Gmail, Yandex Mail, Mail.ru, Yahoo), clients (Outlook, Thunderbird, The Bat!, Apple Mail, Mutt), mail servers and platforms (Exchange, Zimbra, Lotus Notes). Versions of one product (Outlook and Outlook Express are one answer). Messengers, newsletter services, SMS and paper mail do not count. Russian and English names count the same.
+strip: email service, email app, email client, mail, service, app, the, a
+reject: telegram, russian post, mail
+why: telegram = a messenger, not an email service
+why: whatsapp = a messenger, not an email service
+why: slack = a workplace messenger, not an email service
+why: mailchimp = a newsletter service, not a mailbox
+why: sendgrid = a sending API, not a mailbox
+why: sms = not email
+why: russian post = paper mail, not email
+why: mail = name a specific service
+golden: Steve Dorner wrote it in 1988 at the University of Illinois and named it after the author Eudora Welty, after her short story "Why I Live at the P.O."; he turned the story's title into the slogan "Bringing the P.O. to Where You Live"
+Gmail | Gmail | google mail, gmail com
+Outlook | Outlook | outlook com, microsoft outlook, ms outlook
+Яндекс Почта | Yandex Mail | yandex.mail, yandex mail
+Mail.ru | Mail.ru | mail ru, mailru
+Yahoo Mail | Yahoo Mail | yahoo
+Thunderbird | Thunderbird | mozilla thunderbird
+Hotmail | Hotmail | hotmail com
+ProtonMail | Proton Mail | protonmail, proton
+iCloud Mail | iCloud Mail | icloud
+Apple Mail | Apple Mail | mail.app, mail app
+Rambler | Rambler | rambler mail
+Microsoft Exchange | Microsoft Exchange | exchange, exchange server
+Lotus Notes | Lotus Notes | lotus, ibm notes
+The Bat! | The Bat! | the bat, bat
+Eudora | Eudora | 
+Pegasus Mail | Pegasus Mail | pegasus
+Mutt | Mutt | 
+Pine | Pine | 
+Alpine | Alpine | 
+Elm | Elm | 
+Evolution | Evolution | gnome evolution
+KMail | KMail | kde mail
+Mailspring | Mailspring | 
+Spark | Spark | spark mail
+Superhuman | Superhuman | 
+HEY | HEY | hey com, hey email
+Fastmail | Fastmail | fast mail
+Tuta | Tuta | tutanota
+Mailbox | Mailbox | 
+Sparrow | Sparrow | 
+Airmail | Airmail | 
+Postbox | Postbox | 
+Opera Mail | Opera Mail | m2, opera m2
+Windows Live Mail | Windows Live Mail | live mail, windows mail
+Mailfence | Mailfence | 
+GMX | GMX | gmx mail, gmx de
+Zoho Mail | Zoho Mail | zoho
+AOL Mail | AOL Mail | aol
+Mail.com | Mail.com | mail com
+Inbox by Gmail | Inbox by Gmail | inbox
+Runbox | Runbox | 
+Posteo | Posteo | 
+Mailbird | Mailbird | 
+eM Client | eM Client | em client
+Claws Mail | Claws Mail | claws
+Sylpheed | Sylpheed | 
+Geary | Geary | 
+Mulberry | Mulberry | 
+Netscape Mail | Netscape Mail | netscape
+Hushmail | Hushmail | 
+Ukr.net | Ukr.net | ukr net
+SquirrelMail | SquirrelMail | squirrel mail
+Roundcube | Roundcube | round cube
+Horde | Horde | horde webmail
+K-9 Mail | K-9 Mail | k9 mail, k9
+FairEmail | FairEmail | fair email
+BlueMail | BlueMail | blue mail
+Newton Mail | Newton Mail | newton, cloudmagic
+Edison Mail | Edison Mail | edison
+Shortwave | Shortwave | 
+Missive | Missive | 
+Zimbra | Zimbra | 
+Seznam | Seznam | seznam email
+
+## i13r6
+text: Name an encryption or hashing algorithm
+note: Like AES or MD5
+hint: Count encryption algorithms (AES, RSA, ChaCha20), classical ciphers (Caesar, Vigenere, Enigma), hash functions (MD5, SHA-256, Streebog) and password hashing functions (bcrypt, Argon2). Versions of one family (SHA-2: SHA-256, SHA-512) are one answer, while SHA-1, SHA-2 and SHA-3 differ. Encodings (Base64), checksums (CRC32), protocols (SSL, HTTPS), formats (JWT) and compression do not count. Russian and English names count the same.
+strip: algorithm, cipher, hash, the, a
+reject: crc, блокчейн, encryption, hash
+why: base64 = an encoding, not encryption or hashing
+why: crc = a checksum, not a cryptographic algorithm
+why: jwt = a token format, not an encryption algorithm
+why: ssl = a protocol, not an algorithm
+why: https = a protocol, not an algorithm
+why: vpn = a way of connecting, not an algorithm
+why: pgp = a program and standard, not a single algorithm
+why: gzip = compression, not encryption
+why: zip = compression, not encryption
+why: блокчейн = a technology, not an encryption algorithm
+why: encryption = name a specific algorithm
+why: hash = name a specific algorithm
+golden: David Wheeler and Roger Needham designed it, it was presented in Leuven in 1994 and is famous for its simple description and implementation, but every key has three equivalent keys, so the real key size is 126 bits instead of 128
+AES | AES | rijndael, advanced encryption standard, aes-256, aes 256
+MD5 | MD5 | md 5
+SHA-256 | SHA-256 | sha256, sha 256, sha2, sha-2, sha-512
+RSA | RSA | rsa-2048, rsa 2048
+SHA-1 | SHA-1 | sha1, sha 1
+DES | DES | data encryption standard
+Triple DES | Triple DES | 3des, tdes
+bcrypt | bcrypt | 
+Blowfish | Blowfish | 
+Twofish | Twofish | 
+ChaCha20 | ChaCha20 | chacha, chacha20-poly1305
+Argon2 | Argon2 | argon
+scrypt | scrypt | 
+PBKDF2 | PBKDF2 | pbkdf
+SHA-3 | SHA-3 | sha3, keccak
+Шифр Цезаря | Caesar cipher | caesar, caesar shift
+ROT13 | ROT13 | rot 13
+Шифр Виженера | Vigenère cipher | vigenere cipher, vigenere
+Энигма | Enigma | enigma machine
+Одноразовый блокнот | One-time pad | otp, one time pad
+Шифр Атбаш | Atbash | atbash
+Шифр Плейфера | Playfair cipher | playfair
+Кузнечик | Kuznyechik | kuznechik, grasshopper
+Магма | Magma | gost 28147-89
+Стрибог | Streebog | stribog
+RC4 | RC4 | arcfour, arc4
+RC5 | RC5 | 
+RC6 | RC6 | 
+IDEA | IDEA | international data encryption algorithm
+CAST-5 | CAST-5 | cast5, cast-128
+Serpent | Serpent | 
+Camellia | Camellia | 
+SEED | SEED | 
+ARIA | ARIA | 
+Salsa20 | Salsa20 | salsa
+BLAKE2 | BLAKE2 | blake, blake3
+RIPEMD-160 | RIPEMD-160 | ripemd, ripemd160
+Whirlpool | Whirlpool | 
+Tiger | Tiger | tiger hash
+MD4 | MD4 | md 4
+MD2 | MD2 | md 2
+Tiny Encryption Algorithm | Tiny Encryption Algorithm | tea, xtea, xxtea
+Skipjack | Skipjack | 
+Lucifer | Lucifer | 
+FEAL | FEAL | feal-4, feal-8
+ElGamal | ElGamal | el gamal
+Rabin | Rabin | rabin cryptosystem
+Paillier | Paillier | paillier cryptosystem
+NTRU | NTRU | 
+Kyber | Kyber | ml-kem, mlkem
+McEliece | McEliece | mceliece cryptosystem
+
+## i13r7
+text: Name a term from Agile or Scrum
+note: Like sprint or stand-up
+hint: Count terms, roles, events, artifacts and practices of Agile, Scrum, Kanban and related approaches: sprint, stand-up, backlog, retrospective, user story, Scrum Master, Product Owner, story points, planning poker, SAFe. The Russian and English forms are one answer (стендап and stand-up). Tool names (Jira), general words (meeting), opposite approaches (waterfall) and the word Agile itself do not count. Russian and English names count the same.
+strip: term, concept, agile, scrum, the, a
+reject: водопад, waterfall model, аджайл, meeting
+why: водопад = the waterfall model, the opposite of Agile
+why: waterfall model = the opposite of Agile
+why: jira = a tool, not an Agile term
+why: trello = a tool, not an Agile term
+why: аджайл = the name of the methodology itself, not a term from it
+why: devops = a separate practice, not an Agile or Scrum term
+why: ci/cd = an engineering practice, not an Agile or Scrum term
+why: meeting = too general a word
+why: митинг = too general a word
+golden: James Grenning first defined and named this card-based estimation method in 2002, and Mike Cohn later popularised it; a typical deck uses Fibonacci numbers: 0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89
+Спринт | Sprint | sprints, iteration
+Стендап | Stand-up | standup, daily, daily scrum, daily standup
+Бэклог | Backlog | product backlog
+Скрам | Scrum | scrum
+Ретроспектива | Retrospective | retro, sprint retrospective
+Пользовательская история | User story | user stories
+Story points | Story points | story point
+Scrum Master | Scrum Master | scrum-master
+Product Owner | Product Owner | po
+Kanban | Kanban | kanban board
+Планирование спринта | Sprint planning | planning
+Демо | Sprint review | review, sprint demo, demo
+Burndown chart | Burndown chart | burndown
+Velocity | Velocity | team velocity
+Эпик | Epic | epics
+Definition of Done | Definition of Done | dod
+MVP | MVP | minimum viable product
+WIP-лимит | WIP limit | wip
+Груминг | Backlog refinement | grooming, refinement, backlog grooming
+Инкремент | Increment | increment
+Таймбокс | Timebox | time box, time-box
+Технический долг | Technical debt | tech debt
+Экстремальное программирование | Extreme programming | xp
+Парное программирование | Pair programming | pairing
+TDD | TDD | test driven development
+Spike | Spike | 
+Критерии приёмки | Acceptance criteria | ac
+Агильный манифест | Agile manifesto | manifesto
+Lean | Lean | lean software development
+SAFe | SAFe | scaled agile framework
+LeSS | LeSS | large scale scrum
+Nexus | Nexus | 
+Crystal | Crystal | 
+DSDM | DSDM | 
+FDD | FDD | feature driven development
+Scrumban | Scrumban | 
+Cycle time | Cycle time | 
+Lead time | Lead time | 
+Cumulative flow diagram | Cumulative flow diagram | cfd
+Swarming | Swarming | 
+Mob programming | Mob programming | mobbing
+Препятствие | Impediment | blocker
+Цель спринта | Sprint goal | sprint goal
+Нулевой спринт | Sprint zero | sprint 0
+Release train | Release train | agile release train
+PI Planning | PI Planning | program increment planning
+T-shirt sizing | T-shirt sizing | tshirt sizing
+Последовательность Фибоначчи | Fibonacci sequence | fibonacci
+MoSCoW | MoSCoW | moscow method
+INVEST | INVEST | 
+Scrum of Scrums | Scrum of Scrums | 
+Информационный радиатор | Information radiator | information radiator
+Planning poker | Planning poker | scrum poker
+Definition of Ready | Definition of Ready | dor
+Непрерывная интеграция | Continuous integration | ci
+Кросс-функциональная команда | Cross-functional team | cross functional team
+Самоорганизующаяся команда | Self-organizing team | self organizing team
+Дорожная карта | Roadmap | product roadmap
+Персона | Persona | user persona
