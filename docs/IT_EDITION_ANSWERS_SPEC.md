@@ -60,3 +60,8 @@ id, text, note, strip, answers, reject, golden, judgeHint, rejectWhy (+ `en` aft
 
 ## Report back (short)
 Per day: prompt id, answers count, leader + share, golden + step, verify result. Anything you could not verify.
+
+## Lessons from days 7-13 (2026-12-31)
+- Never put "a" (or any word that is itself a list answer) into `strip`: day 9 had "a" in strip, which made the HTML tag `a` unreachable.
+- One-letter list answers (C, R, U, a, p) work since imangulov-games bdd60c2: the exact list match runs before the length check. Still give each one a longer alias (e.g. "язык C", "си").
+- Base each day on an existing generator (`scripts/it/gen_it_day10.py` is a clean model); keep your own helper files under `scripts/it/`, no scratch files anywhere else.
