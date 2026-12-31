@@ -1,0 +1,679 @@
+# English layer for content/it/days/day5.json (written by scripts/it/gen_it_day5.py; format: see content/en/day0_en.txt).
+
+## i5r1
+text: Name an operating system
+note: For any device, any era
+hint: Count operating systems of any era and any device: desktop, mobile, server, embedded, teaching and hobby ones. Individual Linux distributions (Ubuntu, Arch) each count as a separate system, and the Linux family itself counts too; versions of one system (Windows 10, Windows 11) are one answer. Shells (bash), BIOS and UEFI, browsers, virtual machines, containers and companies do not count. Russian and English names count the same.
+strip: operating system, the, a
+reject: os, operating system
+why: bios = firmware on the board, not an operating system
+why: uefi = firmware on the board, not an operating system
+why: chrome = a browser, not an operating system
+why: microsoft = a company, not an operating system
+why: apple = a company, not an operating system
+why: google = a company, not an operating system
+why: bash = a command shell, not an operating system
+why: docker = a container platform, not an operating system
+why: os = name a specific system
+why: operating system = name a specific system
+golden: one man, Terry Davis, wrote it alone and said God dictated its requirements: 640 by 480 resolution, 16 colours and a single voice of audio; it has no kernel-user separation, everything runs in ring 0
+Windows |  | win, win10, win11, win7, win xp
+Linux |  | gnu linux
+macOS | macOS | mac os, mac os x, os x, osx, mac
+Android | Android | 
+iOS | iOS | iphone os
+Ubuntu | Ubuntu | 
+Debian | Debian | 
+Unix | Unix | 
+MS-DOS | MS-DOS | dos, ms dos, msdos
+Arch Linux | Arch Linux | arch
+Fedora | Fedora | 
+Chrome OS | Chrome OS | chromeos, chromium os
+Red Hat Enterprise Linux | Red Hat Enterprise Linux | rhel, red hat, redhat
+CentOS | CentOS | 
+Kali Linux | Kali Linux | kali
+FreeBSD | FreeBSD | free bsd
+Linux Mint | Linux Mint | mint
+Solaris | Solaris | oracle solaris, sun solaris
+OpenBSD | OpenBSD | open bsd
+Windows Phone | Windows Phone | windows mobile
+HarmonyOS | HarmonyOS | harmony os, openharmony
+Symbian | Symbian | symbian os
+Gentoo | Gentoo | gentoo linux
+Alpine Linux | Alpine Linux | alpine
+OS/2 | OS/2 | os 2
+BSD | BSD | 
+Astra Linux | Astra Linux | astra
+Windows Server | Windows Server | windows server 2019, windows server 2022
+Tizen | Tizen | 
+Fuchsia | Fuchsia | google fuchsia
+openSUSE | openSUSE | suse, suse linux, opensuse leap, tumbleweed
+Manjaro | Manjaro | 
+NixOS | NixOS | nix os
+Palm OS | Palm OS | palmos
+AmigaOS | AmigaOS | amiga, amiga os
+QNX | QNX | 
+FreeRTOS | FreeRTOS | free rtos
+CP/M | CP/M | cpm, cp m
+Raspberry Pi OS | Raspberry Pi OS | raspbian, raspberry os
+iPadOS | iPadOS | ipad os
+ReactOS | ReactOS | 
+watchOS | watchOS | watch os
+tvOS | tvOS | tv os
+BlackBerry OS | BlackBerry OS | blackberry, blackberry 10
+AIX | AIX | ibm aix
+Minix | Minix | minix 3
+Slackware | Slackware | 
+NetBSD | NetBSD | net bsd
+TempleOS | TempleOS | templeos
+Plan 9 | Plan 9 | plan 9 from bell labs
+Multics | Multics | 
+BeOS | BeOS | 
+Classic Mac OS | Classic Mac OS | mac os 9, mac os classic, system 7
+KaiOS | KaiOS | 
+Sailfish OS | Sailfish OS | sailfish
+webOS | webOS | web os, lg webos
+Windows NT | Windows NT | 
+VxWorks | VxWorks | vx works
+HP-UX | HP-UX | hpux, hp ux
+Pop!_OS | Pop!_OS | pop os
+Haiku | Haiku | 
+Windows CE | Windows CE | windows embedded
+Aurora OS | Aurora OS | aurora
+ALT Linux | ALT Linux | alt
+Rocky Linux | Rocky Linux | rocky
+Darwin | Darwin | 
+Wear OS | Wear OS | wearos, android wear
+Zephyr | Zephyr | zephyr rtos
+elementary OS | elementary OS | elementary
+AlmaLinux | AlmaLinux | alma linux
+KolibriOS | KolibriOS | kolibri
+Tails | Tails | tails os
+Qubes OS | Qubes OS | qubes
+OpenWrt | OpenWrt | open wrt
+SerenityOS | SerenityOS | serenity
+visionOS | visionOS | vision os
+ROSA Linux | ROSA Linux | rosa
+Void Linux | Void Linux | void
+Redox OS | Redox OS | redox
+Ubuntu Touch | Ubuntu Touch | 
+Deepin | Deepin | 
+Zorin OS | Zorin OS | zorin
+MenuetOS | MenuetOS | menuet os
+Inferno | Inferno | inferno os
+Oberon | Oberon | oberon os
+RTEMS | RTEMS | 
+Contiki | Contiki | contiki os
+Lisa OS | Lisa OS | apple lisa os
+
+## i5r2
+text: Name a dataset or benchmark used in machine learning
+note: A named one, like MNIST
+hint: Count named datasets and benchmarks for machine learning in any field (images, text, audio, tabular data, code, recommendation). Versions of one set (ImageNet-1k, ImageNet-21k) are one answer, while CIFAR-10 and CIFAR-100, GLUE and SuperGLUE count as different. Models, platforms (Kaggle, Hugging Face), frameworks and file formats do not count, nor does the bare word dataset. Russian and English names count the same.
+strip: dataset, benchmark, data set, the, a
+reject: dataset
+why: bert = a model, not a dataset
+why: gpt = a model, not a dataset
+why: chatgpt = a product, not a dataset
+why: resnet = a model, not a dataset
+why: kaggle = a platform, not a dataset
+why: hugging face = a platform, not a dataset
+why: tensorflow = a framework, not a dataset
+why: pytorch = a framework, not a dataset
+why: sklearn = a library, not a dataset
+why: csv = a file format, not a dataset
+why: dataset = name a dataset by its name
+golden: it was released as a drop-in replacement for MNIST: the same image size, format and train/test split, but instead of digits it holds 60,000 training photos of clothing from the Zalando catalogue in 10 classes
+MNIST | MNIST | mnist digits
+ImageNet | ImageNet | image net, imagenet 1k, ilsvrc
+Титаник | Titanic | titanic, kaggle titanic
+Ирисы Фишера | Iris dataset | iris, fisher iris, fisher's iris
+CIFAR-10 | CIFAR-10 | cifar, cifar10, cifar 10
+COCO | COCO | microsoft coco, ms coco, common objects in context
+MMLU | MMLU | massive multitask language understanding
+Boston Housing | Boston Housing | boston, boston house prices, boston dataset
+GLUE | GLUE | 
+SQuAD | SQuAD | squad 2.0, squad2, stanford question answering dataset
+HumanEval | HumanEval | human eval
+GSM8K | GSM8K | gsm 8k
+CIFAR-100 | CIFAR-100 | cifar100, cifar 100
+Common Crawl | Common Crawl | commoncrawl
+IMDb Reviews | IMDb Reviews | imdb, aclimdb, large movie review dataset
+HellaSwag | HellaSwag | hella swag
+The Pile | The Pile | pile
+LAION-5B | LAION-5B | laion, laion 5b, laion 400m
+SuperGLUE | SuperGLUE | super glue
+ARC-AGI | ARC-AGI | arc agi, arc prize
+Chatbot Arena | Chatbot Arena | lmsys arena, lmarena
+MovieLens | MovieLens | movie lens
+LibriSpeech | LibriSpeech | libri speech
+Pascal VOC | Pascal VOC | voc, pascal
+Open Images | Open Images | open images dataset
+CelebA | CelebA | celeb a, celeba hq, celebfaces
+20 Newsgroups | 20 Newsgroups | 20newsgroups, 20 news groups
+TruthfulQA | TruthfulQA | truthful qa
+SWE-bench | SWE-bench | swe bench
+Humanity's Last Exam | Humanity's Last Exam | hle
+MATH | MATH | math dataset, math benchmark
+Cora | Cora | cora dataset
+WikiText-103 | WikiText | wikitext, wikitext 103
+Penn Treebank | Penn Treebank | ptb
+Fashion-MNIST | Fashion-MNIST | fashion mnist
+BIG-bench | BIG-bench | bigbench, big bench
+MT-Bench | MT-Bench | mt bench
+GPQA | GPQA | gpqa diamond
+FFHQ | FFHQ | flickr faces hq
+LFW | LFW | labeled faces in the wild
+KITTI | KITTI | 
+Cityscapes | Cityscapes | city scapes
+SVHN | SVHN | street view house numbers
+Adult Census Income | Adult Census Income | adult, adult dataset, census income
+Wine Quality | Wine Quality | wine dataset, wine
+Breast Cancer Wisconsin | Breast Cancer Wisconsin | wisconsin breast cancer, wdbc
+California Housing | California Housing | california houses
+MS MARCO | MS MARCO | msmarco
+MTEB | MTEB | massive text embedding benchmark
+Common Voice | Common Voice | mozilla common voice
+Netflix Prize | Netflix Prize | netflix prize dataset
+Pima Indians Diabetes | Pima Indians Diabetes | pima, pima indians
+CoNLL-2003 | CoNLL-2003 | conll, conll 2003
+SNLI | SNLI | stanford natural language inference
+WMT | WMT | wmt14, wmt 14
+C4 | C4 | colossal clean crawled corpus
+BookCorpus | BookCorpus | book corpus
+Natural Questions | Natural Questions | nq
+Winograd Schema Challenge | Winograd Schema Challenge | winograd, wsc
+WinoGrande | WinoGrande | wino grande
+MultiNLI | MultiNLI | mnli
+Visual Genome | Visual Genome | 
+Kinetics | Kinetics | kinetics 400, kinetics 700
+ShapeNet | ShapeNet | shape net
+CNN/DailyMail | CNN/DailyMail | cnn dailymail
+Reuters-21578 | Reuters-21578 | reuters, reuters21578
+OpenWebText | OpenWebText | open web text
+RedPajama | RedPajama | red pajama
+FineWeb | FineWeb | fine web
+TriviaQA | TriviaQA | trivia qa
+HotpotQA | HotpotQA | hotpot qa
+HELM | HELM | helm benchmark
+Yelp Reviews | Yelp Reviews | yelp, yelp dataset
+Amazon Reviews | Amazon Reviews | amazon reviews dataset
+Sentiment140 | Sentiment140 | sentiment 140
+MBPP | MBPP | mostly basic python problems
+Caltech-101 | Caltech-101 | caltech 101, caltech101
+Omniglot | Omniglot | 
+UCF101 | UCF101 | ucf 101
+Waymo Open Dataset | Waymo Open Dataset | waymo open, waymo dataset
+nuScenes | nuScenes | nu scenes
+Tiny ImageNet | Tiny ImageNet | tiny image net
+ADE20K | ADE20K | ade 20k
+AG News | AG News | ag news dataset
+The Stack | The Stack | the stack dataset
+Open Graph Benchmark | Open Graph Benchmark | ogb
+BIG-Bench Hard | BIG-Bench Hard | bbh, big bench hard
+LAMBADA | LAMBADA | 
+Quick, Draw! | Quick, Draw! | quickdraw, quick draw
+BEIR | BEIR | 
+RuSuperGLUE | Russian SuperGLUE | rusuperglue, russuperglue
+IFEval | IFEval | if eval
+LiveCodeBench | LiveCodeBench | live code bench
+Food-101 | Food-101 | food 101, food101
+EMNIST | EMNIST | 
+STL-10 | STL-10 | stl 10, stl10
+APPS | APPS | apps benchmark
+PIQA | PIQA | 
+XSum | XSum | x sum
+DROP | DROP | drop benchmark
+Stanford Alpaca | Stanford Alpaca | alpaca, alpaca dataset
+SberQuAD | SberQuAD | sber quad
+MERA | MERA | 
+BoolQ | BoolQ | bool q
+KMNIST | KMNIST | kuzushiji mnist
+
+## i5r3
+text: Name a code editor or IDE
+note: Text editors count if people write code in them
+hint: Count code editors and IDEs of any era and platform, including console (Vim, Nano) and online (Replit, Colab) ones. Notepad and Jupyter count, since people write code in them. Plugins and assistants (GitHub Copilot), chatbots, word processors (Word), terminals and version control systems do not count. Editions of one product (PyCharm Community and Professional) are one answer. Russian and English names count the same.
+strip: editor, code editor, ide, the, a
+reject: terminal
+why: copilot = an assistant plugin, not an editor
+why: github copilot = an assistant plugin, not an editor
+why: chatgpt = a chatbot, not a code editor
+why: word = a word processor, not for code
+why: microsoft word = a word processor, not for code
+why: excel = a spreadsheet, not a code editor
+why: git = version control, not an editor
+why: github = a code hosting service, not an editor
+why: terminal = a command line window, not an editor
+why: docker = a container platform, not an editor
+golden: the Electron framework, later used for other desktop apps too, was built for this very editor and first called Atom Shell; the editor itself has since been discontinued
+VS Code | VS Code | vscode, visual studio code, vs code, code
+Visual Studio | Visual Studio | vs, microsoft visual studio
+PyCharm | PyCharm | pycharm community, pycharm professional
+IntelliJ IDEA | IntelliJ IDEA | idea, intellij, jetbrains idea
+Vim | Vim | vi
+Notepad++ | Notepad++ | notepad plus plus, notepadpp
+Jupyter Notebook | Jupyter Notebook | jupyter, jupyterlab, jupyter lab
+Emacs | Emacs | gnu emacs
+Sublime Text | Sublime Text | sublime
+Eclipse | Eclipse | eclipse ide
+Neovim | Neovim | nvim
+Android Studio | Android Studio | 
+Xcode | Xcode | 
+Блокнот | Windows Notepad | notepad exe
+WebStorm | WebStorm | web storm
+Cursor | Cursor | cursor ai, cursor ide
+RStudio | RStudio | r studio
+CLion | CLion | c lion
+Nano | Nano | gnu nano
+Google Colab | Google Colab | colab, google colaboratory
+Spyder | Spyder | 
+PhpStorm | PhpStorm | php storm
+Rider | Rider | jetbrains rider
+GoLand | GoLand | 
+NetBeans | NetBeans | netbeans ide, apache netbeans
+Delphi | Delphi | embarcadero delphi, borland delphi
+IDLE | IDLE | python idle
+DataGrip | DataGrip | data grip
+Windsurf | Windsurf | codeium windsurf
+RubyMine | RubyMine | ruby mine
+Code::Blocks | Code::Blocks | codeblocks, code blocks
+Qt Creator | Qt Creator | qtcreator
+Arduino IDE | Arduino IDE | arduino
+Dev-C++ | Dev-C++ | dev c++, devcpp
+Turbo Pascal | Turbo Pascal | turbo pascal ide
+PascalABC.NET | PascalABC.NET | pascalabc, pascal abc
+Zed | Zed | zed editor
+Replit | Replit | repl it
+Atom | Atom | atom editor
+Brackets | Brackets | adobe brackets
+Helix | Helix | helix editor
+gedit | gedit | g edit
+Geany | Geany | 
+Lazarus | Lazarus | lazarus ide
+Thonny | Thonny | 
+GitHub Codespaces | GitHub Codespaces | codespaces, github codespace
+Kate | Kate | 
+TextMate | TextMate | text mate
+BBEdit | BBEdit | bb edit
+CodeSandbox | CodeSandbox | code sandbox
+BlueJ | BlueJ | blue j
+UltraEdit | UltraEdit | ultra edit
+AppCode | AppCode | app code
+MonoDevelop | MonoDevelop | mono develop
+Fleet | Fleet | jetbrains fleet
+StackBlitz | StackBlitz | stack blitz
+PyDev | PyDev | py dev
+AWS Cloud9 | AWS Cloud9 | cloud9, cloud 9
+Turbo C | Turbo C | turbo c++
+Komodo | Komodo | komodo edit, komodo ide
+Gitpod | Gitpod | git pod
+ed | ed | ed editor
+Bluefish | Bluefish | 
+EditPlus | EditPlus | edit plus
+Pico | Pico | pico editor
+KDevelop | KDevelop | k develop
+Kakoune | Kakoune | 
+Acme | Acme | plan 9 acme
+mcedit | mcedit | midnight commander editor
+Light Table | Light Table | lighttable
+Edlin | Edlin | 
+TECO | TECO | 
+Anjuta | Anjuta | 
+
+## i5r4
+text: Name an Apple product
+note: A device or software, current or discontinued
+hint: Count Apple devices, software, services and accessories, current and discontinued, as well as Apple Silicon chips and the Swift language. Models of one line (iPhone 15, iPhone 16; MacBook Air and Pro) are one answer. The company name, people (Steve Jobs), other makers' devices and other companies' products do not count. Russian and English names count the same.
+strip: product, apple, the, a, by apple
+reject: steve jobs, apple fruit
+why: android = Google's system, not Apple's
+why: windows = Microsoft's system, not Apple's
+why: samsung = a different company
+why: steve jobs = a person, not a product
+why: apple = the name of the company itself
+why: эпл = the name of the company itself
+why: apple fruit = a company or a fruit, not a product
+why: foxconn = a manufacturer, not an Apple product
+golden: in 1989 Apple buried about 2,700 unsold Lisa computers in a guarded landfill in Utah as a tax write-off; the name was officially an acronym for Local Integrated Software Architecture, though Steve Jobs's daughter was called Lisa
+iPhone | iPhone | iphone pro, iphone se
+MacBook | MacBook | macbook pro, macbook air
+iPad | iPad | ipad pro, ipad air, ipad mini
+Mac | Mac | mac computer
+Apple Watch | Apple Watch | apple watch ultra, watch
+AirPods | AirPods | airpods pro, airpods max
+iMac | iMac | 
+iPod | iPod | ipod classic, ipod nano, ipod touch, ipod shuffle
+macOS | macOS | mac os x, os x
+iOS | iOS | 
+Apple TV | Apple TV | appletv, apple tv plus
+Safari | Safari | 
+iTunes | iTunes | 
+Mac mini | Mac mini | macmini
+Mac Pro | Mac Pro | macpro
+Apple Vision Pro | Apple Vision Pro | vision pro, apple vision
+iCloud | iCloud | 
+Siri | Siri | 
+Apple Silicon | Apple Silicon | m1, m2, m3, m4, apple m1, apple m2
+HomePod | HomePod | homepod mini
+AirTag | AirTag | airtags
+Apple Pencil | Apple Pencil | pencil
+Apple Pay | Apple Pay | apple wallet
+App Store | App Store | appstore
+FaceTime | FaceTime | face time
+Apple Music | Apple Music | 
+Swift | Swift | swift language, swiftui
+Apple II | Apple II | apple 2, apple ii plus, apple iie, apple iigs
+Mac Studio | Mac Studio | 
+iMessage | iMessage | 
+Macintosh | Macintosh | macintosh 128k, mac 128k
+Apple Maps | Apple Maps | 
+Final Cut Pro | Final Cut Pro | final cut
+GarageBand | GarageBand | garage band
+Xcode | Xcode | 
+Keynote | Keynote | 
+Newton | Newton | apple newton, messagepad
+PowerBook | PowerBook | powerbook g4, powerbook g3
+CarPlay | CarPlay | car play, apple carplay
+AirDrop | AirDrop | air drop
+Apple Intelligence | Apple Intelligence | apple ai
+Apple I | Apple I | apple 1
+Pages | Pages | 
+Magic Mouse | Magic Mouse | magic mouse 2
+Magic Keyboard | Magic Keyboard | 
+Apple Card | Apple Card | 
+MagSafe | MagSafe | mag safe
+Lisa | Apple Lisa | lisa, apple lisa
+Numbers | Numbers | 
+Logic Pro | Logic Pro | logic
+iBook | iBook | ibook g4
+Time Machine | Time Machine | 
+AirPort | AirPort | airport extreme, airport express
+Lightning | Lightning | lightning cable
+Apple Arcade | Apple Arcade | 
+iWork | iWork | i work
+Apple Mail | Apple Mail | mail app
+Finder | Finder | 
+Magic Trackpad | Magic Trackpad | 
+Time Capsule | Time Capsule | apple time capsule
+Spotlight | Spotlight | 
+Apple III | Apple III | apple 3
+Pippin | Pippin | apple pippin, bandai pippin
+Find My | Find My | find my iphone, find my mac
+Power Mac G4 Cube | Power Mac G4 Cube | g4 cube
+Macintosh Classic | Macintosh Classic | mac classic
+Apple Podcasts | Apple Podcasts | podcasts
+Apple Books | Apple Books | ibooks, apple ibooks
+Apple News | Apple News | 
+HomeKit | HomeKit | home kit
+Pro Display XDR | Pro Display XDR | pro display
+Studio Display | Studio Display | 
+Rosetta | Rosetta | rosetta 2
+TestFlight | TestFlight | test flight
+QuickTake | QuickTake | quick take
+iLife | iLife | i life
+Macintosh Plus | Macintosh Plus | mac plus
+AirPower | AirPower | air power
+Shortcuts | Shortcuts | apple shortcuts
+iSight | iSight | i sight
+Apple Remote | Apple Remote | apple remote control
+ARKit | ARKit | ar kit
+Core ML | Core ML | coreml
+eMate | eMate | emate 300
+iPod Hi-Fi | iPod Hi-Fi | ipod hifi
+
+## i5r5
+text: Name a big data tool
+note: Storage, processing, streaming or orchestration
+hint: Count specific tools and services for data too big for one machine or for data streams: storage (HDFS, S3, Parquet), processing (Spark, Flink, Dask), streams and queues (Kafka, Pulsar), orchestration (Airflow, Dagster), warehouses and cloud platforms (ClickHouse, Snowflake, BigQuery). Versions and forks of one product (Presto and Trino) are one answer. General-purpose databases (PostgreSQL, MongoDB), single-machine tools (pandas, Polars, DuckDB, Excel), reporting tools, languages and general concepts (data lake) do not count. Russian and English names count the same.
+strip: tool, apache, the, a
+reject: озеро данных
+why: pandas = runs on one machine, in its memory
+why: polars = runs on one machine, in its memory
+why: duckdb = runs on one machine, not a distributed system
+why: excel = a spreadsheet, not a big data tool
+why: mongodb = a general-purpose database, not a dedicated big data tool
+why: postgresql = a general-purpose database, not a dedicated big data tool
+why: mysql = a general-purpose database, not a dedicated big data tool
+why: redis = an in-memory cache store, not a big data tool
+why: tableau = a reporting tool, not a storage or processing tool
+why: power bi = a reporting tool, not a storage or processing tool
+why: sql = a query language, not a tool
+why: python = a programming language, not a big data tool
+why: озеро данных = a concept, not a specific tool
+golden: it was built at Facebook to replace Hive for SQL queries over a multi-petabyte warehouse; one of its branches was later renamed Trino
+Apache Spark | Apache Spark | spark, pyspark, spark sql, spark streaming
+Hadoop | Hadoop | apache hadoop
+Apache Kafka | Apache Kafka | kafka, kafka streams, kafka connect
+Apache Airflow | Apache Airflow | airflow
+Apache Hive | Apache Hive | hive
+ClickHouse | ClickHouse | click house
+Apache Flink | Apache Flink | flink
+Snowflake | Snowflake | 
+HDFS | HDFS | hadoop distributed file system
+MapReduce | MapReduce | map reduce
+Databricks | Databricks | databricks lakehouse
+Google BigQuery | Google BigQuery | bigquery, big query
+Apache Cassandra | Apache Cassandra | cassandra
+Elasticsearch | Elasticsearch | elastic, elk, elastic search
+dbt | dbt | data build tool
+Apache HBase | Apache HBase | hbase
+Parquet | Parquet | apache parquet
+Amazon S3 | Amazon S3 | s3, aws s3
+Amazon Redshift | Amazon Redshift | redshift, aws redshift
+Delta Lake | Delta Lake | delta
+Apache Iceberg | Apache Iceberg | iceberg
+Dask | Dask | 
+Apache Beam | Apache Beam | beam
+Apache Storm | Apache Storm | storm
+Apache Impala | Apache Impala | impala
+Apache Pig | Apache Pig | pig
+Amazon Kinesis | Amazon Kinesis | kinesis, aws kinesis
+Avro | Avro | apache avro
+RabbitMQ | RabbitMQ | rabbit mq, rabbit
+Greenplum | Greenplum | 
+Vertica | Vertica | 
+Teradata | Teradata | 
+Dagster | Dagster | 
+Amazon EMR | Amazon EMR | emr, aws emr
+Ray | Ray | ray core
+Apache Pulsar | Apache Pulsar | pulsar
+Apache NiFi | Apache NiFi | nifi
+Apache Druid | Apache Druid | druid
+Apache ZooKeeper | Apache ZooKeeper | zookeeper
+Prefect | Prefect | 
+Splunk | Splunk | 
+Cloudera | Cloudera | 
+Amazon Athena | Amazon Athena | athena, aws athena
+Azure Data Factory | Azure Data Factory | adf, data factory
+Debezium | Debezium | 
+Airbyte | Airbyte | 
+Presto | Presto | prestodb, prestosql, trino
+Apache Zeppelin | Apache Zeppelin | zeppelin
+Luigi | Luigi | 
+Google Pub/Sub | Google Pub/Sub | pubsub, pub sub, google pubsub
+AWS Glue | AWS Glue | glue
+Google Dataflow | Google Dataflow | dataflow
+Google Dataproc | Google Dataproc | dataproc
+Fivetran | Fivetran | five tran
+Informatica | Informatica | informatica powercenter
+MinIO | MinIO | min io
+OpenSearch | OpenSearch | open search
+ORC | ORC | apache orc
+Apache Hudi | Apache Hudi | hudi
+Apache Samza | Apache Samza | samza
+Azure Synapse | Azure Synapse | synapse
+Apache Pinot | Apache Pinot | pinot
+Apache Sqoop | Apache Sqoop | sqoop
+Apache Flume | Apache Flume | flume
+Dremio | Dremio | 
+YTsaurus | YTsaurus | yt
+Arenadata | Arenadata | arenadata hadoop
+Argo Workflows | Argo Workflows | argo, argo workflow
+Talend | Talend | 
+Apache Oozie | Apache Oozie | oozie
+Apache Kudu | Apache Kudu | kudu
+SSIS | SSIS | sql server integration services
+ksqlDB | ksqlDB | ksql
+Apache Tez | Apache Tez | tez
+Apache Drill | Apache Drill | drill
+Apache Mahout | Apache Mahout | mahout
+Apache Kylin | Apache Kylin | kylin
+Alluxio | Alluxio | 
+Apache Phoenix | Apache Phoenix | phoenix
+Apache Heron | Apache Heron | heron
+
+## i5r6
+text: Name a woman who made history in computing
+note: Scientist, engineer, programmer or founder; surname is enough
+hint: Count real women who contributed to the history of computing, programming and AI: scientists, engineers, programmers, company founders. A surname alone counts when it clearly points to such a woman (Hopper, Lovelace). Men, fictional characters and voice assistants do not count. Russian and English names count the same.
+strip: woman, programmer, scientist, the, a
+reject: steve jobs, bill gates, alan turing, siri, alice, lara croft, elizabeth holmes
+why: steve jobs = a man
+why: bill gates = a man
+why: alan turing = a man
+why: siri = a voice assistant, not a person
+why: alice = a voice assistant, not a person
+why: alexa = a voice assistant, not a person
+why: lara croft = a fictional character
+why: elizabeth holmes = founder of Theranos, not of computing
+golden: she created the Address programming language, one of the world's first high-level languages with indirect addressing, and became the first woman in the USSR to earn a doctorate in physical and mathematical sciences in programming
+Ада Лавлейс | Ada Lovelace | lovelace, ada, ada byron
+Грейс Хоппер | Grace Hopper | hopper, grace murray hopper
+Маргарет Гамильтон | Margaret Hamilton | hamilton
+Кэтрин Джонсон | Katherine Johnson | johnson
+Хеди Ламарр | Hedy Lamarr | lamarr
+Фэй-Фэй Ли | Fei-Fei Li | fei fei li, li fei fei
+Радиа Перлман | Radia Perlman | perlman
+Дороти Воэн | Dorothy Vaughan | vaughan
+Лиза Су | Lisa Su | su
+Барбара Лисков | Barbara Liskov | liskov
+Сьюзен Каре | Susan Kare | kare
+Софи Уилсон | Sophie Wilson | wilson
+Джин Бартик | Jean Bartik | bartik
+Фрэнсис Аллен | Frances Allen | allen
+Адель Голдберг | Adele Goldberg | goldberg
+Линн Конвей | Lynn Conway | conway
+Тимнит Гебру | Timnit Gebru | gebru
+Дафна Коллер | Daphne Koller | koller
+Бетти Холбертон | Betty Holberton | holberton
+Анита Борг | Anita Borg | borg
+Карен Спарк Джонс | Karen Spärck Jones | sparck jones, spärck jones, karen sparck jones
+Шафи Голдвассер | Shafi Goldwasser | goldwasser
+Джой Буоламвини | Joy Buolamwini | buolamwini
+Роберта Уильямс | Roberta Williams | williams
+Джин Саммет | Jean Sammet | sammet
+Екатерина Ющенко | Kateryna Yushchenko | yushchenko, katerina yushchenko
+Кей Макналти | Kay McNulty | mcnulty
+Синтия Бризил | Cynthia Breazeal | breazeal
+Стефани Ширли | Stephanie Shirley | shirley, steve shirley
+Мэри Аллен Уилкс | Mary Allen Wilkes | wilkes
+Фрэнсис Спенс | Frances Spence | spence
+Мэри Кеннет Келлер | Mary Kenneth Keller | keller
+Клара Дан фон Нейман | Klára Dán von Neumann | klara dan, klara von neumann, klari von neumann
+Кэтлин Бут | Kathleen Booth | booth
+Эвелин Берецин | Evelyn Berezin | berezin
+Кэрол Шоу | Carol Shaw | shaw
+Сэнди Лернер | Sandy Lerner | lerner
+Митчелл Бейкер | Mitchell Baker | baker
+Лимор Фрид | Limor Fried | fried, ladyada
+Марлин Весткофф | Marlyn Wescoff | wescoff, marlyn meltzer
+Рут Тейтельбаум | Ruth Teitelbaum | teitelbaum
+Элизабет Файнлер | Elizabeth Feinler | feinler
+Эрна Гувер | Erna Hoover | hoover
+Лоис Хайбт | Lois Haibt | haibt
+Дина Сент-Джонстон | Dina St Johnston | st johnston
+Эльси Шатт | Elsie Shutt | shutt
+Мира Мурати | Mira Murati | murati
+Сьюзан Войжицки | Susan Wojcicki | wojcicki
+Марисса Майер | Marissa Mayer | mayer
+Джинни Рометти | Ginni Rometty | rometty
+Сафра Кац | Safra Catz | catz
+Синтия Соломон | Cynthia Solomon | solomon
+Барбара Грош | Barbara Grosz | grosz
+Жаннет Уинг | Jeannette Wing | wing
+Эллен Уллман | Ellen Ullman | ullman
+Даниэла Амодеи | Daniela Amodei | amodei
+Решма Саджани | Reshma Saujani | saujani
+Наталья Касперская | Natalya Kasperskaya | kasperskaya, natalya kaspersky
+Энни Исли | Annie Easley | easley
+Эвелин Бойд Гренвилл | Evelyn Boyd Granville | granville
+
+## i5r7
+text: Name an activation function used in neural networks
+note: Like ReLU
+hint: Count activation functions used in neural networks: classic (sigmoid, tanh, step), the ReLU family, smooth variants (GELU, Swish, Mish), output ones (softmax) and rare ones. One function under different names (Swish and SiLU, sigmoid and the logistic function) is one answer. Optimizers, loss functions, normalisation layers and models do not count. Russian and English names count the same.
+strip: activation function, activation, function, the, a
+reject: perceptron, gradient descent
+why: adam = an optimizer, not an activation function
+why: sgd = an optimizer, not an activation function
+why: dropout = a regularisation technique, not an activation function
+why: batchnorm = a normalisation layer, not an activation function
+why: batch normalization = a normalisation layer, not an activation function
+why: cross entropy = a loss function, not an activation function
+why: mse = a loss function, not an activation function
+why: perceptron = a neuron model, not an activation function
+why: backpropagation = a training algorithm, not an activation function
+why: gradient descent = a training method, not an activation function
+why: l2 = a regulariser, not an activation function
+golden: in 2017 Google researchers tested it on ImageNet data and showed that it performs better than ReLU and sigmoid; it is also called SiLU
+ReLU | ReLU | rectified linear unit, rectifier, ramp function
+Sigmoid | Sigmoid | logistic, logistic function, sigmoid function
+Tanh | Tanh | hyperbolic tangent, tangent hyperbolic
+Softmax | Softmax | soft max
+Leaky ReLU | Leaky ReLU | leakyrelu
+GELU | GELU | gaussian error linear unit
+ELU | ELU | exponential linear unit
+Ступенчатая функция | Step function | step, heaviside, threshold, binary step
+Линейная функция | Linear function | linear, identity, identity function
+Softplus | Softplus | soft plus
+SELU | SELU | scaled exponential linear unit
+PReLU | PReLU | parametric relu
+ReLU6 | ReLU6 | relu6, relu 6
+Арктангенс | Arctan | atan, arctangent, inverse tangent
+Swish | Swish | silu, sigmoid linear unit
+Maxout | Maxout | max out
+Mish | Mish | 
+Hard sigmoid | Hard sigmoid | hardsigmoid
+Sign | Sign function | signum, sgn, sign
+Softsign | Softsign | soft sign
+Hard tanh | Hard tanh | hardtanh
+Hardswish | Hardswish | hard swish, h swish
+Гауссова функция | Gaussian | gaussian function
+Радиально-базисная функция | Radial basis function | rbf
+Синус | Sine | sin, sine activation
+SwiGLU | SwiGLU | swi glu
+Экспонента | Exponential | exp, exponent
+GLU | GLU | gated linear unit
+LogSoftmax | LogSoftmax | log softmax, log-softmax
+SIREN | SIREN | siren network
+Log-sigmoid | Log-sigmoid | logsigmoid, log sigmoid
+CELU | CELU | continuously differentiable elu
+RReLU | RReLU | randomized leaky relu
+Thresholded ReLU | Thresholded ReLU | trelu
+Squared ReLU | Squared ReLU | relu squared
+Sparsemax | Sparsemax | sparse max
+Erf | Erf | error function
+GeGLU | GeGLU | ge glu
+CReLU | CReLU | concatenated relu
+Snake | Snake | snake activation
+Bent identity | Bent identity | bent identity function
+Softshrink | Softshrink | soft shrink
+Hardshrink | Hardshrink | hard shrink
+Tanhshrink | Tanhshrink | tanh shrink
+SoftExponential | SoftExponential | soft exponential
+Probit | Probit | 
+Dynamic ReLU | Dynamic ReLU | dynamic relu
+Кусочно-линейная функция | Piecewise linear function | piecewise linear
+Sinc | Sinc | sinc function
+Squareplus | Squareplus | square plus
+Smish | Smish | 
+GCU | GCU | growing cosine unit
+ISRU | ISRU | inverse square root unit
+ISRLU | ISRLU | inverse square root linear unit
+Softmin | Softmin | soft min
+Модуль | Absolute value | abs, absolute
+LiSHT | LiSHT | linearly scaled hyperbolic tangent
+Serf | Serf | 
+TanhExp | TanhExp | tanh exp
+Noisy ReLU | Noisy ReLU | 

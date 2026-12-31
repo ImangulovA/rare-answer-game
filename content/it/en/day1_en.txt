@@ -1,0 +1,467 @@
+# English layer for content/it/days/day1.json (written by scripts/it/gen_it_day1.py).
+
+## i1r1
+text: Name a social network
+note: Any country, alive or shut down
+hint: Count social networks of any country, alive or shut down (Facebook, VKontakte, MySpace). Messengers (WhatsApp, Telegram) and email do not count. Russian and English names count the same.
+strip: social network, network, the
+reject: whatsapp, viber, telegram, skype, gmail
+why: whatsapp = it is a messenger, not a social network
+why: viber = it is a messenger, not a social network
+why: telegram = it is a messenger, not a social network
+why: skype = it is a calling program, not a social network
+why: gmail = it is an email service, not a social network
+golden: it was bought for $125 million in December 1999 and shut down a year later, on 30 December 2000
+Facebook | Facebook | fb
+ВКонтакте | VKontakte | vk, vkontakte, vk.com
+Instagram | Instagram | insta, ig
+Twitter | Twitter | x, x.com
+TikTok | TikTok | tik tok
+LinkedIn | LinkedIn | linked in
+Одноклассники | Odnoklassniki | ok.ru, ok
+Reddit | Reddit | 
+MySpace | MySpace | my space
+YouTube | YouTube | you tube
+LiveJournal | LiveJournal | lj
+Snapchat | Snapchat | snap
+Pinterest | Pinterest | 
+Google+ | Google+ | google plus, g+
+Tumblr | Tumblr | 
+Threads | Threads | 
+Orkut | Orkut | 
+Мой Мир | Moi Mir | my world, moy mir
+Mastodon | Mastodon | 
+Bluesky | Bluesky | blue sky
+WeChat | WeChat | we chat, weixin
+Weibo | Weibo | sina weibo
+Flickr | Flickr | 
+Vine | Vine | 
+Friendster | Friendster | 
+Pikabu | Pikabu | 
+BeReal | BeReal | be real
+Clubhouse | Clubhouse | 
+Ask.fm | Ask.fm | askfm
+Truth Social | Truth Social | 
+Фотострана | Fotostrana | 
+Badoo | Badoo | 
+Bebo | Bebo | 
+Likee | Likee | 
+Мой Круг | Moi Krug | moy krug
+DeviantArt | DeviantArt | deviant art
+Hi5 | hi5 | hi five
+Foursquare | Foursquare | 
+Xing | Xing | 
+Behance | Behance | 
+Last.fm | Last.fm | lastfm
+Douyin | Douyin | 
+Лепрозорий | Leprosorium | lepra
+Classmates | Classmates.com | classmates
+Friends Reunited | Friends Reunited | 
+Renren | Renren | 
+Nextdoor | Nextdoor | 
+Yik Yak | Yik Yak | yikyak
+Qzone | Qzone | 
+Cyworld | Cyworld | 
+Gab | Gab | 
+Parler | Parler | 
+Ello | Ello | 
+Mixi | Mixi | 
+Diaspora | Diaspora | 
+Kuaishou | Kuaishou | 
+MeWe | MeWe | 
+Vero | Vero | 
+SixDegrees | SixDegrees | six degrees, sixdegrees.com
+
+## i1r2
+text: Name a type of chart or graph
+note: A way to draw data, like a pie chart
+hint: Count specific types of charts and graphs, ways to draw data (pie, box plot, Sankey). Diagrams that do not draw data (Venn, flowchart) and the bare words "chart" or "graph" do not count. Russian and English names count the same.
+strip: chart, graph, plot, diagram, the
+reject: venn diagram, flowchart, chart, graph, excel
+why: venn diagram = it shows relations between sets, it does not draw data
+why: flowchart = it shows an algorithm, it does not draw data
+why: chart = name a specific type
+why: graph = name a specific type
+why: excel = it is a program, not a type of chart
+golden: Herman Chernoff invented them in 1973: each facial feature encodes a variable, since people readily notice small changes in a face
+Круговая диаграмма | Pie chart | pie, pie graph
+Линейный график | Line chart | line graph, line plot
+Столбчатая диаграмма | Bar chart | bar graph, column chart
+Гистограмма | Histogram | 
+Диаграмма рассеяния | Scatter plot | scatterplot, scatter chart
+Ящик с усами | Box plot | boxplot, box and whisker, whisker plot
+Тепловая карта | Heatmap | heat map
+Диаграмма Ганта | Gantt chart | gantt
+Диаграмма с областями | Area chart | area graph
+Кольцевая диаграмма | Donut chart | doughnut chart
+Пузырьковая диаграмма | Bubble chart | bubble plot
+Лепестковая диаграмма | Radar chart | spider chart, web chart
+Древовидная карта | Treemap | tree map
+Воронка | Funnel chart | funnel
+Диаграмма с накоплением | Stacked bar chart | stacked chart
+Водопад | Waterfall chart | waterfall
+Диаграмма Санкея | Sankey diagram | sankey
+Скрипичная диаграмма | Violin plot | violin
+Японские свечи | Candlestick chart | candlestick, candles
+Диаграмма Парето | Pareto chart | pareto
+Облако слов | Word cloud | wordcloud
+Сетевой график | Network graph | node link diagram
+Спидометр | Gauge chart | gauge, speedometer
+Солнечные лучи | Sunburst chart | sunburst
+Хордовая диаграмма | Chord diagram | 
+Точечная диаграмма Кливленда | Dot plot | cleveland dot plot
+Картограмма | Choropleth map | choropleth
+Пиктограмма | Pictogram | pictograph
+Ствол и листья | Stem-and-leaf plot | stem and leaf, stemplot
+Роза Найтингейл | Nightingale rose | polar area diagram, coxcomb
+Параллельные координаты | Parallel coordinates | 
+Контрольная карта | Control chart | shewhart chart
+Леденцовая диаграмма | Lollipop chart | lollipop
+Вафельная диаграмма | Waffle chart | waffle
+Хексбин | Hexbin plot | hexbin
+Контурный график | Contour plot | contour
+Буллет-график | Bullet chart | bullet graph
+Слоуп-чарт | Slope chart | slopegraph
+Ridgeline | Ridgeline plot | joyplot
+Диаграмма Мариммеко | Marimekko chart | mekko chart
+Потоковый график | Streamgraph | stream graph
+Point and figure | Point and figure chart | p&f
+Renko | Renko chart | renko
+Kagi | Kagi chart | kagi
+Лица Чернова | Chernoff faces | chernoff face
+
+## i1r3
+text: Name a git command
+note: The word after git, like git commit
+hint: Count git subcommands: the word after git, with or without the git prefix (commit, git rebase). Options such as --amend alone, services (GitHub) and conventions (Git Flow) do not count. Russian and English names count the same.
+strip: git, command
+reject: git flow, pull request, merge request, gitignore, github
+why: git flow = it is a branching convention, not a git command
+why: pull request = it is a GitHub feature, not a git command
+why: merge request = it is a GitLab feature, not a git command
+why: gitignore = it is a file, not a command
+why: github = it is a service, not a git command
+golden: one command sets up gitweb and a web server so you can browse the local repository in a browser
+git commit | git commit | commit
+git push | git push | push
+git clone | git clone | clone
+git pull | git pull | pull
+git add | git add | add
+git status | git status | status
+git checkout | git checkout | checkout
+git merge | git merge | merge
+git branch | git branch | branch
+git init | git init | init
+git log | git log | log
+git diff | git diff | diff
+git rebase | git rebase | rebase
+git reset | git reset | reset
+git stash | git stash | stash
+git fetch | git fetch | fetch
+git cherry-pick | git cherry-pick | cherry pick, cherrypick
+git revert | git revert | revert
+git tag | git tag | tag
+git remote | git remote | remote
+git blame | git blame | blame
+git bisect | git bisect | bisect
+git switch | git switch | switch
+git restore | git restore | restore
+git show | git show | show
+git config | git config | config
+git reflog | git reflog | reflog
+git rm | git rm | rm
+git submodule | git submodule | submodule
+git help | git help | help
+git clean | git clean | clean
+git worktree | git worktree | worktree
+git mv | git mv | mv
+git gc | git gc | gc, garbage collection
+git apply | git apply | apply
+git fsck | git fsck | fsck
+git grep | git grep | grep
+git filter-branch | git filter-branch | filter branch
+git format-patch | git format-patch | format patch
+git archive | git archive | archive
+git shortlog | git shortlog | shortlog
+git describe | git describe | describe
+git bundle | git bundle | bundle
+git notes | git notes | notes
+git whatchanged | git whatchanged | whatchanged
+git range-diff | git range-diff | range diff
+git request-pull | git request-pull | request pull
+git instaweb | git instaweb | instaweb
+
+## i1r4
+text: Name a game in which a computer has beaten the best human players
+note: Board, card, video game or quiz show
+hint: Count games in which a computer program beat the best human players or world champions, including quiz shows (Jeopardy!). Games without such a win and tests (the Turing test) do not count. Russian and English names count the same.
+strip: game, the
+reject: turing test, chatgpt
+why: turing test = it is a test, not a game
+why: chatgpt = it is a program, not a game
+golden: Omar Syed invented it between 1997 and 2002 to be hard for computers and easy for humans; in 2015 the program Sharp won the Arimaa Challenge
+Шахматы | Chess | deep blue
+Го | Go | alphago, weiqi, baduk
+Jeopardy! | Jeopardy! | jeopardy, watson
+Dota 2 | Dota 2 | dota, openai five
+Покер | Poker | texas hold'em, texas holdem, libratus, pluribus
+StarCraft II | StarCraft II | starcraft, starcraft 2, alphastar
+Шашки | Checkers | draughts, chinook
+Сёги | Shogi | japanese chess
+Нарды | Backgammon | 
+Реверси | Othello | reversi
+Четыре в ряд | Connect Four | connect 4
+Gran Turismo | Gran Turismo | gt sophy
+Arimaa | Arimaa | 
+
+## i1r5
+text: Name a computer virus or other malware
+note: A specific named one, not a type like trojan
+hint: Count specific named malware (ILOVEYOU, Stuxnet, Pegasus), including spyware and ransomware. Types (trojan, virus, worm), vulnerabilities and antivirus programs do not count. Russian and English names count the same.
+strip: virus, worm, trojan, malware, ransomware, the
+reject: trojan, virus, worm, antivirus, heartbleed, metasploit
+why: trojan = it is a type of malware, not a specific one
+why: virus = it is a type of malware, not a specific one
+why: worm = it is a type of malware, not a specific one
+why: antivirus = it is protection, not malware
+why: heartbleed = it is a vulnerability, not a malicious program
+why: metasploit = it is a security testing tool, not malware
+golden: 15-year-old Rich Skrenta wrote it around 1982 for the Apple II: it spread on floppy disks and showed a poem, "The Program with a Personality", every 50th run
+ILOVEYOU | ILOVEYOU | i love you, love bug, lovebug
+WannaCry | WannaCry | wanna cry, wannacrypt, wcry
+Stuxnet | Stuxnet | stuxnet
+NotPetya | NotPetya | petya, not petya
+Melissa | Melissa | 
+Mydoom | Mydoom | my doom
+Червь Морриса | Morris worm | morris
+Conficker | Conficker | downadup
+Sasser | Sasser | 
+CryptoLocker | CryptoLocker | crypto locker
+Mirai | Mirai | 
+Zeus | Zeus | zbot
+Emotet | Emotet | 
+Pegasus | Pegasus | nso pegasus
+CIH | CIH | chernobyl
+Creeper | Creeper | 
+Code Red | Code Red | codered
+Blaster | Blaster | msblast, lovesan
+SQL Slammer | SQL Slammer | slammer
+Brain | Brain | brain virus
+Nimda | Nimda | 
+LockBit | LockBit | lock bit
+Flame | Flame | flamer
+Locky | Locky | 
+Michelangelo | Michelangelo | 
+Anna Kournikova | Anna Kournikova | kournikova
+REvil | REvil | sodinokibi
+Bad Rabbit | Bad Rabbit | 
+Duqu | Duqu | 
+Sobig | Sobig | 
+Back Orifice | Back Orifice | bo
+Storm Worm | Storm Worm | storm
+Shamoon | Shamoon | 
+Ryuk | Ryuk | 
+TrickBot | TrickBot | trick bot
+DarkSide | DarkSide | dark side
+SubSeven | SubSeven | sub7, sub seven
+Klez | Klez | 
+Bagle | Bagle | beagle
+Netsky | Netsky | 
+Koobface | Koobface | 
+BlackEnergy | BlackEnergy | black energy
+GandCrab | GandCrab | gand crab
+Conti | Conti | 
+Dridex | Dridex | 
+Jerusalem | Jerusalem | 
+NetBus | NetBus | net bus
+Regin | Regin | 
+Industroyer | Industroyer | crashoverride
+Cabir | Cabir | 
+Cerber | Cerber | 
+Maze | Maze | 
+Qakbot | Qakbot | qbot
+Stoned | Stoned | 
+Gh0st RAT | Gh0st RAT | ghost rat
+Poison Ivy | Poison Ivy | 
+Carbanak | Carbanak | 
+Clop | Clop | cl0p
+Black Basta | Black Basta | 
+BlackCat | BlackCat | alphv
+ZeroAccess | ZeroAccess | 
+Sality | Sality | 
+FinFisher | FinFisher | finspy
+Cascade | Cascade | 
+Happy99 | Happy99 | 
+SpyEye | SpyEye | spy eye
+Triton | Triton | trisis
+Agent.BTZ | Agent.BTZ | agent btz
+Necurs | Necurs | 
+Triada | Triada | 
+Raspberry Robin | Raspberry Robin | 
+Elk Cloner | Elk Cloner | elk cloner
+
+## i1r6
+text: Name a job title in IT
+note: A real job title people have on LinkedIn
+hint: Count real IT job titles from job ads and LinkedIn, in Russian or English (developer, team lead, DevOps engineer). General words ("IT guy") and joke nicknames do not count. Russian and English names count the same.
+strip: job, title, the
+reject: hacker, coder, it specialist, it guy, ceo
+why: hacker = it is not a title from job ads
+why: coder = it is not a title from job ads
+why: it specialist = that is a general name, name a specific title
+why: it guy = that is a general name, name a specific title
+why: ceo = it is a title outside IT as well
+golden: the term "software evangelist" was coined in the early 1980s by Mike Murray of Apple's Macintosh division: evangelists persuaded outside developers to write software for the Mac
+Разработчик | Software engineer | developer, software developer, programmer, swe, dev
+Системный администратор | System administrator | sysadmin, sys admin, it administrator
+Тестировщик | QA engineer | qa, tester, quality assurance, test engineer
+Data Scientist | Data scientist | data science
+Аналитик данных | Data analyst | analyst
+Frontend-разработчик | Frontend developer | frontend, front end, front-end developer
+Backend-разработчик | Backend developer | backend, back end, back-end developer
+DevOps-инженер | DevOps engineer | devops
+Product manager | Product manager | pm, product owner pm
+Fullstack-разработчик | Full-stack developer | fullstack, full stack
+Data engineer | Data engineer | de
+Project manager | Project manager | project lead
+Machine learning engineer | Machine learning engineer | ml engineer, ml
+UX/UI дизайнер | UX/UI designer | ui designer, ux designer, ui ux designer, product designer
+Team lead | Team lead | team leader, teamlead
+Бизнес-аналитик | Business analyst | ba
+CTO | CTO | chief technology officer, technical director
+Scrum master | Scrum master | scrum
+Архитектор | Software architect | architect
+Security engineer | Security engineer | security, infosec engineer
+Мобильный разработчик | Mobile developer | android developer, ios developer
+Системный аналитик | Systems analyst | system analyst
+DBA | Database administrator | dba
+Product owner | Product owner | po
+Tech lead | Tech lead | technical lead, techlead
+Engineering manager | Engineering manager | em
+Network engineer | Network engineer | network admin
+Support engineer | Support engineer | support specialist, tech support, helpdesk
+Cloud engineer | Cloud engineer | cloud architect
+SRE | Site reliability engineer | sre
+Game developer | Game developer | game dev, gamedev
+Пентестер | Penetration tester | pentester, pen tester
+AI engineer | AI engineer | 
+Prompt engineer | Prompt engineer | 
+Technical writer | Technical writer | tech writer
+Embedded engineer | Embedded engineer | embedded developer
+Solution architect | Solutions architect | solution architect
+CIO | CIO | chief information officer
+1С-программист | 1C developer | 1c programmer
+Web developer | Web developer | web dev
+Research scientist | Research scientist | researcher
+Автоматизатор тестирования | Automation QA | qa automation, test automation engineer
+Systems engineer | Systems engineer | 
+Agile coach | Agile coach | 
+Delivery manager | Delivery manager | 
+Platform engineer | Platform engineer | 
+MLOps engineer | MLOps engineer | mlops
+BI-разработчик | BI developer | bi analyst
+Staff engineer | Staff engineer | 
+Principal engineer | Principal engineer | 
+SOC analyst | SOC analyst | 
+ETL-разработчик | ETL developer | 
+Release manager | Release manager | 
+SAP консультант | SAP consultant | sap
+Technical program manager | Technical program manager | tpm
+Computer vision engineer | Computer vision engineer | cv engineer
+NLP engineer | NLP engineer | 
+Blockchain developer | Blockchain developer | 
+Analytics engineer | Analytics engineer | 
+Firmware engineer | Firmware engineer | 
+Technical evangelist | Technical evangelist | evangelist, tech evangelist, developer evangelist, software evangelist
+Developer advocate | Developer advocate | devrel, dev advocate
+Chief data officer | Chief data officer | cdo
+Reverse engineer | Reverse engineer | reverser
+Quant developer | Quant developer | quant
+Sales engineer | Sales engineer | presales
+Malware analyst | Malware analyst | 
+Data modeler | Data modeler | 
+Cryptographer | Cryptographer | 
+Distinguished engineer | Distinguished engineer | 
+Chief AI officer | Chief AI officer | caio
+Release train engineer | Release train engineer | rte
+Compiler engineer | Compiler engineer | 
+Kernel developer | Kernel developer | 
+FinOps специалист | FinOps specialist | finops
+
+## i1r7
+text: Name a database management system
+note: Relational or not, open source or commercial
+hint: Count database management systems of any type (relational, document, columnar, graph, vector), open source and commercial, embedded and cloud ones included. The SQL language, spreadsheet editors and caches do not count. Russian and English names count the same.
+strip: dbms, database, db, the
+reject: sql, excel, memcached, hadoop, supabase
+why: sql = it is a query language, not a database management system
+why: excel = it is a spreadsheet editor, not a DBMS
+why: memcached = it is an in-memory cache, not a DBMS
+why: hadoop = it is a compute and file storage platform, not a DBMS
+why: supabase = it is a service wrapped around one, not a separate DBMS
+golden: Michael Stonebraker and Eugene Wong started it at Berkeley, and its successor Postgres ("Post Ingres") later became PostgreSQL
+PostgreSQL | PostgreSQL | postgres, pg, psql
+MySQL | MySQL | my sql
+Oracle | Oracle Database | oracle, oracle db
+Microsoft SQL Server | Microsoft SQL Server | sql server, mssql, ms sql
+SQLite | SQLite | sqlite3, sql lite
+MongoDB | MongoDB | mongo
+Redis | Redis | 
+ClickHouse | ClickHouse | click house
+MariaDB | MariaDB | 
+Cassandra | Cassandra | apache cassandra
+Elasticsearch | Elasticsearch | elastic, es
+Microsoft Access | Microsoft Access | access, ms access
+DynamoDB | DynamoDB | dynamo
+BigQuery | BigQuery | big query
+Neo4j | Neo4j | neo
+IBM Db2 | IBM Db2 | db2, ibm db2
+Snowflake | Snowflake | 
+Tarantool | Tarantool | 
+Firebird | Firebird | 
+InfluxDB | InfluxDB | influx
+Redshift | Amazon Redshift | redshift
+DuckDB | DuckDB | 
+Vertica | Vertica | 
+Greenplum | Greenplum | 
+CockroachDB | CockroachDB | cockroach
+CouchDB | CouchDB | 
+HBase | HBase | 
+Teradata | Teradata | 
+SAP HANA | SAP HANA | hana
+TimescaleDB | TimescaleDB | timescale
+Couchbase | Couchbase | 
+FoxPro | FoxPro | visual foxpro
+dBase | dBase | 
+Firestore | Firestore | firebase
+Amazon Aurora | Amazon Aurora | aurora
+Google Spanner | Spanner | google spanner
+Azure Cosmos DB | Azure Cosmos DB | cosmos db, cosmosdb
+TiDB | TiDB | 
+Sybase | Sybase | 
+Informix | Informix | 
+H2 | H2 | h2 database
+ScyllaDB | ScyllaDB | scylla
+Yandex Database | YDB | yandex database
+Postgres Pro | Postgres Pro | postgrespro
+Ingres | Ingres | 
+Paradox | Paradox | 
+HSQLDB | HSQLDB | 
+SingleStore | SingleStore | memsql
+Aerospike | Aerospike | 
+ArangoDB | ArangoDB | 
+Realm | Realm | 
+Prometheus | Prometheus | 
+Pinecone | Pinecone | 
+Derby | Apache Derby | derby
+Berkeley DB | Berkeley DB | bdb
+InterSystems Caché | InterSystems Caché | intersystems cache, iris
+OrientDB | OrientDB | 
+RavenDB | RavenDB | 
+Riak | Riak | 
+QuestDB | QuestDB | 
+VictoriaMetrics | VictoriaMetrics | 
+Milvus | Milvus | 
+Qdrant | Qdrant | 
+Weaviate | Weaviate | 
+Chroma | Chroma | chromadb

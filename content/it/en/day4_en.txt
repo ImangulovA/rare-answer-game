@@ -1,0 +1,529 @@
+# English layer for content/it/days/day4.json (written by scripts/it/gen_it_day4.py; format: see content/en/day0_en.txt).
+
+## i4r1
+text: Name a messenger app
+note: Any era; email does not count
+hint: Count messenger and chat apps of any era, including dead ones (ICQ, MSN) and workplace ones (Slack, Teams). Email and SMS do not count. Russian and English names count the same.
+strip: messenger, app
+reject: gmail, email, e-mail, outlook, sms
+why: gmail = email, not a messenger
+why: email = email, not a messenger
+why: e-mail = email, not a messenger
+why: outlook = email, not a messenger
+why: sms = not a messenger app
+golden: it has no central servers: messages go straight between devices over Bluetooth, Wi-Fi or Tor, and can even travel on a USB stick
+WhatsApp | WhatsApp | whats app
+Telegram | Telegram | tg
+Viber | Viber | 
+Skype | Skype | 
+ICQ | ICQ | 
+Signal | Signal | 
+Facebook Messenger | Facebook Messenger | messenger, fb messenger
+iMessage | iMessage | 
+WeChat | WeChat | 
+Discord | Discord | 
+Slack | Slack | 
+Microsoft Teams | Microsoft Teams | teams, ms teams
+Line | Line | 
+VK Мессенджер | VK Messenger | vk, vkontakte
+Google Hangouts | Google Hangouts | hangouts
+Google Talk | Google Talk | gtalk
+MSN Messenger | MSN Messenger | msn, windows live messenger
+Yahoo Messenger | Yahoo Messenger | yahoo, ymessenger
+AIM | AOL Instant Messenger | aim, aol
+Kik | Kik | 
+Snapchat | Snapchat | snap
+Mail.ru Агент | Mail.ru Agent | mail agent
+Jabber | Jabber | xmpp
+Threema | Threema | 
+Element | Element (Matrix) | matrix, riot
+Max | Max | max messenger
+ТамТам | TamTam | tam tam
+KakaoTalk | KakaoTalk | kakao
+BlackBerry Messenger | BlackBerry Messenger | bbm
+Google Chat | Google Chat | hangouts chat
+Яндекс Мессенджер | Yandex Messenger | 
+DingTalk | DingTalk | 
+Miranda | Miranda IM | miranda
+Pidgin | Pidgin | 
+QIP | QIP | qip infium
+Trillian | Trillian | 
+Wire | Wire | 
+Mattermost | Mattermost | 
+Rocket.Chat | Rocket.Chat | rocketchat
+Zulip | Zulip | 
+Tox | Tox | 
+Jami | Jami | 
+Session | Session | 
+Wickr | Wickr | 
+Keybase | Keybase | 
+Microsoft Lync | Microsoft Lync | lync
+Сфера | Sfera | 
+Zalo | Zalo | 
+Hike | Hike | 
+Psi | Psi | 
+Adium | Adium | 
+Briar | Briar | 
+Ricochet | Ricochet | 
+Bitmessage | Bitmessage | 
+Cwtch | Cwtch | 
+Berty | Berty | 
+Status | Status | 
+Olvid | Olvid | 
+Delta Chat | Delta Chat | deltachat
+Silent Circle | Silent Circle | 
+Bridgefy | Bridgefy | 
+
+## i4r2
+text: Name a statistical test
+note: Like the t-test
+hint: Count statistical tests and hypothesis tests (parametric and non-parametric), including normality and stationarity tests and multiple-comparison corrections. Measures (the mean), models (regression) and p-values do not count. Russian and English names count the same.
+strip: test, statistical test, criterion
+reject: p-value, mean, variance, regression, correlation
+why: p-value = a number, not a test
+why: mean = not a test
+why: variance = not a test
+why: regression = a model, not a test
+why: correlation = a measure, not a test
+golden: Ronald Fisher devised it after Muriel Bristol claimed she could taste whether the milk or the tea went into the cup first
+t-критерий Стьюдента | Student's t-test | t-test, t test, student t test
+Хи-квадрат | Chi-squared test | chi square, chi-squared, pearson
+ANOVA | ANOVA | analysis of variance
+Критерий Манна-Уитни | Mann-Whitney U test | mann whitney, u test, wilcoxon rank-sum
+Критерий Шапиро-Уилка | Shapiro-Wilk test | shapiro wilk, shapiro
+Критерий Колмогорова-Смирнова | Kolmogorov-Smirnov test | ks test, kolmogorov smirnov
+Z-тест | Z-test | z test
+Критерий Уилкоксона | Wilcoxon signed-rank test | wilcoxon, signed-rank test
+Парный t-критерий | Paired t-test | paired t test
+Критерий Краскела-Уоллиса | Kruskal-Wallis test | kruskal wallis
+Критерий Левена | Levene's test | levene
+F-критерий Фишера | F-test | f test, fisher f-test
+Тест Тьюки | Tukey's test | tukey, tukey hsd
+Критерий Бартлетта | Bartlett's test | bartlett
+Критерий Дарбина-Уотсона | Durbin-Watson test | durbin-watson
+Корреляция Пирсона | Pearson correlation test | pearson correlation
+Корреляция Спирмена | Spearman's rank correlation test | spearman, spearman correlation
+Критерий знаков | Sign test | 
+Критерий Фридмана | Friedman test | friedman
+Поправка Бонферрони | Bonferroni test | bonferroni, bonferroni correction
+Тест Дики-Фуллера | Dickey-Fuller test | dickey-fuller, adf test, adf
+Критерий Андерсона-Дарлинга | Anderson-Darling test | anderson darling
+Тест Гранжера | Granger causality test | granger
+Тест Бреуша-Пагана | Breusch-Pagan test | breusch-pagan
+Тест Уайта | White test | white's test
+Критерий Крамера-фон Мизеса | Cramer-von Mises test | cramer von mises
+Критерий Лиллиефорса | Lilliefors test | lilliefors
+Критерий Харке-Бера | Jarque-Bera test | jarque-bera
+Критерий Мак-Немара | McNemar's test | mcnemar
+Критерий Кохрана | Cochran's Q test | cochran
+Критерий Мантеля-Хензеля | Cochran-Mantel-Haenszel test | mantel-haenszel
+Критерий Граббса | Grubbs's test | grubbs
+Критерий Диксона | Dixon's Q test | dixon
+Критерий Хотеллинга | Hotelling's T-squared test | hotelling
+Критерий Брауна-Форсайта | Brown-Forsythe test | brown forsythe
+Критерий Уэлча | Welch's t-test | welch, welch test
+Критерий Ансари-Брэдли | Ansari-Bradley test | ansari bradley
+Медианный критерий Муда | Mood's median test | mood test
+Тест Вальда | Wald test | wald
+Критерий отношения правдоподобия | Likelihood ratio test | lrt
+Тест множителей Лагранжа | Lagrange multiplier test | lm test
+Тест Хаусмана | Hausman test | hausman
+Тест Рамсея | Ramsey RESET test | ramsey reset
+Критерий Чоу | Chow test | chow
+Тест KPSS | KPSS test | kpss
+Тест Филлипса-Перрона | Phillips-Perron test | phillips-perron
+Критерий Льюнга-Бокса | Ljung-Box test | ljung-box
+Точный критерий Фишера | Fisher's exact test | fisher exact, fisher exact test
+Тест Шеффе | Scheffe's test | scheffe
+Критерий Даннета | Dunnett's test | dunnett
+Критерий Дана | Dunn's test | dunn
+Критерий Ньюмена-Кейлса | Newman-Keuls test | newman-keuls
+Метод Холма | Holm-Bonferroni method | holm, holm bonferroni
+Метод Бенджамини-Хохберга | Benjamini-Hochberg procedure | benjamini hochberg
+Критерий Пейджа | Page's trend test | page test
+Критерий Джонкхиера | Jonckheere's trend test | jonckheere
+Критерий Мозеса | Moses test | 
+Критерий Зигеля-Тьюки | Siegel-Tukey test | siegel tukey
+Критерий Кендалла | Kendall rank correlation test | kendall, kendall tau
+Критерий Шапиро-Франсиа | Shapiro-Francia test | shapiro francia
+Критерий Эппса-Палли | Epps-Pulley test | epps pulley
+Критерий Баумгартнера-Вайса-Шиндлера | Baumgartner-Weiss-Schindler test | bws test
+
+## i4r3
+text: Name a Linux distribution
+note: Desktop, server or phone
+hint: Count distributions built on the Linux kernel: desktop, server, mobile and specialised, including derivatives (Lubuntu, Rocky) and Russian ones (Astra, ALT). Windows, macOS, FreeBSD and the word Linux alone do not count. Russian and English names count the same.
+strip: distribution, distro, linux, os
+reject: windows, macos, mac os, linux, gnu, kernel, unix, freebsd, ios
+why: windows = not Linux
+why: macos = not Linux
+why: mac os = not Linux
+why: linux = a specific distribution is needed
+why: gnu = a project, not a distribution
+why: kernel = a specific distribution is needed
+why: unix = not Linux
+why: freebsd = not Linux
+why: ios = not Linux
+golden: the oldest distribution still maintained: Patrick Volkerding released the first version on 17 July 1993
+Ubuntu | Ubuntu | 
+Debian | Debian | 
+Arch Linux | Arch Linux | arch
+Fedora | Fedora | 
+Linux Mint | Linux Mint | mint
+CentOS | CentOS | cent os
+Red Hat Enterprise Linux | Red Hat Enterprise Linux | rhel, red hat
+openSUSE | openSUSE | suse, sles
+Kali Linux | Kali Linux | kali
+Gentoo | Gentoo | 
+Manjaro | Manjaro | 
+Android | Android | 
+Elementary OS | elementary OS | elementary
+Pop!_OS | Pop!_OS | pop os
+Alpine Linux | Alpine Linux | alpine
+Rocky Linux | Rocky Linux | rocky
+AlmaLinux | AlmaLinux | alma
+Astra Linux | Astra Linux | astra
+ALT Linux | ALT Linux | alt
+РЕД ОС | RED OS | red os
+Mandriva | Mandriva | mandrake
+Slackware | Slackware | 
+Zorin OS | Zorin OS | zorin
+MX Linux | MX Linux | mx
+Void Linux | Void Linux | void
+NixOS | NixOS | nix
+Tails | Tails | 
+Qubes OS | Qubes OS | qubes
+Linux Lite | Linux Lite | 
+Puppy Linux | Puppy Linux | puppy
+Knoppix | Knoppix | 
+Raspberry Pi OS | Raspberry Pi OS | raspbian
+ChromeOS | ChromeOS | chrome os
+Tizen | Tizen | 
+Sailfish OS | Sailfish OS | sailfish
+Ubuntu Touch | Ubuntu Touch | 
+postmarketOS | postmarketOS | postmarket
+Deepin | Deepin | 
+Solus | Solus | 
+EndeavourOS | EndeavourOS | endeavour
+Garuda Linux | Garuda Linux | garuda
+Artix Linux | Artix Linux | artix
+Parrot OS | Parrot OS | parrot
+BackTrack | BackTrack | 
+Clear Linux | Clear Linux | 
+Oracle Linux | Oracle Linux | oracle
+Amazon Linux | Amazon Linux | amazon
+Scientific Linux | Scientific Linux | 
+Yellow Dog Linux | Yellow Dog Linux | yellow dog
+Mageia | Mageia | 
+PCLinuxOS | PCLinuxOS | pclos
+Sabayon | Sabayon | 
+Lubuntu | Lubuntu | 
+Xubuntu | Xubuntu | 
+Kubuntu | Kubuntu | 
+Ubuntu MATE | Ubuntu MATE | 
+Trisquel | Trisquel | 
+Parabola | Parabola GNU/Linux-libre | parabola
+Slax | Slax | 
+Tiny Core Linux | Tiny Core Linux | tiny core
+Damn Small Linux | Damn Small Linux | dsl
+Bodhi Linux | Bodhi Linux | bodhi
+CRUX | CRUX | 
+Salix | Salix | 
+Zenwalk | Zenwalk | 
+Vector Linux | Vector Linux | 
+Porteus | Porteus | 
+Absolute Linux | Absolute Linux | 
+Linux From Scratch | Linux From Scratch | lfs
+Calculate Linux | Calculate Linux | calculate
+ROSA Linux | ROSA Linux | rosa
+Simply Linux | Simply Linux | 
+Turbolinux | Turbolinux | 
+Caldera OpenLinux | Caldera OpenLinux | caldera
+Corel Linux | Corel Linux | corel
+
+## i4r4
+text: Name a computer released before 1990
+note: A model or machine, any country
+hint: Count specific computer models released before 1990 in any country, from tube machines to home computers (ZX Spectrum, BK-0010). Game consoles and models after 1990 do not count. Russian and English names count the same.
+strip: computer, pc, the
+reject: iphone, macbook, raspberry pi, playstation, dendy, nes, atari 2600, game boy
+why: iphone = came out after 1990
+why: macbook = came out after 1990
+why: raspberry pi = came out after 1990
+why: playstation = a console, after 1990
+why: dendy = a console
+why: nes = a console
+why: atari 2600 = a console
+why: game boy = a console
+golden: a ternary computer built in 1958 at Moscow State University under Nikolay Brusentsov; only about 50 were made
+IBM PC | IBM PC | ibm 5150, ibm personal computer
+Commodore 64 | Commodore 64 | c64
+ZX Spectrum | ZX Spectrum | spectrum, sinclair zx spectrum, sinclair
+Apple II | Apple II | apple 2
+ENIAC | ENIAC | 
+Macintosh | Macintosh | mac, apple macintosh
+Altair 8800 | Altair 8800 | altair
+Atari 800 | Atari 800 | atari
+UNIVAC | UNIVAC | univac i
+Apple I | Apple I | apple 1
+Amiga | Amiga | commodore amiga
+Электроника БК-0010 | Elektronika BK-0010 | bk-0010, bk 0010
+БЭСМ-6 | BESM-6 | besm, besm 6
+Atari ST | Atari ST | 
+BBC Micro | BBC Micro | bbc
+Amstrad CPC | Amstrad CPC | amstrad
+TRS-80 | TRS-80 | trs 80
+Commodore PET | Commodore PET | pet
+Apple Lisa | Apple Lisa | lisa
+IBM System/360 | IBM System/360 | ibm 360
+PDP-11 | PDP-11 | pdp11
+PDP-1 | PDP-1 | pdp1
+Колосс | Colossus | colossus computer
+Zuse Z3 | Zuse Z3 | z3
+Harvard Mark I | Harvard Mark I | mark 1, mark i
+EDSAC | EDSAC | 
+Cray-1 | Cray-1 | cray 1, cray
+Osborne 1 | Osborne 1 | osborne
+Sinclair ZX81 | Sinclair ZX81 | zx81, zx 81
+Sinclair ZX80 | Sinclair ZX80 | zx80
+Sinclair QL | Sinclair QL | ql
+Acorn Archimedes | Acorn Archimedes | acorn
+Apple III | Apple III | apple 3
+MSX | MSX | 
+Агат | Agat | agat computer
+Корвет | Korvet | korvet computer
+Радио-86РК | Radio-86RK | radio 86rk
+Специалист | Specialist | specialist computer
+Вектор-06Ц | Vector-06C | vector 06c
+Орион-128 | Orion-128 | orion 128, orion
+Микроша | Mikrosha | mikrosha computer
+Apple IIGS | Apple IIGS | iigs
+Commodore VIC-20 | Commodore VIC-20 | vic-20, vic 20
+Commodore 128 | Commodore 128 | c128
+Tandy 1000 | Tandy 1000 | tandy
+Compaq Portable | Compaq Portable | compaq
+IBM PC AT | IBM PC AT | ibm at
+IBM PC XT | IBM PC XT | ibm xt, pc xt
+IBM 704 | IBM 704 | ibm 701
+Компьютер Атанасова-Берри | Atanasoff-Berry Computer | abc, atanasoff berry
+МЭСМ | MESM | mesm
+Урал-1 | Ural-1 | ural
+Минск-2 | Minsk-2 | minsk
+Стрела | Strela | strela computer
+М-20 | M-20 | m-20
+Whirlwind | Whirlwind | whirlwind i
+Manchester Baby | Manchester Baby | baby, ssem
+LEO I | LEO I | leo
+Apollo Guidance Computer | Apollo Guidance Computer | agc
+ILLIAC | ILLIAC | illiac i
+CDC 6600 | CDC 6600 | cdc
+Xerox Alto | Xerox Alto | alto
+NeXT Computer | NeXT Computer | next, nextcube
+Symbolics 3600 | Symbolics 3600 | symbolics
+Ferranti Mark 1 | Ferranti Mark 1 | ferranti
+BINAC | BINAC | 
+Zuse Z1 | Zuse Z1 | z1
+Сетунь | Setun | setun-1, ternary computer
+
+## i4r5
+text: Name a voice assistant
+note: On a phone, speaker, car or computer
+hint: Count voice and virtual assistants, including open-source and retired ones. Speakers and devices (Echo, HomePod), chatbots and fictional assistants do not count. Russian and English names count the same.
+strip: assistant, voice assistant, the
+reject: chatgpt, jarvis, hal 9000, echo, homepod, google home, yandex station
+why: chatgpt = a chatbot, not a voice assistant
+why: jarvis = a fictional assistant
+why: hal 9000 = a fictional assistant
+why: echo = a speaker, not an assistant
+why: homepod = a speaker, not an assistant
+why: google home = a speaker, not an assistant
+why: yandex station = a speaker, not an assistant
+golden: an open-source voice assistant named after the fictional computer in Heinlein's 1966 novel The Moon Is a Harsh Mistress
+Siri | Siri | 
+Alexa | Alexa | amazon alexa
+Google Assistant | Google Assistant | ok google, hey google, google now, assistant
+Алиса | Alice | yandex alice, alisa
+Cortana | Cortana | 
+Маруся | Marusya | marusia, vk marusya
+Салют | Salute (Sber) | sber salute
+Bixby | Bixby | 
+Copilot | Copilot | microsoft copilot
+Gemini | Gemini | google gemini
+S Voice | S Voice | s-voice
+Clova | Clova | 
+AliGenie | AliGenie | tmall genie
+Xiao AI | Xiao AI | xiaoai
+Xiaodu | Xiaodu | 
+Xiaowei | Xiaowei | 
+Celia | Celia (Huawei) | celia
+Джой | Joy (Sber) | joy
+Афина | Afina (Sber) | afina
+Home Assistant Assist | Home Assistant Assist | assist, home assistant
+Voice Mate | Voice Mate (LG) | voice mate
+Hey Mercedes | Hey Mercedes (MBUX) | mbux
+Nina | Nina (Nuance) | nina
+Evi | Evi | 
+Hound | Hound | soundhound
+Viv | Viv | 
+Vlingo | Vlingo | 
+Sherpa | Sherpa | 
+Speaktoit | Speaktoit | 
+Braina | Braina | 
+Mycroft | Mycroft | mycroft ai
+Rhasspy | Rhasspy | 
+Jasper | Jasper | 
+Almond | Almond | 
+Leon | Leon | 
+Kalliope | Kalliope | 
+Dragon Drive | Dragon Drive | 
+
+## i4r6
+text: Name an IT acronym
+note: The letters, like API; a real term people use
+hint: Count real IT acronyms (protocols, formats, principles, networking, hardware); the letters or the expansion are both fine. Internet slang (LOL) and non-IT abbreviations do not count. Russian and English names count the same.
+strip: acronym, abbreviation
+reject: lol, asap, faq
+why: lol = slang, not an IT term
+why: asap = not an IT term
+why: faq = not an IT term
+golden: it first stood for Yet Another Markup Language, and in 2001-2002 became the recursive YAML Ain't Markup Language
+API | API | application programming interface
+HTML | HTML | 
+CPU | CPU | central processing unit
+HTTP | HTTP | 
+SQL | SQL | sequel
+GPU | GPU | graphics processing unit
+RAM | RAM | random access memory
+USB | USB | 
+URL | URL | 
+CSS | CSS | 
+AI | AI | artificial intelligence
+JSON | JSON | 
+IDE | IDE | 
+SSD | SSD | 
+HDD | HDD | 
+DNS | DNS | 
+VPN | VPN | 
+OS | OS | operating system
+TCP | TCP | 
+IP | IP | 
+LAN | LAN | 
+WAN | WAN | 
+SaaS | SaaS | 
+SSH | SSH | 
+SDK | SDK | 
+CLI | CLI | 
+GUI | GUI | 
+UI | UI | 
+UX | UX | 
+XML | XML | 
+PDF | PDF | 
+ASCII | ASCII | 
+BIOS | BIOS | 
+CRUD | CRUD | 
+REST | REST | 
+SOAP | SOAP | 
+FTP | FTP | 
+SMTP | SMTP | 
+SSL | SSL | 
+TLS | TLS | 
+HTTPS | HTTPS | 
+CDN | CDN | 
+CI/CD | CI/CD | ci cd, ci
+ORM | ORM | 
+MVC | MVC | 
+OOP | OOP | 
+DOM | DOM | 
+NLP | NLP | 
+ML | ML | machine learning
+LLM | LLM | 
+GAN | GAN | 
+CNN | CNN | 
+RNN | RNN | 
+LSTM | LSTM | 
+GPT | GPT | 
+VM | VM | virtual machine
+VPS | VPS | 
+AWS | AWS | 
+IoT | IoT | 
+RAID | RAID | 
+NAS | NAS | 
+IMAP | IMAP | 
+DHCP | DHCP | 
+NAT | NAT | 
+ARP | ARP | 
+BGP | BGP | 
+OSPF | OSPF | 
+VLAN | VLAN | 
+ACID | ACID | 
+SOLID | SOLID | 
+DRY | DRY | 
+KISS | KISS | 
+YAGNI | YAGNI | 
+LGTM | LGTM | 
+WYSIWYG | WYSIWYG | 
+GNU | GNU | 
+LAMP | LAMP | 
+JWT | JWT | 
+OAuth | OAuth | 
+SAML | SAML | 
+LDAP | LDAP | 
+PEBKAC | PEBKAC | 
+RTFM | RTFM | 
+SIMD | SIMD | 
+POSIX | POSIX | 
+PNG | PNG | 
+JPEG | JPEG | 
+GIF | GIF | 
+YAML | YAML | 
+TOML | TOML | 
+WINE | WINE | 
+GNOME | GNOME | 
+PHP | PHP | 
+
+## i4r7
+text: Name a game that came with Windows
+note: Any version of Windows
+hint: Count games that shipped with any version of Windows, from Windows 1.0 to Windows 11, including the preinstalled Windows 10 games (Candy Crush). Games Windows never included (Tetris, Doom, Snake) do not count. Russian and English names count the same.
+strip: game, windows
+reject: tetris, doom, skifree, pong, snake, dave, prince of persia, counter-strike, minecraft, dota
+why: tetris = never came with Windows
+why: doom = never came with Windows
+why: skifree = never came with Windows
+why: pong = never came with Windows
+why: snake = never came with Windows
+why: dave = never came with Windows
+why: prince of persia = never came with Windows
+why: counter-strike = never came with Windows
+why: minecraft = never came with Windows
+why: dota = never came with Windows
+golden: one of the very first: it shipped with Windows 1.0 in 1985, long before Solitaire
+Косынка | Solitaire | klondike, windows solitaire
+Сапёр | Minesweeper | mine sweeper
+Пинбол | 3D Pinball: Space Cadet | pinball, space cadet, 3d pinball
+Червы | Hearts | 
+Паук | Spider Solitaire | spider
+Свободная ячейка | FreeCell | free cell
+Chess Titans | Chess Titans | chess
+Mahjong Titans | Mahjong Titans | mahjong
+Purble Place | Purble Place | purble
+Интернет-нарды | Internet Backgammon | backgammon
+Интернет-шашки | Internet Checkers | checkers
+Интернет-пики | Internet Spades | spades
+Candy Crush | Candy Crush Saga | candy crush
+Microsoft Solitaire Collection | Microsoft Solitaire Collection | solitaire collection
+InkBall | InkBall | ink ball
+Hold 'Em | Hold 'Em | texas hold'em
+Tinker | Tinker | 
+Реверси | Reversi | internet reversi
+Disney Magic Kingdoms | Disney Magic Kingdoms | magic kingdoms
+FarmVille 2 | FarmVille 2: Country Escape | farmville
+Bubble Witch 3 Saga | Bubble Witch 3 Saga | bubble witch
+March of Empires | March of Empires | 
+Microsoft Mahjong | Microsoft Mahjong | 
+Microsoft Jigsaw | Microsoft Jigsaw | jigsaw
+Microsoft Sudoku | Microsoft Sudoku | sudoku
+Rebound | Rebound (Microsoft Touch Pack) | rebound
+Royal Revolt 2 | Royal Revolt 2 | 
+Asphalt 8 | Asphalt 8 | asphalt
+Age of Empires: Castle Siege | Age of Empires: Castle Siege | castle siege

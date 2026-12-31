@@ -1,0 +1,571 @@
+# English layer for content/it/days/day2.json (written by scripts/it/gen_it_day2.py; format: see content/en/day0_en.txt).
+
+## i2r1
+text: Name a web browser
+note: Any era, any device
+hint: Count programs for viewing websites: modern and old, desktop and mobile, text-only ones included (Lynx). Search engines (Google, Bing), operating systems and frameworks (Electron) do not count. Russian and English names count the same.
+strip: browser, web browser, the
+reject: google, bing, yahoo, duckduckgo, windows, chrome os, chromeos, android, electron
+why: google = a search engine, not a browser
+why: bing = a search engine
+why: yahoo = a search engine
+why: duckduckgo = a search engine
+why: windows = an operating system
+why: chrome os = an operating system
+why: chromeos = an operating system
+why: android = an operating system
+why: electron = an app framework, not a browser
+golden: it is the oldest web browser still being maintained: it started in 1992 and shows pages as text only
+Google Chrome | Google Chrome | chrome
+Firefox | Firefox | mozilla firefox, mozilla
+Safari | Safari | 
+Microsoft Edge | Microsoft Edge | edge
+Opera | Opera | 
+Internet Explorer | Internet Explorer | ie, explorer
+Яндекс Браузер | Yandex Browser | yandex
+Opera Mini | Opera Mini | 
+Tor Browser | Tor Browser | tor
+Netscape Navigator | Netscape Navigator | netscape
+Brave | Brave | 
+Vivaldi | Vivaldi | 
+Chromium | Chromium | 
+Opera GX | Opera GX | 
+Mosaic | NCSA Mosaic | mosaic
+Samsung Internet | Samsung Internet | 
+Maxthon | Maxthon | 
+Arc | Arc | arc browser
+UC Browser | UC Browser | uc
+Amigo | Amigo | 
+Konqueror | Konqueror | 
+Спутник | Sputnik Browser | sputnik
+Atom | Atom (VK browser) | atom
+Midori | Midori | 
+Pale Moon | Pale Moon | 
+Lynx | Lynx | 
+SeaMonkey | SeaMonkey | 
+Dolphin | Dolphin Browser | dolphin
+Kiwi Browser | Kiwi Browser | kiwi
+Orbitum | Orbitum | 
+Epiphany | Epiphany (GNOME Web) | gnome web
+Waterfox | Waterfox | 
+Links | Links | 
+w3m | w3m | 
+Flock | Flock | 
+Puffin | Puffin | 
+Нихром | Nichrome | 
+Camino | Camino | 
+Torch | Torch | 
+SRWare Iron | SRWare Iron | iron
+Comodo Dragon | Comodo Dragon | 
+QQ Browser | QQ Browser | 
+WorldWideWeb | WorldWideWeb (Nexus) | nexus
+K-Meleon | K-Meleon | 
+Avant Browser | Avant Browser | 
+Orion | Orion | 
+Aloha | Aloha Browser | aloha
+Falkon | Falkon | 
+Coc Coc | Coc Coc | cốc cốc
+Rockmelt | Rockmelt | 
+Slimjet | Slimjet | 
+Epic Privacy Browser | Epic Privacy Browser | epic
+Baidu Browser | Baidu Browser | 
+HotJava | HotJava | 
+NetSurf | NetSurf | 
+qutebrowser | qutebrowser | 
+Cello | Cello | 
+ViolaWWW | ViolaWWW | viola
+Erwise | Erwise | 
+Nyxt | Nyxt | 
+Lunascape | Lunascape | 
+Sleipnir | Sleipnir | 
+
+## i2r2
+text: Name a large language model
+note: A model family or a named version, not just a company
+hint: Count large language models and their families or versions (GPT-4, Claude, Llama 3), and chatbots that are essentially one (ChatGPT, GigaChat). Image and speech models, companies and voice assistants do not count. Russian and English names count the same.
+strip: model, llm, language model, large language model, the
+reject: dall-e, midjourney, stable diffusion, whisper, openai, google, anthropic, meta, perplexity, siri, alexa, transformer
+why: dall-e = an image model
+why: midjourney = an image model
+why: stable diffusion = an image model
+why: whisper = a speech recognition model
+why: openai = a company, not a model
+why: google = a company, not a model
+why: anthropic = a company, not a model
+why: meta = a company, not a model
+why: perplexity = a search service, not a model
+why: siri = a voice assistant
+why: alexa = a voice assistant
+why: transformer = an architecture, not a particular model
+golden: it has 176 billion parameters, writes in 46 natural and 13 programming languages, and was trained on the Jean Zay supercomputer in France
+ChatGPT | ChatGPT | chat gpt
+Claude | Claude | 
+Gemini | Gemini | 
+LLaMA | LLaMA (Llama) | llama
+GPT-4 | GPT-4 | gpt4, gpt 4
+DeepSeek | DeepSeek | deep seek
+Grok | Grok | 
+GPT | GPT | gpt
+GigaChat | GigaChat | 
+GPT-3 | GPT-3 | gpt3, gpt 3
+YandexGPT | YandexGPT | yandex gpt
+Qwen | Qwen | 
+Mistral | Mistral | mistral 7b
+GPT-4o | GPT-4o | gpt4o, gpt 4o
+Bard | Bard | 
+BERT | BERT | 
+GPT-3.5 | GPT-3.5 | gpt 3.5
+GPT-5 | GPT-5 | gpt5, gpt 5
+Llama 3 | Llama 3 | llama3
+Llama 2 | Llama 2 | llama2
+PaLM | PaLM | 
+GPT-2 | GPT-2 | gpt2, gpt 2
+LaMDA | LaMDA | 
+o1 | OpenAI o1 | o1
+Claude Sonnet | Claude Sonnet | sonnet
+Gemma | Gemma | 
+Kimi | Kimi | 
+Mixtral | Mixtral | 
+ERNIE | ERNIE | ernie bot
+Falcon | Falcon | 
+T5 | T5 | 
+Alpaca | Alpaca | 
+Claude Opus | Claude Opus | opus
+o3 | OpenAI o3 | o3
+Claude Haiku | Claude Haiku | haiku
+Vicuna | Vicuna | 
+Phi | Phi | phi 3, phi-3
+RoBERTa | RoBERTa | 
+Codex | Codex | 
+Cohere Command | Cohere Command | command r, cohere
+ruGPT-3 | ruGPT-3 | rugpt, rugpt3
+BLOOM | BLOOM | bloom
+Chinchilla | Chinchilla | 
+Gopher | Gopher | 
+GLM | GLM (ChatGLM) | glm, chatglm
+Code Llama | Code Llama | 
+Dolly | Dolly | 
+StableLM | StableLM | 
+GPT-J | GPT-J | gptj
+OPT | OPT | 
+Titan | Amazon Titan | titan
+Nova | Amazon Nova | nova
+Granite | IBM Granite | granite
+XLNet | XLNet | 
+YaLM | YaLM 100B | yalm
+Doubao | Doubao | 
+Orca | Orca | 
+Jurassic | Jurassic | jurassic-1
+StarCoder | StarCoder | 
+Megatron-Turing NLG | Megatron-Turing NLG | megatron
+GPT-NeoX | GPT-NeoX | gptneox
+Nemotron | Nemotron | 
+OLMo | OLMo | 
+Pangu | Pangu | pangu alpha
+Hunyuan | Hunyuan | 
+Saiga | Saiga | 
+MPT | MPT | 
+Yi | Yi | 
+
+## i2r3
+text: Name a sorting algorithm
+note: Joke algorithms count too
+hint: Count sorting algorithms: classic (quicksort, merge sort), exotic (pancake, bitonic) and joke ones (bogosort, sleep sort). Search algorithms and graph traversals do not count. Russian and English names count the same.
+strip: algorithm, sort, sorting, the
+reject: binary search, dijkstra, bfs, dfs, order by
+why: binary search = a search, not a sort
+why: dijkstra = a shortest-path algorithm, not a sort
+why: bfs = a graph traversal, not a sort
+why: dfs = a graph traversal, not a sort
+why: order by = an SQL clause, not an algorithm
+golden: Tim Peters wrote it in 2002 for Python
+Сортировка пузырьком | Bubble sort | bubble
+Быстрая сортировка | Quicksort | quick sort
+Сортировка слиянием | Merge sort | mergesort
+Сортировка вставками | Insertion sort | insertion
+Сортировка выбором | Selection sort | selection
+Пирамидальная сортировка | Heapsort | heap sort
+Сортировка подсчётом | Counting sort | counting
+Поразрядная сортировка | Radix sort | radix
+Сортировка Шелла | Shellsort | shell sort
+Богосорт | Bogosort | bogo sort, monkey sort
+Карманная сортировка | Bucket sort | bucket
+Шейкерная сортировка | Cocktail shaker sort | cocktail sort
+Сортировка сном | Sleep sort | sleepsort
+Сортировка расчёской | Comb sort | 
+Топологическая сортировка | Topological sort | topological
+Гномья сортировка | Gnome sort | 
+Сортировка деревом | Tree sort | treesort
+Сортировка Сталина | Stalin sort | 
+Introsort | Introsort | introspective sort
+Stooge sort | Stooge sort | stooge
+Timsort | Timsort | tim sort
+Битоническая сортировка | Bitonic sort | bitonic
+Блинная сортировка | Pancake sorting | pancake sort
+Cycle sort | Cycle sort | 
+Pigeonhole sort | Pigeonhole sort | 
+Smoothsort | Smoothsort | 
+Patience sort | Patience sort | patience sorting
+Tournament sort | Tournament sort | 
+Чёт-нечет сортировка | Odd-even sort | odd even sort
+Binary insertion sort | Binary insertion sort | 
+Slowsort | Slowsort | 
+Bead sort | Bead sort | gravity sort
+Strand sort | Strand sort | 
+Library sort | Library sort | gapped insertion sort
+Block sort | Block sort | wikisort
+Quantum bogosort | Quantum bogosort | 
+Spreadsort | Spreadsort | 
+Flashsort | Flashsort | 
+American flag sort | American flag sort | 
+Merge insertion sort | Merge-insertion sort | ford-johnson
+Dual-pivot quicksort | Dual-pivot quicksort | 
+Samplesort | Samplesort | sample sort
+Burstsort | Burstsort | 
+Cubesort | Cubesort | 
+Postman sort | Postman sort | 
+Proxmap sort | Proxmap sort | 
+Cartesian tree sort | Cartesian tree sort | 
+Weak-heap sort | Weak-heap sort | 
+Shearsort | Shearsort | shear sort
+Interpolation sort | Interpolation sort | 
+Exchange sort | Exchange sort | 
+Bozosort | Bozosort | bozo sort
+Bogobogosort | Bogobogosort | 
+Natural merge sort | Natural merge sort | 
+Odd-even merge sort | Odd-even merge sort | 
+I Can't Believe It Can Sort | I Can't Believe It Can Sort | icant believe it can sort
+pdqsort | pdqsort | pattern-defeating quicksort
+Ska sort | Ska sort | 
+Funnelsort | Funnelsort | 
+Heapsort с Флойдом | Floyd's heapsort | floyd heapsort
+
+## i2r4
+text: Name a film or TV series about programmers, hackers or AI
+note: Where it is a main theme, not one scene
+hint: Count films, series and documentaries where programmers, hackers or AI are the main theme (The Matrix, Mr. Robot, Ex Machina). Tech anthologies and films where AI is only a side thread do not count. Russian and English names count the same.
+strip: film, movie, series, tv series, the
+reject: black mirror, star wars, interstellar
+why: black mirror = a tech anthology, not a film or series about programmers, hackers or AI
+why: star wars = AI is a side thread, not the main theme
+why: interstellar = AI is a side thread, not the main theme
+golden: a 1970 American film in which an advanced defense system named Colossus becomes sentient; it is based on a 1966 novel by Dennis Feltham Jones
+Матрица | The Matrix | matrix
+Социальная сеть | The Social Network | social network
+Мистер Робот | Mr. Robot | mr robot
+Хакеры | Hackers | 
+Кремниевая долина | Silicon Valley | 
+Терминатор | The Terminator | terminator
+Из машины | Ex Machina | 
+Она | Her | 
+Военные игры | WarGames | war games
+Я, робот | I, Robot | i robot
+Трон | Tron | tron legacy
+Игра в имитацию | The Imitation Game | imitation game
+Бегущий по лезвию | Blade Runner | 
+Космическая одиссея 2001 | 2001: A Space Odyssey | 2001
+Искусственный разум | A.I. Artificial Intelligence | a.i.
+Компьютерщики | The IT Crowd | it crowd
+Мир Дикого Запада | Westworld | 
+Остановись и гори | Halt and Catch Fire | halt and catch fire
+Призрак в доспехах | Ghost in the Shell | 
+Робот по имени Чаппи | Chappie | chappie
+Двухсотлетний человек | Bicentennial Man | 
+Лучше, чем люди | Better Than Us | 
+Пираты Силиконовой долины | Pirates of Silicon Valley | 
+Джобс | Jobs | steve jobs
+Превосходство | Transcendence | 
+Сноуден | Snowden | 
+Митчеллы против машин | The Mitchells vs. the Machines | mitchells vs the machines
+Главный герой | Free Guy | 
+Подозреваемые | Person of Interest | 
+Devs | Devs | 
+Рыба-меч | Swordfish | 
+Сеть | The Net | 
+Газонокосильщик | The Lawnmower Man | lawnmower man
+M3GAN | M3GAN | megan
+Сфера | The Circle | 
+Кроссовки | Sneakers | 
+Джонни-мнемоник | Johnny Mnemonic | 
+Глаз орла | Eagle Eye | 
+Короткое замыкание | Short Circuit | 
+Кто я | Who Am I | who am i kein system ist sicher
+Кибер | Blackhat | 
+AlphaGo | AlphaGo | 
+Люди | Humans | 
+Автоматы | Automata | 
+Антитраст | Antitrust | 
+Колосс: проект Форбина | Colossus: The Forbin Project | colossus
+Ох уж эта наука | Weird Science | 
+Zero Days | Zero Days | 
+Pantheon | Pantheon | 
+Upgrade | Upgrade | 
+Serial Experiments Lain | Serial Experiments Lain | lain
+Lo and Behold | Lo and Behold, Reveries of the Connected World | lo and behold
+Algorithm | Algorithm | 
+The Great Hack | The Great Hack | 
+Code 2600 | Code 2600 | 
+Revolution OS | Revolution OS | 
+Триумф ботаников | Triumph of the Nerds | 
+Интернет-мальчик | The Internet's Own Boy | internets own boy
+Мы - легион | We Are Legion | we are legion the story of the hacktivists
+Computer Chess | Computer Chess | 
+Пятая власть | The Fifth Estate | fifth estate
+Семя демона | Demon Seed | 
+Start-Up | Start-Up | start up
+Пи | Pi | pi
+
+## i2r5
+text: Name a probability distribution
+note: Like the normal distribution
+hint: Count probability distributions, discrete and continuous, by name (Poisson, Weibull, chi-squared); the word 'distribution' may be omitted. Theorems (central limit theorem, law of large numbers) and numerical characteristics (mean, variance) do not count. Russian and English names count the same.
+strip: distribution, the, law
+reject: law of large numbers, central limit theorem, bayes theorem, mean, variance
+why: law of large numbers = a theorem, not a distribution
+why: central limit theorem = a theorem, not a distribution
+why: bayes theorem = a theorem, not a distribution
+why: mean = a number, not a distribution
+why: variance = a characteristic, not a distribution
+golden: it has no defined mean or variance, and the mean of a sample from it is distributed exactly like a single observation
+Нормальное | Normal (Gaussian) | gaussian, normal distribution
+Равномерное | Uniform | uniform distribution
+Пуассона | Poisson | poisson distribution
+Биномиальное | Binomial | binomial distribution
+Экспоненциальное | Exponential | exponential distribution
+Бернулли | Bernoulli | bernoulli distribution
+Стьюдента | Student's t | t distribution, student t
+Хи-квадрат | Chi-squared | chi square
+Бета | Beta | beta distribution
+Гамма | Gamma | gamma distribution
+Геометрическое | Geometric | geometric distribution
+Логнормальное | Log-normal | lognormal
+Вейбулла | Weibull | weibull distribution
+Парето | Pareto | pareto distribution
+Мультиномиальное | Multinomial | multinomial distribution
+Гипергеометрическое | Hypergeometric | hypergeometric distribution
+Лапласа | Laplace | laplace distribution
+Фишера | F-distribution (Fisher-Snedecor) | f distribution, snedecor
+Коши | Cauchy | cauchy distribution
+Дирихле | Dirichlet | dirichlet distribution
+Логистическое | Logistic | logistic distribution
+Отрицательное биномиальное | Negative binomial | 
+Треугольное | Triangular | triangular distribution
+Ципфа | Zipf | zipf distribution
+Бенфорда | Benford | benford's law
+Многомерное нормальное | Multivariate normal | multivariate gaussian
+Эрланга | Erlang | erlang distribution
+Рэлея | Rayleigh | rayleigh distribution
+Максвелла | Maxwell-Boltzmann | maxwell
+Категориальное | Categorical | categorical distribution
+Гумбеля | Gumbel | gumbel distribution
+Обратное гамма | Inverse gamma | 
+Леви | Lévy | levy
+Вишарта | Wishart | wishart distribution
+Мизеса | Von Mises | von mises distribution
+Обратное гауссово | Inverse Gaussian | wald
+Гомпертца | Gompertz | 
+Скеллама | Skellam | 
+Радемахера | Rademacher | 
+Твиди | Tweedie | 
+Бёрра | Burr | burr distribution
+Кумарасвами | Kumaraswamy | 
+Ирвина-Холла | Irwin-Hall | irwin hall
+Бейтса | Bates | 
+Дискретное равномерное | Discrete uniform | 
+Полунормальное | Half-normal | half normal
+Нецентральное хи-квадрат | Noncentral chi-squared | 
+Фреше | Fréchet | frechet
+Райса | Rice | rice distribution
+Накагами | Nakagami | 
+Бета-биномиальное | Beta-binomial | beta binomial
+Логарифмическое | Logarithmic (log-series) | logarithmic
+Дзета | Zeta | zeta distribution
+Больцмана | Boltzmann (Gibbs) | boltzmann, gibbs
+Фойгта | Voigt | 
+Вигнера полукруговое | Wigner semicircle | wigner semicircle
+Арксинуса | Arcsine | arcsine distribution
+Колмогорова | Kolmogorov | kolmogorov distribution
+Трейси-Видома | Tracy-Widom | tracy widom
+Логит-нормальное | Logit-normal | logit normal
+Конвея-Максвелла-Пуассона | Conway-Maxwell-Poisson | com-poisson
+Тьюки лямбда | Tukey lambda | 
+Хотеллинга T-квадрат | Hotelling's T-squared | hotelling
+Бета-штрих | Beta prime | 
+Усечённое нормальное | Truncated normal | truncated normal distribution
+Хи-распределение | Chi | chi distribution
+
+## i2r6
+text: Name a founder of a tech company
+note: Founder or co-founder; surname is enough
+hint: Count founders and co-founders of tech companies (software, games, internet services, hardware); a surname is enough. Executives who did not found the company (Tim Cook, Satya Nadella) and creators of projects without a company (Linus Torvalds) do not count. Russian and English names count the same.
+strip: founder, co-founder, cofounder, the
+reject: tim cook, satya nadella, nadella, sundar pichai, pichai, steve ballmer, ballmer, linus torvalds, torvalds, tim berners-lee
+why: tim cook = ran Apple but did not found it
+why: satya nadella = ran Microsoft but did not found it
+why: nadella = ran Microsoft but did not found it
+why: sundar pichai = ran Google but did not found it
+why: pichai = ran Google but did not found it
+why: steve ballmer = ran Microsoft but did not found it
+why: ballmer = ran Microsoft but did not found it
+why: linus torvalds = created Linux but did not found a company
+why: torvalds = created Linux but did not found a company
+why: tim berners-lee = created the web but did not found a company
+golden: he founded Atari and the Chuck E. Cheese chain: the first Pizza Time Theatre opened in San Jose in 1977 to sell Atari's arcade games
+Билл Гейтс | Bill Gates | gates
+Стив Джобс | Steve Jobs | jobs
+Марк Цукерберг | Mark Zuckerberg | zuckerberg
+Илон Маск | Elon Musk | musk
+Джефф Безос | Jeff Bezos | bezos
+Ларри Пейдж | Larry Page | page
+Сергей Брин | Sergey Brin | brin
+Павел Дуров | Pavel Durov | durov
+Стив Возняк | Steve Wozniak | wozniak
+Евгений Касперский | Eugene Kaspersky | kaspersky
+Аркадий Волож | Arkady Volozh | volozh
+Ларри Эллисон | Larry Ellison | ellison
+Джек Ма | Jack Ma | 
+Майкл Делл | Michael Dell | dell
+Пол Аллен | Paul Allen | allen
+Сэм Альтман | Sam Altman | altman
+Дженсен Хуанг | Jensen Huang | huang
+Гордон Мур | Gordon Moore | moore
+Джек Дорси | Jack Dorsey | dorsey
+Роберт Нойс | Robert Noyce | noyce
+Рид Хастингс | Reed Hastings | hastings
+Питер Тиль | Peter Thiel | thiel
+Илья Сегалович | Ilya Segalovich | segalovich
+Дмитрий Гришин | Dmitry Grishin | grishin
+Наталья Касперская | Natalya Kaspersky | natalya kaspersky
+Гейб Ньюэлл | Gabe Newell | newell
+Маркус Перссон | Markus Persson (Notch) | notch, persson
+Эван Уильямс | Evan Williams | 
+Брайан Чески | Brian Chesky | chesky
+Джимми Уэйлс | Jimmy Wales | wales
+Дарио Амодеи | Dario Amodei | amodei
+Ма Хуатэн | Pony Ma (Ma Huateng) | ma huateng
+Лэй Цзюнь | Lei Jun | 
+Жэнь Чжэнфэй | Ren Zhengfei | 
+Дэниел Эк | Daniel Ek | ek
+Масаёси Сон | Masayoshi Son | son
+Джон Кармак | John Carmack | carmack
+Тревис Каланик | Travis Kalanick | kalanick
+Эндрю Гроув | Andy Grove | grove
+Дастин Московиц | Dustin Moskovitz | moskovitz
+Эдуардо Саверин | Eduardo Saverin | saverin
+Шон Паркер | Sean Parker | parker
+Макс Левчин | Max Levchin | levchin
+Рид Хоффман | Reid Hoffman | hoffman
+Эван Шпигель | Evan Spiegel | spiegel
+Кевин Систром | Kevin Systrom | systrom
+Брайан Эктон | Brian Acton | acton
+Ян Кум | Jan Koum | koum
+Марк Андриссен | Marc Andreessen | andreessen
+Илья Суцкевер | Ilya Sutskever | sutskever
+Сергей Белоусов | Serguei Beloussov | beloussov
+Тим Суини | Tim Sweeney | sweeney
+Билл Хьюлетт | Bill Hewlett | hewlett
+Дэвид Паккард | David Packard | packard
+Нолан Бушнелл | Nolan Bushnell | bushnell
+Грег Брокман | Greg Brockman | brockman
+Демис Хассабис | Demis Hassabis | hassabis
+Стив Чен | Steve Chen | 
+Чад Херли | Chad Hurley | hurley
+Джаведд Карим | Jawed Karim | 
+Майк Кригер | Mike Krieger | krieger
+Джерри Янг | Jerry Yang | 
+Пьер Омидьяр | Pierre Omidyar | omidyar
+Давид Ян | David Yan (ABBYY) | david yan
+Джон Ромеро | John Romero | romero
+Никлас Зеннстрём | Niklas Zennström | zennstrom
+Джим Кларк | Jim Clark | 
+Стив Кейс | Steve Case | 
+Тони Фаделл | Tony Fadell | fadell
+Янус Фриис | Janus Friis | friis
+Крис Хьюз | Chris Hughes | 
+Дэвид Фило | David Filo | filo
+Крейг Ньюмарк | Craig Newmark | newmark
+Бобби Мерфи | Bobby Murphy | 
+Майк Харрингтон | Mike Harrington | 
+
+## i2r7
+text: Name an HTTP status code
+note: The number, like 404
+hint: Count numeric HTTP status codes: standard (404, 301), joke (418) and non-standard ones that really occur (499 in nginx, 520 in Cloudflare). The number, the name or both are fine. Browser and network errors (ERR_CONNECTION_REFUSED) do not count. Russian and English names count the same.
+strip: code, error, http, status
+reject: http, error, timeout, err_connection_refused, dns error, bsod
+why: http = name the number, not the protocol
+why: error = name the code number
+why: timeout = name the code number, not a word
+why: err_connection_refused = a browser error, not an HTTP status code
+why: dns error = a DNS error, not an HTTP status code
+why: bsod = a Windows blue screen, not an HTTP status code
+golden: it is 'Unavailable For Legal Reasons', and the number was chosen as a reference to the novel Fahrenheit 451
+404 | 404 Not Found | not found
+200 | 200 OK | ok
+500 | 500 Internal Server Error | internal server error
+403 | 403 Forbidden | forbidden
+401 | 401 Unauthorized | unauthorized
+301 | 301 Moved Permanently | moved permanently
+503 | 503 Service Unavailable | service unavailable
+418 | 418 I'm a teapot | im a teapot
+302 | 302 Found | redirect
+502 | 502 Bad Gateway | bad gateway
+400 | 400 Bad Request | bad request
+504 | 504 Gateway Timeout | gateway timeout
+201 | 201 Created | created
+304 | 304 Not Modified | not modified
+204 | 204 No Content | no content
+429 | 429 Too Many Requests | too many requests
+405 | 405 Method Not Allowed | method not allowed
+100 | 100 Continue | continue
+307 | 307 Temporary Redirect | temporary redirect
+408 | 408 Request Timeout | request timeout
+422 | 422 Unprocessable Entity | unprocessable entity
+308 | 308 Permanent Redirect | permanent redirect
+409 | 409 Conflict | conflict
+410 | 410 Gone | gone
+402 | 402 Payment Required | payment required
+501 | 501 Not Implemented | not implemented
+202 | 202 Accepted | accepted
+101 | 101 Switching Protocols | switching protocols
+206 | 206 Partial Content | partial content
+300 | 300 Multiple Choices | multiple choices
+303 | 303 See Other | see other
+505 | 505 HTTP Version Not Supported | http version not supported
+451 | 451 Unavailable For Legal Reasons | unavailable for legal reasons
+406 | 406 Not Acceptable | not acceptable
+407 | 407 Proxy Authentication Required | 
+413 | 413 Payload Too Large | request entity too large
+414 | 414 URI Too Long | uri too long
+415 | 415 Unsupported Media Type | unsupported media type
+520 | 520 Web Server Returned an Unknown Error (Cloudflare) | 
+411 | 411 Length Required | length required
+412 | 412 Precondition Failed | precondition failed
+416 | 416 Range Not Satisfiable | range not satisfiable
+417 | 417 Expectation Failed | expectation failed
+428 | 428 Precondition Required | precondition required
+431 | 431 Request Header Fields Too Large | 
+499 | 499 Client Closed Request (nginx) | client closed request
+102 | 102 Processing | processing
+203 | 203 Non-Authoritative Information | non-authoritative information
+205 | 205 Reset Content | reset content
+522 | 522 Connection Timed Out (Cloudflare) | 
+524 | 524 A Timeout Occurred (Cloudflare) | 
+103 | 103 Early Hints | early hints
+521 | 521 Web Server Is Down (Cloudflare) | 
+421 | 421 Misdirected Request | misdirected request
+423 | 423 Locked | locked
+426 | 426 Upgrade Required | upgrade required
+507 | 507 Insufficient Storage | insufficient storage
+508 | 508 Loop Detected | loop detected
+511 | 511 Network Authentication Required | 
+207 | 207 Multi-Status | multi status
+305 | 305 Use Proxy | use proxy
+226 | 226 IM Used | im used
+208 | 208 Already Reported | already reported
+424 | 424 Failed Dependency | failed dependency
+425 | 425 Too Early | too early
+506 | 506 Variant Also Negotiates | 
+510 | 510 Not Extended | not extended
+525 | 525 SSL Handshake Failed (Cloudflare) | 
+526 | 526 Invalid SSL Certificate (Cloudflare) | 

@@ -1,0 +1,593 @@
+# English layer for content/it/days/day0.json (written by scripts/it/gen_it_day0.py).
+
+## i0r1
+text: Name a programming language
+note: Any era; markup and query languages count too
+hint: Count programming languages of any era, including esoteric ones, and markup and query languages (HTML, SQL). Data formats (JSON, YAML), programs and operating systems do not count. Russian and English names count the same.
+strip: language,  programming language,  the
+reject: json, yaml, excel, linux, chatgpt
+why: json = it is a data format, not a programming language
+why: yaml = it is a data format, not a programming language
+why: excel = it is a program, not a language
+why: linux = it is an operating system, not a language
+why: chatgpt = it is a product, not a programming language
+golden: only space, tab and newline have meaning in it; Edwin Brady and Chris Morris created it in 2002 at the University of Durham
+Python | Python | python 3
+JavaScript | JavaScript | js, java script, ecmascript
+Java | Java | 
+Си плюс плюс | C++ | cpp, c plus plus, cplusplus
+C | C | c language, plain c
+Си шарп | C# | c sharp, csharp, c-sharp
+SQL | SQL | sequel, structured query language
+Go | Go | golang
+Rust | Rust | 
+PHP | PHP | 
+TypeScript | TypeScript | ts, type script
+Kotlin | Kotlin | 
+Swift | Swift | 
+Ruby | Ruby | 
+HTML | HTML | html5, hypertext markup language
+R | R | r language, r lang
+Pascal | Pascal | turbo pascal
+Assembler | Assembly | assembler, asm
+Basic | BASIC | beginners all-purpose symbolic instruction code
+COBOL | COBOL | 
+Haskell | Haskell | 
+Perl | Perl | 
+Bash | Bash | shell, sh, shell script
+Lisp | Lisp | common lisp
+Fortran | Fortran | 
+Scala | Scala | 
+MATLAB | MATLAB | matlab
+Lua | Lua | 
+Delphi | Delphi | object pascal
+CSS | CSS | cascading style sheets
+Dart | Dart | 
+Scratch | Scratch | 
+Visual Basic | Visual Basic | vb, vba, vb.net
+Julia | Julia | 
+1С | 1C | 1c enterprise, 1s
+Prolog | Prolog | 
+Objective-C | Objective-C | objective c, objc
+PowerShell | PowerShell | powershell, pwsh
+Brainfuck | Brainfuck | bf, brainf
+Erlang | Erlang | 
+Elixir | Elixir | 
+Clojure | Clojure | 
+Markdown | Markdown | md
+XML | XML | extensible markup language
+LaTeX | LaTeX | tex, latex
+Zig | Zig | 
+Groovy | Groovy | 
+VHDL | VHDL | 
+Verilog | Verilog | 
+Эф шарп | F# | f sharp, fsharp
+OCaml | OCaml | ocaml
+Ada | Ada | 
+Forth | Forth | 
+Smalltalk | Smalltalk | 
+Scheme | Scheme | 
+APL | APL | 
+Logo | Logo | 
+Solidity | Solidity | 
+Tcl | Tcl | tcl tk
+Awk | AWK | awk
+CoffeeScript | CoffeeScript | coffee script
+Nim | Nim | 
+Crystal | Crystal | 
+Elm | Elm | 
+Racket | Racket | 
+Mojo | Mojo | 
+Wolfram Language | Wolfram Language | mathematica, wolfram
+Eiffel | Eiffel | 
+Algol | ALGOL | algol 60, algol 68
+PL/1 | PL/I | pl1, pl i
+Simula | Simula | 
+Modula-2 | Modula-2 | modula 2
+Oberon | Oberon | 
+Befunge | Befunge | 
+Whitespace | Whitespace | white space
+LOLCODE | LOLCODE | lol code
+Malbolge | Malbolge | 
+Piet | Piet | 
+Shakespeare | Shakespeare Programming Language | spl
+Chef | Chef | 
+Rockstar | Rockstar | 
+Intercal | INTERCAL | intercal
+Ook! | Ook! | ook
+Apex | Apex | 
+ABAP | ABAP | abap
+Hack | Hack | 
+Haxe | Haxe | 
+Raku | Raku | perl 6
+Idris | Idris | 
+
+## i0r2
+text: Name a famous AI from a film, book or game
+note: A named machine mind, not a human-like robot body only
+hint: Count named fictional artificial intelligences and machine minds from films, books, series and games, including robots with a personality of their own (WALL-E, R2-D2). A nameless word ("robot", "neural network") and real products (ChatGPT, Siri) do not count. Russian and English names count the same.
+strip: ai,  artificial intelligence,  the
+reject: robot, chatgpt, siri, alexa, neural network
+why: robot = name a specific character
+why: chatgpt = it is a real product, not a fictional AI
+why: siri = it is a real assistant, not a fictional AI
+why: alexa = it is a real assistant, not a fictional AI
+why: neural network = name a specific character
+golden: its name came from a mistake: Asimov assumed UNIVAC meant a computer with a single vacuum tube; it appears in his stories from 1955 to 1983
+HAL 9000 | HAL 9000 | hal
+Skynet | Skynet | sky net
+JARVIS | J.A.R.V.I.S. | jarvis
+GLaDOS | GLaDOS | glados
+Т-800 | T-800 | terminator, t800
+ВАЛЛ-И | WALL-E | wall e, walle
+Cortana | Cortana | 
+Ультрон | Ultron | ultron
+Агент Смит | Agent Smith | smith
+R2-D2 | R2-D2 | r2d2
+Саманта | Samantha | samantha her
+Ава | Ava | ava ex machina
+Deep Thought | Deep Thought | deep thought
+TARS | TARS | tars
+SHODAN | SHODAN | shodan
+Бендер | Bender | bender rodriguez
+KITT | KITT | k.i.t.t., kit
+Марвин | Marvin | marvin the paranoid android
+Дейта | Data | lieutenant commander data
+C-3PO | C-3PO | c3po
+Вижн | Vision | vision marvel
+Красная Королева | Red Queen | red queen resident evil
+Мать | MU/TH/UR 6000 | mother, muthur, mu th ur
+EDI | EDI | edi
+Легион | Legion | legion mass effect
+Бэймакс | Baymax | baymax
+Чаппи | Chappie | chappie
+Санни | Sonny | sonny
+VIKI | VIKI | v.i.k.i., viki
+Wintermute | Wintermute | wintermute
+Пятница | F.R.I.D.A.Y. | friday
+Джой | Joi | joi blade runner
+Герти | GERTY | gerty 3000
+Джонни 5 | Johnny 5 | number 5, johnny five
+Master Control Program | Master Control Program | mcp
+CASE | CASE | case
+Давид 8 | David 8 | david, david8
+ЕВА | EVE | eve
+АМ | AM | allied mastercomputer
+Холли | Holly | holly red dwarf
+AUTO | AUTO | auto
+Колосс | Colossus | colossus forbin
+CLU | CLU | clu
+Кринтен | Kryten | kryten
+Эндрю Мартин | Andrew Martin | bicentennial man
+Мультивак | Multivac | multivac
+Макс Хедрум | Max Headroom | max headroom
+V'Ger | V'Ger | vger
+Майк | Mike | mycroft, mycroft holmes
+Rehoboam | Rehoboam | rehoboam
+Оракул | Orac | orac blake's 7
+Голем XIV | Golem XIV | golem 14, golem
+Номад | Nomad | nomad star trek
+Ландру | Landru | landru
+Дюрандаль | Durandal | durandal marathon
+Протей IV | Proteus IV | proteus
+Альфа 60 | Alpha 60 | alphaville
+
+## i0r3
+text: Name a Python library
+note: Anything you can pip install, standard library modules count too
+hint: Count anything you can install with pip and modules of the Python standard library (os, json, collections). The language itself, the installer and distributions (Anaconda) do not count. Russian and English names count the same.
+strip: python,  library,  module,  package,  the
+reject: python, pip, anaconda, conda, java
+why: python = it is the language itself, not a library
+why: pip = it is the package installer, not a library
+why: anaconda = it is a distribution, not a library
+why: conda = it is a package manager, not a library
+why: java = it is a different language
+golden: import this prints the Zen of Python: 19 principles by Tim Peters from 1999, and he left a 20th open "for Guido to fill in"
+pandas | pandas | pandas library
+NumPy | NumPy | numpy, num py
+Matplotlib | Matplotlib | pyplot
+PyTorch | PyTorch | torch
+scikit-learn | scikit-learn | sklearn, sci kit learn
+TensorFlow | TensorFlow | tf, tensor flow
+requests | requests | 
+Flask | Flask | 
+Django | Django | 
+SciPy | SciPy | scipy
+seaborn | seaborn | sns
+OpenCV | OpenCV | cv2, open cv
+Keras | Keras | 
+BeautifulSoup | Beautiful Soup | bs4, beautifulsoup
+FastAPI | FastAPI | fast api
+Pygame | Pygame | pygame
+Hugging Face Transformers | Hugging Face Transformers | transformers, hugging face
+Selenium | Selenium | 
+Tkinter | Tkinter | tk
+LangChain | LangChain | lang chain
+SQLAlchemy | SQLAlchemy | sql alchemy
+pytest | pytest | py test
+Pillow | Pillow | pil
+Plotly | Plotly | 
+Scrapy | Scrapy | 
+XGBoost | XGBoost | xgb
+NLTK | NLTK | 
+Pydantic | Pydantic | 
+spaCy | spaCy | spacy
+CatBoost | CatBoost | cat boost
+Polars | Polars | 
+PySpark | PySpark | spark
+Turtle | turtle | 
+os | os | 
+sys | sys | 
+json | json | 
+datetime | datetime | 
+random | random | 
+math | math | 
+re | re | regex
+asyncio | asyncio | 
+aiogram | aiogram | 
+Jupyter | Jupyter | jupyter notebook, ipython
+JAX | JAX | 
+networkx | NetworkX | networkx
+boto3 | boto3 | boto
+openpyxl | openpyxl | 
+PyQt | PyQt | pyqt5, pyside
+LightGBM | LightGBM | lgbm, light gbm
+SymPy | SymPy | sympy
+Streamlit | Streamlit | 
+statsmodels | statsmodels | 
+Dask | Dask | 
+aiohttp | aiohttp | 
+collections | collections | 
+itertools | itertools | 
+Bokeh | Bokeh | 
+Numba | Numba | 
+Celery | Celery | 
+Airflow | Airflow | apache airflow
+gensim | gensim | 
+httpx | httpx | 
+Jinja2 | Jinja2 | jinja
+lxml | lxml | 
+psycopg2 | psycopg2 | psycopg
+logging | logging | 
+subprocess | subprocess | 
+pathlib | pathlib | 
+argparse | argparse | 
+functools | functools | 
+tqdm | tqdm | 
+Prophet | Prophet | fbprophet
+MLflow | MLflow | 
+Altair | Altair | 
+Kivy | Kivy | 
+Dash | Dash | 
+Gradio | Gradio | 
+Tornado | Tornado | 
+Click | Click | 
+Typer | Typer | 
+Rich | Rich | 
+loguru | loguru | 
+PyYAML | PyYAML | yaml
+PyAutoGUI | PyAutoGUI | pyautogui
+pymongo | pymongo | 
+Theano | Theano | 
+uvicorn | uvicorn | 
+this | this | import this, zen of python
+geopandas | geopandas | 
+Manim | Manim | 
+Ray | Ray | 
+paramiko | paramiko | 
+cryptography | cryptography | 
+Faker | Faker | 
+moviepy | MoviePy | moviepy
+librosa | librosa | 
+Bottle | Bottle | 
+Pyramid | Pyramid | 
+antigravity | antigravity | import antigravity
+pdb | pdb | 
+uuid | uuid | 
+pprint | pprint | 
+Folium | Folium | 
+Optuna | Optuna | 
+webbrowser | webbrowser | 
+curses | curses | 
+Pwntools | pwntools | 
+Arcade | Arcade | 
+Ursina | Ursina | 
+colorsys | colorsys | 
+textwrap | textwrap | 
+shelve | shelve | 
+secrets | secrets | 
+
+## i0r4
+text: Name a company that has ever been worth more than $1 trillion
+note: By market value, at any moment, any industry
+hint: Count companies whose market capitalisation has ever been above $1 trillion (per the Wikipedia list, checked 30 Dec 2026). Companies not confirmed in the list do not count. Russian and English names count the same.
+strip: corporation,  company,  inc,  corp,  the
+reject: samsung, oracle, alibaba, jpmorgan, intel
+why: samsung = that mark is not backed by a source in the list of trillion-dollar companies
+why: oracle = it is not in the list of trillion-dollar companies
+why: alibaba = it is not in the list of trillion-dollar companies
+why: jpmorgan = it is not in the list of trillion-dollar companies
+why: intel = it is not in the list of trillion-dollar companies
+golden: it first passed $1 trillion on 5 November 2007, and its all-time peak of 1.2 trillion came on that very date
+Apple | Apple | apple inc
+Microsoft | Microsoft | msft
+Nvidia | Nvidia | nvda
+Alphabet | Alphabet | google
+Amazon | Amazon | amzn
+Meta | Meta | facebook, meta platforms
+Tesla | Tesla | tsla
+Saudi Aramco | Saudi Aramco | aramco
+TSMC | TSMC | taiwan semiconductor, tsm
+Berkshire Hathaway | Berkshire Hathaway | berkshire
+Broadcom | Broadcom | avgo
+Eli Lilly | Eli Lilly | lilly
+Walmart | Walmart | wal-mart
+AMD | AMD | advanced micro devices
+Micron | Micron Technology | micron
+SK Hynix | SK Hynix | hynix
+PetroChina | PetroChina | petro china
+
+## i0r5
+text: Name a key on a computer keyboard
+note: A key with its own name, not a letter or a digit
+hint: Count keys of a normal or Mac keyboard that have their own name: modifier, function (F1-F12), arrow and navigation keys, keys of national layouts. Letters and digits do not count. Russian and English names count the same.
+strip: key,  button,  the
+reject: keyboard, mouse, button
+why: keyboard = name a specific key
+why: mouse = it is not a keyboard key
+why: button = name a specific key
+golden: in a 1983 PC Magazine interview a Key Tronic executive asked about this key said: "I don't know, but we put it on ours, too"
+Enter | Enter | return
+Пробел | Space | spacebar, space bar
+Shift | Shift | shift key
+Ctrl | Ctrl | control
+Alt | Alt | alt key
+Esc | Esc | escape
+Tab | Tab | tabulator
+Backspace | Backspace | back space
+Caps Lock | Caps Lock | caps, capslock
+Delete | Delete | del
+Windows | Windows key | win, win key, windows
+Fn | Fn | function
+Стрелка вверх | Arrow keys | arrow, up arrow, down arrow, arrow key
+Home | Home | 
+End | End | 
+Page Up | Page Up | pgup
+Page Down | Page Down | pgdn, pgdown
+Insert | Insert | ins
+Print Screen | Print Screen | prtsc, prtscn, prt sc, printscreen
+F5 | F5 | 
+F12 | F12 | 
+F1 | F1 | 
+F11 | F11 | 
+F2 | F2 | 
+F4 | F4 | 
+Num Lock | Num Lock | numlock
+Pause Break | Pause/Break | pause, break, pause break
+Scroll Lock | Scroll Lock | scrolllock
+Menu | Menu key | menu, context menu, application key
+Command | Command | cmd
+Option | Option | opt
+Alt Gr | AltGr | alt gr, alt graph
+Power | Power | power button
+Sleep | Sleep | 
+Тильда | Tilde | grave, backtick
+Обратный слэш | Backslash | back slash
+Точка с запятой | Semicolon | 
+Numpad Enter | Numpad Enter | num enter
+SysRq | SysRq | sys rq, system request
+Compose | Compose | compose key
+Super | Super | super key
+Meta | Meta | meta key
+Hyper | Hyper | hyper key
+Help | Help | help key
+Clear | Clear | 
+Hangul | Hangul | 
+Hanja | Hanja | 
+Zenkaku Hankaku | Zenkaku/Hankaku | hankaku, zenkaku
+Henkan | Henkan | 
+Muhenkan | Muhenkan | 
+Kana | Kana | kana key
+Brightness | Brightness | brightness key
+Volume Up | Volume Up | volume up key, volume
+Mute | Mute | mute key
+Wake | Wake | wake up
+
+## i0r6
+text: Name a machine learning algorithm
+note: A named method, not a library or a product
+hint: Count specific machine learning and optimisation methods and architectures (linear regression, k-means, LSTM, gradient boosting, XGBoost). General names ("neural network", "machine learning"), types of tasks, libraries and products do not count. Russian and English names count the same.
+strip: algorithm,  method,  the
+reject: neural network, machine learning, deep learning, chatgpt, gpt, tensorflow, scikit-learn, regression, clustering, classification
+why: neural network = that is a general name, name a specific kind or method
+why: machine learning = that is the whole field, not one method
+why: deep learning = that is a field, not one method
+why: chatgpt = it is a product, not an algorithm
+why: gpt = it is a family of products, not one method
+why: tensorflow = it is a library, not an algorithm
+why: scikit-learn = it is a library, not an algorithm
+why: regression = that is a type of task, name a specific method
+why: clustering = that is a type of task, name a specific method
+why: classification = that is a type of task, name a specific method
+golden: its authors Yoav Freund and Robert Schapire won the 2003 Gödel Prize for it
+Линейная регрессия | Linear regression | linear regression
+Логистическая регрессия | Logistic regression | logreg
+k-means | k-means | kmeans, k means
+Случайный лес | Random forest | rf
+Дерево решений | Decision tree | dt
+k ближайших соседей | k-nearest neighbors | knn, k nn, nearest neighbors
+Метод опорных векторов | Support vector machine | svm
+Градиентный бустинг | Gradient boosting | boosting, gbm
+Наивный Байес | Naive Bayes | bayes, naive bayes classifier
+Градиентный спуск | Gradient descent | gd
+Метод главных компонент | PCA | principal component analysis
+Сверточная нейронная сеть | CNN | convolutional neural network, convnet
+XGBoost | XGBoost | xgb
+Трансформер | Transformer | transformers
+Перцептрон | Perceptron | perceptron
+Обратное распространение ошибки | Backpropagation | backprop
+LSTM | LSTM | long short term memory
+RNN | RNN | recurrent neural network
+GAN | GAN | generative adversarial network
+LightGBM | LightGBM | lgbm
+CatBoost | CatBoost | cat boost
+DBSCAN | DBSCAN | dbscan
+Автоэнкодер | Autoencoder | auto encoder
+TF-IDF | TF-IDF | tfidf
+Стохастический градиентный спуск | Stochastic gradient descent | sgd
+Q-learning | Q-learning | q learning
+t-SNE | t-SNE | tsne
+Word2Vec | Word2Vec | word to vec
+Генетический алгоритм | Genetic algorithm | ga
+Иерархическая кластеризация | Hierarchical clustering | agglomerative clustering
+ARIMA | ARIMA | arima
+Adam | Adam | adam optimizer
+Лассо | Lasso | 
+Ридж регрессия | Ridge regression | ridge
+Бэггинг | Bagging | bootstrap aggregating
+Скрытая марковская модель | Hidden Markov model | hmm
+Линейный дискриминантный анализ | Linear discriminant analysis | lda
+UMAP | UMAP | 
+Смесь гауссиан | Gaussian mixture model | gmm, em algorithm, expectation maximization
+Коллаборативная фильтрация | Collaborative filtering | 
+PPO | PPO | proximal policy optimization
+DQN | DQN | deep q network
+Apriori | Apriori | 
+Латентное размещение Дирихле | Latent Dirichlet allocation | lda topic model
+Метод Монте-Карло по дереву | Monte Carlo tree search | mcts
+Вариационный автоэнкодер | Variational autoencoder | vae
+Диффузионная модель | Diffusion model | diffusion
+Isolation Forest | Isolation forest | iforest
+AdaBoost | AdaBoost | ada boost, adaptive boosting
+Метод Парзена | Parzen window | 
+Матричная факторизация | Matrix factorization | als
+Многорукий бандит | Multi-armed bandit | bandit
+Сеть Хопфилда | Hopfield network | hopfield
+Машина Больцмана | Boltzmann machine | boltzmann
+Самоорганизующаяся карта Кохонена | Self-organizing map | som, kohonen
+ID3 | ID3 | 
+C4.5 | C4.5 | c45
+CART | CART | 
+Extra Trees | Extra Trees | extremely randomized trees
+Mean shift | Mean shift | meanshift
+Спектральная кластеризация | Spectral clustering | 
+Метод независимых компонент | Independent component analysis | ica
+One-class SVM | One-class SVM | one class svm
+Thompson sampling | Thompson sampling | 
+GloVe | GloVe | glove
+NMF | NMF | non-negative matrix factorization
+k-medoids | k-medoids | kmedoids
+Isomap | Isomap | 
+OPTICS | OPTICS | 
+BIRCH | BIRCH | 
+Affinity propagation | Affinity propagation | 
+Learning vector quantization | Learning vector quantization | lvq
+SARSA | SARSA | 
+
+## i0r7
+text: Name a word that means something different in IT than in everyday life
+note: Like a computer mouse; in English or Russian
+hint: Count words that have an everyday meaning and a different meaning in IT (cloud, window, bug, cookie). Purely computer terms with no second meaning do not count. Russian slang (kostyl, zhelezo) counts. Russian and English names count the same.
+strip: word,  the,  a
+reject: mouse, computer, program
+why: mouse = the example in the prompt does not count
+why: computer = name a word with a second, non-computer meaning
+why: program = name a word with a second, non-computer meaning
+golden: the Gopher protocol was named as a pun: the University of Minnesota mascot, an errand-runner ("go for") and a burrowing animal
+Баг | Bug | bugs
+Окно | Window | windows
+Облако | Cloud | the cloud
+Cookie | Cookie | cookies
+Вирус | Virus | viruses
+Дерево | Tree | trees
+Костыль | Crutch | workaround, kludge
+Python | Python | snake
+Спам | Spam | 
+Поток | Thread | threads
+Велосипед | Bicycle | bike
+Железо | Hardware | iron
+Корзина | Recycle bin | trash can, bin
+Папка | Folder | directory
+Ядро | Kernel | core
+Брандмауэр | Firewall | fire wall
+Стек | Stack | stack of
+Форк | Fork | forks
+Ветка | Branch | branches
+Java | Java | coffee
+Класс | Class | classes
+Червь | Worm | computer worm
+Троян | Trojan | trojan horse
+Рабочий стол | Desktop | 
+Спринт | Sprint | 
+Корень | Root | roots
+Порт | Port | 
+Патч | Patch | patches
+Оболочка | Shell | seashell
+Тролль | Troll | trolling
+Меню | Menu | 
+Ссылка | Link | links
+Паутина | Web | spider web
+Песочница | Sandbox | sand box
+Токен | Token | tokens
+Контейнер | Container | containers
+Шина | Bus | the bus
+Указатель | Pointer | pointers
+Объект | Object | objects
+Краш | Crash | 
+Хеш | Hash | hash brown
+Бит | Bit | bits
+Демон | Daemon | demon
+Зомби | Zombie | zombie process
+Загрузка | Boot | boot up
+Паук | Spider | 
+Чип | Chip | chips
+Спагетти-код | Spaghetti code | spaghetti
+Куча | Heap | 
+Зеркало | Mirror | 
+Ключ | Key | keys
+Bluetooth | Bluetooth | blue tooth
+Прошивка | Firmware | flashing
+Вкладка | Tab | tabs
+Лямбда | Lambda | 
+Крючок | Hook | hooks
+Rust | Rust | rust corrosion
+Гибкий | Agile | 
+Байт | Byte | bite
+Очередь | Queue | line
+Билет | Ticket | tickets
+Сокет | Socket | wall socket
+Труба | Pipe | pipeline
+Сборка | Build | 
+Баннер | Banner | 
+Мост | Bridge | 
+Кэш | Cache | cash
+Соль | Salt | 
+Рукоятка | Handle | 
+Скрам | Scrum | 
+Кластер | Cluster | 
+Фича | Feature | 
+Коммит | Commit | commitment
+Панда | Panda | pandas
+Флаг | Flag | 
+Замок | Lock | 
+Android | Android | droid
+Релиз | Release | 
+Огонь | Flame | flaming
+Призрак | Ghost | 
+Подключение | Mount | 
+Искра | Spark | 
+Дедлок | Deadlock | 
+Backlog | Backlog | 
+Нибл | Nibble | nybble
+Gopher | Gopher | go fer, gofer
+Перемычка | Jumper | 
+Монада | Monad | 
+Сирота | Orphan | 
+Лист | Leaf | 
+Семафор | Semaphore | 
+Хвост | Tail | 
+Причал | Dock | 
+Плитка | Tile | 
+Раздувание | Bloat | 
+Наблюдатель | Lurker | 

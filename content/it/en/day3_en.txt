@@ -1,0 +1,637 @@
+# English layer for content/it/days/day3.json (written by scripts/it/gen_it_day3.py; format: see content/en/day0_en.txt).
+
+## i3r1
+text: Name a video game console
+note: Home or handheld, any era
+hint: Count home and handheld game consoles of any era, including clones (Dendy) and modern handheld PC consoles (Steam Deck). Computers, smartphones, game stores and VR headsets do not count. Russian and English names count the same.
+strip: console, video game console, game console, the
+reject: pc, steam, oculus, quest, laptop, smartphone
+why: pc = a computer, not a console
+why: steam = a game store, not a console
+why: oculus = a VR headset
+why: quest = a VR headset
+why: laptop = a computer
+why: smartphone = a phone
+golden: it had a built-in monochrome vector display: it came out in the US in October 1982 and needed no TV
+PlayStation | PlayStation | ps1, psx, sony playstation, ps
+PlayStation 2 | PlayStation 2 | ps2
+PlayStation 4 | PlayStation 4 | ps4
+PlayStation 5 | PlayStation 5 | ps5
+PlayStation 3 | PlayStation 3 | ps3
+Xbox | Xbox | microsoft xbox
+Xbox 360 | Xbox 360 | xbox360
+Xbox One | Xbox One | xboxone
+Xbox Series X | Xbox Series X | xbox series, series x
+Nintendo Switch | Nintendo Switch | switch
+Nintendo Switch 2 | Nintendo Switch 2 | switch 2
+Dendy | Dendy (Famiclone) | dandy
+NES | Nintendo Entertainment System | nes, nintendo
+Famicom | Famicom | family computer
+Super Nintendo | Super Nintendo (SNES) | snes, super nes
+Nintendo 64 | Nintendo 64 | n64
+GameCube | GameCube | game cube
+Wii | Wii | nintendo wii
+Wii U | Wii U | 
+Game Boy | Game Boy | gameboy
+Game Boy Color | Game Boy Color | gameboy color
+Game Boy Advance | Game Boy Advance | gba
+Nintendo DS | Nintendo DS | ds
+Nintendo 3DS | Nintendo 3DS | 3ds
+Game & Watch | Game & Watch | game and watch
+Sega Mega Drive | Sega Genesis (Mega Drive) | mega drive, genesis, sega
+Sega Master System | Sega Master System | master system
+Sega Saturn | Sega Saturn | saturn
+Sega Dreamcast | Sega Dreamcast | dreamcast
+Game Gear | Game Gear | sega game gear
+Sega 32X | Sega 32X | 32x
+Sega CD | Sega CD | mega cd
+Sega Nomad | Sega Nomad | 
+Sega Pico | Sega Pico | 
+PSP | PlayStation Portable (PSP) | psp, playstation portable
+PS Vita | PlayStation Vita | ps vita, vita
+Steam Deck | Steam Deck | steamdeck
+Atari 2600 | Atari 2600 | atari, atari vcs
+Atari 5200 | Atari 5200 | 
+Atari 7800 | Atari 7800 | 
+Atari Jaguar | Atari Jaguar | jaguar
+Atari Lynx | Atari Lynx | lynx
+ColecoVision | ColecoVision | coleco
+Intellivision | Intellivision | 
+Magnavox Odyssey | Magnavox Odyssey | odyssey
+Fairchild Channel F | Fairchild Channel F | channel f
+Neo Geo | Neo Geo | neogeo
+Neo Geo Pocket | Neo Geo Pocket | 
+TurboGrafx-16 | TurboGrafx-16 (PC Engine) | pc engine, turbografx
+3DO | 3DO | 3do interactive multiplayer
+Philips CD-i | Philips CD-i | cd-i, cdi
+Amiga CD32 | Amiga CD32 | cd32
+Apple Pippin | Apple Pippin | pippin
+Amstrad GX4000 | Amstrad GX4000 | gx4000
+Virtual Boy | Virtual Boy | 
+Vectrex | Vectrex | 
+Nokia N-Gage | Nokia N-Gage | n-gage, ngage
+WonderSwan | WonderSwan | 
+Playdate | Playdate | 
+Ouya | Ouya | 
+ROG Ally | ROG Ally | asus rog ally
+Gizmondo | Gizmondo | 
+Zeebo | Zeebo | 
+PC-FX | PC-FX | 
+Pokémon Mini | Pokémon Mini | pokemon mini
+Analogue Pocket | Analogue Pocket | 
+
+## i3r2
+text: Name a winner of the Turing Award
+note: The top award in computer science; surname is enough
+hint: Count people who received the ACM A.M. Turing Award, including those who shared it; a surname is enough. Alan Turing himself and scientists who never received it (Shannon, von Neumann, Torvalds) do not count. Russian and English names count the same.
+strip: winner, laureate, turing award, professor, the
+reject: alan turing, turing, von neumann, claude shannon, shannon, linus torvalds, torvalds, bill gates, gates, steve jobs, jobs, elon musk, musk, sam altman, altman
+why: alan turing = the award is named after him, but he never received it
+why: turing = the award is named after him, but he never received it
+why: von neumann = died in 1957, before the award existed
+why: claude shannon = never received the Turing Award
+why: shannon = never received the Turing Award
+why: linus torvalds = never received the Turing Award
+why: torvalds = never received the Turing Award
+why: bill gates = never received the Turing Award
+why: gates = never received the Turing Award
+why: steve jobs = never received the Turing Award
+why: jobs = never received the Turing Award
+why: elon musk = never received the Turing Award
+why: musk = never received the Turing Award
+why: sam altman = never received the Turing Award
+why: altman = never received the Turing Award
+golden: in 2006 she became the first woman to win the Turing Award, and she was also the first woman to become an IBM Fellow
+Джеффри Хинтон | Geoffrey Hinton | hinton
+Дональд Кнут | Donald Knuth | knuth
+Эдсгер Дейкстра | Edsger Dijkstra | dijkstra
+Ян Лекун | Yann LeCun | lecun
+Йошуа Бенжио | Yoshua Bengio | bengio
+Деннис Ритчи | Dennis Ritchie | ritchie
+Кен Томпсон | Ken Thompson | thompson
+Тони Хоар | Tony Hoare | hoare
+Тим Бернерс-Ли | Tim Berners-Lee | berners-lee
+Марвин Мински | Marvin Minsky | minsky
+Джон Маккарти | John McCarthy | mccarthy
+Рональд Ривест | Ron Rivest | rivest
+Ади Шамир | Adi Shamir | shamir
+Алан Кей | Alan Kay | kay
+Леонард Адлеман | Leonard Adleman | adleman
+Винт Серф | Vint Cerf | cerf
+Джон Бэкус | John Backus | backus
+Фредерик Брукс | Fred Brooks | brooks
+Никлаус Вирт | Niklaus Wirth | wirth
+Лесли Лэмпорт | Leslie Lamport | lamport
+Уитфилд Диффи | Whitfield Diffie | diffie
+Ричард Саттон | Richard Sutton | sutton
+Мартин Хеллман | Martin Hellman | hellman
+Джудея Перл | Judea Pearl | pearl
+Роберт Кан | Robert Kahn | kahn
+Эдгар Кодд | Edgar Codd | codd
+Стивен Кук | Stephen Cook | cook
+Ричард Карп | Richard Karp | karp
+Барбара Лисков | Barbara Liskov | liskov
+Эндрю Барто | Andrew Barto | barto
+Роберт Тарьян | Robert Tarjan | tarjan
+Дуглас Энгельбарт | Douglas Engelbart | engelbart
+Герберт Саймон | Herbert Simon | simon
+Джон Хопкрофт | John Hopcroft | hopcroft
+Джон Хеннесси | John Hennessy | hennessy
+Дэвид Паттерсон | David Patterson | patterson
+Эдвин Кэтмелл | Edwin Catmull | catmull
+Аллен Ньюэлл | Allen Newell | newell
+Джек Донгарра | Jack Dongarra | dongarra
+Роберт Меткалф | Bob Metcalfe | metcalfe
+Ави Вигдерсон | Avi Wigderson | wigderson
+Альфред Ахо | Alfred Aho | aho
+Джеффри Ульман | Jeffrey Ullman | ullman
+Майкл Стоунбрейкер | Michael Stonebraker | stonebraker
+Шафи Гольдвассер | Shafi Goldwasser | goldwasser
+Ричард Хэмминг | Richard Hamming | hamming
+Сильвио Микали | Silvio Micali | micali
+Лесли Вэлиант | Leslie Valiant | valiant
+Эндрю Яо | Andrew Yao | yao
+Морис Уилкс | Maurice Wilkes | wilkes
+Майкл Рабин | Michael Rabin | rabin
+Дана Скотт | Dana Scott | scott
+Роберт Флойд | Robert Floyd | floyd
+Айвен Сазерленд | Ivan Sutherland | sutherland
+Джим Грей | Jim Gray | 
+Фрэнсис Аллен | Frances Allen | allen
+Чарльз Бахман | Charles Bachman | bachman
+Кеннет Айверсон | Kenneth Iverson | iverson
+Джон Кок | John Cocke | 
+Уильям Кахан | William Kahan | kahan
+Фернандо Корбато | Fernando Corbató | corbato
+Робин Милнер | Robin Milner | milner
+Батлер Лэмпсон | Butler Lampson | lampson
+Юрис Гартманис | Juris Hartmanis | hartmanis
+Эдвард Фейгенбаум | Edward Feigenbaum | feigenbaum
+Радж Редди | Raj Reddy | reddy
+Мануэль Блюм | Manuel Blum | blum
+Петер Наур | Peter Naur | naur
+Амир Пнуэли | Amir Pnueli | pnueli
+Оле-Юхан Даль | Ole-Johan Dahl | dahl
+Кристен Нюгор | Kristen Nygaard | nygaard
+Джеймс Уилкинсон | James Wilkinson | wilkinson
+Ричард Стернс | Richard Stearns | stearns
+Эдмунд Кларк | Edmund Clarke | clarke
+Аллен Эмерсон | E. Allen Emerson | emerson
+Джозеф Сифакис | Joseph Sifakis | sifakis
+Чарльз Такер | Charles Thacker | thacker
+Пэт Хэнрахан | Pat Hanrahan | hanrahan
+Алан Перлис | Alan Perlis | perlis
+
+## i3r3
+text: Name an SQL keyword
+note: Like SELECT; any dialect
+hint: Count SQL keywords and reserved words, including aggregate functions (COUNT, SUM), join forms (LEFT JOIN) and words from popular dialects (LIMIT, TOP, ILIKE, PRAGMA). Case does not matter. Words from other languages (Python, MongoDB) do not count. Russian and English names count the same.
+strip: keyword, sql, command, statement
+reject: find, print, def, import, mongodb
+why: find = a MongoDB command, not SQL
+why: print = not an SQL keyword
+why: def = a Python keyword, not SQL
+why: import = a Python keyword, not SQL
+why: mongodb = a database, not a keyword
+golden: recursive queries entered the standard in SQL:1999: the word RECURSIVE lets a query refer to itself, for example to walk a tree
+SELECT | SELECT | select *
+FROM | FROM | 
+WHERE | WHERE | 
+JOIN | JOIN | 
+INSERT | INSERT | insert into
+UPDATE | UPDATE | 
+DELETE | DELETE | 
+GROUP BY | GROUP BY | group by
+ORDER BY | ORDER BY | order by
+CREATE | CREATE | create table
+DROP | DROP | drop table
+HAVING | HAVING | 
+ALTER | ALTER | alter table
+LIMIT | LIMIT | 
+DISTINCT | DISTINCT | 
+UNION | UNION | union all
+LEFT JOIN | LEFT JOIN | left join
+INNER JOIN | INNER JOIN | inner join
+AS | AS | 
+AND | AND | 
+CASE | CASE | 
+IN | IN | 
+LIKE | LIKE | 
+COUNT | COUNT | 
+BETWEEN | BETWEEN | 
+NULL | NULL | 
+VALUES | VALUES | 
+PRIMARY KEY | PRIMARY KEY | primary key
+RIGHT JOIN | RIGHT JOIN | right join
+OR | OR | 
+NOT | NOT | 
+EXISTS | EXISTS | 
+INTO | INTO | 
+TABLE | TABLE | 
+FOREIGN KEY | FOREIGN KEY | foreign key
+TOP | TOP | 
+SET | SET | 
+INDEX | INDEX | 
+VIEW | VIEW | 
+SUM | SUM | 
+AVG | AVG | 
+MAX | MAX | 
+MIN | MIN | 
+IS NULL | IS NULL | is null
+FULL OUTER JOIN | FULL OUTER JOIN | full join
+DATABASE | DATABASE | 
+COALESCE | COALESCE | 
+CAST | CAST | 
+ROW_NUMBER | ROW_NUMBER | row number
+RANK | RANK | 
+WITH | WITH | cte
+OVER | OVER | 
+PARTITION BY | PARTITION BY | partition by
+CROSS JOIN | CROSS JOIN | cross join
+WHEN | WHEN | 
+THEN | THEN | 
+ELSE | ELSE | 
+END | END | 
+ADD | ADD | 
+COLUMN | COLUMN | 
+IF EXISTS | IF EXISTS | if exists
+CASCADE | CASCADE | 
+AUTO_INCREMENT | AUTO_INCREMENT | auto increment
+RECURSIVE | RECURSIVE | with recursive
+TRUNCATE | TRUNCATE | 
+COMMIT | COMMIT | 
+ROLLBACK | ROLLBACK | 
+OFFSET | OFFSET | 
+UNIQUE | UNIQUE | 
+DEFAULT | DEFAULT | 
+CONSTRAINT | CONSTRAINT | 
+GRANT | GRANT | 
+REVOKE | REVOKE | 
+EXCEPT | EXCEPT | 
+INTERSECT | INTERSECT | 
+MERGE | MERGE | 
+ASC | ASC | 
+DESC | DESC | 
+USING | USING | 
+ON | ON | 
+BEGIN | BEGIN | 
+TRANSACTION | TRANSACTION | 
+EXPLAIN | EXPLAIN | 
+LATERAL | LATERAL | 
+RETURNING | RETURNING | 
+ILIKE | ILIKE | 
+ON CONFLICT | ON CONFLICT | on conflict
+NULLIF | NULLIF | 
+TEMPORARY | TEMPORARY | temp
+RENAME | RENAME | 
+MINUS | MINUS | 
+ROLLUP | ROLLUP | 
+CUBE | CUBE | 
+SERIAL | SERIAL | 
+VACUUM | VACUUM | 
+PRAGMA | PRAGMA | 
+CONNECT BY | CONNECT BY | connect by
+GLOB | GLOB | 
+IDENTITY | IDENTITY | 
+GROUPING SETS | GROUPING SETS | grouping sets
+TABLESAMPLE | TABLESAMPLE | 
+COLLATE | COLLATE | 
+
+## i3r4
+text: Name a Google product that has been shut down
+note: An app, service or device Google no longer runs or sells
+hint: Count products Google shut down or stopped selling (Reader, Wave, Stadia, Glass), including those replaced by other apps. Products still running (Gmail, Maps, YouTube) do not count. Russian and English names count the same.
+strip: product, service
+reject: gmail, youtube, google maps, google docs, google drive, android, chrome, google translate, google search, google pixel, google photos, google meet
+why: gmail = still running
+why: youtube = still running
+why: google maps = still running
+why: google docs = still running
+why: google drive = still running
+why: android = still running
+why: chrome = still running
+why: google translate = still running
+why: google search = still running
+why: google pixel = still running
+why: google photos = still running
+why: google meet = still running
+golden: a virtual world launched on 8 July 2008 and shut down on 31 December the same year, so it lived under six months
+Google+ | Google+ | google plus, plus
+Google Reader | Google Reader | reader
+Stadia | Google Stadia | stadia
+Google Glass | Google Glass | glass, google glasses
+Google Wave | Google Wave | wave
+Google Allo | Google Allo | allo
+Inbox | Inbox by Gmail | google inbox
+Orkut | Orkut | 
+Google Hangouts | Google Hangouts | hangouts
+Picasa | Picasa | 
+Google Buzz | Google Buzz | buzz
+iGoogle | iGoogle | 
+Google Podcasts | Google Podcasts | podcasts
+Google Play Music | Google Play Music | play music
+Google Jamboard | Google Jamboard | jamboard
+Google Talk | Google Talk | gtalk
+Google Duo | Google Duo | duo
+Google Daydream | Google Daydream | daydream
+Google Nexus | Google Nexus | nexus
+Google Code | Google Code | 
+Chromecast | Chromecast | google chromecast
+Google Health | Google Health | 
+Google Video | Google Video | 
+Google Latitude | Google Latitude | latitude
+Google Cloud Print | Google Cloud Print | cloud print
+Google Desktop | Google Desktop | 
+Google Answers | Google Answers | 
+Google Goggles | Google Goggles | goggles
+Google Fusion Tables | Google Fusion Tables | fusion tables
+Google Knol | Google Knol | knol
+Google Notebook | Google Notebook | 
+Google Currents | Google Currents | currents
+Google Trips | Google Trips | 
+Google Bookmarks | Google Bookmarks | 
+Google Checkout | Google Checkout | 
+Project Tango | Project Tango | tango
+Project Ara | Project Ara | ara
+Google Lively | Google Lively | lively
+Google Sidewiki | Google Sidewiki | sidewiki
+Google Squared | Google Squared | 
+Google Gears | Google Gears | gears
+Google Spaces | Google Spaces | 
+Google Station | Google Station | 
+Google Clips | Google Clips | 
+Google VPN | VPN by Google One | google one vpn
+Dodgeball | Dodgeball | 
+Jaiku | Jaiku | 
+Google Nexus Q | Nexus Q | nexus q
+Google Page Creator | Google Page Creator | page creator
+Google Base | Google Base | 
+Google Directory | Google Directory | 
+Google Web Accelerator | Google Web Accelerator | web accelerator
+Google Pixel C | Pixel C | pixel c
+Google Play Newsstand | Google Play Newsstand | newsstand
+Google Moderator | Google Moderator | moderator
+Google Chrome Frame | Google Chrome Frame | chrome frame
+Google Swiffy | Google Swiffy | swiffy
+Google Offers | Google Offers | offers
+Google Search Appliance | Google Search Appliance | search appliance
+Chromecast Audio | Chromecast Audio | 
+
+## i3r5
+text: Name a data structure
+note: Like a linked list
+hint: Count data structures: basic (array, stack, queue), trees, heaps, probabilistic (Bloom filter) and rare ones. Each kind of tree and heap counts as its own structure. Value types (a number), variables, classes and algorithms do not count. Russian and English names count the same.
+strip: data structure, structure, the
+reject: variable, class, function, algorithm, int, integer
+why: variable = not a data structure
+why: class = not a data structure
+why: function = not a data structure
+why: algorithm = an algorithm, not a data structure
+why: int = a number type, not a data structure
+why: integer = a number type, not a data structure
+golden: it was invented in 1975 by the Dutchman Peter van Emde Boas, and its operations run in O(log log M) time, faster than a logarithm of the number of keys
+Массив | Array | arrays
+Связный список | Linked list | list, singly linked list
+Стек | Stack | 
+Очередь | Queue | 
+Хеш-таблица | Hash table | hashmap, hash map, dictionary, dict, hash
+Граф | Graph | 
+Двоичное дерево | Binary tree | 
+Куча | Heap | 
+Дерево | Tree | 
+Множество | Set | 
+Строка | String | 
+Бинарное дерево поиска | Binary search tree | bst
+Двусвязный список | Doubly linked list | doubly-linked list
+Красно-чёрное дерево | Red-black tree | rb tree
+AVL-дерево | AVL tree | avl
+B-дерево | B-tree (B+ tree) | b tree, b+ tree
+Матрица | Matrix | 
+Кортеж | Tuple | 
+Префиксное дерево | Trie | prefix tree
+Дек | Deque | double-ended queue
+Приоритетная очередь | Priority queue | 
+Двоичная куча | Binary heap | 
+Структура | Struct | 
+Фильтр Блума | Bloom filter | 
+Дерево отрезков | Segment tree | 
+Дерево Фенвика | Fenwick tree | binary indexed tree
+Система непересекающихся множеств | Disjoint-set union (union-find) | dsu, union find, disjoint set
+Кольцевой буфер | Ring buffer | circular buffer
+Дерево Меркла | Merkle tree | 
+Суффиксное дерево | Suffix tree | 
+Суффиксный массив | Suffix array | 
+Список смежности | Adjacency list | 
+Матрица смежности | Adjacency matrix | 
+Битовый массив | Bit array | bitset
+Декартово дерево | Treap | 
+kd-дерево | k-d tree | kd tree
+Квадродерево | Quadtree | 
+Список с пропусками | Skip list | 
+Дерево сплэй | Splay tree | 
+Фибоначчиева куча | Fibonacci heap | 
+HyperLogLog | HyperLogLog | 
+LSM-дерево | LSM tree | lsm-tree
+Верёвка | Rope | 
+R-дерево | R-tree | 
+Count-min sketch | Count-min sketch | 
+Октодерево | Octree | 
+Биномиальная куча | Binomial heap | 
+2-3 дерево | 2-3 tree | 
+Интервальное дерево | Interval tree | 
+Разреженная таблица | Sparse table | 
+Радиксное дерево | Radix tree | patricia tree
+Gap buffer | Gap buffer | 
+Piece table | Piece table | 
+Pairing heap | Pairing heap | 
+Кукушкин фильтр | Cuckoo filter | 
+XOR-связный список | XOR linked list | xor list
+Дерево ван Эмде Боаса | Van Emde Boas tree | veb tree
+Finger tree | Finger tree | 
+Scapegoat tree | Scapegoat tree | 
+Leftist heap | Leftist heap | 
+Развёрнутый связный список | Unrolled linked list | 
+Направленный ациклический словный граф | DAWG | 
+
+## i3r6
+text: Name something you'd find in a typical tech office
+note: A thing, not a person
+hint: Count things found in an ordinary tech office: equipment, furniture, stationery, food and drink, entertainment. People and roles, and abstractions (deadline, bug) do not count. Russian and English names count the same.
+strip: thing, the, a
+reject: programmer, developer, manager, hr, deadline, bug
+why: programmer = a thing is needed, not a person
+why: developer = a thing is needed, not a person
+why: manager = a thing is needed, not a person
+why: hr = a thing is needed, not a person
+why: deadline = not a physical thing
+why: bug = not a physical thing
+golden: a wall of lava lamps in the lobby of Cloudflare's San Francisco headquarters is one source of randomness for its encryption
+Компьютер | Computer | pc
+Монитор | Monitor | screen, display
+Кофемашина | Coffee machine | coffee maker
+Клавиатура | Keyboard | 
+Мышь | Mouse | 
+Маркерная доска | Whiteboard | flipchart
+Ноутбук | Laptop | notebook
+Стол | Desk | table
+Кресло | Chair | office chair
+Наушники | Headphones | headset
+Кофе | Coffee | 
+Стикеры | Sticky notes | stickers, post-it
+Диван | Sofa | couch
+Настольный футбол | Foosball | table football, kicker
+Принтер | Printer | 
+Сервер | Server | server room
+Кабель | Cable | cables, wires
+Растение | Plant | plants, flowers
+Кулер | Water cooler | 
+Холодильник | Fridge | refrigerator
+Блокнот | Notepad | paper notebook
+Маркер | Marker | whiteboard marker
+Резиновая уточка | Rubber duck | duck, rubber ducky
+Роутер | Router | wifi router
+Микроволновка | Microwave | 
+Чайник | Kettle | 
+Пуфик | Bean bag | beanbag
+Проектор | Projector | 
+Веб-камера | Webcam | camera
+Док-станция | Docking station | dock
+Игровая приставка | Game console | playstation, console
+Настольный теннис | Ping-pong table | table tennis, ping pong table
+Кондиционер | Air conditioner | ac
+Настольная лампа | Desk lamp | lamp
+USB-флешка | USB flash drive | usb stick, flash drive
+Телевизор | TV | television
+Колонки | Speakers | 
+Удлинитель | Power strip | extension cord
+Бейдж | Badge | access card, pass
+Печеньки | Cookies | snacks
+Чай | Tea | 
+Фигурки | Toys | figurines
+Автомат со снеками | Vending machine | snack machine
+Ручка | Pen | 
+Телефон | Phone | smartphone
+Энергетик | Energy drink | red bull
+Нерф-бластер | Nerf gun | nerf
+Подставка для ноутбука | Laptop stand | 
+USB-хаб | USB hub | hub
+Вентилятор | Fan | 
+Шкафчик | Locker | 
+Турникет | Turnstile | 
+Конструктор LEGO | LEGO | lego set
+Книги по программированию | Programming books | books
+Аптечка | First aid kit | 
+Плакат | Poster | 
+Патч-корд | Patch cord | patch cable
+Фрукты | Fruit | 
+Лава-лампа | Lava lamp | lava lamp wall
+Стол с регулировкой высоты | Standing desk | sit-stand desk
+Огнетушитель | Fire extinguisher | 
+Кактус | Cactus | 
+Фитбол | Exercise ball | fitball
+Серверная стойка | Server rack | rack
+ИБП | UPS | uninterruptible power supply
+Дартс | Darts | 
+Плюшевый Tux | Tux the penguin plush | tux, linux penguin
+Гамак | Hammock | 
+
+## i3r7
+text: Name a cryptocurrency
+note: Coins and tokens, alive or dead
+hint: Count cryptocurrencies and tokens, alive or dead, including stablecoins and meme coins. A ticker (ETH) is fine. Technologies (blockchain), exchanges, wallets and NFTs do not count. Russian and English names count the same.
+strip: cryptocurrency, crypto, coin, token, the
+reject: nft, blockchain, mining, metamask, binance, coinbase, ftx
+why: nft = not a cryptocurrency
+why: blockchain = a technology, not a coin
+why: mining = a process, not a coin
+why: metamask = a wallet, not a coin
+why: binance = an exchange, not a coin
+why: coinbase = an exchange, not a coin
+why: ftx = an exchange, not a coin
+golden: a cryptocurrency originally forked from bitcoin software, whose flagship use is the censorship-resistant .bit domain
+Bitcoin | Bitcoin | btc
+Ethereum | Ethereum | eth, ether
+Dogecoin | Dogecoin | doge
+Tether | Tether | usdt
+Litecoin | Litecoin | ltc
+Ripple | Ripple (XRP) | xrp
+Toncoin | Toncoin | ton
+Solana | Solana | sol
+Cardano | Cardano | ada
+Monero | Monero | xmr
+BNB | BNB (Binance Coin) | binance coin, bnb
+USD Coin | USD Coin | usdc
+Notcoin | Notcoin | not
+Shiba Inu | Shiba Inu | shib
+Polkadot | Polkadot | dot
+Tron | Tron | trx
+Bitcoin Cash | Bitcoin Cash | bch
+Terra Luna | Terra (Luna) | luna, terra
+Chainlink | Chainlink | link
+Zcash | Zcash | zec
+Hamster Kombat | Hamster Kombat | hmstr
+Avalanche | Avalanche | avax
+Dash | Dash | 
+Pepe | Pepe | 
+Polygon | Polygon (MATIC) | matic
+Stellar | Stellar (XLM) | xlm
+EOS | EOS | 
+IOTA | IOTA | 
+Dai | Dai | 
+Uniswap | Uniswap | uni
+Ethereum Classic | Ethereum Classic | etc
+Pi Network | Pi Network | pi coin
+NEO | NEO | 
+BitConnect | BitConnect | bitconnect
+OneCoin | OneCoin | onecoin
+TerraUSD | TerraUSD | ust
+FTX Token | FTX Token | ftt
+Cosmos | Cosmos | atom
+Filecoin | Filecoin | fil
+NEM | NEM | xem
+Bitcoin SV | Bitcoin SV | bsv
+Worldcoin | Worldcoin | wld
+Waves | Waves | 
+VeChain | VeChain | vet
+TRUMP | Official Trump (TRUMP) | trump coin
+Namecoin | Namecoin | 
+Tezos | Tezos | xtz
+Peercoin | Peercoin | 
+Algorand | Algorand | algo
+Aave | Aave | 
+Decentraland | Decentraland | mana
+Hedera | Hedera | hbar
+Near Protocol | NEAR Protocol | near
+Arbitrum | Arbitrum | arb
+Sui | Sui | 
+Internet Computer | Internet Computer | icp
+Bonk | Bonk | 
+Verge | Verge | xvg
+Steem | Steem | 
+Zilliqa | Zilliqa | zil
+Basic Attention Token | Basic Attention Token | bat
+Maker | Maker | mkr
+Axie Infinity | Axie Infinity | axs
+ApeCoin | ApeCoin | ape
+dogwifhat | dogwifhat | wif
+Aptos | Aptos | apt
+Kaspa | Kaspa | kas
+BitShares | BitShares | 
+Compound | Compound | comp
+Golem | Golem | gnt
+Floki | Floki | 
+Nxt | Nxt | 
+Vertcoin | Vertcoin | vtc
+Sandbox | The Sandbox | sand
+Feathercoin | Feathercoin | 
+Primecoin | Primecoin | 
+Bytecoin | Bytecoin | 
+Lisk | Lisk | 
+Siacoin | Siacoin | 
+Theta | Theta | 
+MultiversX | MultiversX (Elrond) | elrond, egld
+Auroracoin | Auroracoin | 
+Gridcoin | Gridcoin | 
+Decred | Decred | dcr
+Komodo | Komodo | kmd
+Storj | Storj | 

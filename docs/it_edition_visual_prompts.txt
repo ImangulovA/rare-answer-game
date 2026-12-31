@@ -1,0 +1,67 @@
+[amal-claude] Криллионер IT Edition: запросы для Higgsfield (задники + персонаж)
+
+КАК УСТРОЕНЫ ЗАДНИКИ В ИГРЕ (чтобы новые встали без переделки кода)
+- 10 панорам, едут слева направо одной лентой; персонаж в кресле едет по полу из зоны 0 в зону 9 по мере выигрыша.
+- Размер каждой: 3144 x 840 (вытянутая, примерно 3,7 : 1). Higgsfield столько не даёт: генерировать 21:9 и расширять вбок (Expand / outpaint) до 3,7 : 1.
+- Соседние панели перекрываются примерно на 7% ширины с каждого края: левый и правый края должны продолжать соседей (та же линия пола, тот же горизонт, без резких объектов у краёв).
+- Линия пола одна на все 10 картинок: нижние 20-25% кадра = ровный пол/дорога, по нему едет кресло. На полу ничего не стоит.
+- В зоне 0 пустое кресло игрока стоит чуть правее центра (57% ширины от левого края), напротив стола ведущего.
+- Нынешние задники рисованные плоские (2D cartoon), персонаж пластилиновый; предлагаю оставить так же: плоский фон + пластилиновый герой, герой лучше читается. Если хочется весь мир из пластилина, в STYLE заменить первую фразу на "Claymation diorama made of plasticine".
+- Без текста и логотипов: генераторы рисуют кривые буквы, и чужие логотипы нельзя.
+
+ОБЩИЙ БЛОК СТИЛЯ (вставлять в конец каждого запроса)
+STYLE: Wide panoramic 2D cartoon background for a side-scrolling game, flat colours with soft shading, clean dark outlines, adult-animation sitcom look. Camera straight from the side at eye level, no perspective tilt. The bottom 22% of the frame is an empty flat floor or road running the full width, the same height across the whole image. Nothing stands on that floor strip. Left and right edges are calm and continuous so the panel can join its neighbours. No people, no characters, no text, no letters, no numbers, no logos, no watermark. Aspect 21:9, to be extended sideways to 3.7:1.
+
+ПУТЬ ИГРОКА: от митапа айтишников до вершины Лондона (10 зон)
+
+0. Сцена митапа (старт, стол ведущего)
+A tech meetup stage in a converted brick warehouse at night: a curved host's desk with two laptops on the left of centre, an empty black gaming chair for the contestant slightly right of centre facing the desk, a big projector screen behind showing abstract coloured code lines, string lights, rows of folding chairs fading into darkness, a few stickers on the desk. Purple and teal stage light. STYLE...
+
+1. Опенспейс
+An open-plan software office at night: long rows of desks with double monitors glowing with abstract code and charts, mechanical keyboards, potted plants, a big whiteboard covered with boxes-and-arrows diagrams, a standing desk, a beanbag in the corner. Cool blue monitor light, warm desk lamps. STYLE...
+
+2. Серверная
+A data centre server hall: tall black server racks in a long row with tiny blinking green and blue LEDs, neat bundles of yellow and blue cables overhead in trays, raised perforated floor tiles, cold blue light, a glass door with a red emergency button on the far wall. STYLE...
+
+3. Кухня и зона отдыха
+An office kitchen and chill-out zone: a big espresso machine, a fridge covered with tech-conference stickers, a ping-pong table, a retro arcade cabinet, pizza boxes on a counter, a neon sign shaped like curly braces { }, hanging plants. Warm evening light. STYLE...
+
+4. Лобби бизнес-центра
+A modern glass tech-office lobby: security turnstiles, a reception desk, a wall of green moss, a large screen with an abstract dashboard of charts, polished stone floor, glass doors on the right leading outside to a street at dusk. STYLE...
+
+5. Улица в Шордиче (Silicon Roundabout)
+A street in Shoreditch, East London, at dusk: old red-brick warehouses with colourful street-art murals, a coffee shop with an open laptop on an outdoor table, rental e-scooters and bikes at a docking station, a cycle lane, a black London cab parked, string lights between buildings, startup offices with big industrial windows. STYLE...
+
+6. Дорога вдоль Темзы
+A riverside road along the Thames: a wide road with glowing fibre-optic cable lines running along the kerb, the river on the far side with a Thames Clipper boat, cranes and new glass buildings across the water, a row of plane trees, a red double-decker bus in the distance. Late golden hour. STYLE...
+
+7. Квартал Кингс-Кросс
+The King's Cross tech quarter in London: Regent's Canal with narrowboats, a square with rows of small fountains, modern office buildings of glass and wood with roof gardens, the old brick gasholder frames turned into round apartment buildings, people-free promenade. Sunset light. STYLE...
+
+8. Кэнэри-Уорф
+Canary Wharf at sunset: tall glass skyscrapers reflecting orange sky, the pointed-top tower in the centre, a DLR train on an elevated track, a dock with still water reflecting the towers, wide clean pavement in the foreground. STYLE...
+
+9. Финиш: крыша над Лондоном
+A rooftop terrace high above central London at sunset, the finish of the journey: a glass balustrade, a small winner's podium with a golden trophy shaped like a cloud server, confetti in the air, and behind it the skyline with Big Ben, the Houses of Parliament, the London Eye and the Thames glowing pink and gold. STYLE...
+
+ПЕРСОНАЖ: IT-КРЕВЕТКА ИЗ ПЛАСТИЛИНА (5 поз, как у основной игры)
+Референс: приложить нынешнюю креветку (shrimp-joy.webp), чтобы совпали материал и пропорции. Позы в игре: joy, think, meh, shock, hold.
+
+BASE: Claymation 3D character, same character and same plasticine material as the reference: a cheerful orange-red shrimp of smooth matte modelling clay, cream belly segments, big round googly eyes on short stalks, two long thin antennae, small clay fists. IT look: thin black clay glasses, a dark navy clay hoodie with the hood down, a tiny lanyard with a blank badge. Soft studio light, visible fingerprint texture, handmade feel. Full body, centred, plain pure white background, no text, no logos, no watermark. Square 1:1.
+
+joy (радость): BASE + Both fists thrown up in joy, mouth wide open in a big smile, a small clay laptop at its feet.
+think (думает): BASE + Chin resting on one claw, looking up at a floating clay question mark, laptop open on its lap.
+meh (так себе): BASE + Shoulders dropped, flat unimpressed mouth, holding a coffee mug, one antenna drooping.
+shock (шок): BASE + Leaning back in shock, eyes huge, antennae straight up, holding a laptop whose screen shows a red error triangle.
+hold (держится): BASE + Gripping the laptop tightly to its chest with both claws, nervous wobbly smile, a bead of sweat.
+
+ПАСХАЛКА: ЗЕЛЁНЫЙ ПОПУГАЙ ODS LONDON
+Как выглядит попугай с обложки ODS London, я не знаю: обязательно приложить обложку сообщества как второй референс. Попугай в тех же 5 позах, тот же пластилин.
+
+PARROT BASE: Claymation 3D character in the same plasticine material as the first reference: a small bright green parrot that matches the parrot on the second reference image (colours, beak shape, crest), smooth matte modelling clay, big round googly eyes, short curved beak, wing tips used like hands. IT look: thin black clay glasses and a tiny dark navy hoodie. Soft studio light, visible fingerprint texture. Full body, centred, plain pure white background, no text, no logos, no watermark. Square 1:1.
+Позы: те же 5 строк, что у креветки (joy, think, meh, shock, hold), «claw/claws» заменить на «wing/wings», «antenna» на «crest feathers».
+
+ЧТО ПРИСЛАТЬ ОБРАТНО
+- 10 задников (webp или png, 3144 x 840 или крупнее в той же пропорции), названия по зонам: it-zone-0-meetup ... it-zone-9-rooftop.
+- 5 поз креветки и 5 поз попугая на белом или прозрачном фоне.
+Положить в папку G:/My Drive/personal_projects/rare-answer-game/assets/it/ , я вставлю в игру IT Edition (основной Криллионер остаётся со старыми задниками).

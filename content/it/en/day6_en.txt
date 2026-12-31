@@ -1,0 +1,650 @@
+# English layer for content/it/days/day6.json (written by scripts/it/gen_it_day6.py; format: see content/en/day0_en.txt).
+
+## i6r1
+text: Name a file extension
+note: The letters after the dot, like .txt
+hint: Count file extensions, that is the letters after the dot in a file name (.txt, .pdf, .py), with or without the dot. An extension spelled in several ways (.jpg and .jpeg, .yaml and .yml, .html and .htm) is one answer. Names of programs (Word, Photoshop), languages, domains (.ru, .com) and the word dot do not count. Russian and English names count the same.
+strip: extension, file, format, file extension, the, a
+reject: dot
+why: word = a program, not a file extension
+why: excel = a program, not a file extension
+why: python = a programming language, not a file extension
+why: photoshop = a program, not a file extension
+why: www = part of a web address, not a file extension
+why: ru = a domain, not a file extension
+why: org = a domain, not a file extension
+why: com = a domain, not a file extension
+why: dot = the letters after the dot are needed
+golden: the Matroska container is named after the matryoshka doll, and the word also reads as the Russian for a sailor suit; it can hold an unlimited number of video, audio and subtitle tracks
+.pdf | .pdf | 
+.jpg | .jpg | jpeg
+.exe | .exe | 
+.txt | .txt | 
+.docx | .docx | 
+.png | .png | 
+.mp3 | .mp3 | 
+.zip | .zip | 
+.xlsx | .xlsx | 
+.py | .py | 
+.html | .html | htm
+.csv | .csv | 
+.json | .json | 
+.mp4 | .mp4 | 
+.gif | .gif | 
+.doc | .doc | 
+.xls | .xls | 
+.pptx | .pptx | 
+.rar | .rar | 
+.iso | .iso | 
+.dll | .dll | 
+.bat | .bat | 
+.js | .js | 
+.css | .css | 
+.xml | .xml | 
+.sql | .sql | 
+.svg | .svg | 
+.avi | .avi | 
+.mov | .mov | 
+.wav | .wav | 
+.flac | .flac | 
+.apk | .apk | 
+.dmg | .dmg | 
+.msi | .msi | 
+.tar | .tar | 
+.gz | .gz | gzip
+.7z | .7z | 7zip
+.md | .md | markdown
+.log | .log | 
+.ini | .ini | 
+.yaml | .yaml | yml
+.ipynb | .ipynb | 
+.java | .java | 
+.cpp | .cpp | 
+.php | .php | 
+.sh | .sh | 
+.bmp | .bmp | 
+.tiff | .tiff | tif
+.webp | .webp | 
+.heic | .heic | 
+.psd | .psd | 
+.rtf | .rtf | 
+.epub | .epub | 
+.fb2 | .fb2 | 
+.djvu | .djvu | 
+.ttf | .ttf | 
+.torrent | .torrent | 
+.lnk | .lnk | 
+.sys | .sys | 
+.bak | .bak | 
+.tmp | .tmp | 
+.pkl | .pkl | pickle
+.parquet | .parquet | 
+.ts | .ts | typescript
+.rs | .rs | 
+.go | .go | 
+.cs | .cs | 
+.swf | .swf | 
+.mkv | .mkv | matroska
+.webm | .webm | 
+.m4a | .m4a | 
+.ogg | .ogg | 
+.wmv | .wmv | 
+.flv | .flv | 
+.3gp | .3gp | 
+.vmdk | .vmdk | 
+.jar | .jar | 
+.class | .class | 
+.pyc | .pyc | 
+.db | .db | 
+.sqlite | .sqlite | 
+.h5 | .h5 | hdf5
+.onnx | .onnx | 
+.pt | .pt | pth
+.npy | .npy | 
+.tsv | .tsv | 
+.dwg | .dwg | 
+.stl | .stl | 
+.blend | .blend | 
+.odt | .odt | 
+.ods | .ods | 
+.mobi | .mobi | 
+.eml | .eml | 
+.ics | .ics | 
+.pem | .pem | 
+.deb | .deb | 
+.rpm | .rpm | 
+.cab | .cab | 
+.toml | .toml | 
+.cfg | .cfg | 
+.mpg | .mpg | mpeg
+.aac | .aac | 
+.wma | .wma | 
+.hex | .hex | 
+.bin | .bin | 
+.img | .img | 
+.xps | .xps | 
+.ai | .ai | illustrator
+.key | .key | 
+.pages | .pages | 
+.numbers | .numbers | 
+.vcf | .vcf | 
+.obj | .obj | 
+.fbx | .fbx | 
+.lock | .lock | 
+.war | .war | 
+.otf | .otf | 
+.crt | .crt | 
+.pub | .pub | 
+.msg | .msg | 
+.ps | .ps | postscript
+.dat | .dat | 
+
+## i6r2
+text: Name a company that trains its own large AI models
+note: Its own foundation models, not only apps on top of others'
+hint: Count companies and labs that train large AI models themselves (language, image, video, audio, multimodal), including divisions of big companies (Google DeepMind counts as Google). Names of the models and products themselves (ChatGPT, Claude, Gemini, Llama) do not count. Russian and English names count the same.
+strip: company, ai, the, a
+reject: ai, neural network
+why: chatgpt = a product, not a company
+why: claude = a model, not a company
+why: gemini = a model, not a company
+why: llama = a model, not a company
+why: gpt = a model, not a company
+why: grok = a model, not a company
+why: copilot = a product, not a company
+why: sora = a model, not a company
+why: dall-e = a model, not a company
+why: ai = name a specific company
+why: neural network = name a specific company
+golden: its co-founder and CEO Aidan Gomez was a 20-year-old Google Brain intern when he became one of the eight authors of Attention Is All You Need, the paper that introduced transformers
+OpenAI | OpenAI | open ai
+Google | Google | google deepmind, deepmind, google brain
+Anthropic | Anthropic | 
+Meta | Meta | facebook, meta ai
+xAI | xAI | x ai
+Microsoft | Microsoft | 
+DeepSeek | DeepSeek | deep seek
+Mistral AI | Mistral AI | mistral
+Alibaba | Alibaba | alibaba cloud, qwen
+Baidu | Baidu | ernie
+NVIDIA | NVIDIA | 
+Yandex | Yandex | yandexgpt
+Сбер | Sber | sberbank, gigachat
+Amazon | Amazon | aws, amazon web services, amazon nova
+Apple | Apple | 
+IBM | IBM | ibm watson, watson
+Tencent | Tencent | 
+ByteDance | ByteDance | tiktok, doubao
+Stability AI | Stability AI | stability
+Midjourney | Midjourney | 
+Hugging Face | Hugging Face | huggingface
+Samsung | Samsung | samsung gauss
+Huawei | Huawei | pangu
+Moonshot AI | Moonshot AI | moonshot, kimi
+Zhipu AI | Zhipu AI | zhipu, glm
+MiniMax | MiniMax | mini max
+Databricks | Databricks | dbrx
+Salesforce | Salesforce | salesforce ai research
+Runway | Runway | runway ml, runwayml
+ElevenLabs | ElevenLabs | eleven labs
+Character.AI | Character.AI | character ai, characterai
+Inflection AI | Inflection AI | inflection
+AI21 Labs | AI21 Labs | ai21
+Suno | Suno | suno ai
+Tesla | Tesla | 
+Black Forest Labs | Black Forest Labs | bfl, flux
+Allen Institute for AI | Allen Institute for AI | ai2, allen ai, olmo
+EleutherAI | EleutherAI | eleuther
+Т-Банк | T-Bank | tinkoff, t bank
+Kuaishou | Kuaishou | kling, kling ai
+Sakana AI | Sakana AI | sakana
+Naver | Naver | hyperclova
+LG | LG | lg ai research, exaone
+Technology Innovation Institute | Technology Innovation Institute | tii, falcon
+iFlytek | iFlytek | xunfei
+SenseTime | SenseTime | sense time
+01.AI | 01.AI | 01 ai, zero one ai
+Xiaomi | Xiaomi | xiaomi mimo
+Cerebras | Cerebras | cerebras systems
+Cohere | Cohere | cohere ai
+Luma AI | Luma AI | luma
+Pika | Pika | pika labs
+Lightricks | Lightricks | ltx, ltx video
+Nous Research | Nous Research | nous
+MosaicML | MosaicML | mosaic ml, mosaic
+Reka AI | Reka AI | reka
+Adept | Adept | adept ai
+Liquid AI | Liquid AI | liquid
+Preferred Networks | Preferred Networks | pfn
+Kakao | Kakao | kakaobrain, kakao brain
+StepFun | StepFun | step fun
+Baichuan | Baichuan | baichuan ai
+Poolside | Poolside | poolside ai
+Zyphra | Zyphra | 
+Together AI | Together AI | together
+G42 | G42 | jais
+Synthesia | Synthesia | 
+Arcee AI | Arcee AI | arcee
+
+## i6r3
+text: Name a part of a computer
+note: Inside the case or plugged into it
+hint: Count physical parts and devices of a computer: inside the case (processor, board, memory), outside (monitor, mouse, printer), ports and cables, and historical ones (floppy drive, ISA slot). Models of one part (Intel and AMD, DDR4 and DDR5) are one answer. Software (BIOS, drivers, Windows), the whole computer, the cloud and the too-general words disk and memory do not count. Russian and English names count the same.
+strip: part, component, computer, of a computer, the, a
+reject: operating system, driver, computer, laptop, disk, memory, internet, cloud
+why: bios = firmware, not a physical part
+why: uefi = firmware, not a physical part
+why: windows = software, not a part
+why: operating system = software, not a part
+why: driver = software, not a part
+why: computer = the whole machine, not a part of it
+why: laptop = a whole device, not a part
+why: disk = a specific kind of drive is needed
+why: memory = a specific kind of memory is needed
+why: internet = a network, not a part
+why: cloud = a service, not a part
+golden: on 1990s PCs this button toggled the fast clock speed, and switching it off dropped the machine to a speed close to the Intel 8086, so old games would not run too fast
+Процессор | CPU | processor, central processing unit
+Видеокарта | GPU | graphics card, video card
+Оперативная память | RAM | memory stick, dram
+Материнская плата | Motherboard | mainboard
+Жёсткий диск | Hard disk drive | hdd, hard drive, hard disk
+SSD | SSD | solid state drive, nvme, m2
+Блок питания | Power supply | psu
+Кулер | Cooler | fan, cpu cooler
+Корпус | Case | pc case, tower
+Монитор | Monitor | display, screen
+Клавиатура | Keyboard | 
+Мышь | Mouse | computer mouse
+Звуковая карта | Sound card | audio card
+Сетевая карта | Network card | nic, network adapter
+Дисковод | Optical drive | cd rom, dvd drive
+Колонки | Speakers | speaker
+Веб-камера | Webcam | web camera
+Микрофон | Microphone | mic
+Наушники | Headphones | headset
+Принтер | Printer | 
+Сканер | Scanner | 
+Чипсет | Chipset | northbridge, southbridge
+Термопаста | Thermal paste | thermal compound
+Радиатор | Heatsink | heat sink
+Разъём USB | USB port | usb
+Слот PCIe | PCIe slot | pci express, pcie, pci
+Кабель SATA | SATA cable | sata
+Шлейф | Ribbon cable | ide cable
+Кнопка питания | Power button | 
+Джойстик | Joystick | gamepad
+Тачпад | Touchpad | trackpad
+Батарея | Battery | 
+Кэш | Cache | cache memory
+Конденсатор | Capacitor | 
+Жидкостное охлаждение | Liquid cooling | aio, water cooling
+Модем | Modem | 
+Роутер | Router | 
+Wi-Fi адаптер | Wi-Fi adapter | wifi adapter, wireless adapter
+Картридер | Card reader | 
+Трекбол | Trackball | 
+Графический планшет | Graphics tablet | wacom
+Нейропроцессор | NPU | tpu
+Батарейка CMOS | CMOS battery | cmos, cr2032
+Джампер | Jumper | jumper block
+Порт HDMI | HDMI port | hdmi
+Порт VGA | VGA port | vga
+Звуковой разъём | Audio jack | jack
+Порт Ethernet | Ethernet port | ethernet, rj45, lan port
+Флоппи-дисковод | Floppy drive | floppy disk drive
+Сопроцессор | Math coprocessor | coprocessor, fpu
+Пищалка | PC speaker | system speaker, buzzer
+Слот ISA | ISA slot | isa
+Слот AGP | AGP slot | agp
+Блок VRM | VRM | voltage regulator module
+Тепловая трубка | Heat pipe | heatpipe
+TPM | TPM | tpm module
+Турбо-кнопка | Turbo button | turbo
+Сканер отпечатков | Fingerprint reader | fingerprint scanner
+Райзер | Riser | riser card
+DIP-переключатель | DIP switch | dip switches
+Шина | Bus | system bus, data bus, fsb
+Стилус | Stylus | 
+Проектор | Projector | 
+ИБП | UPS | uninterruptible power supply
+Светодиодный индикатор | Drive LED | hdd led
+Теплораспределитель | Heat spreader | ihs
+Разъём PS/2 | PS/2 port | ps2
+Пылевой фильтр | Dust filter | 
+
+## i6r4
+text: Name a person a statistical method, law or distribution is named after
+note: Surname is enough, like Bayes
+hint: Count people whose name gave a statistical method, test, law, distribution, measure or model its name; a surname is enough (Bayes, Poisson). A person known for several names is one answer. People not known for statistics, places (Monte Carlo) and methods with no person's name (bootstrap, lasso) do not count. Russian and English names count the same.
+strip: person, scientist, law, distribution, test, method, the, a
+reject: turing, einstein, newton, monte carlo, chi square, bootstrap, lasso
+why: turing = not known for a statistical method
+why: einstein = not known for a statistical method
+why: newton = not known for a statistical method
+why: monte carlo = a place, not a person
+why: chi square = a letter and a quantity, not a person
+why: bootstrap = a method with no person in its name
+why: lasso = a method with no person in its name
+why: p value = a method with no person in its name
+golden: Emil Gumbel wrote about political murders in Weimar Germany, lost his Heidelberg post in 1933 and was stripped of German citizenship in the first list; the distribution for extreme values is named after him
+Байес | Bayes | thomas bayes
+Гаусс | Gauss | carl friedrich gauss, gaussian
+Пуассон | Poisson | simeon denis poisson
+Фишер | Fisher | ronald fisher, r a fisher
+Пирсон | Pearson | karl pearson
+Стьюдент | Student | gosset, william sealy gosset
+Колмогоров | Kolmogorov | andrey kolmogorov, kolmogorov smirnov
+Спирмен | Spearman | charles spearman
+Бернулли | Bernoulli | jacob bernoulli
+Лаплас | Laplace | pierre simon laplace
+Марков | Markov | andrey markov
+Уилкоксон | Wilcoxon | frank wilcoxon
+Манн | Mann | henry mann
+Уитни | Whitney | donald whitney, ransom whitney
+Чебышёв | Chebyshev | pafnuty chebyshev
+Коши | Cauchy | augustin cauchy
+Вейбулл | Weibull | waloddi weibull
+Тьюки | Tukey | john tukey
+Шапиро | Shapiro | samuel shapiro
+Уилк | Wilk | martin wilk
+Бонферрони | Bonferroni | carlo bonferroni
+Кокс | Cox | david cox
+Каплан | Kaplan | edward kaplan
+Мейер | Meier | paul meier
+Смирнов | Smirnov | nikolai smirnov
+Дирихле | Dirichlet | gustav dirichlet
+Кендалл | Kendall | maurice kendall
+Махаланобис | Mahalanobis | prasanta chandra mahalanobis
+Парето | Pareto | vilfredo pareto
+Зипф | Zipf | george zipf
+Бенфорд | Benford | frank benford
+Джини | Gini | corrado gini
+Лоренц | Lorenz | max lorenz
+Эрланг | Erlang | agner krarup erlang
+Релей | Rayleigh | lord rayleigh
+Гальтон | Galton | francis galton
+Дарбин | Durbin | james durbin
+Уотсон | Watson | geoffrey watson
+Бокс | Box | george box
+Дженкинс | Jenkins | gwilym jenkins
+Холт | Holt | charles holt
+Винтерс | Winters | peter winters
+Калман | Kalman | rudolf kalman
+Вальд | Wald | abraham wald
+Нейман | Neyman | jerzy neyman
+Хьюбер | Huber | peter huber
+Хотеллинг | Hotelling | harold hotelling
+Краскел | Kruskal | william kruskal
+Уоллис | Wallis | allen wallis
+Андерсон | Anderson | theodore anderson
+Дарлинг | Darling | donald darling
+Левен | Levene | howard levene
+Бартлетт | Bartlett | maurice bartlett
+Кук | Cook | dennis cook
+Брейш | Breusch | trevor breusch
+Паган | Pagan | adrian pagan
+Дикки | Dickey | david dickey
+Фуллер | Fuller | wayne fuller
+Метрополис | Metropolis | nicholas metropolis
+Гастингс | Hastings | w k hastings
+Гиббс | Gibbs | josiah willard gibbs, willard gibbs
+Мак-Немар | McNemar | quinn mcnemar
+Крамер | Cramér | harald cramer, cramer
+Фреше | Fréchet | frechet, maurice frechet
+Накагами | Nakagami | minoru nakagami
+Гомпертц | Gompertz | benjamin gompertz
+Вишарт | Wishart | john wishart
+Гумбель | Gumbel | emil gumbel, emil julius gumbel
+
+## i6r5
+text: Name a software design pattern
+note: Like Singleton
+hint: Count design patterns: creational, structural and behavioural ones from the Gang of Four book (Singleton, Observer, Factory), as well as well-known architectural and enterprise patterns (MVC, Repository, CQRS, Circuit Breaker). Factory without detail counts as Factory Method. Principles (SOLID, DRY, KISS), paradigms (OOP) and language mechanisms (inheritance) do not count. Russian and English names count the same.
+strip: pattern, design pattern, the, a
+reject: oop, microservices, pattern, inheritance, polymorphism
+why: solid = a set of principles, not one pattern
+why: dry = a principle, not a pattern
+why: kiss = a principle, not a pattern
+why: oop = a paradigm, not a pattern
+why: microservices = an architectural style, not a design pattern
+why: pattern = name a specific pattern
+why: inheritance = a language mechanism, not a pattern
+why: polymorphism = a language mechanism, not a pattern
+golden: the idea was coined and first explored in depth in 1990 by Paul Calder and Mark Linton, who needed to store glyph data efficiently in a WYSIWYG document editor
+Одиночка | Singleton | singleton pattern
+Наблюдатель | Observer | publish subscribe, pubsub, pub sub
+Фабричный метод | Factory Method | factory, factory pattern
+Стратегия | Strategy | 
+MVC | MVC | model view controller
+Декоратор | Decorator | wrapper
+Адаптер | Adapter | 
+Строитель | Builder | builder pattern
+Фасад | Facade | facade pattern
+Итератор | Iterator | 
+Прототип | Prototype | prototype pattern
+Заместитель | Proxy | proxy pattern
+Команда | Command | command pattern
+Состояние | State | state pattern
+Абстрактная фабрика | Abstract Factory | 
+Шаблонный метод | Template Method | 
+Цепочка обязанностей | Chain of Responsibility | chain
+Посредник | Mediator | mediator pattern
+Компоновщик | Composite | composite pattern
+Мост | Bridge | bridge pattern
+Посетитель | Visitor | visitor pattern
+Хранитель | Memento | 
+Интерпретатор | Interpreter | interpreter pattern
+Внедрение зависимостей | Dependency Injection | di
+Репозиторий | Repository | repository pattern
+MVVM | MVVM | model view viewmodel
+MVP | MVP | model view presenter
+Пул объектов | Object Pool | pool
+Нулевой объект | Null Object | null object pattern
+Unit of Work | Unit of Work | uow
+Service Locator | Service Locator | 
+Active Record | Active Record | 
+Data Mapper | Data Mapper | datamapper
+Спецификация | Specification | specification pattern
+CQRS | CQRS | command query responsibility segregation
+Event Sourcing | Event Sourcing | 
+Circuit Breaker | Circuit Breaker | 
+Saga | Saga | saga pattern
+Ленивая загрузка | Lazy Loading | lazy initialization, lazy load
+Приспособленец | Flyweight | flyweight pattern
+Пул потоков | Thread Pool | threadpool
+Double-Checked Locking | Double-Checked Locking | dcl
+Monostate | Monostate | 
+Extension Object | Extension Object | 
+Front Controller | Front Controller | 
+Page Object | Page Object | page object model, pom
+Реестр | Registry | 
+Multiton | Multiton | 
+Marker Interface | Marker Interface | tag interface
+Data Transfer Object | Data Transfer Object | dto
+Value Object | Value Object | 
+Производитель-потребитель | Producer-Consumer | producer consumer
+Reactor | Reactor | reactor pattern
+Proactor | Proactor | 
+Interceptor | Interceptor | 
+Strangler Fig | Strangler Fig | strangler
+Sidecar | Sidecar | 
+Bulkhead | Bulkhead | 
+Pipes and Filters | Pipes and Filters | pipeline
+Hexagonal Architecture | Hexagonal Architecture | ports and adapters
+Blackboard | Blackboard | 
+Microkernel | Microkernel | 
+Retry | Retry | 
+Delegation | Delegation | 
+Transactional Outbox | Transactional Outbox | outbox
+Leader Election | Leader Election | 
+
+## i6r6
+text: Name a law or principle of computing named after a person
+note: Like Moore's law
+hint: Count laws, principles and rules of computing, software development and human-computer interaction named after a person (Moore's law, Conway's law, the Liskov principle). A surname is enough when it points to such a law. General laws (Murphy, Parkinson), laws of physics and biology, Asimov's laws and the bare word law do not count. Russian and English names count the same.
+strip: law, principle, rule, the, a
+reject: murphy, parkinson, pareto, occam, darwin, ohm, asimov, peter, dunning kruger, law
+why: murphy = a general law, not an IT law
+why: parkinson = a general law, not an IT law
+why: pareto = a general principle, not an IT law
+why: occam = a general principle, not an IT law
+why: darwin = a law of biology, not of IT
+why: ohm = a law of physics, not of IT
+why: asimov = laws from fiction, not from IT
+why: peter = a general principle, not an IT law
+why: dunning kruger = a general effect, not an IT law
+why: law = name a specific law
+golden: Ward Cunningham, who built the first wiki, is credited with the idea that the best way to get the right answer online is not to ask a question but to post the wrong answer; he himself calls it a misquote
+Закон Мура | Moore's law | moore, moores law, gordon moore
+Закон Амдала | Amdahl's law | amdahl, amdahls law
+Закон Конвея | Conway's law | conway, conways law
+Закон Брукса | Brooks's law | brooks, brooks law
+Закон Меткалфа | Metcalfe's law | metcalfe, metcalfes law
+Закон Годвина | Godwin's law | godwin, godwins law
+Закон Вирта | Wirth's law | wirth, wirths law
+Закон Гудхарта | Goodhart's law | goodhart, goodharts law
+Закон Линуса | Linus's law | linus, linus law
+Принцип Керкгоффса | Kerckhoffs's principle | kerckhoffs, kerckhoffs principle
+Закон Хофштадтера | Hofstadter's law | hofstadter, hofstadters law
+Закон Постела | Postel's law | postel, postels law, robustness principle
+Закон Галла | Gall's law | gall, galls law
+Закон Хайрама | Hyrum's law | hyrum, hyrums law
+Принцип подстановки Лисков | Liskov substitution principle | liskov, lsp
+Закон Кернигана | Kernighan's law | kernighan, kernighans law
+Закон Кнута | Knuth's law | knuth, premature optimization
+Закон Гроша | Grosch's law | grosch, groschs law
+Закон Белла | Bell's law | bell, bells law
+Закон Рока | Rock's law | rock, rocks law
+Закон Деннарда | Dennard scaling | dennard, dennards law
+Закон Густафсона | Gustafson's law | gustafson, gustafsons law
+Закон Литтла | Little's law | little, littles law
+Закон Куми | Koomey's law | koomey, koomeys law
+Закон Крайдера | Kryder's law | kryder, kryders law
+Закон Рида | Reed's law | reed, reeds law
+Закон Сарнова | Sarnoff's law | sarnoff, sarnoffs law
+Закон Фиттса | Fitts's law | fitts, fitts law
+Закон Хика | Hick's law | hick, hicks law, hick hyman law
+Закон Миллера | Miller's law | miller, millers law
+Закон Теслера | Tesler's law | tesler, teslers law
+Закон Якоба | Jakob's law | jakob, jakobs law
+Закон Нильсена | Nielsen's law | nielsen, nielsens law
+Закон Шнайера | Schneier's law | schneier, schneiers law
+Закон Этвуда | Atwood's law | atwood, atwoods law
+Закон Поу | Poe's law | poe, poes law
+Десятое правило Гринспена | Greenspun's tenth rule | greenspun, greenspuns tenth rule
+Законы Лемана | Lehman's laws | lehman, lehmans laws
+Закон Завински | Zawinski's law | zawinski, zawinskis law
+Закон Гейтса | Gates's law | gates, gates law
+Закон Джоя | Joy's law | joy, joys law
+Закон Каннингема | Cunningham's law | cunningham, cunninghams law
+Закон Вадлера | Wadler's law | wadler, wadlers law
+Принцип Парнаса | Parnas's principle | parnas, parnas principle
+Закон Эшби | Ashby's law | ashby, requisite variety
+Теорема Шеннона | Shannon's limit | shannon, shannon limit
+Тезис Чёрча-Тьюринга | Church-Turing thesis | church, church turing
+Закон Гилдера | Gilder's law | gilder, gilders law
+Закон Пейджа | Page's law | page, pages law
+Закон Амары | Amara's law | amara, amaras law
+Законы Кранцберга | Kranzberg's laws | kranzberg, kranzbergs laws
+Теорема Брюера | CAP theorem | brewer, cap, brewer's theorem
+Теорема Котельникова | Nyquist-Shannon sampling theorem | nyquist, nyquist shannon, sampling theorem
+Парадокс Моравека | Moravec's paradox | moravec, moravecs paradox
+Правило Хебба | Hebb's rule | hebb, hebbian learning
+Закон Сегала | Segal's law | segal, segals law
+Модель Белла-Лападулы | Bell-LaPadula model | bell lapadula
+Закон Хипса | Heaps' law | heaps, heaps law
+Правило Поллака | Pollack's rule | pollack, pollacks rule
+Закон Бекстрома | Beckstrom's law | beckstrom, beckstroms law
+Закон Купера | Cooper's law | cooper, coopers law
+Закон Эдхолма | Edholm's law | edholm, edholms law
+Закон Баттерса | Butters' law | butters, butters law
+Закон Хуанга | Huang's law | huang, huangs law
+Закон Хайца | Haitz's law | haitz, haitzs law
+Закон Мурса | Mooers' law | mooers, mooers law
+
+## i6r7
+text: Name a data storage medium
+note: Like a floppy disk; any era
+hint: Count data storage media of any era: magnetic, optical, electronic and historical (punched card, tape, clay tablet, papyrus, birch bark, DNA). Variants of one medium (CD-R and CD-RW, SD and microSD) are one answer. Services (cloud, Google Drive), network devices (NAS), ways of combining drives (RAID) and the too-general words disk and memory do not count. Russian and English names count the same.
+strip: medium, storage, storage medium, drive, the, a
+reject: cloud, yandex disk, server, disk, memory, medium, internet
+why: cloud = a service, not a medium
+why: google drive = a service, not a medium
+why: dropbox = a service, not a medium
+why: yandex disk = a service, not a medium
+why: nas = a network device, not a kind of medium
+why: raid = a way of combining drives, not a kind of medium
+why: server = a computer, not a medium
+why: disk = a specific kind of disk is needed
+why: memory = a specific kind of memory is needed
+why: medium = name a specific medium
+why: internet = a network, not a medium
+golden: it was the world's first random-access digital storage device; in 1948 it held the first program run on the first electronic stored-program computer, the Manchester Baby
+Дискета | Floppy disk | floppy, floppy disc
+Флешка | USB flash drive | flash drive, usb stick, thumb drive, usb flash
+CD | CD | compact disc, cd rom, cd r, cd rw
+Жёсткий диск | Hard disk drive | hdd, hard drive, hard disk
+DVD | DVD | dvd rom, dvd r
+SSD | SSD | solid state drive, nvme
+Карта памяти | SD card | memory card, microsd, sdhc
+Магнитная лента | Magnetic tape | tape, tape drive
+Перфокарта | Punched card | punch card
+Blu-ray | Blu-ray | bluray, bd
+Бумага | Paper | 
+Аудиокассета | Compact cassette | cassette, audio cassette
+Перфолента | Punched tape | paper tape
+Грампластинка | Vinyl record | vinyl, gramophone record
+Видеокассета | VHS | videotape, video cassette
+ROM-картридж | ROM cartridge | game cartridge, cartridge
+Zip-дискета | Zip disk | zip drive, iomega zip
+MiniDisc | MiniDisc | md
+LaserDisc | LaserDisc | laser disc
+Memory Stick | Memory Stick | sony memory stick
+CompactFlash | CompactFlash | compact flash, cf card
+Глиняная табличка | Clay tablet | clay
+Папирус | Papyrus | 
+Пергамент | Parchment | vellum
+Каменная плита | Stone tablet | stone
+Береста | Birch bark | birch bark letter
+ROM | ROM | read only memory, rom chip
+RAM | RAM | dram, random access memory
+EEPROM | EEPROM | eeprom chip
+Ферритовая память | Magnetic-core memory | core memory
+Магнитный барабан | Drum memory | magnetic drum
+Магнитный диск | Magnetic disk | magnetic disc
+Оптический диск | Optical disc | optical disk
+Пузырьковая память | Bubble memory | magnetic bubble memory
+Jaz | Jaz drive | iomega jaz
+SyQuest | SyQuest cartridge | syquest
+Optane | Optane | intel optane, 3d xpoint
+eMMC | eMMC | emmc flash
+Ленточный картридж LTO | LTO tape | lto, tape cartridge
+ДНК | DNA storage | dna
+Голографическая память | Holographic storage | holographic memory
+Микрофильм | Microfilm | microfiche
+Восковой цилиндр | Wax cylinder | phonograph cylinder
+Магнитная проволока | Wire recording | wire recorder
+Восьмидорожечная кассета | Eight-track tape | 8 track, 8-track
+DAT | DAT | digital audio tape
+Видео CD | Video CD | vcd
+Super Audio CD | Super Audio CD | sacd
+HD DVD | HD DVD | hddvd
+UMD | UMD | universal media disc
+SmartMedia | SmartMedia | smart media
+xD-карта | xD-Picture Card | xd card
+MultiMediaCard | MultiMediaCard | mmc, multi media card
+Стримерная кассета | QIC tape | quarter inch cartridge
+Датасетте | Datasette | commodore datasette
+Floptical | Floptical | 
+Twiggy | Twiggy disk | twiggy drive
+Трубка Уильямса | Williams tube | williams-kilburn tube, williams kilburn tube
+Селектрон | Selectron tube | selectron
+Ртутная линия задержки | Delay-line memory | mercury delay line
+Магнитострикционная линия задержки | Magnetostrictive delay line | 
+Восьмидюймовая дискета | 8-inch floppy disk | 8 inch floppy
+Оптическое хранение 5D | 5D optical storage | 5d crystal
+Project Silica | Project Silica | silica
+Книга | Book | books
+Стела | Stele | stela
+Узелковое письмо | Quipu | khipu
