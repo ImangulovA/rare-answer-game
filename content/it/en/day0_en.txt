@@ -17,6 +17,7 @@ JavaScript | JavaScript | js, java script, ecmascript
 Java | Java | 
 Си плюс плюс | C++ | cpp, c plus plus, cplusplus
 C | C | c language, plain c
+B | B | b language, b lang
 Си шарп | C# | c sharp, csharp, c-sharp
 SQL | SQL | sequel, structured query language
 Go | Go | golang
