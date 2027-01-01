@@ -1,0 +1,795 @@
+# English layer for content/days/day13.json (written by scripts/gen_day13.py; format: see day0_en.txt).
+
+## d13r1
+text: Name a country whose capital is not its largest city
+note: By population within city limits
+hint: Count countries whose capital (including a de facto capital or one of several) has fewer inhabitants within city limits than another city. Countries where the capital is the largest city do not count. Cities and regions do not count.
+strip: country, the
+reject: russia, france, germany, italy, japan, united kingdom, egypt
+why: russia = this country's capital is also its largest city
+why: france = this country's capital is also its largest city
+why: germany = this country's capital is also its largest city
+why: italy = this country's capital is also its largest city
+why: japan = this country's capital is also its largest city
+why: united kingdom = this country's capital is also its largest city
+why: egypt = this country's capital is also its largest city
+golden: since 2006 its capital has been Ngerulmud: just government buildings with no permanent residents, the least-populous capital of a sovereign state in the world
+Австралия | Australia | 
+Турция | Turkey | turkiye, türkiye
+США | United States | usa, us, america, the united states
+Канада | Canada | 
+Бразилия | Brazil | 
+Индия | India | 
+Китай | China | prc
+Новая Зеландия | New Zealand | 
+Казахстан | Kazakhstan | 
+Пакистан | Pakistan | 
+Марокко | Morocco | 
+Нигерия | Nigeria | 
+Южная Африка | South Africa | rsa
+Вьетнам | Vietnam | viet nam
+Мьянма | Myanmar | burma
+Танзания | Tanzania | 
+Бельгия | Belgium | 
+Кот-д'Ивуар | Ivory Coast | cote d'ivoire, côte d'ivoire
+Эквадор | Ecuador | 
+Боливия | Bolivia | 
+Шри-Ланка | Sri Lanka | 
+Камерун | Cameroon | 
+Бенин | Benin | 
+Белиз | Belize | 
+Швейцария | Switzerland | 
+Палау | Palau | 
+Бурунди | Burundi | 
+Гамбия | Gambia | the gambia
+Микронезия | Micronesia | 
+Эсватини | Eswatini | swaziland
+Экваториальная Гвинея | Equatorial Guinea | 
+Сент-Люсия | Saint Lucia | st lucia
+Тринидад и Тобаго | Trinidad and Tobago | trinidad
+Мальта | Malta | 
+
+## d13r2
+text: Name a Russian word that came from Italian
+note: Directly or through other languages
+hint: Count Russian words of Italian origin according to etymological dictionaries, including those that came through French, German or Polish. Words from other languages do not count. Music terms, dishes, banking and architecture words all count.
+strip: word, the
+reject: computer, shampoo, kefir, borscht, samovar, chocolate
+why: computer = from English
+why: shampoo = from English
+why: kefir = from Turkic or Caucasian languages
+why: borscht = from East Slavic
+why: samovar = a Russian compound word
+why: chocolate = from Nahuatl through Spanish
+golden: the first Jewish quarter of Venice stood by a foundry ("geto"), and by one theory the word comes from there
+Пицца | Pizza | 
+Паста | Pasta | 
+Опера | Opera | 
+Макароны | Macaroni | 
+Спагетти | Spaghetti | 
+Маэстро | Maestro | 
+Лазанья | Lasagna | lasagne
+Капучино | Cappuccino | 
+Эспрессо | Espresso | 
+Тирамису | Tiramisu | 
+Пармезан | Parmesan | 
+Моцарелла | Mozzarella | 
+Карнавал | Carnival | 
+Вилла | Villa | 
+Фасад | Facade | façade
+Балкон | Balcony | 
+Гондола | Gondola | 
+Мафия | Mafia | 
+Бандит | Bandit | 
+Банк | Bank | 
+Ария | Aria | 
+Соната | Sonata | 
+Виолончель | Cello | violoncello
+Концерт | Concert | 
+Сопрано | Soprano | 
+Тенор | Tenor | 
+Виртуоз | Virtuoso | 
+Помидор | Tomato | pomodoro
+Брокколи | Broccoli | 
+Салями | Salami | 
+Равиоли | Ravioli | 
+Ризотто | Risotto | 
+Вендетта | Vendetta | 
+Карантин | Quarantine | 
+Фиаско | Fiasco | 
+Лагуна | Lagoon | 
+Регата | Regatta | 
+Мозаика | Mosaic | 
+Фреска | Fresco | 
+Пиано | Piano | pianino
+Сальдо | Saldo (balance) | balance
+Банкрот | Bankrupt | 
+Лотерея | Lottery | 
+Арсенал | Arsenal | 
+Казарма | Barracks | 
+Дилетант | Dilettante | amateur
+Шпион | Spy | 
+Импресарио | Impresario | 
+Кредит | Credit | 
+Пепперони | Pepperoni | 
+Граппа | Grappa | 
+Гетто | Ghetto | 
+Сольфеджио | Solfeggio | 
+Бельканто | Bel canto | 
+Пандус | Ramp | pandus
+Бордюр | Curb | kerb
+Картуш | Cartouche | 
+
+## d13r3
+text: Name a Star Wars character
+note: Films, series, animated series or games
+hint: Count characters from any Star Wars work: films, series, animated series, games, comics and books. A first or last name alone counts if unambiguous. Orders (Jedi, Sith), weapons and places do not count. Characters of other universes do not count.
+strip: character, star wars, the
+reject: gandalf, dumbledore, spock, captain kirk, tony stark, death star, lightsaber, jedi, sith
+why: gandalf = a character from another work
+why: dumbledore = a character from another work
+why: spock = a character from another sci-fi series
+why: captain kirk = a character from another sci-fi series
+why: tony stark = a character from another film franchise
+why: death star = a space station, not a character
+why: lightsaber = a weapon, not a character
+why: jedi = an order, name a specific character
+why: sith = an order, name a specific character
+golden: in Rogue One his face on actor Guy Henry was made with a computer-generated 3D mask
+Дарт Вейдер | Darth Vader | vader
+Йода | Yoda | master yoda
+Люк Скайуокер | Luke Skywalker | luke, skywalker
+Хан Соло | Han Solo | han, solo
+Лея Органа | Princess Leia | leia, leia organa
+Чубакка | Chewbacca | chewie
+Оби-Ван Кеноби | Obi-Wan Kenobi | obi-wan, obi wan, kenobi
+R2-D2 | R2-D2 | r2d2, artoo
+C-3PO | C-3PO | c3po, threepio
+Палпатин | Palpatine | emperor, darth sidious, sidious
+Энакин Скайуокер | Anakin Skywalker | anakin
+Джа-Джа Бинкс | Jar Jar Binks | jar jar
+Мандалорец | The Mandalorian | din djarin
+Грогу | Grogu | baby yoda
+Кайло Рен | Kylo Ren | kylo
+Рей | Rey | 
+Падме Амидала | Padmé Amidala | padme, padme amidala
+Бобба Фетт | Boba Fett | boba
+Дарт Мол | Darth Maul | maul
+BB-8 | BB-8 | bb8
+Мейс Винду | Mace Windu | windu
+Асока Тано | Ahsoka Tano | ahsoka
+Джабба Хатт | Jabba the Hutt | jabba
+Граф Дуку | Count Dooku | dooku
+Лэндо Калриссиан | Lando Calrissian | lando
+Финн | Finn | 
+По Дамерон | Poe Dameron | poe
+Квай-Гон Джинн | Qui-Gon Jinn | qui-gon
+Генерал Гривус | General Grievous | grievous
+Джанго Фетт | Jango Fett | jango
+Адмирал Акбар | Admiral Ackbar | ackbar
+Кассиан Андор | Cassian Andor | andor
+Джин Эрсо | Jyn Erso | jyn
+Дарт Бейн | Darth Bane | 
+Гран мофф Таркин | Grand Moff Tarkin | tarkin, wilhuff tarkin
+Бейл Органа | Bail Organa | 
+К-2SO | K-2SO | k2so
+Мон Мотма | Mon Mothma | 
+Сабина Врен | Sabine Wren | 
+Эзра Бриджер | Ezra Bridger | 
+Трауна | Grand Admiral Thrawn | thrawn
+Дарт Ревен | Darth Revan | revan
+Кэнан Джаррус | Kanan Jarrus | 
+Кал Кестис | Cal Kestis | 
+Ки-Ади-Мунди | Ki-Adi-Mundi | 
+Шаак Ти | Shaak Ti | 
+Пло Кун | Plo Koon | 
+Хондо Онака | Hondo Ohnaka | 
+Гален Марек | Galen Marek | starkiller
+Вэджи Антиллес | Wedge Antilles | wedge
+Дарт Нихилус | Darth Nihilus | 
+
+## d13r4
+text: Name a dish of Georgian cuisine
+note: A dish, sauce, drink or sweet
+hint: Count dishes, sauces, drinks, cheeses, breads and sweets of Georgian cuisine, including wines and Borjomi mineral water. Shashlik counts. Dishes of other cuisines do not count.
+strip: dish, georgian, the
+reject: pizza, plov, borscht, shawarma, dumplings, manti, sushi
+why: pizza = a dish of another cuisine
+why: plov = a dish of another cuisine
+why: borscht = a dish of another cuisine
+why: shawarma = a dish of another cuisine
+why: dumplings = a dish of another cuisine
+why: manti = a dish of another cuisine
+why: sushi = a dish of another cuisine
+golden: the name comes from the Georgian "khokhobi", a pheasant: the dish was originally made from pheasant
+Хинкали | Khinkali | 
+Хачапури | Khachapuri | 
+Хачапури по-аджарски | Adjarian khachapuri | acharuli khachapuri, khachapuri boat
+Шашлык | Shashlik | mtsvadi, shish kebab
+Харчо | Kharcho | 
+Сациви | Satsivi | 
+Лобио | Lobio | 
+Чурчхела | Churchkhela | 
+Ткемали | Tkemali | 
+Чача | Chacha | 
+Аджика | Adjika | 
+Боржоми | Borjomi | 
+Пхали | Pkhali | 
+Сулугуни | Sulguni | 
+Купаты | Kupaty | 
+Чакапули | Chakapuli | 
+Сацебели | Satsebeli | 
+Саперави | Saperavi | 
+Цинандали | Tsinandali | 
+Тархун | Tarkhun (tarragon lemonade) | tarhun
+Чихиртма | Chikhirtma | 
+Гозинаки | Gozinaki | 
+Аджапсандали | Ajapsandali | 
+Чанахи | Chanakhi | 
+Лобиани | Lobiani | 
+Бадриджани | Badrijani | badrijani nigvzit
+Мчади | Mchadi | 
+Шоти | Shotis puri | shoti
+Хашлама | Khashlama | 
+Хаши | Khashi | 
+Киндзмараули | Kindzmarauli | 
+Хванчкара | Khvanchkara | 
+Сванская соль | Svan salt | 
+Шкмерули | Shkmeruli | chkmeruli
+Мацони | Matsoni | 
+Гоми | Gomi | 
+Чахохбили | Chakhokhbili | 
+Пеламуши | Pelamushi | 
+Толма | Tolma | 
+Чашушули | Chashushuli | 
+Кубдари | Kubdari | 
+Тклапи | Tklapi | 
+Чвиштари | Chvishtari | 
+Эларджи | Elarji | 
+Татара | Tatara | 
+Лагидзе | Lagidze water | 
+
+## d13r5
+text: Name something you can tie
+note: Literally or figuratively
+hint: Count anything that can be tied: objects (shoelaces, a tie), body parts and figurative uses (strike up a conversation, a fight, an acquaintance). Opposite actions (untie) do not count.
+strip: tie, the, a
+reject: untie, tear, unravel
+why: untie = name a thing you tie, not the opposite action
+why: tear = name a thing you tie
+why: unravel = name a thing you tie, not the opposite action
+golden: legend says whoever untied it would rule Asia, and Alexander the Great simply cut it with his sword
+Шнурки | Shoelaces | laces, shoelace
+Галстук | Tie | necktie
+Узел | Knot | knots
+Бант | Bow | ribbon bow
+Ботинки | Shoes | boots, trainers
+Верёвка | Rope | cord, string
+Платок | Scarf | headscarf, bandana
+Глаза | Eyes (blindfold) | blindfold
+Фартук | Apron | 
+Хвост | Ponytail | hair
+Пояс | Belt | sash
+Лента | Ribbon | tape
+Пакет | Bag | sack
+Бабочка | Bow tie | 
+Разговор | Conversation | talk
+Драка | Fight | brawl
+Знакомство | Acquaintance | relationship
+Морской узел | Sea knot | nautical knot
+Шапка | Hat | hood
+Рюкзак | Backpack | 
+Бинт | Bandage | 
+Жгут | Tourniquet | 
+Купальник | Swimsuit | bikini
+Шторы | Curtains | drapes
+Завязать с прошлым | The past | to quit
+Ремешок | Strap | 
+Рукава | Sleeves | 
+Сюжет | Plot | 
+Гордиев узел | Gordian knot | gordian
+Трусы | Underpants | 
+Нервы | Nerves | 
+Рот | Mouth | 
+Пупок | Navel | belly button
+Язык | Tongue | 
+
+## d13r6
+text: Name a city that has a metro
+note: Any country; a city, not a station or line
+hint: Count cities of any country that have a metro system, including small ones and those in Ukraine (Kyiv, Kharkiv, Dnipro). Stations, lines and countries do not count. Cities with only trams or light rail do not count.
+strip: city, the
+reject: sochi, krasnodar, omsk, rostov-on-don, circle line, arbatskaya, metro, russia
+why: sochi = no metro in this city
+why: krasnodar = no metro in this city
+why: omsk = no metro in this city
+why: rostov-on-don = no metro in this city
+why: circle line = a metro line, not a city
+why: arbatskaya = a metro station, not a city
+why: metro = name a city, not the transport itself
+why: russia = a country, name a city
+golden: when line M2 opened, Lausanne became the smallest city in the world with a full metro, replacing Rennes in France
+Москва | Moscow | 
+Санкт-Петербург | Saint Petersburg | st petersburg, petersburg
+Нью-Йорк | New York | 
+Париж | Paris | 
+Лондон | London | 
+Киев | Kyiv | kiev
+Минск | Minsk | 
+Берлин | Berlin | 
+Токио | Tokyo | 
+Новосибирск | Novosibirsk | 
+Екатеринбург | Yekaterinburg | ekaterinburg
+Пекин | Beijing | peking
+Шанхай | Shanghai | 
+Мадрид | Madrid | 
+Рим | Rome | 
+Прага | Prague | 
+Будапешт | Budapest | 
+Нижний Новгород | Nizhny Novgorod | 
+Казань | Kazan | 
+Харьков | Kharkiv | kharkov
+Барселона | Barcelona | 
+Вена | Vienna | 
+Варшава | Warsaw | 
+Стамбул | Istanbul | 
+Баку | Baku | 
+Ереван | Yerevan | 
+Тбилиси | Tbilisi | 
+Ташкент | Tashkent | 
+Сеул | Seoul | 
+Дубай | Dubai | 
+Мехико | Mexico City | 
+Самара | Samara | 
+Днепр | Dnipro | dnipropetrovsk
+Алматы | Almaty | 
+Милан | Milan | 
+Стокгольм | Stockholm | 
+Копенгаген | Copenhagen | 
+Афины | Athens | 
+Бангкок | Bangkok | 
+Хельсинки | Helsinki | 
+Лиссабон | Lisbon | 
+Сингапур | Singapore | 
+Дели | Delhi | 
+Каир | Cairo | 
+Сантьяго | Santiago | 
+Вашингтон | Washington | 
+Гонконг | Hong Kong | 
+Тегеран | Tehran | 
+Бухарест | Bucharest | 
+София | Sofia | 
+Амстердам | Amsterdam | 
+Брюссель | Brussels | 
+Мюнхен | Munich | 
+Буэнос-Айрес | Buenos Aires | 
+Сан-Паулу | Sao Paulo | são paulo
+Лос-Анджелес | Los Angeles | 
+Чикаго | Chicago | 
+Сан-Франциско | San Francisco | 
+Монреаль | Montreal | 
+Торонто | Toronto | 
+Осло | Oslo | 
+Бостон | Boston | 
+Гамбург | Hamburg | 
+Осака | Osaka | 
+Лион | Lyon | 
+Неаполь | Naples | 
+Тайбэй | Taipei | 
+Мумбаи | Mumbai | bombay
+Глазго | Glasgow | 
+Нюрнберг | Nuremberg | 
+Марсель | Marseille | 
+Турин | Turin | 
+Джакарта | Jakarta | 
+Куала-Лумпур | Kuala Lumpur | 
+Гуанчжоу | Guangzhou | 
+Шэньчжэнь | Shenzhen | 
+Пхеньян | Pyongyang | 
+Лозанна | Lausanne | 
+Генуя | Genoa | 
+Порту | Porto | 
+Севилья | Seville | 
+Валенсия | Valencia | 
+Бильбао | Bilbao | 
+Нагоя | Nagoya | 
+Чэнду | Chengdu | 
+Манила | Manila | 
+Хошимин | Ho Chi Minh City | saigon
+Ханой | Hanoi | 
+Медельин | Medellin | medellín
+Каракас | Caracas | 
+Лима | Lima | 
+Ренн | Rennes | 
+Лилль | Lille | 
+Тулуза | Toulouse | 
+Пусан | Busan | 
+Тяньцзинь | Tianjin | 
+Панама | Panama City | 
+Брешия | Brescia | 
+Катания | Catania | 
+Тэгу | Daegu | 
+Алжир | Algiers | 
+Санто-Доминго | Santo Domingo | 
+Ухань | Wuhan | 
+Нанкин | Nanjing | 
+Сиань | Xi'an | xian
+
+## d13r7
+text: Name a fabric
+note: A material for sewing, not a finished item
+hint: Count fabrics of any kind (natural, synthetic, knit), also lace and tulle. Finished garments, thread, leather, fur and paper do not count.
+strip: fabric, cloth, the
+reject: leather, fur, paper, plastic, dress, shirt, jeans, thread
+why: leather = not a fabric
+why: fur = not a fabric
+why: paper = not a fabric
+why: plastic = not a fabric
+why: dress = a finished garment, not a fabric
+why: shirt = a finished garment, not a fabric
+why: jeans = a finished garment, not a fabric
+why: thread = thread, not a fabric
+golden: the name is short for the French "serge de Nîmes", serge from Nîmes
+Шёлк | Silk | 
+Хлопок | Cotton | 
+Лён | Linen | flax
+Шерсть | Wool | 
+Бархат | Velvet | 
+Атлас | Satin | atlas
+Сатин | Sateen | 
+Шифон | Chiffon | 
+Ситец | Chintz | calico
+Джинса | Jeans fabric | jean cloth
+Вельвет | Corduroy | 
+Флис | Fleece | 
+Трикотаж | Jersey | knit, knitwear
+Кашемир | Cashmere | 
+Фатин | Tulle net | fatin
+Тюль | Tulle | 
+Бязь | Bias cotton | byaz
+Фланель | Flannel | 
+Велюр | Velour | 
+Тафта | Taffeta | 
+Полиэстер | Polyester | 
+Полотно | Canvas cloth | cloth
+Органза | Organza | 
+Парча | Brocade | 
+Поплин | Poplin | 
+Драп | Drap | melton
+Твид | Tweed | 
+Батист | Cambric | batiste
+Вискоза | Viscose | rayon
+Креп | Crepe | crêpe
+Крепдешин | Crepe de Chine | 
+Гипюр | Guipure | 
+Кружево | Lace | 
+Сукно | Broadcloth | 
+Жаккард | Jacquard | 
+Вуаль | Voile | 
+Байка | Flannelette | 
+Мешковина | Burlap | hessian
+Эластан | Elastane | spandex, lycra
+Капрон | Nylon | kapron
+Футер | French terry | footer
+Шенилл | Chenille | 
+Саржа | Twill | serge
+Нейлон | Nylon fabric | 
+Пике | Piqué | pique
+Кулирка | Single jersey | kulirka
+Холст | Canvas | 
+Неопрен | Neoprene | 
+Бифлекс | Bi-stretch knit | biflex
+Мохер | Mohair | 
+Акрил | Acrylic | 
+Микрофибра | Microfibre | microfiber
+Кашкорсе | Ribbed knit | kashkorse
+Муслин | Muslin | 
+Бумазея | Fustian | 
+Штапель | Staple fabric | challis
+Шотландка | Tartan | plaid
+Ангора | Angora | 
+Дамаст | Damask | 
+Канва | Aida cloth | canvas mesh
+Органди | Organdy | 
+Маркизет | Marquisette | 
+Рогожа | Bast matting | 
+Деним | Denim | 
+Тик | Ticking | 
+Репс | Rep | reps
+Нанкин | Nankeen | 
+Шантунг | Shantung | 
+Альпака | Alpaca | 
+Шамбре | Chambray | 
+Камлот | Camlet | 
+Каламянка | Kalamyanka | 
+
+## d13c1
+text: Name something people do when the internet goes down
+Читают | Read | read a book, reading
+Перезагружают роутер | Restart the router | router, reboot router
+Спят | Sleep | go to bed, sleeping
+Звонят провайдеру | Call the provider | call support, call the isp
+Смотрят телевизор | Watch TV | television, watch films
+Гуляют | Go for a walk | walk, go outside
+Раздают интернет с телефона | Use phone hotspot | mobile data, hotspot
+Общаются | Talk | chat, talk to family
+Ждут | Wait | waiting
+Играют в настольные игры | Play board games | board games
+Играют в офлайн-игры | Play offline games | play games, console
+Убираются | Clean | cleaning, tidy up
+Готовят | Cook | cooking
+Ругаются | Swear | get angry, get annoyed
+Отдыхают | Rest | relax
+Слушают музыку | Listen to music | music
+Занимаются спортом | Exercise | sport, workout
+Проверяют провода | Check the cables | cables
+Занимаются делами | Do chores | housework
+Пьют чай | Drink tea | tea
+Рисуют | Draw | drawing
+Играют на гитаре | Play guitar | guitar
+Паникуют | Panic | panicking
+Работают офлайн | Work offline | work
+Идут в кафе | Go to a cafe | cafe
+Смотрят скачанные фильмы | Watch downloaded films | downloaded films
+Смотрят в окно | Look out of the window | window
+Мечтают | Daydream | think
+Вспоминают жизнь без интернета | Remember life before the internet | 
+
+## d13c2
+text: Name a work by Chekhov
+note: A story, novella or play
+hint: Count stories, novellas and plays by Anton Chekhov, including early and lesser-known ones. Works by other authors do not count.
+strip: chekhov, story, play, the
+reject: dead souls, the storm, fathers and sons, the government inspector, chekhov
+why: dead souls = a work by another author
+why: the storm = a work by another author
+why: fathers and sons = a work by another author
+why: the government inspector = a work by another author
+why: chekhov = name a work, not the author
+Вишнёвый сад | The Cherry Orchard | cherry orchard
+Чайка | The Seagull | seagull
+Дядя Ваня | Uncle Vanya | 
+Три сестры | Three Sisters | 
+Каштанка | Kashtanka | 
+Палата № 6 | Ward No. 6 | ward 6, ward number 6
+Человек в футляре | The Man in a Case | man in a case
+Дама с собачкой | The Lady with the Dog | lady with the lapdog
+Толстый и тонкий | The Fat and the Thin | fat and thin
+Хамелеон | The Chameleon | chameleon
+Смерть чиновника | The Death of a Government Clerk | death of a clerk
+Ионыч | Ionych | 
+Душечка | The Darling | darling
+Злоумышленник | The Malefactor | malefactor
+Степь | The Steppe | steppe
+Крыжовник | Gooseberries | gooseberry
+Лошадиная фамилия | A Horsey Name | horse name
+Ванька | Vanka | 
+О любви | About Love | 
+Анна на шее | Anna on the Neck | anna round the neck
+Унтер Пришибеев | Sergeant Prishibeyev | prishibeev
+Предложение | The Proposal | a marriage proposal
+Медведь | The Bear | bear
+Мальчики | Boys | 
+Студент | The Student | student
+Попрыгунья | The Grasshopper | grasshopper
+Дуэль | The Duel | duel
+Свадьба | The Wedding | wedding
+Юбилей | The Anniversary | anniversary
+Иванов | Ivanov | 
+Остров Сахалин | The Island of Sakhalin | sakhalin
+Скучная история | A Dreary Story | a boring story
+Леший | The Wood Demon | wood demon
+Тоска | Misery | grief
+Спать хочется | Sleepy | sleepy
+Хирургия | Surgery | 
+Беззащитное существо | A Defenseless Creature | 
+Ариадна | Ariadne | 
+Драма на охоте | The Shooting Party | drama on the hunt
+Шведская спичка | The Swedish Match | 
+Налим | The Burbot | 
+
+## d13c3
+text: Name something in a bedside table
+Телефон | Phone | smartphone, mobile
+Книга | Book | books
+Зарядка | Charger | phone charger
+Часы | Clock | alarm clock, watch
+Очки | Glasses | spectacles
+Лекарства | Medicine | pills, tablets
+Лампа | Lamp | night light
+Вода | Water | glass of water
+Наушники | Headphones | earphones, earbuds
+Крем | Cream | hand cream
+Бельё | Underwear | socks
+Салфетки | Tissues | napkins, handkerchief
+Тетрадь | Notebook | diary, journal
+Презервативы | Condoms | 
+Беруши | Earplugs | 
+Украшения | Jewellery | jewelry, earrings
+Пульт | Remote control | remote
+Ручка | Pen | pencil
+Маска для сна | Sleep mask | eye mask
+Документы | Documents | papers
+Расчёска | Comb | hairbrush
+Пижама | Pyjamas | pajamas
+Деньги | Money | wallet
+Пыль | Dust | 
+Конфеты | Sweets | candy, biscuits
+Помада | Lipstick | lip balm
+Ключи | Keys | 
+Фонарик | Torch | flashlight
+Зеркало | Mirror | 
+Библия | Bible | prayer book
+Фотография | Photograph | photo
+Игрушка | Toy | soft toy
+Календарь | Calendar | 
+Чётки | Rosary | beads
+
+## d13c4
+text: Name something made from milk
+note: A product or dish
+hint: Count dairy products and dishes based on milk: cheese, cottage cheese, butter, fermented milks, desserts. Dishes where milk is only a minor addition do not count.
+reject: bread, meat, juice
+why: bread = it is not made from milk
+why: meat = it is not made from milk
+why: juice = it is not made from milk
+Сыр | Cheese | 
+Творог | Cottage cheese | curd, quark
+Кефир | Kefir | 
+Сметана | Sour cream | 
+Масло | Butter | 
+Йогурт | Yogurt | yoghurt
+Мороженое | Ice cream | 
+Сливки | Cream | 
+Ряженка | Ryazhenka | baked fermented milk
+Сгущёнка | Condensed milk | 
+Простокваша | Clabber | soured milk
+Молочный коктейль | Milkshake | milk shake
+Молочная каша | Milk porridge | porridge
+Брынза | Brynza | feta
+Сырники | Syrniki | cheese pancakes
+Сыворотка | Whey | 
+Сухое молоко | Powdered milk | milk powder
+Топлёное молоко | Baked milk | 
+Кумыс | Kumis | koumiss
+Айран | Ayran | 
+Моцарелла | Mozzarella | 
+Пудинг | Pudding | 
+Ириски | Toffee | milk candy
+Пармезан | Parmesan | 
+Сулугуни | Sulguni | 
+Панна-котта | Panna cotta | 
+Рикотта | Ricotta | 
+Маскарпоне | Mascarpone | 
+Мацони | Matsoni | 
+Катык | Katyk | 
+Казеин | Casein | 
+Пахта | Buttermilk | 
+Курт | Kurt (dried cheese) | 
+
+## d13c5
+text: Name something that can be salty
+reject: sugar, honey, cake
+why: sugar = it is sweet, not salty
+why: honey = it is sweet, not salty
+why: cake = it is sweet, not salty
+Огурец | Cucumber | cucumbers, pickles, pickle
+Море | Sea | ocean
+Вода | Water | sea water
+Суп | Soup | broth
+Рыба | Fish | herring
+Слёзы | Tears | 
+Еда | Food | dish
+Грибы | Mushrooms | 
+Икра | Caviar | roe
+Сало | Salo | lard
+Сыр | Cheese | feta
+Попкорн | Popcorn | 
+Орехи | Nuts | peanuts
+Карамель | Salted caramel | caramel
+Чипсы | Crisps | chips
+Капуста | Cabbage | sauerkraut
+Помидоры | Tomatoes | tomato
+Масло | Butter | 
+Озеро | Lake | 
+Пот | Sweat | 
+Сухарики | Croutons | rusks
+Крекеры | Crackers | 
+Шутка | Joke | humour
+Креветки | Shrimp | prawns
+Кровь | Blood | 
+Ветер | Wind | sea air
+Лёд | Ice | 
+
+## d13c6
+text: Name a song by Alla Pugacheva
+note: A title or a line
+hint: Count songs performed by Alla Pugacheva, by title or by a recognisable first line. Songs of other performers do not count.
+strip: pugacheva, alla pugacheva, song, the
+reject: katyusha, blood type, summer
+why: katyusha = a song by another performer
+why: blood type = a song by another performer
+why: summer = not the title of an Alla Pugacheva song
+Миллион алых роз | A Million Scarlet Roses | million roses
+Арлекино | Harlequin | arlekino
+Всё могут короли | Kings Can Do Anything | kings can do anything
+Позови меня с собой | Call Me with You | call me along
+Маэстро | Maestro | 
+А знаешь, всё ещё будет | And You Know, There Will Be More | there will be more
+Куда уходит детство | Where Does Childhood Go | 
+Не отрекаются любя | One Does Not Renounce When in Love | 
+Айсберг | Iceberg | 
+Мадам Брошкина | Madame Broshkina | 
+Мне нравится | I Like It | i like that you are not sick for me
+Сто друзей | A Hundred Friends | 
+Две звезды | Two Stars | 
+Я не могу без тебя | I Cannot Live Without You | 
+Без меня тебе, любимый мой | Without Me, My Love | 
+Паромщик | The Ferryman | ferryman
+Золушка | Cinderella | 
+Любовь, похожая на сон | Love Like a Dream | 
+Так же как все | Just Like Everyone | 
+Старинные часы | Old Clock | 
+Прости, поверь | Forgive Me, Believe Me | 
+Звёздное лето | Starry Summer | 
+Балалайка | Balalaika | 
+Пришла и говорю | I Have Come and I Say | 
+Делу время, потехе час | Business First, Pleasure Later | 
+Вернисаж | Vernissage | 
+Будь или не будь | To Be or Not to Be | 
+
+## d13c7
+text: Name a sea animal
+note: Lives in the sea or ocean
+hint: Count animals that live in the sea or ocean: fish, mammals, molluscs, crustaceans, corals. Freshwater animals do not count. Penguins count.
+strip: animal, sea, the
+reject: pike, crucian carp, beaver, frog, eagle
+why: pike = a freshwater fish
+why: crucian carp = a freshwater fish
+why: beaver = a freshwater animal
+why: frog = a freshwater animal
+why: eagle = a land bird
+Дельфин | Dolphin | 
+Кит | Whale | 
+Акула | Shark | 
+Медуза | Jellyfish | 
+Осьминог | Octopus | 
+Краб | Crab | 
+Морская звезда | Starfish | sea star
+Морской конёк | Seahorse | 
+Тюлень | Seal | 
+Морж | Walrus | 
+Скат | Ray | stingray
+Креветка | Shrimp | prawn
+Кальмар | Squid | 
+Рыба | Fish | 
+Морской ёж | Sea urchin | urchin
+Морская черепаха | Sea turtle | turtle
+Касатка | Orca | killer whale
+Морской котик | Fur seal | 
+Морской лев | Sea lion | 
+Устрица | Oyster | 
+Мидия | Mussel | 
+Тунец | Tuna | 
+Мурена | Moray eel | moray
+Рыба-клоун | Clownfish | clown fish, nemo
+Каракатица | Cuttlefish | 
+Нерпа | Ringed seal | nerpa
+Коралл | Coral | 
+Омар | Lobster | omar
+Актиния | Sea anemone | anemone
+Пингвин | Penguin | 
+Нарвал | Narwhal | 
+Рыба-меч | Swordfish | 
+Камбала | Flounder | flatfish
+Барракуда | Barracuda | 
+Манта | Manta ray | manta
+Белуха | Beluga whale | beluga
+Лангуст | Spiny lobster | 
+Дюгонь | Dugong | 
+Ламантин | Manatee | 
+Морской огурец | Sea cucumber | 
+Калан | Sea otter | 
+Рак-отшельник | Hermit crab | 
+Морская корова | Steller's sea cow | sea cow
+Луна-рыба | Ocean sunfish | sunfish, mola mola

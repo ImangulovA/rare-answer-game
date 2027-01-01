@@ -1,0 +1,682 @@
+# English layer for content/days/day18.json (written by scripts/gen_day18.py; format: see day0_en.txt).
+
+## d18r1
+text: Name a country that borders China
+note: A land border
+hint: Count only countries that share a land border with China. Sea neighbours (Japan, South Korea, Taiwan), parts of China itself (Hong Kong, Macau, Tibet) and countries without a shared border do not count.
+strip: country, the
+reject: south korea, japan, taiwan, thailand, cambodia, uzbekistan, hong kong, macau, tibet
+why: south korea = it shares no land border with China
+why: japan = a sea neighbour, no land border
+why: taiwan = it is an island, no land border
+why: thailand = it shares no land border with China
+why: cambodia = it shares no land border with China
+why: uzbekistan = it shares no land border with China
+why: hong kong = it is part of China itself, not a neighbouring country
+why: macau = it is part of China itself, not a neighbouring country
+why: tibet = it is a region of China, not a separate country
+golden: as of the present day, it has no official diplomatic relations with China
+Россия | Russia | 
+Монголия | Mongolia | 
+Казахстан | Kazakhstan | 
+Вьетнам | Vietnam | 
+Индия | India | 
+Северная Корея | North Korea | dprk
+Мьянма | Myanmar | burma
+Непал | Nepal | 
+Киргизия | Kyrgyzstan | kirgizia, kirghizia
+Лаос | Laos | 
+Таджикистан | Tajikistan | 
+Пакистан | Pakistan | 
+Афганистан | Afghanistan | 
+Бутан | Bhutan | 
+
+## d18r2
+text: Name a Russian word borrowed from French
+note: Directly or through other languages
+hint: Count Russian words borrowed from French directly or through other languages (Polish, German), according to etymological dictionaries. Words from English, German, Italian and native Russian words do not count. Accept the Russian word or its English translation.
+strip: word, the
+reject: computer, sandwich, pizza, chess, football, samovar, tea
+why: computer = came from English
+why: sandwich = came from English
+why: pizza = came from Italian
+why: chess = came from Persian via other languages
+why: football = came from English
+why: samovar = a native Russian word
+why: tea = came from Chinese
+golden: in French, abat-jour literally means "light dampener"
+Пальто | Palto (overcoat) | overcoat, coat
+Мерси | Merci | thanks
+Бульвар | Bulvar (boulevard) | boulevard
+Багаж | Bagazh (luggage) | luggage, baggage
+Шофёр | Shofyor (driver) | chauffeur, driver
+Парашют | Parashyut (parachute) | parachute
+Шоссе | Shosse (highway) | highway
+Портфель | Portfel (briefcase) | briefcase
+Жилет | Zhilet (waistcoat) | waistcoat, vest
+Кошмар | Koshmar (nightmare) | nightmare
+Ресторан | Restoran (restaurant) | restaurant
+Режиссёр | Rezhissyor (director) | director
+Бюро | Byuro (bureau) | bureau
+Дебют | Debyut (debut) | debut
+Пюре | Pyure (puree) | puree, mash
+Суфле | Sufle (souffle) | souffle
+Жалюзи | Zhalyuzi (blinds) | blinds
+Сюжет | Syuzhet (plot) | plot
+Тротуар | Trotuar (pavement) | pavement, sidewalk
+Сервиз | Serviz (tea set) | tea set, dinner service
+Ажиотаж | Azhiotazh (frenzy) | frenzy
+Авантюра | Avantyura (adventure) | adventure
+Антураж | Anturazh (surroundings) | surroundings, entourage
+Бижутерия | Bizhuteriya (costume jewellery) | costume jewellery
+Бульон | Bulon (broth) | broth, bouillon
+Десерт | Desert (dessert) | dessert
+Дуэль | Duel | duel
+Кабинет | Kabinet (study) | study, office
+Маникюр | Manikyur (manicure) | manicure
+Массаж | Massazh (massage) | massage
+Меню | Menyu (menu) | menu
+Мебель | Mebel (furniture) | furniture
+Паркет | Parket (parquet) | parquet
+Пилот | Pilot | pilot
+Плато | Plato (plateau) | plateau
+Пудра | Pudra (powder) | powder, face powder
+Силуэт | Siluet (silhouette) | silhouette
+Фасад | Fasad (facade) | facade
+Шик | Shik (chic) | chic
+Шинель | Shinel (greatcoat) | greatcoat
+Эскадрон | Eskadron (squadron) | squadron
+Ателье | Atelye (tailor's studio) | atelier, studio
+Галантерея | Galantereya (haberdashery) | haberdashery
+Гарнизон | Garnizon (garrison) | garrison
+Жандарм | Zhandarm (gendarme) | gendarme
+Кашне | Kashne (scarf) | scarf
+Кордебалет | Kordebalet (corps de ballet) | corps de ballet
+Купюра | Kupyura (banknote) | banknote
+Кураж | Kurazh (bravado) | bravado, courage
+Вуаль | Vual (veil) | veil
+Абажур | Abazhur (lampshade) | lampshade
+Эстафета | Estafeta (relay) | relay
+Трюмо | Tryumo (dressing table) | dressing table
+Пюпитр | Pyupitr (music stand) | music stand
+Крепдешин | Krepdeshin (crepe de chine) | crepe de chine
+Фуражка | Furazhka (peaked cap) | peaked cap
+Дирижабль | Dirizhabl (airship) | airship
+Рантье | Rantye (rentier) | rentier
+Антреприза | Antrepriza (theatre enterprise) | theatre enterprise
+Шевелюра | Shevelyura (head of hair) | head of hair
+
+## d18r3
+text: Name a character from The Lord of the Rings
+note: Tolkien's books or the films, including The Hobbit
+hint: Count characters of Tolkien's Middle-earth (The Lord of the Rings, The Hobbit, The Silmarillion) and of Peter Jackson's films. A name or a nickname is fine. Characters from other books and films do not count.
+strip: character, the
+reject: harry potter, dumbledore, geralt, darth vader, eddard stark
+why: harry potter = a character from another book, not Tolkien
+why: dumbledore = a character from another book, not Tolkien
+why: geralt = a character from another book, not Tolkien
+why: darth vader = a character from another saga
+why: eddard stark = a character from another saga
+golden: Tolkien made him up in memory of his children's Dutch doll, verse about him came out in 1934, before the novel, and Jackson's films leave him out
+Гэндальф | Gandalf | gandalf the grey, gandalf the white
+Фродо | Frodo | frodo baggins
+Голлум | Gollum | smeagol
+Арагорн | Aragorn | strider
+Леголас | Legolas | 
+Сэм | Sam | samwise gamgee, samwise
+Гимли | Gimli | 
+Саурон | Sauron | 
+Бильбо | Bilbo | bilbo baggins
+Боромир | Boromir | 
+Мерри | Merry | meriadoc
+Пиппин | Pippin | peregrin took
+Назгул | Nazgul | ringwraith, witch-king, witch king
+Элронд | Elrond | 
+Галадриэль | Galadriel | 
+Саруман | Saruman | 
+Теоден | Theoden | 
+Эовин | Eowyn | 
+Эомер | Eomer | 
+Фарамир | Faramir | 
+Арвен | Arwen | 
+Балрог | Balrog | 
+Смауг | Smaug | 
+Торин | Thorin | thorin oakenshield
+Древобород | Treebeard | 
+Грима | Grima Wormtongue | wormtongue
+Тауриэль | Tauriel | 
+Шелоб | Shelob | 
+Денетор | Denethor | 
+Радагаст | Radagast | radagast the brown
+Трандуил | Thranduil | 
+Бард | Bard | bard the bowman
+Исильдур | Isildur | 
+Азог | Azog | 
+Келеборн | Celeborn | 
+Том Бомбадил | Tom Bombadil | bombadil
+Балин | Balin | 
+Двалин | Dwalin | 
+Кили | Kili | 
+Фили | Fili | 
+Бофур | Bofur | 
+Бомбур | Bombur | 
+Глоин | Gloin | 
+Ори | Ori | 
+Дори | Dori | 
+Нори | Nori | 
+Оин | Oin | 
+Бифур | Bifur | 
+Глорфиндел | Glorfindel | 
+Гил-Галад | Gil-galad | gil galad
+Элендил | Elendil | 
+Шаграт | Shagrat | 
+Горбаг | Gorbag | 
+Хальдир | Haldir | 
+Лютиэн | Luthien | 
+Берен | Beren | 
+Эарендил | Earendil | 
+Мелькор | Morgoth | melkor
+
+## d18r4
+text: Name a dish of Japanese cuisine
+note: A dish, sauce, drink or sweet
+hint: Count dishes, sauces, drinks and sweets of Japanese cuisine, including rolls even where they were not invented in Japan (Philadelphia roll). Dishes of other cuisines do not count.
+strip: dish, japanese, the
+reject: peking duck, kimchi, pad thai, pizza, dim sum, shawarma
+why: peking duck = a Chinese dish
+why: kimchi = a Korean dish
+why: pad thai = a Thai dish
+why: pizza = an Italian dish
+why: dim sum = a Chinese dish
+why: shawarma = a Middle Eastern dish
+golden: according to one Tokyo chef, the Emperor of Japan has never eaten it because of a centuries-old ban
+Суши | Sushi | 
+Рамен | Ramen | 
+Роллы | Rolls | sushi rolls, philadelphia roll, california roll
+Сашими | Sashimi | 
+Темпура | Tempura | 
+Удон | Udon | 
+Мисо-суп | Miso soup | miso
+Такояки | Takoyaki | 
+Тонкацу | Tonkatsu | 
+Якитори | Yakitori | 
+Окономияки | Okonomiyaki | 
+Гёдза | Gyoza | 
+Соба | Soba | 
+Васаби | Wasabi | 
+Онигири | Onigiri | 
+Терияки | Teriyaki | 
+Нигири | Nigiri | 
+Сакэ | Sake | 
+Моти | Mochi | moti
+Маття | Matcha | 
+Сукияки | Sukiyaki | 
+Сябу-сябу | Shabu-shabu | shabu shabu
+Японский карри | Japanese curry | curry
+Унаги | Unagi | eel
+Тофу | Tofu | 
+Тэппанъяки | Teppanyaki | 
+Гюдон | Gyudon | 
+Данго | Dango | 
+Дораяки | Dorayaki | 
+Тайяки | Taiyaki | 
+Натто | Natto | 
+Эдамаме | Edamame | 
+Кацудон | Katsudon | 
+Оякодон | Oyakodon | 
+Омурайс | Omurice | 
+Тамагояки | Tamagoyaki | 
+Фугу | Fugu | 
+Тэндон | Tendon | 
+Чавамуси | Chawanmushi | 
+Умэбоси | Umeboshi | 
+Ёкан | Yokan | 
+Анмицу | Anmitsu | 
+Кайсэки | Kaiseki | 
+Цукемоно | Tsukemono | 
+Кусамоти | Kusamochi | 
+Окаю | Okayu | 
+Мидзуаме | Mizuame | 
+
+## d18r5
+text: Name something that runs on batteries
+note: Replaceable batteries or a built-in battery pack
+hint: Count devices that run on replaceable batteries or a built-in rechargeable battery (phone, laptop, e-scooter). Mains-only devices do not count. The battery itself does not count.
+strip: battery, batteries, the, a
+reject: fridge, washing machine, socket, battery, accumulator
+why: fridge = it runs on mains power
+why: washing machine = it runs on mains power
+why: socket = it is a power source, not a device
+why: battery = name a device, not the power source itself
+why: accumulator = name a device, not the power source itself
+golden: lithium cells raised the service life of pacemakers from one year to as long as eleven years
+Пульт | Remote control | tv remote, remote
+Часы | Clock | watch, wall clock
+Фонарик | Torch | flashlight
+Игрушка | Toy | toys
+Телефон | Phone | smartphone, mobile phone
+Ноутбук | Laptop | 
+Калькулятор | Calculator | 
+Мышь | Mouse | computer mouse
+Радио | Radio | 
+Будильник | Alarm clock | 
+Камера | Camera | 
+Наушники | Headphones | earbuds
+Планшет | Tablet | 
+Электросамокат | Electric scooter | e-scooter
+Электронная книга | E-reader | ebook reader
+Машинка | Toy car | rc car
+Шуруповёрт | Cordless drill | drill
+Колонка | Speaker | portable speaker
+Электробритва | Electric shaver | shaver, trimmer
+Электромобиль | Electric car | tesla
+Смарт-часы | Smartwatch | smart watch
+Термометр | Thermometer | 
+Пауэрбанк | Power bank | 
+Дымовой датчик | Smoke detector | smoke alarm
+Дверной звонок | Doorbell | 
+Тонометр | Blood pressure monitor | 
+Слуховой аппарат | Hearing aid | 
+Глюкометр | Glucose meter | 
+Зубная щётка | Toothbrush | electric toothbrush
+Электрический велосипед | E-bike | electric bike
+Дрон | Drone | quadcopter
+Джойстик | Game controller | joystick, gamepad
+Клавиатура | Keyboard | wireless keyboard
+Робот-пылесос | Robot vacuum | robot vacuum cleaner
+Тамагочи | Tamagotchi | 
+Весы | Scales | digital scales
+Гирлянда | Fairy lights | string lights
+Свеча | LED candle | electronic candle
+Метроном | Metronome | 
+Пейджер | Pager | 
+Кардиостимулятор | Pacemaker | 
+Ключ от машины | Car key fob | key fob
+Вейп | Vape | e-cigarette
+Рация | Walkie-talkie | two-way radio
+Детектор металла | Metal detector | 
+Хронометр | Stopwatch | 
+Диктофон | Voice recorder | dictaphone
+Тепловизор | Thermal imager | 
+Стробоскоп | Strobe light | 
+
+## d18r6
+text: Name a state that is no longer on the map
+note: Broke up, merged or was conquered; any era
+hint: Count states that really existed in any era and are not on the map today: empires, republics, khanates, including partly recognised ones. Fictional and legendary lands (Atlantis, Mordor) and states that exist today do not count.
+strip: state, country, empire, the
+reject: atlantis, mordor, narnia, russia, germany, china
+why: atlantis = a legendary land, not a real state
+why: mordor = a fictional land
+why: narnia = a fictional land
+why: russia = that state is on the map today
+why: germany = that state is on the map today
+why: china = that state is on the map today
+golden: it existed in 1921-1944, and only the USSR in 1924 and Mongolia in 1926 formally recognised it
+СССР | USSR | soviet union
+Югославия | Yugoslavia | 
+Чехословакия | Czechoslovakia | 
+Римская империя | Roman Empire | ancient rome, rome
+Византия | Byzantine Empire | byzantium
+ГДР | East Germany | gdr
+Османская империя | Ottoman Empire | 
+Австро-Венгрия | Austria-Hungary | austro-hungarian empire
+Российская империя | Russian Empire | 
+Золотая Орда | Golden Horde | 
+Киевская Русь | Kievan Rus | kyivan rus
+Пруссия | Prussia | 
+Карфаген | Carthage | 
+Третий рейх | Nazi Germany | third reich
+Монгольская империя | Mongol Empire | 
+Речь Посполитая | Polish-Lithuanian Commonwealth | rzeczpospolita
+Древний Египет | Ancient Egypt | egypt
+Вавилон | Babylon | babylonia
+Ассирия | Assyria | 
+Персидская империя | Persian Empire | achaemenid empire
+Великое княжество Литовское | Grand Duchy of Lithuania | 
+Сербия и Черногория | Serbia and Montenegro | 
+Македонская империя | Macedonian Empire | empire of alexander
+Австрийская империя | Austrian Empire | 
+Британская Индия | British Raj | british india
+Южный Вьетнам | South Vietnam | 
+Сикким | Sikkim | 
+Биафра | Biafra | 
+Арцах | Artsakh | nagorno-karabakh republic
+Ацтекская империя | Aztec Empire | aztecs
+Империя инков | Inca Empire | incas
+Южная Родезия | Rhodesia | 
+Западная Германия | West Germany | 
+Хазарский каганат | Khazar Khaganate | khazaria
+Бухарский эмират | Emirate of Bukhara | 
+Кокандское ханство | Khanate of Kokand | 
+Хивинское ханство | Khanate of Khiva | 
+Казанское ханство | Kazan Khanate | 
+Тувинская Народная Республика | Tuvan People's Republic | tannu tuva, tuva
+Республика Тоскана | Republic of Tuscany | 
+Хорезм | Khwarazm | khwarezmian empire
+Вольный город Данциг | Free City of Danzig | danzig
+Герцогство Варшавское | Duchy of Warsaw | 
+Королевство Сардиния | Kingdom of Sardinia | 
+Республика Техас | Republic of Texas | texas republic
+Княжество Тмутаракань | Tmutarakan principality | tmutarakan
+
+## d18r7
+text: Name a precious or semi-precious stone
+note: A mineral or organic material from jewellery
+hint: Count precious and semi-precious stones, plus ornamental and organic jewellery materials (pearl, amber, coral). A brilliant counts as a diamond. Metals, glass and rocks do not count.
+strip: stone, gem, gemstone, the
+reject: gold, silver, platinum, glass, cubic zirconia, granite
+why: gold = a metal, not a stone
+why: silver = a metal, not a stone
+why: platinum = a metal, not a stone
+why: glass = not a natural stone
+why: cubic zirconia = a synthetic material, not a natural stone
+why: granite = a rock, not a gemstone
+golden: it is found in only one tiny area of Tanzania, Simanjiro, and was discovered in 1967
+Алмаз | Diamond | 
+Изумруд | Emerald | 
+Рубин | Ruby | 
+Сапфир | Sapphire | 
+Аметист | Amethyst | 
+Топаз | Topaz | 
+Янтарь | Amber | 
+Жемчуг | Pearl | 
+Гранат | Garnet | 
+Опал | Opal | 
+Бирюза | Turquoise | 
+Малахит | Malachite | 
+Аквамарин | Aquamarine | 
+Агат | Agate | 
+Турмалин | Tourmaline | 
+Лазурит | Lapis lazuli | lazurite
+Нефрит | Jade | nephrite
+Яшма | Jasper | 
+Хризолит | Chrysolite | 
+Перидот | Peridot | olivine
+Цитрин | Citrine | 
+Сердолик | Carnelian | 
+Горный хрусталь | Rock crystal | quartz
+Оникс | Onyx | 
+Лунный камень | Moonstone | 
+Александрит | Alexandrite | 
+Циркон | Zircon | 
+Коралл | Coral | 
+Розовый кварц | Rose quartz | 
+Обсидиан | Obsidian | 
+Родонит | Rhodonite | 
+Морганит | Morganite | 
+Шпинель | Spinel | 
+Кошачий глаз | Cat's eye | 
+Тигровый глаз | Tiger's eye | 
+Авантюрин | Aventurine | 
+Гелиодор | Heliodor | 
+Тансанит | Tanzanite | 
+Цаворит | Tsavorite | 
+Демантоид | Demantoid | 
+Лабрадорит | Labradorite | 
+Чароит | Charoite | 
+Гагат | Jet | 
+Кунцит | Kunzite | 
+Иолит | Iolite | 
+Родохрозит | Rhodochrosite | 
+Ларимар | Larimar | 
+Аммолит | Ammolite | 
+Пренит | Prehnite | 
+Бенитоит | Benitoite | 
+Паиба | Paraiba tourmaline | paraiba
+Пайнит | Painite | 
+
+## d18c1
+text: Name a Christmas symbol or custom
+note: Any country
+hint: Count symbols, objects and customs of Christmas in any country: Catholic 25 December and Orthodox 7 January. Symbols and food of other holidays do not count.
+strip: christmas, symbol, custom, the
+reject: easter egg, pumpkin, pancake day, pancakes
+why: easter egg = a symbol of Easter
+why: pumpkin = a symbol of Halloween
+why: pancake day = another holiday
+why: pancakes = food of another holiday
+Ёлка | Christmas tree | tree, fir tree
+Подарки | Presents | gifts
+Звезда | Star | star of bethlehem
+Санта-Клаус | Santa Claus | santa
+Колядки | Carols | caroling, carolling
+Свечи | Candles | candle
+Гирлянда | Fairy lights | lights
+Венок | Wreath | christmas wreath
+Ёлочные игрушки | Baubles | ornaments, decorations
+Кутья | Kutia | kutya
+Вертеп | Nativity scene | nativity, manger
+Ангел | Angel | angels
+Олени | Reindeer | 
+Носки | Stocking | christmas stocking
+Омела | Mistletoe | 
+Пряничный домик | Gingerbread house | gingerbread
+Колокольчики | Bells | jingle bells
+Церковная служба | Church service | mass, church
+Сочельник | Christmas Eve | 
+Гадания | Fortune telling | 
+Открытки | Cards | christmas cards
+Конфета-трость | Candy cane | 
+Календарь адвента | Advent calendar | advent
+Рождественский гусь | Christmas goose | roast goose
+Глинтвейн | Mulled wine | 
+Рождественская ярмарка | Christmas market | market
+Пуансеттия | Poinsettia | 
+Рождественское полено | Yule log | 
+Рождественский пудинг | Christmas pudding | 
+Эггног | Eggnog | 
+Снеговик | Snowman | 
+Камин | Fireplace | 
+
+## d18c2
+text: Name a work by Pushkin other than fairy tales
+note: A poem, narrative poem, novel, story or play
+hint: Count any work by Pushkin except his verse fairy tales: poems, narrative poems, novels, stories, plays, prose. Fairy tales do not count. A poem may be named by its first line.
+strip: pushkin, poem, the
+reject: tale of tsar saltan, tale of the fisherman and the fish, golden cockerel, a hero of our time, dead souls
+why: tale of tsar saltan = a fairy tale, and the task excludes them
+why: tale of the fisherman and the fish = a fairy tale, and the task excludes them
+why: golden cockerel = a fairy tale, and the task excludes them
+why: a hero of our time = a novel by Lermontov
+why: dead souls = a work by Gogol
+Евгений Онегин | Eugene Onegin | onegin
+Капитанская дочка | The Captain's Daughter | 
+Пиковая дама | The Queen of Spades | 
+Руслан и Людмила | Ruslan and Ludmila | 
+Дубровский | Dubrovsky | 
+Борис Годунов | Boris Godunov | 
+Медный всадник | The Bronze Horseman | 
+Я помню чудное мгновенье | I remember a wonderful moment | 
+Я вас любил | I loved you | 
+Станционный смотритель | The Stationmaster | 
+Цыганы | The Gypsies | 
+Кавказский пленник | The Prisoner of the Caucasus | 
+Бахчисарайский фонтан | The Fountain of Bakhchisarai | 
+Моцарт и Сальери | Mozart and Salieri | 
+Полтава | Poltava | 
+Скупой рыцарь | The Miserly Knight | 
+Каменный гость | The Stone Guest | 
+Пир во время чумы | A Feast in Time of Plague | 
+Арап Петра Великого | The Moor of Peter the Great | 
+Пророк | The Prophet | 
+Барышня-крестьянка | The Squire's Daughter | 
+Метель | The Blizzard | 
+Выстрел | The Shot | 
+Граф Нулин | Count Nulin | 
+История Пугачёва | The History of Pugachev | 
+Русалка | Rusalka | 
+Гробовщик | The Undertaker | 
+Домик в Коломне | The Little House in Kolomna | 
+История села Горюхина | The History of the Village of Goryukhino | 
+Путешествие в Арзрум | A Journey to Arzrum | 
+Египетские ночи | Egyptian Nights | 
+Гавриилиада | Gabrieliad | 
+Кирджали | Kirdjali | 
+
+## d18c3
+text: Name something in a schoolchild's backpack
+strip: backpack, in, the, a
+Учебники | Textbooks | books, textbook
+Тетради | Notebooks | exercise books, copybooks
+Пенал | Pencil case | 
+Ручка | Pen | pens
+Дневник | School diary | diary, planner
+Карандаши | Pencils | pencil
+Сменная обувь | Indoor shoes | change of shoes, slippers
+Завтрак | Lunch | sandwich, snack, food
+Телефон | Phone | smartphone
+Линейка | Ruler | 
+Спортивная форма | PE kit | sports kit, gym clothes
+Цветные карандаши | Coloured pencils | felt tips, markers
+Бутылка воды | Water bottle | water
+Ластик | Eraser | rubber
+Альбом | Sketchbook | 
+Краски | Paints | 
+Ключи | Keys | key
+Ланчбокс | Lunchbox | 
+Шпаргалка | Cheat sheet | crib
+Циркуль | Compass | 
+Калькулятор | Calculator | 
+Транспортир | Protractor | 
+Конфеты | Sweets | candy
+Наушники | Headphones | 
+Пропуск | Pass | bus pass
+Мусор | Rubbish | wrappers
+Зонт | Umbrella | 
+Яблоко | Apple | 
+Пластилин | Plasticine | 
+Кошелёк | Wallet | money
+
+## d18c4
+text: Name something cooked on a barbecue grill
+strip: grill, barbecue, bbq, the, a
+reject: cake, ice cream
+why: cake = not baked on a grill
+why: ice cream = not cooked over fire
+Шашлык | Shashlik | kebab, skewers, shish kebab
+Мясо | Meat | 
+Овощи | Vegetables | grilled vegetables
+Курица | Chicken | chicken wings, wings
+Люля-кебаб | Lula kebab | kofta
+Колбаски | Sausages | sausage
+Картошка | Potatoes | potato, baked potato
+Рёбрышки | Ribs | spare ribs
+Рыба | Fish | trout, salmon
+Свинина | Pork | 
+Баранина | Lamb | mutton
+Стейк | Steak | 
+Шампиньоны | Mushrooms | champignons
+Баклажаны | Aubergines | eggplant, eggplants
+Перец | Peppers | pepper, bell peppers
+Кукуруза | Corn | sweetcorn
+Помидоры | Tomatoes | 
+Сало | Salo | pork fat
+Креветки | Prawns | shrimp
+Сыр | Cheese | halloumi
+Лук | Onion | 
+Цыплёнок табака | Chicken tabaka | 
+Хлеб | Bread | flatbread
+Печень | Liver | hearts
+Утка | Duck | 
+Маршмеллоу | Marshmallows | 
+
+## d18c5
+text: Name something that can be slippery
+strip: slippery, the, a
+Лёд | Ice | black ice, icy road
+Мыло | Soap | 
+Пол | Floor | wet floor
+Дорога | Road | pavement
+Банановая кожура | Banana peel | banana
+Рыба | Fish | 
+Угорь | Eel | 
+Змея | Snake | 
+Грязь | Mud | 
+Плитка | Tiles | tile
+Склон | Slope | hill
+Ванна | Bath | shower
+Мокрые камни | Wet rocks | rocks, stones
+Масло | Oil | cooking oil
+Скользкая тема | Slippery subject | topic, situation, issue
+Мокрая трава | Wet grass | grass
+Лестница | Stairs | steps
+Человек | A slippery person | slippery character
+Водоросли | Seaweed | algae
+Шампунь | Shampoo | shower gel
+Слизень | Slug | snail
+Лыжи | Skis | ski
+Яичный белок | Egg white | egg
+Желе | Jelly | 
+Мокрая обувь | Wet shoes | soles, shoes
+
+## d18c6
+text: Name something people do outdoors in winter
+strip: in winter, outdoors, winter, the
+reject: stay at home, watch tv
+why: stay at home = name an outdoor activity
+why: watch tv = an indoor activity
+Катаются на лыжах | Go skiing | skiing, ski
+Катаются на коньках | Go skating | skating, ice skating
+Катаются с горки | Go sledging | sledding, sledging, tubing
+Лепят снеговика | Build a snowman | snowman
+Играют в снежки | Have a snowball fight | snowballs, snowball fight
+Гуляют | Go for a walk | walk
+Катаются на сноуборде | Go snowboarding | snowboarding
+Играют в хоккей | Play hockey | hockey
+Зимняя рыбалка | Ice fishing | fishing
+Чистят снег | Clear snow | shovel snow
+Катаются на снегоходах | Ride snowmobiles | snowmobile
+Заливают каток | Build a rink | 
+Моржуют | Swim in ice water | winter swimming, ice swimming
+Бегают | Run | running, jogging
+Кормят птиц | Feed the birds | feed birds
+Строят снежную крепость | Build a snow fort | snow fort, igloo
+Делают ангелов | Make snow angels | snow angels
+Биатлон | Biathlon | 
+Катаются на лошадях | Go horse riding | horse riding
+Жарят шашлык | Have a barbecue | barbecue, bbq
+Фотографируются | Take photos | photos
+Керлинг | Curling | 
+Ледяные скульптуры | Make ice sculptures | ice sculptures
+
+## d18c7
+text: Name a domestic animal
+note: Lives with people at home or on a farm
+hint: Count pets and farm animals that live with people: pets, livestock, poultry. Wild animals do not count.
+strip: animal, pet, the, a
+reject: wolf, lion, bear, tiger, fox
+why: wolf = a wild animal
+why: lion = a wild animal
+why: bear = a wild animal
+why: tiger = a wild animal
+why: fox = a wild animal
+Собака | Dog | puppy
+Кошка | Cat | kitten
+Хомяк | Hamster | 
+Попугай | Parrot | budgie
+Корова | Cow | 
+Кролик | Rabbit | 
+Лошадь | Horse | 
+Курица | Chicken | hen, rooster
+Рыбки | Fish | goldfish
+Свинья | Pig | piglet
+Овца | Sheep | 
+Коза | Goat | 
+Морская свинка | Guinea pig | 
+Черепаха | Tortoise | turtle
+Крыса | Rat | pet rat
+Утка | Duck | 
+Гусь | Goose | 
+Мышь | Mouse | 
+Хорёк | Ferret | 
+Индюк | Turkey | 
+Осёл | Donkey | 
+Шиншилла | Chinchilla | 
+Голубь | Pigeon | 
+Канарейка | Canary | 
+Пони | Pony | 
+Змея | Snake | 
+Верблюд | Camel | 
+Лама | Llama | 
+Ёж | Hedgehog | 

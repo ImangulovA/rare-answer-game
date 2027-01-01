@@ -1,0 +1,696 @@
+# English layer for content/days/day15.json (written by scripts/gen_day15.py; format: see day0_en.txt).
+
+## d15r1
+text: Name a volcano
+note: Active or extinct
+hint: Count any volcano in the world, active, dormant or extinct, including supervolcanoes and calderas (Yellowstone). The name alone is fine without the word volcano. Ordinary mountains, geysers and cities do not count.
+strip: volcano, mount, mt, the
+reject: everest, mont blanc, geyser, pompeii, volcano
+why: everest = an ordinary mountain, not a volcano
+why: mont blanc = an ordinary mountain, not a volcano
+why: geyser = a hot spring, not a volcano
+why: pompeii = an ancient city
+why: volcano = name a specific volcano
+golden: its 1815 eruption cooled the planet, and 1816 became known as the Year Without a Summer
+Везувий | Vesuvius | 
+Эйяфьядлайёкюдль | Eyjafjallajökull | eyjafjallajokull
+Этна | Etna | mount etna, aetna
+Фудзияма | Mount Fuji | fuji, fujiyama
+Ключевская сопка | Klyuchevskaya Sopka | klyuchevskoy
+Кракатау | Krakatoa | krakatau
+Эльбрус | Elbrus | mount elbrus
+Килиманджаро | Kilimanjaro | mount kilimanjaro
+Сент-Хеленс | Mount St. Helens | st helens, mount saint helens
+Йеллоустон | Yellowstone Caldera | yellowstone
+Толбачик | Tolbachik | 
+Шивелуч | Shiveluch | sheveluch
+Безымянный | Bezymianny | bezymyanny
+Авачинская сопка | Avachinsky | avacha
+Мауна-Лоа | Mauna Loa | 
+Килауэа | Kilauea | 
+Стромболи | Stromboli | 
+Пинатубо | Pinatubo | 
+Гекла | Hekla | 
+Катла | Katla | 
+Попокатепетль | Popocatépetl | popocatepetl
+Орисаба | Pico de Orizaba | orizaba
+Мерапи | Merapi | 
+Тейде | Teide | mount teide
+Корякская сопка | Koryaksky | koryaksky volcano
+Бромо | Bromo | mount bromo
+Сакурадзима | Sakurajima | 
+Эребус | Erebus | mount erebus
+Мон-Пеле | Mount Pelée | mont pelee, pelee
+Мутновская сопка | Mutnovsky | mutnovsky volcano
+Карымская сопка | Karymsky | karymsky volcano
+Котопахи | Cotopaxi | 
+Вулькано | Vulcano | 
+Нирагонго | Nyiragongo | 
+Мауна-Кеа | Mauna Kea | 
+Ареналь | Arenal | 
+Тамбора | Tambora | mount tambora
+Майон | Mayon | mount mayon
+Агунг | Agung | mount agung
+Ол-Доиньо-Ленгаи | Ol Doinyo Lengai | 
+Ясур | Yasur | mount yasur
+Таал | Taal | 
+Семеру | Semeru | 
+Рейнир | Mount Rainier | rainier
+Шаста | Mount Shasta | shasta
+Ушковский | Ushkovsky | 
+Ильинский | Ilyinsky | 
+Менделеева | Mendeleev Volcano | mendeleev
+Тятя | Tyatya | tyatya volcano
+Ласкар | Lascar | 
+Санта-Мария | Santa María | santa maria volcano
+Фогу | Fogo | 
+Косигуина | Cosigüina | cosiguina
+
+## d15r2
+text: Name a name that can be both male and female
+note: Full or short, any language
+hint: Count names borne by both men and women: full or short, Russian (Sasha, Zhenya, Valya) and foreign (Alex, Jordan, Taylor). A name that is almost always male or always female counts only if it is really used for both.
+strip: name, the
+reject: ivan, dmitry, maria, anna, name
+why: ivan = a male name with no female form
+why: dmitry = a male name with no female form
+why: maria = a female name with no male form
+why: anna = a female name with no male form
+why: name = name a specific name
+golden: the writer Evelyn Waugh married Evelyn Gardner, and their friends called them He-Evelyn and She-Evelyn
+Саша | Sasha | alexander, alexandra, alex
+Женя | Zhenya | evgeny, evgenia, eugene
+Валя | Valya | valentine, valentin
+Шура | Shura | 
+Слава | Slava | vyacheslav
+Алекс | Alex | 
+Крис | Chris | christian
+Сэм | Sam | sammy
+Ким | Kim | 
+Джордан | Jordan | 
+Тейлор | Taylor | 
+Мишель | Michel | michele
+Дана | Dana | 
+Морган | Morgan | 
+Энди | Andy | 
+Робин | Robin | 
+Эшли | Ashley | 
+Джейми | Jamie | 
+Тони | Toni | tony
+Чарли | Charlie | 
+Рене | René | rene
+Кай | Kai | 
+Ники | Nikki | nicky
+Джесси | Jesse | jessie
+Сидни | Sidney | sydney
+Ли | Lee | 
+Пэт | Pat | 
+Кэмерон | Cameron | 
+Лесли | Leslie | 
+Мики | Micky | mickey
+Терри | Terry | 
+Джо | Jo | 
+Райли | Riley | 
+Дэни | Danny | dani
+Квинн | Quinn | 
+Вивиан | Vivian | 
+Кэрол | Carol | 
+Эвелин | Evelyn | 
+Шелли | Shelley | 
+Шеннон | Shannon | 
+Эйвери | Avery | 
+Харпер | Harper | 
+Ремингтон | Remington | 
+Шейн | Shane | 
+
+## d15r3
+text: Name a film set in space
+note: At least most of the action: in space or on another planet
+hint: Count films where most of the action takes place in space, on a spacecraft or station, or on another planet or the Moon (Avatar, Dune, Kin-dza-dza). Films with only a short space scene do not count. Animated films count.
+strip: film, movie, the
+reject: the terminator, back to the future, the matrix, avengers, harry potter
+why: the terminator = it is set on Earth
+why: back to the future = it is set on Earth, not in space
+why: the matrix = it is set on Earth and in a virtual world
+why: avengers = most of the action is on Earth
+why: harry potter = it is set on Earth
+golden: this 1902 film is sometimes described as the first science fiction film ever made
+Интерстеллар | Interstellar | 
+Звёздные войны | Star Wars | 
+Гравитация | Gravity | 
+Марсианин | The Martian | martian
+Космическая одиссея 2001 года | 2001: A Space Odyssey | 2001 a space odyssey, 2001
+Аватар | Avatar | 
+Солярис | Solaris | 
+Чужой | Alien | 
+Дюна | Dune | 
+Пятый элемент | The Fifth Element | fifth element
+Кин-дза-дза | Kin-dza-dza! | kin dza dza
+Аполлон 13 | Apollo 13 | 
+Стражи Галактики | Guardians of the Galaxy | 
+Звёздный путь | Star Trek | 
+Армагеддон | Armageddon | 
+Пассажиры | Passengers | 
+Вызов | The Challenge | 
+Салют-7 | Salyut-7 | salyut 7
+Время первых | The Age of Pioneers | spacewalker
+ВАЛЛ-И | WALL-E | wall e
+Прометей | Prometheus | 
+Чужие | Aliens | 
+Через тернии к звёздам | Through Thorns to the Stars | per aspera ad astra
+Звёздный десант | Starship Troopers | 
+К звёздам | Ad Astra | 
+Спутник | Sputnik | 
+Луна 2112 | Moon | 
+Сквозь горизонт событий | Event Horizon | 
+Аэлита | Aelita | aelita queen of mars
+Планета бурь | Planet of Storms | 
+Звёздные врата | Stargate | 
+Туманность Андромеды | Andromeda Nebula | the andromeda nebula
+Первый человек | First Man | 
+Миссия на Марс | Mission to Mars | 
+Красная планета | Red Planet | 
+Светило | Sunshine | 
+Флэш Гордон | Flash Gordon | 
+Путешествие на Луну | A Trip to the Moon | le voyage dans la lune
+Тёмная звезда | Dark Star | 
+Тишина в космосе | Silent Running | silent running
+
+## d15r4
+text: Name a berry
+note: In the everyday sense: wild, garden or exotic
+hint: Count berries in the everyday sense: wild, garden and exotic (strawberry, cherry, watermelon, goji). Botanical berries usually called fruit (banana, kiwi) count. Apples, pears, plums, vegetables and mushrooms do not count.
+strip: berry, berries, the
+reject: apple, pear, plum, peach, cucumber, pineapple, lemon
+why: apple = a tree fruit, not a berry
+why: pear = a tree fruit, not a berry
+why: plum = a tree fruit, not a berry
+why: peach = a stone fruit, not a berry
+why: cucumber = a vegetable
+why: pineapple = a tropical fruit, not a berry
+why: lemon = a citrus fruit, not a berry
+golden: in botany a banana is a berry
+Клубника | Strawberry | 
+Малина | Raspberry | 
+Вишня | Cherry | 
+Черника | Blueberry | bilberry
+Смородина | Currant | blackcurrant, redcurrant
+Земляника | Wild strawberry | woodland strawberry
+Крыжовник | Gooseberry | 
+Клюква | Cranberry | 
+Ежевика | Blackberry | 
+Брусника | Lingonberry | cowberry
+Облепиха | Sea buckthorn | 
+Голубика | Blueberry | highbush blueberry
+Виноград | Grape | grapes
+Арбуз | Watermelon | 
+Черешня | Sweet cherry | 
+Рябина | Rowan | rowanberry
+Калина | Viburnum | guelder rose
+Шиповник | Rosehip | rose hip
+Арония | Chokeberry | aronia
+Морошка | Cloudberry | 
+Жимолость | Honeysuckle berry | honeyberry
+Ирга | Serviceberry | juneberry
+Костяника | Stone bramble | arctic bramble
+Шелковица | Mulberry | 
+Черёмуха | Bird cherry | 
+Кизил | Cornelian cherry | dogwood
+Боярышник | Hawthorn | 
+Терновник | Blackthorn | sloe
+Годжи | Goji | goji berry, wolfberry
+Киви | Kiwi | kiwifruit
+Физалис | Physalis | cape gooseberry
+Барбарис | Barberry | 
+Бузина | Elderberry | elder
+Виктория | Victoria (garden strawberry) | victoria
+Асаи | Açaí | acai
+Актинидия | Actinidia | hardy kiwi
+Лимонник | Schisandra | 
+Можжевельник | Juniper berry | juniper
+Банан | Banana | 
+Вороника | Crowberry | 
+Куманика | Dewberry | 
+Мирт | Myrtle berry | myrtle
+Бойзенберри | Boysenberry | 
+Логанберри | Loganberry | 
+Княженика | Arctic raspberry | arctic raspberry berry
+
+## d15r5
+text: Name something that has wheels, other than cars
+note: Cars, lorries and buses do not count
+hint: Count anything that rolls on wheels: bicycles, trains, aeroplanes (landing gear), trolleys, chairs, sports gear, farm machines, suitcases. Cars, lorries and buses do not count; a trolleybus counts. Things without wheels (boats, sledges, tracked tanks) do not count.
+strip: wheels, wheeled, with wheels, the, a
+reject: car, bus, lorry, truck, taxi, boat, sledge, tank, skis
+why: car = cars do not count
+why: bus = buses do not count
+why: lorry = lorries do not count
+why: truck = trucks do not count
+why: taxi = cars do not count
+why: boat = a boat has no wheels
+why: sledge = a sledge has runners, not wheels
+why: tank = a tank runs on tracks
+why: skis = skis have no wheels
+golden: the wheeled suitcase appeared only in 1970, when Bernard Sadow built the first commercial one
+Велосипед | Bicycle | bike, cycle
+Самокат | Scooter | kick scooter
+Поезд | Train | railway carriage, carriage
+Мотоцикл | Motorcycle | motorbike, moped
+Коляска | Pram | stroller, pushchair, buggy
+Тележка | Trolley | cart, shopping cart
+Трактор | Tractor | 
+Скейтборд | Skateboard | skate
+Самолёт | Aeroplane | airplane, plane
+Роликовые коньки | Roller skates | rollerblades, roller blades
+Телега | Cart | wagon
+Инвалидное кресло | Wheelchair | 
+Трамвай | Tram | streetcar
+Карета | Carriage | coach
+Офисное кресло | Office chair | swivel chair
+Мотороллер | Scooter (motor) | moped scooter
+Трёхколёсный велосипед | Tricycle | 
+Паровоз | Steam locomotive | locomotive
+Чёртово колесо | Ferris wheel | 
+Сумка на колёсах | Wheeled bag | trolley bag
+Квадроцикл | Quad bike | atv
+Экскаватор | Excavator | 
+Комбайн | Combine harvester | harvester
+Лонгборд | Longboard | 
+Сегвей | Segway | 
+Гироскутер | Hoverboard | gyroscooter
+Беговел | Balance bike | strider
+Пушка | Cannon | gun carriage
+Троллейбус | Trolleybus | 
+Моноколесо | Unicycle | electric unicycle
+Газонокосилка | Lawn mower | lawnmower
+Дорожный каток | Road roller | steamroller
+Мотоблок | Walk-behind tractor | rototiller
+Бронетранспортёр | Armoured personnel carrier | apc
+Повозка | Wagon | horse wagon
+Дрезина | Handcar | draisine
+Рикша | Rickshaw | 
+Сервировочный столик | Serving trolley | tea trolley
+Гольфкар | Golf cart | golf buggy
+Чемодан | Suitcase | wheeled suitcase, rolling suitcase
+Кран на колёсах | Mobile crane | wheel crane
+
+## d15r6
+text: Name an animal in the Red Data Book of Russia
+note: Any class, any edition of the book
+hint: Count animal species listed in the Red Data Book of the Russian Federation in any edition (mammals, birds, fish, insects and others). Common species and species absent from Russia do not count. Regional red books do not count unless the species is also in the federal one.
+strip: animal, the
+reject: panda, elephant, lion, kangaroo, brown bear, wolf, fox, dinosaur, animal
+why: panda = it does not live in Russia
+why: elephant = it does not live in Russia
+why: lion = it does not live in Russia
+why: kangaroo = it does not live in Russia
+why: brown bear = this species is not in the Russian Red Data Book
+why: wolf = this species is not in the Russian Red Data Book
+why: fox = this species is not in the Russian Red Data Book
+why: dinosaur = long-extinct species are not in the Red Data Book
+why: animal = name a specific species
+golden: a relict species: by 2020 only about 6,000 were left in the wild, all of them in Russia
+Амурский тигр | Amur tiger | siberian tiger, tiger
+Дальневосточный леопард | Amur leopard | far eastern leopard, leopard
+Снежный барс | Snow leopard | irbis
+Белый медведь | Polar bear | 
+Зубр | European bison | wisent, bison
+Орлан-белохвост | White-tailed eagle | sea eagle
+Стерх | Siberian crane | siberian white crane
+Манул | Pallas's cat | manul
+Белогрудый медведь | Asian black bear | himalayan bear
+Беркут | Golden eagle | 
+Морж | Walrus | 
+Калан | Sea otter | 
+Сайгак | Saiga antelope | saiga
+Чёрный аист | Black stork | 
+Балобан | Saker falcon | 
+Белуга | Beluga sturgeon | beluga
+Русский осётр | Russian sturgeon | sturgeon
+Кавказский леопард | Caucasian leopard | persian leopard
+Жук-олень | Stag beetle | 
+Амурский горал | Amur goral | goral
+Аполлон | Apollo butterfly | apollo
+Дрофа | Great bustard | 
+Лошадь Пржевальского | Przewalski's horse | przewalski horse
+Кулан | Kulan | asiatic wild ass, onager
+Фламинго | Flamingo | 
+Розовый пеликан | Great white pelican | pink pelican
+Кудрявый пеликан | Dalmatian pelican | 
+Стрепет | Little bustard | 
+Скопа | Osprey | 
+Дальневосточная черепаха | Chinese softshell turtle | far eastern softshell turtle
+Джейран | Goitered gazelle | jeyran
+Дзерен | Mongolian gazelle | dzeren
+Гепард | Cheetah | 
+Японский журавль | Red-crowned crane | japanese crane
+Чёрный гриф | Cinereous vulture | black vulture
+Харза | Yellow-throated marten | kharza
+Калуга | Kaluga | kaluga sturgeon
+Орёл-могильник | Eastern imperial eagle | imperial eagle
+Песец командорский | Commander Islands arctic fox | arctic fox
+Красотел пахучий | Ground beetle (Calosoma sycophanta) | calosoma
+Амурский осётр | Amur sturgeon | 
+Колпица | Spoonbill | 
+Орлан-долгохвост | Pallas's fish eagle | 
+Выхухоль | Russian desman | desman
+Уссурийский когтистый тритон | Ussuri clawed newt | clawed newt
+Жук-отшельник | Hermit beetle | 
+Дозорщик-император | Emperor dragonfly | emperor
+Альпийская розалия | Rosalia longicorn | alpine longhorn
+Пчела-плотник | Carpenter bee | violet carpenter bee
+Жемчужница | Pearl mussel | 
+
+## d15r7
+text: Name a Russian-language rock band
+note: A band, not a solo artist; any year
+hint: Count rock bands (including punk, metal and alternative) that sing mostly in Russian, of any year and any country (Bi-2). Solo artists and pop groups do not count.
+strip: band, group, rock band, the
+reject: viktor tsoi, sergey shnurov, the beatles, queen, rammstein, ruki vverkh, okean elzy
+why: viktor tsoi = name a band, not a solo artist
+why: sergey shnurov = name a band, not a solo artist
+why: the beatles = not a Russian-language band
+why: queen = not a Russian-language band
+why: rammstein = not a Russian-language band
+why: ruki vverkh = a pop group, not a rock band
+why: okean elzy = the band sings in Ukrainian, not in Russian
+golden: the name came from Dmitry Revyakin's girlfriend: in Russian fairy tales and byliny the Kalinov Bridge over the river Smorodina links the world of the living and the world of the dead
+Кино | Kino | kino band
+Ария | Aria | 
+Алиса | Alisa | alisa band
+ДДТ | DDT | 
+Наутилус Помпилиус | Nautilus Pompilius | nautilus
+Сплин | Splean | splin
+Машина времени | Mashina Vremeni | time machine
+Агата Кристи | Agata Kristi | agatha christie
+Король и Шут | Korol i Shut | king and jester
+Чайф | Chaif | chaif band
+Би-2 | Bi-2 | bi 2
+Ленинград | Leningrad | 
+Мумий Тролль | Mumiy Troll | 
+Гражданская оборона | Grazhdanskaya Oborona | civil defense
+Аквариум | Aquarium | akvarium
+Пикник | Piknik | picnic
+Сектор газа | Sektor Gaza | gas sector
+Любэ | Lube | lyube
+Звери | Zveri | 
+Lumen | Lumen | 
+Ногу свело! | Nogu Svelo! | nogu svelo
+Нервы | Nervy | 
+Несчастный случай | Neschastny Sluchay | 
+Чиж и Co | Chizh & Co | chizh
+Крематорий | Crematorium | 
+Анимал ДжаZ | Animal Jazz | animal jaz
+Ночные снайперы | Night Snipers | 
+Уматурман | Umaturman | 
+Louna | Louna | 
+Смысловые галлюцинации | Smyslovye Gallyutsinatsii | 
+Браво | Bravo | 
+Наив | Naive | naiv
+Тараканы! | Tarakany! | tarakany
+7Б | 7B | 7b
+Ундервуд | Underwood | 
+Звуки Му | Zvuki Mu | 
+Сурганова и Оркестр | Surganova and Orchestra | surganova
+Порнофильмы | Pornofilmy | 
+Воскресение | Voskresenie | resurrection
+Зоопарк | Zoopark | 
+Мастер | Master | 
+Мельница | Melnitsa | 
+Запрещённые барабанщики | Zapreshchennye Barabanshchiki | 
+Кукрыниксы | Kukryniksy | 
+Ю-Питер | U-Piter | u piter
+Рондо | Rondo | 
+Чёрный кофе | Chyorny Kofe | black coffee
+Пилот | Pilot | 
+Tequilajazzz | Tequilajazzz | tequila jazz
+Нау | Nau | 
+Бригада С | Brigada S | 
+Сбитый лётчик | Sbity Lyotchik | 
+Крылья | Krylia | 
+Эпидемия | Epidemia | 
+Бахыт-Компот | Bakhyt-Kompot | 
+Неприкасаемые | Neprikasaemye | 
+Калинов Мост | Kalinov Most | 
+Странные игры | Strannye Igry | 
+Вежливый отказ | Vezhlivy Otkaz | 
+
+## d15c1
+text: Name something people do at the dacha
+Работают на огороде | Work in the vegetable garden | gardening, garden, dig, plant
+Жарят шашлык | Grill kebabs | barbecue, bbq, grill
+Отдыхают | Relax | rest
+Поливают | Water the plants | watering
+Собирают урожай | Harvest | pick vegetables
+Косят траву | Mow the lawn | mowing
+Ухаживают за цветами | Tend the flowers | flowers
+Строят | Build | building
+Ремонтируют | Repair things | repairs
+Загорают | Sunbathe | sunbathing
+Купаются | Swim | 
+Парятся в бане | Use the sauna | banya, sauna
+Варят варенье | Make jam | jam
+Консервируют | Preserve food | canning
+Читают | Read | reading
+Играют в бадминтон | Play games | badminton
+Готовят | Cook | cooking
+Рыбачат | Fish | fishing
+Собирают грибы | Pick mushrooms | mushrooms
+Пьют чай | Drink tea | tea
+Пилят дрова | Chop wood | firewood
+Красят забор | Paint the fence | painting
+Спят | Sleep | 
+Принимают гостей | Host guests | guests
+Топят печь | Light the stove | stove
+Жгут мусор | Burn rubbish | bonfire
+Играют с детьми | Play with the children | children
+Пьют | Drink | drink beer
+Катаются на велосипеде | Ride bicycles | cycling
+Смотрят на звёзды | Stargaze | stars
+Ловят комаров | Fight mosquitoes | swat mosquitoes
+
+## d15c2
+text: Name a fairy tale by the Brothers Grimm
+hint: Count tales from the Grimms' Children's and Household Tales, including those also known in a Perrault version (Cinderella, Little Red Riding Hood, Sleeping Beauty). Andersen tales and folk tales do not count.
+strip: tale, fairy tale, the
+reject: the little mermaid, the snow queen, puss in boots
+why: the little mermaid = a tale by Andersen
+why: the snow queen = a tale by Andersen
+why: puss in boots = a tale by Charles Perrault
+Бременские музыканты | The Bremen Town Musicians | bremen town musicians, town musicians of bremen
+Белоснежка | Snow White | snow white and the seven dwarfs
+Золушка | Cinderella | 
+Красная Шапочка | Little Red Riding Hood | red riding hood
+Гензель и Гретель | Hansel and Gretel | 
+Спящая красавица | Sleeping Beauty | briar rose
+Рапунцель | Rapunzel | 
+Румпельштильцхен | Rumpelstiltskin | 
+Волк и семеро козлят | The Wolf and the Seven Young Kids | seven little kids
+Храбрый портняжка | The Brave Little Tailor | valiant little tailor
+Король-лягушонок | The Frog King | frog prince, iron henry
+Госпожа Метелица | Mother Holle | mrs holle, frau holle
+Горшочек каши | Sweet Porridge | the magic porridge pot
+Мальчик-с-пальчик | Tom Thumb | thumbling
+Золотой гусь | The Golden Goose | 
+Рыбак и его жена | The Fisherman and His Wife | 
+Эльфы и сапожник | The Elves and the Shoemaker | the elves
+Семь воронов | The Seven Ravens | 
+Сказка о том, кто ходил страху учиться | The Story of the Youth Who Went Forth to Learn What Fear Was | the youth who went forth to learn what fear was
+Король Дроздобород | King Thrushbeard | 
+Умная Эльза | Clever Elsie | 
+Гусятница | The Goose Girl | goose girl
+Шесть лебедей | The Six Swans | 
+Звёздные талеры | The Star Money | star-money
+Золотая птица | The Golden Bird | 
+Три пера | The Three Feathers | 
+Двенадцать братьев | The Twelve Brothers | 
+Жених-разбойник | The Robber Bridegroom | 
+Три пряхи | The Three Spinners | 
+Белая змея | The White Snake | 
+Хижина в лесу | The Hut in the Forest | 
+Дружба кошки и мыши | Cat and Mouse in Partnership | 
+
+## d15c3
+text: Name something people keep in a garage
+Машину | A car | car, vehicle
+Инструменты | Tools | tool, wrenches
+Шины | Tyres | tires, wheels
+Хлам | Junk | rubbish, clutter
+Соленья | Pickles | preserves, canned food, jars
+Велосипед | Bicycle | bike, bikes
+Старые вещи | Old things | old stuff
+Запчасти | Spare parts | car parts
+Картошку | Potatoes | vegetables
+Канистру | Petrol can | petrol, fuel, jerry can
+Мотоцикл | Motorcycle | motorbike
+Садовый инвентарь | Garden tools | spades, rakes
+Лодку | A boat | boat
+Аккумулятор | Battery | car battery
+Лыжи | Skis | sledges, skates
+Краску | Paint | 
+Мебель | Furniture | 
+Дрова | Firewood | 
+Верстак | Workbench | 
+Домкрат | Jack | car jack
+Гвозди и шурупы | Nails and screws | nails
+Самогон | Moonshine | alcohol
+Бочки | Barrels | barrel
+Коляску | Pram | stroller
+Компрессор | Compressor | 
+Ёлку | Christmas tree | decorations
+Сварочный аппарат | Welder | welding machine
+Радио | Radio | 
+
+## d15c4
+text: Name an ice cream flavour
+strip: ice cream, flavour, flavor, the
+Ванильное | Vanilla | vanilla ice cream
+Шоколадное | Chocolate | chocolate ice cream
+Клубничное | Strawberry | 
+Сливочное | Cream | creamy
+Пломбир | Plombir | plombir ice cream
+Фисташковое | Pistachio | 
+Крем-брюле | Crème brûlée | creme brulee
+Карамельное | Caramel | 
+Кофейное | Coffee | 
+Банановое | Banana | 
+Лимонное | Lemon | 
+Малиновое | Raspberry | 
+Мятное | Mint | mint chocolate
+Вишнёвое | Cherry | 
+Ореховое | Nut | hazelnut, walnut
+Кокосовое | Coconut | 
+Манго | Mango | 
+Чизкейк | Cheesecake | 
+Сгущённое молоко | Condensed milk | 
+Солёная карамель | Salted caramel | 
+Черничное | Blueberry | 
+Печенье | Cookies and cream | oreo
+Чёрная смородина | Blackcurrant | currant
+Персиковое | Peach | 
+Йогуртовое | Yoghurt | yogurt
+Тирамису | Tiramisu | 
+Ананасовое | Pineapple | 
+Матча | Matcha | green tea
+Арахисовое | Peanut | peanut butter
+Дынное | Melon | 
+Арбузное | Watermelon | 
+Халва | Halva | 
+Лавандовое | Lavender | 
+Ром с изюмом | Rum raisin | 
+
+## d15c5
+text: Name something that can be empty
+Холодильник | Fridge | refrigerator
+Кошелёк | Wallet | purse
+Стакан | Glass | cup
+Голова | Head | 
+Бутылка | Bottle | 
+Тарелка | Plate | dish
+Карман | Pocket | 
+Желудок | Stomach | 
+Коробка | Box | 
+Комната | Room | 
+Дом | House | home
+Квартира | Flat | apartment
+Шкаф | Wardrobe | cupboard
+Банка | Jar | can
+Чашка | Mug | 
+Слова | Words | promises
+Сумка | Bag | 
+Улица | Street | 
+Страница | Page | sheet
+Бак | Tank | fuel tank
+Кастрюля | Saucepan | pot
+Ведро | Bucket | 
+Зал | Hall | auditorium
+Стол | Table | desk
+Полка | Shelf | 
+Бассейн | Swimming pool | pool
+Город | City | 
+Мешок | Sack | 
+Автобус | Bus | 
+Космос | Space | outer space
+Баллон | Cylinder | gas cylinder
+Сердце | Heart | 
+
+## d15c6
+text: Name a character from Alice's Adventures in Wonderland, other than Alice herself
+note: Books or film versions
+hint: Count characters from Lewis Carroll's book and its adaptations, including the sequel Through the Looking-Glass (Tweedledum and Tweedledee, Humpty Dumpty). Alice herself and characters of other books do not count.
+strip: character, the
+reject: alice, peter pan
+why: alice = name a character other than Alice
+why: peter pan = a character of another book
+Чеширский кот | Cheshire Cat | cheshire
+Белый Кролик | White Rabbit | rabbit
+Шляпник | Mad Hatter | hatter, the hatter
+Червонная Королева | Queen of Hearts | red queen
+Гусеница | Caterpillar | blue caterpillar
+Мартовский Заяц | March Hare | 
+Соня | Dormouse | 
+Герцогиня | Duchess | 
+Додо | Dodo | 
+Червонный Король | King of Hearts | 
+Труляля и Траляля | Tweedledum and Tweedledee | tweedledee, tweedledum
+Шалтай-Болтай | Humpty Dumpty | 
+Мышь | The Mouse | mouse
+Червонный Валет | Knave of Hearts | knave
+Черепаха Квази | Mock Turtle | 
+Грифон | Gryphon | griffin
+Белая Королева | White Queen | 
+Кухарка | The Cook | cook
+Кошка Дина | Dinah | 
+Билл | Bill the Lizard | bill
+Герцог | The Duke | 
+Морж | The Walrus | walrus and carpenter
+Попугай Лори | Lory | lorikeet
+Белый Рыцарь | White Knight | 
+Орлёнок Эд | Eaglet | 
+Утёнок | The Duck | duck
+
+## d15c7
+text: Name a Soviet comedy film
+note: A film made in the USSR
+hint: Count comedy films and TV films made in the USSR before 1991, including romantic comedies and tragicomedies (Autumn Marathon, Office Romance). Films made after the USSR, foreign films and dramas do not count.
+strip: film, movie, comedy, the
+reject: shirli-myrli, home alone
+why: shirli-myrli = made in Russia after the USSR collapsed
+why: home alone = an American film
+Бриллиантовая рука | The Diamond Arm | diamond arm
+Ирония судьбы | The Irony of Fate | irony of fate
+Операция «Ы» | Operation Y | operation y and other adventures of shurik
+Кавказская пленница | Kidnapping, Caucasian Style | the caucasian captive
+Иван Васильевич меняет профессию | Ivan Vasilievich Changes Profession | ivan vasilyevich
+Джентльмены удачи | Gentlemen of Fortune | 
+Служебный роман | Office Romance | office romance
+Мимино | Mimino | 
+Любовь и голуби | Love and Doves | 
+Карнавальная ночь | Carnival Night | 
+Осенний марафон | Autumn Marathon | 
+Афоня | Afonya | 
+Покровские ворота | The Pokrovsky Gate | pokrovsky gate
+Чародеи | The Sorcerers | charodei
+Невероятные приключения итальянцев в России | The Incredible Adventures of Italians in Russia | italians in russia
+Двенадцать стульев | The Twelve Chairs | 12 chairs
+Весёлые ребята | Jolly Fellows | the jolly fellows
+Волга-Волга | Volga-Volga | 
+Тот самый Мюнхгаузен | The Very Same Munchausen | munchausen
+Кин-дза-дза! | Kin-dza-dza! | kin dza dza
+Большая перемена | The Big Break | 
+Полосатый рейс | Striped Trip | the striped voyage
+Старики-разбойники | Old Robbers | the old bandits
+Зигзаг удачи | Zigzag of Fortune | 
+Цирк | Circus | the circus
+Гараж | The Garage | garage
+Формула любви | The Formula of Love | 
+Не может быть! | It Can't Be! | it cant be
+Здравствуйте, я ваша тётя! | Hello, I'm Your Aunt! | im your aunt
+Свадьба в Малиновке | The Wedding in Malinovka | wedding in malinovka
+Человек с бульвара Капуцинов | The Man from Boulevard des Capucines | 
+Блондинка за углом | The Blonde around the Corner | 
+Тридцать три | Thirty-Three | 33
+Добро пожаловать, или Посторонним вход воспрещён | Welcome, or No Trespassing | 
+Девушка без адреса | The Girl Without an Address | 
+Женатый холостяк | The Married Bachelor | 
+Забытая мелодия для флейты | A Forgotten Tune for the Flute | 

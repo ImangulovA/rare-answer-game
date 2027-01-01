@@ -1,0 +1,726 @@
+# English layer for content/days/day17.json (written by scripts/gen_day17.py; format: see day0_en.txt).
+
+## d17r1
+text: Name a canal
+note: A man-made waterway; city canals count
+hint: Count man-made canals of any country, big or small, including city canals (Griboyedov, Obvodny, Amsterdam, Venice). Names without the word canal count when unambiguous (Suez, Panama). Natural rivers, straits, TV channels and communication channels do not count. Canals in Crimea or other occupied regions are Ukrainian territory, not Russian.
+strip: canal, the
+reject: north crimean canal, river, volga, neva, english channel, bosphorus, tv channel
+why: north crimean canal = under international law this is Ukrainian territory
+why: river = it is a natural river, not a man-made waterway
+why: volga = it is a natural river, not a man-made waterway
+why: neva = it is a natural river, not a man-made waterway
+why: english channel = it is a natural strait, not a man-made waterway
+why: bosphorus = it is a natural strait, not a man-made waterway
+why: tv channel = that is about television, but the task is about a waterway
+golden: it is one of the most frequented artificial waterways in the world
+Суэцкий | Suez Canal | suez
+Панамский | Panama Canal | panama
+Беломорско-Балтийский | White Sea-Baltic Canal | belomorkanal, white sea canal
+Канал имени Москвы | Moscow Canal | moscow canal, moscow-volga canal
+Волго-Донской | Volga-Don Canal | volga don canal
+Гранд-канал | Grand Canal (Venice) | grand canal, venice canals
+Канал Грибоедова | Griboyedov Canal | griboedov canal, catherine canal
+Обводный канал | Obvodny Canal | obvodny, bypass canal
+Амстердамские каналы | Amsterdam canals | amsterdam canal
+Кильский канал | Kiel Canal | kiel
+Великий китайский канал | Grand Canal (China) | grand canal china, beijing-hangzhou canal
+Канал Эри | Erie Canal | erie
+Волго-Балтийский | Volga-Baltic Waterway | volga-baltic
+Коринфский канал | Corinth Canal | corinth
+Крюков канал | Kryukov Canal | kryukov
+Лебяжья канавка | Swan Canal | lebyazhya
+Зимняя канавка | Winter Canal | 
+Северо-Двинский | North Dvina Canal | 
+Шлюзовой канал | Lock canal | 
+Канал Сен-Мартен | Canal Saint-Martin | saint-martin
+Днепровско-Бугский | Dnieper-Bug Canal | dnieper bug
+Августовский канал | Augustów Canal | augustow canal
+Гёта-канал | Göta Canal | gota canal
+Каледонский канал | Caledonian Canal | caledonian
+Южный канал | Canal du Midi | du midi
+Манчестерский судоходный канал | Manchester Ship Canal | manchester canal
+Рейн-Майн-Дунай | Rhine-Main-Danube Canal | 
+Ладожские каналы | Ladoga canals | ladoga canal
+Канал Хуанхэ-Хайхэ | Yellow River-Hai River canal | 
+Вышневолоцкая водная система | Vyshny Volochyok Waterway | vyshny volochyok
+Мариинская водная система | Mariinsky Canal System | mariinsky
+Огинский канал | Oginski Canal | oginski
+Онежский канал | Onega Canal | 
+Гранд-юнион | Grand Union Canal | grand union
+Бургундский канал | Canal de Bourgogne | burgundy canal
+Миттельландканал | Mittelland Canal | mittelland
+Тролльхеттанский канал | Trollhätte Canal | trollhatte canal
+Рочдейлский канал | Rochdale Canal | rochdale
+Канал Бридж-Уотер | Bridgewater Canal | bridgewater
+Ладейный канал | Ladeyny Canal | 
+Ланкастерский канал | Lancaster Canal | lancaster
+
+## d17r2
+text: Name a surname derived from the name of an animal
+note: A beast, bird, fish or insect; a surname, not a person
+hint: Count surnames formed from the name of an animal, bird, fish or insect (Volkov, Sokolov, Karpov, Komarov), in masculine or feminine form. Name the surname; a first name alone does not count. Surnames from first names or trades do not count. Foreign surnames from animal names (Wolf) count.
+strip: surname, last name, the
+reject: ivanov, petrov, kuznetsov, popov, dog
+why: ivanov = it comes from a first name, not from an animal
+why: petrov = it comes from a first name, not from an animal
+why: kuznetsov = it comes from a trade, not from an animal
+why: popov = it comes from a clerical title, not from an animal
+why: dog = it is the name of an animal, not a surname
+golden: it most likely comes from the word for the loon, a northern waterbird
+Волков | Volkov (wolf) | volkova
+Козлов | Kozlov (goat) | kozlova
+Зайцев | Zaytsev (hare) | zaitsev, zaytseva
+Медведев | Medvedev (bear) | medvedeva
+Орлов | Orlov (eagle) | orlova
+Соколов | Sokolov (falcon) | sokolova
+Воробьёв | Vorobyov (sparrow) | vorobiev, vorobyova
+Соловьёв | Solovyov (nightingale) | soloviev
+Голубев | Golubev (dove) | golubeva
+Баранов | Baranov (ram) | baranova
+Лебедев | Lebedev (swan) | lebedeva
+Воронов | Voronov (raven) | voronova
+Кошкин | Koshkin (cat) | koshkina
+Бобров | Bobrov (beaver) | bobrova
+Журавлёв | Zhuravlyov (crane) | zhuravlev
+Сорокин | Sorokin (magpie) | sorokina
+Скворцов | Skvortsov (starling) | skvortsova
+Гусев | Gusev (goose) | guseva
+Петухов | Petukhov (rooster) | petukhova
+Быков | Bykov (bull) | bykova
+Лисицын | Lisitsyn (fox) | lisitsin, lisin
+Львов | Lvov (lion) | lvova
+Щукин | Shchukin (pike) | shchukina
+Жуков | Zhukov (beetle) | zhukova
+Кабанов | Kabanov (boar) | kabanova
+Карпов | Karpov (carp) | karpova
+Комаров | Komarov (mosquito) | komarova
+Муравьёв | Muravyov (ant) | muraviev
+Синицын | Sinitsyn (tit) | sinitsin
+Ершов | Yershov (ruffe) | ershov
+Ежов | Yezhov (hedgehog) | ezhov
+Мышкин | Myshkin (mouse) | myshkina
+Белкин | Belkin (squirrel) | belkina
+Бычков | Bychkov (bullock) | bychkova
+Курочкин | Kurochkin (chick) | kurochkina
+Коровин | Korovin (cow) | korovina
+Соболев | Sobolev (sable) | soboleva
+Снегирёв | Snegiryov (bullfinch) | snegirev
+Галкин | Galkin (jackdaw) | galkina
+Дроздов | Drozdov (thrush) | drozdova
+Лосев | Losev (elk) | loseva
+Ястребов | Yastrebov (hawk) | yastrebova
+Тараканов | Tarakanov (cockroach) | tarakanova
+Блохин | Blokhin (flea) | blokhina
+Кротов | Krotov (mole) | krotova
+Сомов | Somov (catfish) | somova
+Лещёв | Leshchyov (bream) | leshchev
+Хомяков | Khomyakov (hamster) | khomyakova
+Куницын | Kunitsyn (marten) | kunitsin
+Оленев | Olenev (deer) | oleneva
+Сычёв | Sychyov (owl) | sychev
+Кукушкин | Kukushkin (cuckoo) | kukushkina
+Окуньков | Okunkov (perch) | okunev
+Пчелкин | Pchyolkin (bee) | pchelkin
+Судаков | Sudakov (pike-perch) | sudakova
+Гагарин | Gagarin | gagarina
+Налимов | Nalimov (burbot) | nalimova
+Зубров | Zubrov (bison) | zubrova
+Горностаев | Gornostaev (stoat) | gornostayev
+Слонов | Slonov (elephant) | slonova
+Вольф | Wolf | wolff
+
+## d17r3
+text: Name a character from The Simpsons
+note: Minor characters count
+hint: Count any character of The Simpsons, main or minor, by first name, surname or nickname (Krusty, Burns). Characters from other cartoons do not count.
+strip: character, the
+reject: peter griffin, stewie, cartman, rick sanchez, shrek
+why: peter griffin = a character from another cartoon
+why: stewie = a character from another cartoon
+why: cartman = a character from another cartoon
+why: rick sanchez = a character from another cartoon
+why: shrek = a character from another film
+golden: Matt Groening has said he is his least favourite character in the whole show
+Гомер Симпсон | Homer Simpson | homer
+Барт Симпсон | Bart Simpson | bart
+Лиза Симпсон | Lisa Simpson | lisa
+Мардж Симпсон | Marge Simpson | marge
+Мэгги Симпсон | Maggie Simpson | maggie
+Нед Фландерс | Ned Flanders | flanders
+Мистер Бёрнс | Mr. Burns | burns, montgomery burns
+Клоун Красти | Krusty the Clown | krusty
+Апу | Apu | apu nahasapeemapetilon
+Милхаус | Milhouse | milhouse van houten
+Мо Сизлак | Moe Szyslak | moe
+Директор Скиннер | Principal Skinner | skinner
+Комиссар Виггам | Chief Wiggum | wiggum
+Ральф Виггам | Ralph Wiggum | ralph
+Нельсон Манц | Nelson Muntz | nelson
+Сайдшоу Боб | Sideshow Bob | bob
+Барни Гамбл | Barney Gumble | barney
+Граундскипер Вилли | Groundskeeper Willie | willie
+Дедушка Абэ | Grampa Simpson | abe simpson, grandpa simpson
+Эдна Крабаппл | Edna Krabappel | krabappel
+Ленни | Lenny | lenny leonard
+Карл | Carl | carl carlson
+Продавец комиксов | Comic Book Guy | jeff albertson
+Отто Манн | Otto Mann | otto
+Профессор Фринк | Professor Frink | frink
+Мэр Куимби | Mayor Quimby | quimby
+Доктор Хибберт | Dr. Hibbert | hibbert
+Доктор Ник | Dr. Nick | nick riviera
+Кент Брокман | Kent Brockman | brockman
+Снежок | Snowball | snowball ii
+Помощник Санты | Santa's Little Helper | santa's little helper
+Пэтти | Patty Bouvier | patty
+Сельма | Selma Bouvier | selma
+Преподобный Лавджой | Reverend Lovejoy | lovejoy
+Мартин Принс | Martin Prince | martin
+Толстый Тони | Fat Tony | tony
+Джимбо Джонс | Jimbo Jones | jimbo
+Макбейн | McBain | rainier wolfcastle
+Кэнг и Кодос | Kang and Kodos | kang, kodos
+Долф | Dolph | dolph starbeam
+Кёрни | Kearney | kearney zzyzwicz
+Трой Макклюр | Troy McClure | mcclure
+Лайонел Хатц | Lionel Hutz | hutz
+Кирк Ван Хутен | Kirk Van Houten | kirk
+Смитерс | Smithers | waylon smithers
+Луанн Ван Хутен | Luann Van Houten | luann
+Шерри и Терри | Sherri and Terri | sherri, terri
+Человек-шмель | Bumblebee Man | bumble bee man
+Диско Стю | Disco Stu | disco stew
+Капитан Маккалистер | Captain McCallister | sea captain
+Ханс Молеман | Hans Moleman | moleman
+Хэрман | Herman | herman hermann
+Пискля подросток | Squeaky-Voiced Teen | teen
+Дейтабейс | Database | data base
+
+## d17r4
+text: Name a medicinal plant
+note: Used in folk or official medicine
+hint: Count plants used in folk or official medicine, including garlic, aloe, rosehip. Mushrooms, bee products and finished drugs do not count.
+strip: plant, herb, the
+reject: aspirin, fly agaric, death cap, honey, propolis
+why: aspirin = it is a drug, not a plant
+why: fly agaric = it is a mushroom, not a plant
+why: death cap = it is a poisonous mushroom, not a plant
+why: honey = it is a bee product, not a plant
+why: propolis = it is a bee product, not a plant
+golden: a heart drug, digoxin, is extracted from its leaves
+Ромашка | Chamomile | camomile
+Подорожник | Plantain | ribwort
+Календула | Calendula | marigold
+Мать-и-мачеха | Coltsfoot | colt's foot
+Зверобой | St John's wort | st. john's wort, hypericum
+Алоэ | Aloe | aloe vera
+Шалфей | Sage | salvia
+Мята | Mint | peppermint
+Валериана | Valerian | 
+Крапива | Nettle | stinging nettle
+Тысячелистник | Yarrow | 
+Липа | Linden | lime blossom
+Эвкалипт | Eucalyptus | 
+Пустырник | Motherwort | 
+Череда | Bur-marigold | bidens
+Чабрец | Thyme | 
+Женьшень | Ginseng | 
+Чистотел | Celandine | greater celandine
+Шиповник | Rosehip | dog rose
+Чеснок | Garlic | 
+Каланхоэ | Kalanchoe | 
+Облепиха | Sea buckthorn | 
+Лопух | Burdock | 
+Золотой ус | Golden mustache | callisia fragrans
+Душица | Oregano | wild marjoram
+Бессмертник | Immortelle | everlasting
+Расторопша | Milk thistle | 
+Одуванчик | Dandelion | 
+Полынь | Wormwood | artemisia
+Девясил | Elecampane | 
+Солодка | Licorice | liquorice
+Багульник | Labrador tea | marsh tea
+Аир | Calamus | sweet flag
+Боярышник | Hawthorn | 
+Эхинацея | Echinacea | 
+Мелисса | Lemon balm | melissa
+Ландыш | Lily of the valley | 
+Пижма | Tansy | 
+Лаванда | Lavender | 
+Хвощ | Horsetail | 
+Бузина | Elderberry | elder
+Толокнянка | Bearberry | uva ursi
+Белладонна | Belladonna | deadly nightshade
+Кровохлёбка | Great burnet | burnet
+Золототысячник | Centaury | 
+Цикорий | Chicory | 
+Сабельник | Marsh cinquefoil | 
+Лимонник | Schisandra | 
+Арника | Arnica | 
+Мак снотворный | Opium poppy | poppy
+Наперстянка | Foxglove | digitalis
+Родиола розовая | Rhodiola | golden root
+Адонис | Pheasant's eye | adonis
+Барбарис | Barberry | 
+Эфедра | Ephedra | 
+Коровяк | Mullein | 
+Пион уклоняющийся | Marin root | peony
+
+## d17r5
+text: Name something that can be broken, other than dishes
+note: Literally or figuratively
+hint: Count anything that can be broken or smashed, literally or figuratively: a heart, a window, a record, a nose, hopes. Tableware does not count; a decorative vase counts.
+strip: break, broken, smash, the
+reject: plate, cup, glass cup, mug, dishes, bowl
+why: plate = it is tableware, but the task is about anything except tableware
+why: cup = it is tableware, but the task is about anything except tableware
+why: glass cup = it is tableware, but the task is about anything except tableware
+why: mug = it is tableware, but the task is about anything except tableware
+why: dishes = it is tableware, but the task is about anything except tableware
+why: bowl = it is tableware, but the task is about anything except tableware
+golden: by one account the tradition came from China: Marco Polo allegedly saw it and brought it to Italy, and the Spanish took it to Mexico
+Сердце | Heart | hearts
+Окно | Window | windows
+Рекорд | Record | records
+Стекло | Glass | pane
+Зеркало | Mirror | mirrors
+Нос | Nose | 
+Яйцо | Egg | eggs
+Надежды | Hopes | hope
+Телефон | Phone | screen, phone screen
+Мечты | Dreams | dream
+Бутылка | Bottle | bottles
+Колено | Knee | 
+Голова | Head | 
+Машина | Car | 
+Враг | Enemy | opponent
+Лёд | Ice | 
+Лагерь | Camp | 
+Иллюзии | Illusions | 
+Губа | Lip | lips
+Лицо | Face | 
+Семья | Family | marriage
+Копилка | Piggy bank | money box
+Жизнь | Life | 
+Отношения | Relationship | relationships
+Очки | Glasses | spectacles
+Лампа | Lamp | light bulb
+Фара | Headlight | headlights
+Статуя | Statue | sculpture
+Сад | Garden | park
+Ваза | Vase | 
+Орех | Nut | nuts
+Стереотипы | Stereotypes | stereotype
+Лобовое стекло | Windscreen | windshield
+Градусник | Thermometer | 
+Монитор | Monitor | computer screen
+Ампула | Ampoule | vial
+Камень | Stone | rock
+Банк | Bank | the bank
+Шаблон | Pattern | template
+Тишина | Silence | 
+Линза | Lens | 
+Ограждение | Fence | 
+Пиньята | Piñata | pinata
+Витраж | Stained glass | 
+Глобус | Globe | 
+Пластинка | Vinyl record | 
+Купол | Dome | 
+Скорлупа | Shell | 
+
+## d17r6
+text: Name an extinct animal
+note: Any era; a species or a group
+hint: Count extinct species and groups of any era: prehistoric (mammoth, dinosaurs, trilobites) and recently lost (dodo, aurochs). Species alive today and mythical creatures do not count.
+strip: animal, extinct, the
+reject: dragon, unicorn, yeti, loch ness monster, elephant, tiger, panda
+why: dragon = it is a mythical creature, not a real animal
+why: unicorn = it is a mythical creature, not a real animal
+why: yeti = it is a mythical creature, not a real animal
+why: loch ness monster = it is a mythical creature, not a real animal
+why: elephant = that species is alive today
+why: tiger = that species is alive today
+why: panda = that species is alive today
+golden: only two were ever photographed alive, and the last captive one died in Amsterdam on 12 August 1883
+Мамонт | Mammoth | mammoths
+Динозавры | Dinosaurs | dinosaur
+Додо | Dodo | dodo bird
+Саблезубый тигр | Saber-toothed cat | smilodon, sabre-toothed tiger
+Тираннозавр | Tyrannosaurus | t-rex, tyrannosaurus rex
+Шерстистый носорог | Woolly rhinoceros | woolly rhino
+Стегозавр | Stegosaurus | 
+Мегалодон | Megalodon | 
+Тасманийский волк | Thylacine | tasmanian tiger
+Пещерный медведь | Cave bear | 
+Велоцираптор | Velociraptor | 
+Трицератопс | Triceratops | 
+Тур | Aurochs | auroch
+Трилобит | Trilobite | 
+Мастодонт | Mastodon | 
+Стеллерова корова | Steller's sea cow | sea cow
+Птерозавр | Pterosaur | pterodactyl
+Странствующий голубь | Passenger pigeon | 
+Бескрылая гагарка | Great auk | 
+Бронтозавр | Brontosaurus | 
+Археоптерикс | Archaeopteryx | 
+Пещерный лев | Cave lion | 
+Спинозавр | Spinosaurus | 
+Диплодок | Diplodocus | 
+Ихтиозавр | Ichthyosaurus | ichthyosaur
+Тарпан | Tarpan | 
+Анкилозавр | Ankylosaurus | 
+Аммонит | Ammonite | 
+Гигантский ленивец | Giant ground sloth | megatherium
+Моа | Moa | 
+Эпиорнис | Elephant bird | aepyornis
+Гигантопитек | Gigantopithecus | 
+Глиптодонт | Glyptodon | 
+Ирландский олень | Irish elk | giant deer
+Плезиозавр | Plesiosaur | plesiosaurus
+Мозазавр | Mosasaur | 
+Квагга | Quagga | 
+Титанобоа | Titanoboa | 
+Дунклеостей | Dunkleosteus | 
+Китайский речной дельфин | Baiji | yangtze river dolphin
+Сумчатый лев | Marsupial lion | thylacoleo
+Пинтская черепаха | Pinta Island tortoise | lonesome george
+Карибский тюлень-монах | Caribbean monk seal | 
+Голубая антилопа | Blue antelope | bluebuck
+Андрюсарх | Andrewsarchus | 
+Гигантский короткомордый медведь | Giant short-faced bear | 
+Хуиа | Huia | 
+
+## d17r7
+text: Name an element of figure skating
+note: A specific named element of a programme
+hint: Count named figure skating elements and jumps (axel, toe loop, salchow, lutz, flip, loop), spins, step sequences, lifts, throws and steps (chasse, mohawk). A jump with a number of rotations (triple axel) counts as that jump. Places, equipment and elements of other sports do not count.
+strip: element, jump, spin, the
+reject: rink, skates, puck, slalom
+why: rink = it is a place, not an element of the programme
+why: skates = they are equipment, not an element
+why: puck = that is hockey, not figure skating
+why: slalom = that is alpine skiing, not figure skating
+golden: the spin is named after Swiss skater Denise Biellmann: she popularised and perfected it, but did not invent it
+Аксель | Axel | triple axel, double axel
+Тулуп | Toe loop | triple toe loop
+Сальхов | Salchow | triple salchow
+Лутц | Lutz | triple lutz
+Флип | Flip | 
+Риттбергер | Loop jump | loop, rittberger
+Вращение | Spin | spinning
+Выброс | Throw jump | throw
+Поддержка | Lift | lifts
+Ласточка | Spiral | swallow
+Дорожка шагов | Step sequence | 
+Каскад | Jump combination | combination jump
+Пируэт | Pirouette | 
+Скручивание | Twist lift | twist
+Спираль | Spiral sequence | 
+Комбинированное вращение | Combination spin | 
+Шпагат | Split jump | split
+Ойлер | Euler | half loop
+Салто | Somersault | backflip
+Вращение в заклоне | Layback spin | layback
+Шассе | Chasse | 
+Мохок | Mohawk | 
+Лассо | Lasso lift | 
+Чоктау | Choctaw | 
+Бракет | Bracket | 
+Родер | Rocker | 
+Счётчик | Counter | 
+Параллельное вращение | Pair spin | 
+Тройка | Three turn | three
+Вращение в наклоне | Camel spin | camel
+Вращение в волчке | Sit spin | upright spin
+Бильман | Biellmann spin | biellmann
+Бедфорд | Bedford | 
+Ина Бауэр | Ina Bauer | 
+Бабочка | Butterfly jump | butterfly
+Подкрутка | Twizzle | twizzle
+Скольжение на внешнем ребре | Edge | 
+Бауэр | Bauer | 
+Ходулька | Death spiral | death-spiral
+Дорожка | Track | 
+Щука | Pike | pike jump
+Тано | Tano | 
+Подножка | Footwork | 
+Тодес | Todes | 
+Кобра | Cobra | 
+Катящееся вращение | Flying spin | 
+
+## d17c1
+text: Name a way of telling fortunes
+note: Christmastide divination or any other
+hint: Count any way of divination or predicting the future, by object or method (cards, wax, coffee grounds, palmistry, astrology). Prayer and lotteries do not count.
+strip: fortune telling, divination, the
+reject: prayer, lottery
+why: prayer = an appeal to higher powers, not divination
+why: lottery = a game of chance for money, not divination
+На картах | With playing cards | cards, card reading
+На кофейной гуще | Coffee grounds | coffee reading, tasseography
+На воске | Wax | wax pouring
+На таро | Tarot | tarot cards
+На зеркалах | Mirrors | mirror
+На руке | Palm reading | palmistry
+На ромашке | Daisy petals | he loves me not
+На бумаге | Burnt paper | paper burning
+На башмаке | Throwing a shoe | shoe
+На кольце | Ring | ring divination
+На рунах | Runes | rune
+На зёрнах | Grains | grain
+На яйце | Egg | egg in water
+На бобах | Beans | bean
+На воде | Water | water
+На свече | Candle | candles
+По книге | Book | bibliomancy
+На чае | Tea leaves | tea reading
+Нумерология | Numerology | 
+На монетах | Coins | coin toss
+И-Цзин | I Ching | 
+На пепле | Ashes | ash
+На костях | Dice | dice
+На ключах | Keys | key
+Астрология | Astrology | horoscope
+На шарах | Crystal ball | ball
+На маятнике | Pendulum | 
+Ленорман | Lenormand cards | lenormand
+На тенях | Shadows | shadow
+Сны | Dream interpretation | dreams
+На камнях | Stones | stones
+
+## d17c2
+text: Name a song by The Beatles
+note: Title or a line
+hint: Count songs recorded by The Beatles, including covers they recorded. A title or a line is fine. Solo songs of the members and songs by other bands do not count.
+strip: song, the beatles, beatles, the
+reject: imagine, wonderwall
+why: imagine = a solo song by a member of the band, not The Beatles
+why: wonderwall = a song by another band
+Yesterday | Yesterday | 
+Hey Jude | Hey Jude | 
+Let It Be | Let It Be | 
+Yellow Submarine | Yellow Submarine | 
+Help! | Help! | help
+Come Together | Come Together | 
+Eleanor Rigby | Eleanor Rigby | 
+Here Comes the Sun | Here Comes the Sun | 
+Michelle | Michelle | 
+Penny Lane | Penny Lane | 
+All You Need Is Love | All You Need Is Love | 
+Girl | Girl | 
+Something | Something | 
+A Hard Day's Night | A Hard Day's Night | 
+Twist and Shout | Twist and Shout | 
+I Want to Hold Your Hand | I Want to Hold Your Hand | 
+She Loves You | She Loves You | 
+Lucy in the Sky with Diamonds | Lucy in the Sky with Diamonds | 
+Ob-La-Di, Ob-La-Da | Ob-La-Di, Ob-La-Da | 
+Blackbird | Blackbird | 
+Back in the U.S.S.R. | Back in the U.S.S.R. | 
+Get Back | Get Back | 
+Strawberry Fields Forever | Strawberry Fields Forever | 
+Love Me Do | Love Me Do | 
+Can't Buy Me Love | Can't Buy Me Love | 
+Hello, Goodbye | Hello, Goodbye | 
+The Long and Winding Road | The Long and Winding Road | 
+Norwegian Wood | Norwegian Wood | 
+In My Life | In My Life | 
+While My Guitar Gently Weeps | While My Guitar Gently Weeps | 
+A Day in the Life | A Day in the Life | 
+Revolution | Revolution | 
+Octopus's Garden | Octopus's Garden | 
+Ticket to Ride | Ticket to Ride | 
+Helter Skelter | Helter Skelter | 
+Across the Universe | Across the Universe | 
+Eight Days a Week | Eight Days a Week | 
+With a Little Help from My Friends | With a Little Help from My Friends | 
+Day Tripper | Day Tripper | 
+Paperback Writer | Paperback Writer | 
+I Am the Walrus | I Am the Walrus | 
+Taxman | Taxman | 
+Free as a Bird | Free as a Bird | 
+
+## d17c3
+text: Name something in grandma's china cabinet
+hint: Count what traditionally stands in a Soviet-style sideboard: crockery, crystal, tea sets, figurines, souvenirs, books, documents.
+strip: cabinet, the, china cabinet
+reject: tv, fridge
+why: tv = it stands on a cabinet, not in a china cabinet
+why: fridge = it stands in the kitchen
+Хрусталь | Crystal glassware | crystal
+Сервиз | Tea service | dinner service, china set
+Статуэтки | Figurines | statuettes
+Вазы | Vases | vase
+Рюмки | Liqueur glasses | shot glasses
+Фужеры | Goblets | wine glasses
+Тарелки | Plates | plate
+Книги | Books | 
+Конфеты | Sweets | candies
+Слоники | Elephant figurines | elephants
+Шкатулка | Jewellery box | casket
+Фотографии | Photographs | photos
+Сувениры | Souvenirs | 
+Графин | Decanter | carafe
+Посуда | Crockery | dishes
+Салфетки | Doilies | napkins
+Чашки | Cups | cup
+Самовар | Samovar | 
+Часы | Clock | clocks
+Серебро | Silverware | silver spoons
+Документы | Documents | papers
+Деньги | Money | savings
+Куклы | Dolls | doll
+Открытки | Postcards | 
+Значки | Badges | medals
+Лекарства | Medicines | pills
+Варенье | Jam | jam jars
+Наперстки | Thimbles | 
+Ёлочные игрушки | Christmas decorations | 
+Пепельница | Ashtray | 
+
+## d17c4
+text: Name a nut
+note: In the everyday sense
+hint: Count what people call nuts in everyday speech, including peanut, almond, cashew, pistachio, coconut. Sunflower seeds, acorns and pulses do not count.
+strip: nut, the
+reject: seeds, acorn
+why: seeds = seeds, not a nut in the everyday sense
+why: acorn = an oak fruit, not a nut in the everyday sense
+Грецкий | Walnut | walnuts
+Фундук | Hazelnut | hazel
+Миндаль | Almond | almonds
+Арахис | Peanut | peanuts
+Кешью | Cashew | 
+Кедровый | Pine nut | pine nuts
+Фисташки | Pistachio | pistachios
+Бразильский | Brazil nut | 
+Макадамия | Macadamia | 
+Пекан | Pecan | 
+Кокос | Coconut | 
+Мускатный | Nutmeg | 
+Чёрный орех | Black walnut | 
+Маньчжурский | Manchurian walnut | 
+Каштан | Chestnut | 
+Бетель | Betel nut | areca nut
+Кола | Kola nut | 
+Тигровый орех | Tiger nut | chufa
+Гикори | Hickory | hickory nut
+Орех ши | Shea nut | shea
+
+## d17c5
+text: Name something that can be inflatable
+hint: Count anything that can be inflatable: toys, boats, mattresses, furniture, balloons, tyres, airbags.
+strip: inflatable, the
+Шарик | Balloon | balloons, air balloon
+Матрас | Air mattress | mattress, air bed
+Лодка | Boat | inflatable boat, dinghy
+Мяч | Ball | 
+Круг | Ring | swim ring, lifebuoy
+Бассейн | Pool | paddling pool
+Подушка | Pillow | cushion
+Колесо | Wheel | tyre, tire
+Кровать | Bed | 
+Батут | Bouncy castle | trampoline
+Горка | Slide | water slide
+Замок | Castle | 
+Подушка безопасности | Airbag | 
+Жилет | Life jacket | vest
+Кукла | Doll | inflatable doll
+Игрушка | Toy | 
+Палатка | Tent | 
+Плот | Raft | 
+Диван | Sofa | armchair
+Нарукавники | Armbands | water wings
+Дельфин | Dolphin | 
+Тюбинг | Snow tube | sledge
+Дирижабль | Airship | blimp
+Человечек | Tube man | inflatable tube man
+Самолёт | Plane | airplane
+Мост | Bridge | 
+Ракета | Rocket | 
+Пляжный мяч | Beach ball | 
+Единорог | Unicorn | 
+Фламинго | Flamingo | 
+Сапоги | Boots | 
+
+## d17c6
+text: Name a character from Gogol's Christmas Eve
+note: The tale or its film versions
+hint: Count characters of Gogol's tale The Night Before Christmas (Christmas Eve) and its screen versions, including minor ones. Characters from other Gogol tales do not count.
+strip: character, the
+reject: taras bulba, viy
+why: taras bulba = a hero of another Gogol tale
+why: viy = a hero of another Gogol tale
+Вакула | Vakula | the blacksmith
+Оксана | Oksana | 
+Чёрт | The Devil | devil, imp
+Солоха | Solokha | 
+Чуб | Chub | 
+Голова | The Head | mayor
+Пацюк | Patsyuk | 
+Дьяк | The Deacon | deacon
+Царица | The Empress | catherine
+Запорожцы | Zaporozhian Cossacks | cossacks
+Потёмкин | Potemkin | 
+Месяц | The Moon | moon
+Ведьма | Witch | 
+Кузнец | Blacksmith | 
+Девушки | The girls | girls
+Парубки | The lads | lads
+Рудый Панько | Rudy Panko | beekeeper
+Придворные | Courtiers | 
+Гости Солохи | Solokha's guests | 
+Кумы | The gossips | 
+Звёзды | Stars | 
+
+## d17c7
+text: Name a fish
+note: Sea or freshwater
+hint: Count species and kinds of fish, sea or freshwater, including sharks and rays. Whales, dolphins, crustaceans and molluscs do not count.
+strip: fish, the
+reject: whale, dolphin, shrimp
+why: whale = a marine mammal, not a fish
+why: dolphin = a marine mammal, not a fish
+why: shrimp = a crustacean, not a fish
+Щука | Pike | 
+Карп | Carp | 
+Лосось | Salmon | 
+Карась | Crucian carp | 
+Окунь | Perch | 
+Сом | Catfish | 
+Сельдь | Herring | 
+Треска | Cod | 
+Судак | Pike-perch | zander
+Форель | Trout | 
+Осётр | Sturgeon | 
+Камбала | Flounder | 
+Тунец | Tuna | 
+Скумбрия | Mackerel | 
+Минтай | Pollock | 
+Плотва | Roach | 
+Акула | Shark | 
+Горбуша | Pink salmon | 
+Золотая рыбка | Goldfish | 
+Кета | Chum salmon | 
+Хек | Hake | 
+Лещ | Bream | 
+Налим | Burbot | 
+Пиранья | Piranha | 
+Дорада | Sea bream | 
+Угорь | Eel | 
+Килька | Sprat | 
+Сардина | Sardine | 
+Анчоус | Anchovy | 
+Мойва | Capelin | 
+Корюшка | Smelt | 
+Ёрш | Ruffe | 
+Язь | Ide | 
+Белуга | Beluga | 
+Стерлядь | Sterlet | 
+Рыба-меч | Swordfish | 
+Скат | Ray | stingray
+Тилапия | Tilapia | 
+Барракуда | Barracuda | 
+Голавль | Chub | 
+Марлин | Marlin | 

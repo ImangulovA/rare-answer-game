@@ -1,0 +1,729 @@
+# English layer for content/days/day14.json (written by scripts/gen_day14.py; format: see day0_en.txt).
+
+## d14r1
+text: Name a strait
+note: Of any sea or ocean
+hint: Count straits of any sea and ocean, large or small (Bosphorus, Bonifacio, Nevelskoy). Canals, gulfs, lakes and capes do not count. The name may be given with or without "strait".
+strip: strait, channel, the
+reject: suez canal, panama canal, sea of azov, lake ladoga, cape horn, gulf of finland
+why: suez canal = it is an artificial canal, not a strait
+why: panama canal = it is an artificial canal, not a strait
+why: sea of azov = it is a sea, and the task asks for a strait
+why: lake ladoga = it is a lake
+why: cape horn = it is a cape, not a strait
+why: gulf of finland = it is a gulf, not a strait
+golden: it is the widest named strait on Earth, 820 to 1,120 km across, and waves above 15 metres are common there
+Босфор | Bosphorus | bosporus
+Гибралтарский | Strait of Gibraltar | gibraltar
+Берингов | Bering Strait | bering
+Ла-Манш | English Channel | la manche, the channel
+Дарданеллы | Dardanelles | hellespont
+Магелланов | Strait of Magellan | magellan
+Керченский | Kerch Strait | kerch
+Татарский | Strait of Tartary | tatar strait
+Малаккский | Strait of Malacca | malacca
+Ормузский | Strait of Hormuz | hormuz
+Лаперуза | La Pérouse Strait | la perouse, soya strait
+Зунд | Øresund | oresund, the sound
+Баб-эль-Мандебский | Bab-el-Mandeb | bab el mandeb
+Сангарский | Tsugaru Strait | tsugaru
+Мессинский | Strait of Messina | messina
+Мозамбикский | Mozambique Channel | mozambique
+Тайваньский | Taiwan Strait | formosa strait
+Корейский | Korea Strait | korean strait
+Датский | Denmark Strait | 
+Скагеррак | Skagerrak | 
+Цусимский | Tsushima Strait | tsushima
+Каттегат | Kattegat | 
+Бонифачо | Strait of Bonifacio | bonifacio
+Кука | Cook Strait | cook
+Торресов | Torres Strait | torres
+Бассов | Bass Strait | bass
+Флоридский | Straits of Florida | florida strait
+Гудзонов | Hudson Strait | hudson
+Карские Ворота | Kara Strait | kara gates
+Невельского | Nevelskoy Strait | nevelskoy
+Большой Бельт | Great Belt | storebaelt
+Сунда | Sunda Strait | sunda
+Вилькицкого | Vilkitsky Strait | vilkitsky
+Лонга | Long Strait | long
+Девисов | Davis Strait | davis
+Макассарский | Makassar Strait | makassar
+Малый Бельт | Little Belt | lillebaelt
+Екатерины | Catherine Strait | ekaterina strait
+Фриза | Vries Strait | friza
+Дрейка | Drake Passage | drake
+Кунаширский | Kunashir Strait | kunashir
+Юкатанский | Yucatán Channel | yucatan channel
+Ломбок | Lombok Strait | lombok
+Югорский Шар | Yugorsky Strait | yugorsky shar
+Санкт-Георгия | St George's Channel | saint george's channel
+Шокальского | Shokalsky Strait | shokalsky
+Принца Уэльского | Prince of Wales Strait | 
+Гекате | Hecate Strait | hecate
+Кабота | Cabot Strait | cabot
+
+## d14r2
+text: Name a word that has no singular
+note: A noun used only in the plural
+hint: Count Russian nouns used only in the plural (nozhnitsy, sutki, kanikuly), or their English equivalents (scissors, trousers). Ordinary plurals of words that have a singular do not count.
+strip: word, the
+reject: books, windows, hands, tables, houses
+why: books = this word has a singular
+why: windows = this word has a singular
+why: hands = this word has a singular
+why: tables = this word has a singular
+why: houses = this word has a singular
+golden: it comes from Latin canicula, "little dog": the Romans named Sirius that, and the summer heat when it rose at dawn was called the "dog days"
+Ножницы | Scissors | a pair of scissors
+Брюки | Trousers | pants
+Очки | Glasses | spectacles
+Сутки | Twenty-four hours | day and night
+Часы | Clock | watch, watches
+Джинсы | Jeans | 
+Шахматы | Chess | 
+Ворота | Gate | gates
+Весы | Scales | weighing scales
+Деньги | Money | 
+Духи | Perfume | 
+Щи | Shchi (cabbage soup) | shchi
+Сани | Sleigh | sledge
+Дрожжи | Yeast | 
+Макароны | Pasta | macaroni
+Чернила | Ink | 
+Похороны | Funeral | 
+Именины | Name day | 
+Шорты | Shorts | 
+Колготки | Tights | 
+Трусы | Underpants | 
+Носилки | Stretcher | 
+Счёты | Abacus | 
+Грабли | Rake | 
+Вилы | Pitchfork | 
+Качели | Swing | swings
+Опилки | Sawdust | 
+Сливки | Cream | 
+Обои | Wallpaper | 
+Дрова | Firewood | 
+Отруби | Bran | 
+Консервы | Tinned food | canned food
+Щипцы | Tongs | 
+Выборы | Elections | election
+Тиски | Vice | vise
+Клещи | Pincers | 
+Финансы | Finances | 
+Будни | Weekdays | 
+Сумерки | Twilight | dusk
+Санки | Toboggan | 
+Жмурки | Blind man's buff | 
+Подмостки | Scaffold | 
+Лохмотья | Rags | 
+Поминки | Wake | 
+Ясли | Crèche | creche, nursery
+Крестины | Christening | 
+Бега | Horse races | 
+Гусли | Gusli | 
+Чаевые | Tips | gratuity
+Каникулы | Holidays | school holidays, vacation
+Потёмки | Darkness | 
+Сени | Entryway | 
+Козни | Machinations | schemes
+Ходули | Stilts | 
+Кулисы | Wings (stage) | backstage
+Останки | Remains | 
+Харчи | Grub | 
+Дебри | Thicket | 
+Нары | Plank bed | 
+Хоромы | Mansion | 
+
+## d14r3
+text: Name a work by Leo Tolstoy
+note: Any genre, including stories for children
+hint: Count any work by Leo Tolstoy: novels, novellas, stories, plays, children's stories, essays and diaries. Works by Alexei N. Tolstoy or Alexei K. Tolstoy do not count.
+strip: tolstoy, leo tolstoy, the
+reject: the brothers karamazov, road to calvary, the golden key, aelita, peter the first, eugene onegin, oblomov
+why: the brothers karamazov = by Fyodor Dostoevsky
+why: road to calvary = by Alexei N. Tolstoy, not Leo
+why: the golden key = by Alexei N. Tolstoy, not Leo
+why: aelita = by Alexei N. Tolstoy, not Leo
+why: peter the first = by Alexei N. Tolstoy, not Leo
+why: eugene onegin = by Alexander Pushkin
+why: oblomov = by Ivan Goncharov
+golden: he worked on it from the late 1890s, and it was published in 1912, after his death
+Война и мир | War and Peace | 
+Анна Каренина | Anna Karenina | 
+Воскресение | Resurrection | 
+Детство | Childhood | 
+Кавказский пленник | A Prisoner of the Caucasus | prisoner of the caucasus
+Смерть Ивана Ильича | The Death of Ivan Ilyich | death of ivan ilyich
+Крейцерова соната | The Kreutzer Sonata | kreutzer sonata
+Филипок | Filipok | philip
+Три медведя | The Three Bears | 
+Косточка | The Pit | the stone
+Севастопольские рассказы | Sevastopol Sketches | sevastopol stories
+Лев и собачка | The Lion and the Dog | 
+Акула | The Shark | 
+Казаки | The Cossacks | cossacks
+После бала | After the Ball | 
+Много ли человеку земли нужно | How Much Land Does a Man Need | how much land does a man need
+Прыжок | The Jump | 
+Чем люди живы | What Men Live By | what men live by
+Липунюшка | Lipunyushka | 
+Хозяин и работник | Master and Man | 
+Холстомер | Kholstomer | strider
+Булька | Bulka | 
+Отец Сергий | Father Sergius | 
+Власть тьмы | The Power of Darkness | 
+Живой труп | The Living Corpse | 
+Бог правду видит, да не скоро скажет | God Sees the Truth, But Waits | 
+Плоды просвещения | The Fruits of Enlightenment | 
+Фальшивый купон | The Forged Coupon | 
+Азбука | The Alphabet Book | abc book
+Котёнок | The Kitten | 
+Утро помещика | A Landowner's Morning | 
+Метель | The Snowstorm | 
+Рубка леса | The Wood-Felling | 
+Два гусара | Two Hussars | 
+Семейное счастие | Family Happiness | 
+Дьявол | The Devil | 
+Три смерти | Three Deaths | 
+Поликушка | Polikushka | 
+Алёша Горшок | Alyosha the Pot | 
+Хаджи-Мурат | Hadji Murat | hadji murad
+Как мужик гусей делил | How the Peasant Divided the Geese | 
+Люцерн | Lucerne | 
+Набег | The Raid | 
+Два старика | The Two Old Men | 
+Исповедь | A Confession | confession
+Что такое искусство | What Is Art | 
+Царство Божие внутри вас | The Kingdom of God Is Within You | 
+Дневник | Diary | 
+В чём моя вера | What I Believe | 
+Русские книги для чтения | Russian Readers | 
+Путь жизни | The Path of Life | 
+Святочная ночь | Christmas Night | 
+Нет в мире виноватых | No One to Blame | 
+
+## d14r4
+text: Name a venomous or poisonous animal
+note: Dangerous by bite, sting or if eaten
+hint: Count any animal whose venom or poison is dangerous: snakes, spiders, insects, sea creatures, amphibians and the rare venomous mammals. General names such as "snake" or "spider" count. Dangerous but non-venomous animals (shark, bear, boa) do not count.
+strip: animal, venomous, poisonous, the, a
+reject: grass snake, boa, python, shark, crocodile, bear, wolf
+why: grass snake = a non-venomous snake
+why: boa = a non-venomous snake, it squeezes
+why: python = a non-venomous snake, it squeezes
+why: shark = dangerous, but not venomous
+why: crocodile = dangerous, but not venomous
+why: bear = dangerous, but not venomous
+why: wolf = dangerous, but not venomous
+golden: it is one of the few venomous mammals: males carry a venomous spur on each hind foot
+Гадюка | Viper | adder
+Кобра | Cobra | king cobra
+Змея | Snake | 
+Скорпион | Scorpion | 
+Каракурт | Karakurt | steppe widow
+Чёрная вдова | Black widow | 
+Тарантул | Tarantula | 
+Гремучая змея | Rattlesnake | 
+Чёрная мамба | Black mamba | mamba
+Медуза | Jellyfish | 
+Фугу | Pufferfish | fugu, blowfish
+Древолаз | Poison dart frog | poison frog
+Пчела | Bee | 
+Оса | Wasp | 
+Гюрза | Levantine viper | gyurza
+Эфа | Saw-scaled viper | echis
+Шершень | Hornet | 
+Щитомордник | Pit viper | 
+Тайпан | Taipan | 
+Сколопендра | Centipede | scolopendra
+Скат | Stingray | ray
+Саламандра | Salamander | 
+Жаба ага | Cane toad | toad
+Морская оса | Box jellyfish | sea wasp
+Португальский кораблик | Portuguese man o' war | man o' war
+Рыба-камень | Stonefish | 
+Синекольчатый осьминог | Blue-ringed octopus | 
+Аспид | Asp | 
+Ядозуб | Gila monster | 
+Комодский варан | Komodo dragon | komodo
+Бразильский странствующий паук | Brazilian wandering spider | banana spider
+Крылатка | Lionfish | 
+Конус | Cone snail | 
+Паук-отшельник | Recluse spider | brown recluse
+Морская змея | Sea snake | 
+Листолаз | Golden poison frog | 
+Муравей-пуля | Bullet ant | 
+Сидней воронкообразный паук | Sydney funnel-web spider | funnel-web spider
+Утконос | Platypus | 
+Жук-нарывник | Blister beetle | 
+Щелезуб | Solenodon | 
+Медленный лори | Slow loris | 
+Питоху | Pitohui | hooded pitohui
+Водяная землеройка | Water shrew | shrew
+
+## d14r5
+text: Name something that has teeth or prongs
+note: An object or a part of one, not a living creature
+hint: Count objects and parts of objects with teeth, cogs or prongs: tools, mechanisms, parts, walls, stamps. Living creatures and objects with no teeth do not count.
+strip: the, a
+reject: shark, crocodile, wolf, toothbrush, spoon
+why: shark = a living creature, and the task asks for an object
+why: crocodile = a living creature, and the task asks for an object
+why: wolf = a living creature, and the task asks for an object
+why: toothbrush = a brush has no teeth or prongs
+why: spoon = a spoon has no teeth or prongs
+golden: the perforation holes along its edge are called its "teeth"; the perforation machine was patented by Henry Archer in the 1840s
+Шестерёнка | Gear | cog, cogwheel
+Пила | Saw | handsaw, circular saw
+Расчёска | Comb | 
+Вилка | Fork | 
+Молния | Zipper | zip
+Ключ | Key | 
+Грабли | Rake | 
+Кремлёвская стена | Kremlin wall | kremlin
+Крепостная стена | Castle wall | castle, fortress
+Бензопила | Chainsaw | 
+Корона | Crown | 
+Нож | Bread knife | knife
+Звёздочка | Sprocket | bicycle chain, chain
+Часы | Clock mechanism | watch, clock
+Вилы | Pitchfork | 
+Ковш экскаватора | Excavator bucket | excavator
+Цепь | Chain | 
+Зубчатая рейка | Rack | gear rack
+Борона | Harrow | 
+Редуктор | Reducer | gearbox
+Капкан | Trap | bear trap
+Разводной ключ | Adjustable wrench | 
+Ремень ГРМ | Timing belt | 
+Рыболовный крючок | Fish hook | hook
+Зигзагообразные ножницы | Pinking shears | 
+Храповик | Ratchet | 
+Почтовая марка | Postage stamp | stamp
+Трещотка | Rattle | 
+Гурт монеты | Coin edge | coin
+Коронка бура | Drill bit | 
+Скалка с зубцами | Pastry wheel | 
+Рубанок | Plane | 
+Гребёнка | Hackle | 
+
+## d14r6
+text: Name a winner of Eurovision
+note: A performer or a winning song, any year
+hint: Count performers and songs that won the Eurovision Song Contest in any year. Runners-up and lower places do not count.
+strip: winner, eurovision, the
+reject: alsou, polina gagarina, sergey lazarev, t.a.t.u., queen, anri lorak
+why: alsou = came second, not first
+why: polina gagarina = came second, not first
+why: sergey lazarev = came third, not first
+why: t.a.t.u. = came third, not first
+why: queen = never performed at the contest
+why: anri lorak = came second, not first
+golden: in 1969 four countries tied for first with 18 points each, and a tiebreaker rule was introduced the next year
+Джамала | Jamala | 1944
+Кончита Вурст | Conchita Wurst | conchita
+Дима Билан | Dima Bilan | bilan, believe
+ABBA | ABBA | waterloo
+Måneskin | Måneskin | maneskin
+Руслана | Ruslana | wild dances
+Калуш | Kalush Orchestra | kalush, stefania
+Александр Рыбак | Alexander Rybak | rybak, fairytale
+Lordi | Lordi | hard rock hallelujah
+Немо | Nemo | the code
+Селин Дион | Céline Dion | celine dion
+Лорин | Loreen | tattoo
+Нетта | Netta | toy
+Лена | Lena | lena meyer-landrut, satellite
+Монс Сельмерлёв | Måns Zelmerlöw | mans zelmerlow, heroes
+Дункан Лоренс | Duncan Laurence | arcade
+Эммили де Форест | Emmelie de Forest | only teardrops
+Марија Шерифович | Marija Šerifović | marija serifovic
+Елена Папаризу | Helena Paparizou | my number one
+Сальвадор Собрал | Salvador Sobral | amar pelos dois
+Джонни Логан | Johnny Logan | hold me now
+Эль и Никки | Ell & Nikki | running scared
+JJ | JJ | wasted love
+Сертаб Эренер | Sertab Erener | every way that i can
+Дана Интернэшнл | Dana International | diva
+Katrina and the Waves | Katrina and the Waves | love shine a light
+Bucks Fizz | Bucks Fizz | making your mind up
+Сэнди Шоу | Sandie Shaw | puppet on a string
+Франс Галль | France Gall | 
+Тото Кутуньо | Toto Cutugno | insieme
+Brotherhood of Man | Brotherhood of Man | save your kisses for me
+Карола | Carola | 
+Удо Юргенс | Udo Jürgens | udo jurgens
+Lulu | Lulu | boom bang-a-bang
+Олсен Бразерс | Olsen Brothers | fly on the wings of love
+Линда Мартин | Linda Martin | 
+Пол Харрингтон | Paul Harrington | 
+Николь | Nicole | a little peace
+Изхар Коэн | Izhar Cohen | 
+Гали Атари | Gali Atari | milk and honey
+Дана | Dana | all kinds of everything
+Мари Н | Marie N | i wanna
+Танель Падар и Дэйв Бентон | Tanel Padar & Dave Benton | everybody
+Лис Ассиа | Lys Assia | refrain
+Вики Леандрос | Vicky Leandros | apres toi
+Фрида Боккара | Frida Boccara | un jour un enfant
+Саломе | Salomé | vivo cantando
+Массиэль | Massiel | la la la
+Сандра Ким | Sandra Kim | j'aime la vie
+Жан-Клод Паскаль | Jean-Claude Pascal | nous les amoureux
+
+## d14r7
+text: Name a city of Russia that appears in the chronicles before 1200
+note: Year of founding or first mention
+hint: Count cities of present-day Russia first mentioned in the chronicles before the year 1200 (Novgorod, Moscow under 1147, and others). Cities first mentioned later, and cities in Ukraine or Belarus, do not count. Cities of Crimea and the occupied areas of Ukraine do not count: under international law this is Ukrainian territory. Rostov-on-Don and other late cities with similar names do not count.
+strip: city, the
+reject: kyiv, kiev, chernigov, polotsk, minsk, sevastopol, simferopol, kerch, nizhny novgorod, saint petersburg, yekaterinburg, kostroma
+why: kyiv = it is not a city in Russia
+why: kiev = it is not a city in Russia
+why: chernigov = it is not a city in Russia
+why: polotsk = it is not a city in Russia
+why: minsk = it is not a city in Russia
+why: sevastopol = under international law this is Ukrainian territory
+why: simferopol = under international law this is Ukrainian territory
+why: kerch = under international law this is Ukrainian territory
+why: nizhny novgorod = first mentioned in chronicles after 1200
+why: saint petersburg = founded in the 18th century
+why: yekaterinburg = founded in the 18th century
+why: kostroma = first mentioned in chronicles after 1200
+golden: Beloozero is named in the Primary Chronicle under 862, yet the present town was founded anew in 1363-1364, 17 km from the old site
+Москва | Moscow | 
+Великий Новгород | Veliky Novgorod | novgorod
+Владимир | Vladimir | 
+Смоленск | Smolensk | 
+Псков | Pskov | 
+Ростов Великий | Rostov Veliky | rostov the great
+Суздаль | Suzdal | 
+Ярославль | Yaroslavl | 
+Рязань | Ryazan | 
+Муром | Murom | 
+Тверь | Tver | 
+Курск | Kursk | 
+Брянск | Bryansk | 
+Старая Ладога | Staraya Ladoga | ladoga
+Тула | Tula | 
+Переславль-Залесский | Pereslavl-Zalessky | pereslavl
+Дмитров | Dmitrov | 
+Углич | Uglich | 
+Звенигород | Zvenigorod | 
+Коломна | Kolomna | 
+Елец | Yelets | yelets
+Торжок | Torzhok | 
+Воронеж | Voronezh | 
+Старая Русса | Staraya Russa | 
+Великие Луки | Velikiye Luki | 
+Козельск | Kozelsk | 
+Юрьев-Польский | Yuryev-Polsky | 
+Городец | Gorodets | 
+Изборск | Izborsk | 
+Тмутаракань | Tmutarakan | 
+Белозерск | Belozersk | beloozero
+Карачев | Karachev | 
+Мценск | Mtsensk | 
+
+## d14c1
+text: Name something people do on a long-distance train
+Спят | Sleep | sleeping, nap
+Пьют чай | Drink tea | tea
+Смотрят в окно | Look out of the window | window
+Едят | Eat | food, snack
+Читают | Read | reading, books
+Общаются | Chat | talk, talking
+Знакомятся | Make new friends | meet people
+Играют в карты | Play cards | cards
+Слушают музыку | Listen to music | music
+Смотрят фильмы | Watch films | movies, series
+Сидят в телефоне | Use the phone | phone, scroll
+Пьют алкоголь | Drink alcohol | drink, beer
+Разгадывают кроссворды | Do crosswords | crosswords
+Играют в шахматы | Play chess | chess
+Ходят в вагон-ресторан | Go to the dining car | dining car
+Гуляют по станциям | Walk on the platform | platform
+Едят лапшу быстрого приготовления | Eat instant noodles | noodles
+Играют в домино | Play dominoes | dominoes, backgammon
+Курят в тамбуре | Smoke in the vestibule | smoke
+Работают | Work | laptop
+Покупают у торговцев | Buy from vendors | vendors
+Поют песни | Sing songs | sing
+Играют на гитаре | Play the guitar | guitar
+Ждут станцию | Wait for the station | count the hours
+Размышляют | Think | daydream, philosophise
+Рисуют | Draw | write
+
+## d14c2
+text: Name a fable by Krylov
+hint: Count fables by Ivan Andreyevich Krylov. Fables by Aesop, La Fontaine or others, and fairy tales, do not count.
+strip: fable, krylov, the
+reject: the fox and the crane, the buzzing fly, the dog in the manger
+why: the fox and the crane = a Russian folk tale
+why: the buzzing fly = a tale by Korney Chukovsky
+why: the dog in the manger = a comedy by Lope de Vega
+Ворона и Лисица | The Crow and the Fox | the fox and the crow
+Стрекоза и Муравей | The Dragonfly and the Ant | 
+Квартет | The Quartet | 
+Лебедь, Рак и Щука | The Swan, the Pike and the Crab | swan crab and pike
+Мартышка и очки | The Monkey and the Spectacles | monkey and glasses
+Слон и Моська | The Elephant and the Pug | 
+Волк и Ягнёнок | The Wolf and the Lamb | 
+Лисица и виноград | The Fox and the Grapes | 
+Тришкин кафтан | Trishka's Caftan | 
+Демьянова уха | Demyan's Fish Soup | 
+Кукушка и Петух | The Cuckoo and the Rooster | 
+Волк на псарне | The Wolf in the Kennel | 
+Ларчик | The Casket | 
+Зеркало и Обезьяна | The Mirror and the Monkey | 
+Свинья под дубом | The Pig under the Oak | 
+Осёл и Соловей | The Donkey and the Nightingale | 
+Петух и жемчужное зерно | The Rooster and the Pearl | 
+Кот и Повар | The Cat and the Cook | 
+Волк и Журавль | The Wolf and the Crane | 
+Гуси | The Geese | 
+Щука и Кот | The Pike and the Cat | 
+Чиж и Голубь | The Siskin and the Dove | 
+Пустынник и Медведь | The Hermit and the Bear | 
+Лев на ловле | The Lion Hunting | 
+Паук и Пчела | The Spider and the Bee | 
+Пестрые овцы | The Motley Sheep | 
+Мор зверей | The Plague of the Beasts | 
+Две бочки | Two Barrels | 
+Орёл и Паук | The Eagle and the Spider | 
+Лев и Барс | The Lion and the Leopard | 
+Слон на воеводстве | The Elephant as Governor | 
+Листы и Корни | The Leaves and the Roots | 
+Сочинитель и Разбойник | The Writer and the Robber | 
+Огородник и Философ | The Gardener and the Philosopher | 
+
+## d14c3
+text: Name something found in a home first-aid kit
+strip: medicine, the, a
+reject: vodka, honey, raspberry jam
+why: vodka = a drink, not part of a first-aid kit
+why: honey = food, not part of a first-aid kit
+why: raspberry jam = food, not part of a first-aid kit
+Пластырь | Plaster | band-aid, sticking plaster
+Бинт | Bandage | gauze
+Йод | Iodine | 
+Зелёнка | Brilliant green | antiseptic green
+Перекись водорода | Hydrogen peroxide | peroxide
+Активированный уголь | Activated charcoal | charcoal
+Парацетамол | Paracetamol | 
+Термометр | Thermometer | 
+Вата | Cotton wool | 
+Но-шпа | No-Shpa | drotaverine
+Аспирин | Aspirin | 
+Валидол | Validol | 
+Цитрамон | Citramon | 
+Анальгин | Analgin | metamizole
+Нурофен | Ibuprofen | nurofen
+Корвалол | Corvalol | 
+Нашатырный спирт | Ammonia solution | smelling salts
+Жгут | Tourniquet | 
+Смекта | Smecta | 
+Мезим | Mezym | 
+Левомеколь | Levomekol | 
+Капли в нос | Nasal drops | nasal spray
+Ножницы | Scissors | 
+Медицинский спирт | Medical alcohol | rubbing alcohol
+Супрастин | Suprastin | antihistamine
+Хлоргексидин | Chlorhexidine | miramistin
+Марганцовка | Potassium permanganate | 
+Пантенол | Panthenol | 
+Фурацилин | Furacilin | 
+Энтеросгель | Enterosgel | 
+Лоратадин | Loratadine | 
+Тонометр | Blood pressure monitor | tonometer
+Глицин | Glycine | 
+
+## d14c4
+text: Name a soup
+strip: soup, the
+reject: dumplings, porridge, compote, pilaf
+why: dumplings = a separate dish, not a soup
+why: porridge = a separate dish, not a soup
+why: compote = a drink, not a soup
+why: pilaf = a separate dish, not a soup
+Борщ | Borscht | borsch
+Щи | Shchi | cabbage soup
+Солянка | Solyanka | 
+Уха | Ukha | fish soup
+Куриный суп | Chicken soup | chicken noodle soup
+Харчо | Kharcho | 
+Гороховый | Pea soup | 
+Грибной | Mushroom soup | 
+Окрошка | Okroshka | cold kvass soup
+Рассольник | Rassolnik | 
+Сырный | Cheese soup | 
+Минестроне | Minestrone | 
+Том ям | Tom yum | 
+Крем-суп | Cream soup | puree soup
+Фасолевый | Bean soup | 
+Луковый | Onion soup | french onion soup
+Суп с фрикадельками | Meatball soup | 
+Лагман | Lagman | 
+Гаспачо | Gazpacho | 
+Рамен | Ramen | 
+Овощной | Vegetable soup | 
+Тыквенный | Pumpkin soup | 
+Свекольник | Beetroot soup | 
+Мисо | Miso soup | miso
+Чечевичный | Lentil soup | 
+Картофельный | Potato soup | 
+Вермишелевый | Vermicelli soup | 
+Бульон | Broth | bouillon
+Шурпа | Shurpa | 
+Молочный суп | Milk soup | 
+Похлёбка | Stew | pottage
+Буйабес | Bouillabaisse | 
+Ботвинья | Botvinya | 
+Тюря | Tyurya | 
+Чаудер | Chowder | 
+Пити | Piti | 
+
+## d14c5
+text: Name something that can be wooden
+strip: wooden, the, a
+reject: glass, iron
+why: glass = a different material, not wood
+why: iron = a different material, not wood
+Дом | House | cabin, home
+Стол | Table | 
+Стул | Chair | 
+Забор | Fence | 
+Пол | Floor | parquet
+Ложка | Spoon | 
+Дверь | Door | 
+Шкаф | Wardrobe | cupboard
+Мебель | Furniture | 
+Мост | Bridge | 
+Кровать | Bed | 
+Игрушка | Toy | 
+Буратино | Pinocchio | buratino
+Бочка | Barrel | 
+Окно | Window | frame
+Лодка | Boat | 
+Лестница | Ladder | stairs
+Скамейка | Bench | 
+Ящик | Box | crate
+Доска | Plank | board
+Церковь | Church | 
+Троянский конь | Trojan horse | horse
+Сруб | Log cabin | 
+Карандаш | Pencil | 
+Гроб | Coffin | 
+Палка | Stick | 
+Рубль | Rouble | ruble
+Бревно | Log | 
+Бита | Bat | 
+Крыльцо | Porch | 
+Сарай | Shed | 
+Кресло | Armchair | 
+Кукла | Doll | 
+Шахматы | Chess set | 
+Тарелка | Plate | 
+Колесо | Wheel | 
+Клюшка | Club | 
+
+## d14c6
+text: Name a musical
+note: Staged or a film adaptation
+hint: Count musicals, staged or filmed, including through-sung rock operas. Operas and ballets do not count.
+strip: musical, the
+reject: carmen, swan lake, the nutcracker
+why: carmen = an opera, not a musical
+why: swan lake = a ballet, not a musical
+why: the nutcracker = a ballet, not a musical
+Мамма миа | Mamma Mia! | 
+Чикаго | Chicago | 
+Кошки | Cats | 
+Призрак оперы | The Phantom of the Opera | 
+Нотр-Дам де Пари | Notre-Dame de Paris | 
+Звуки музыки | The Sound of Music | 
+Отверженные | Les Misérables | les miserables
+Юнона и Авось | Juno and Avos | 
+Моя прекрасная леди | My Fair Lady | 
+Король Лев | The Lion King | 
+Ромео и Джульетта | Romeo and Juliet | 
+Ла-Ла Ленд | La La Land | 
+Вестсайдская история | West Side Story | 
+Иисус Христос суперзвезда | Jesus Christ Superstar | 
+Бал вампиров | Dance of the Vampires | 
+Метро | Metro | 
+Мулен Руж | Moulin Rouge! | 
+Скрипач на крыше | Fiddler on the Roof | 
+Гамильтон | Hamilton | 
+Злая | Wicked | 
+Норд-Ост | Nord-Ost | 
+Эвита | Evita | 
+Бриолин | Grease | 
+Красавица и чудовище | Beauty and the Beast | 
+Смешная девчонка | Funny Girl | 
+Кабаре | Cabaret | 
+Мэри Поппинс | Mary Poppins | 
+Три мушкетёра | The Three Musketeers | 
+Хэллоу, Долли | Hello, Dolly! | 
+Оливер | Oliver! | 
+Книга мормона | The Book of Mormon | 
+Аида | Aida | 
+Граф Орлов | Count Orlov | 
+Монте-Кристо | Monte Cristo | 
+Волосы | Hair | 
+Оклахома | Oklahoma! | 
+Зорро | Zorro | 
+Шахматы | Chess | 
+Целуй меня, Кэт | Kiss Me, Kate | 
+
+## d14c7
+text: Name a piece of sports equipment
+note: An object, not a sport
+hint: Count objects used in sport and training: balls, apparatus, gear, exercise equipment. Sports themselves do not count.
+strip: equipment, sports equipment, the, a
+reject: football, hockey, swimming
+why: football = a sport, but an object is needed
+why: hockey = a sport, but an object is needed
+why: swimming = a sport, but an object is needed
+Мяч | Ball | 
+Гантели | Dumbbells | dumbbell
+Скакалка | Skipping rope | jump rope
+Штанга | Barbell | 
+Ракетка | Racket | racquet
+Клюшка | Hockey stick | stick
+Коньки | Skates | 
+Лыжи | Skis | 
+Гиря | Kettlebell | 
+Шайба | Puck | 
+Боксёрские перчатки | Boxing gloves | gloves
+Обруч | Hoop | hula hoop
+Эспандер | Resistance band | expander
+Велосипед | Bicycle | bike
+Бита | Bat | 
+Боксёрская груша | Punching bag | boxing bag
+Коврик | Yoga mat | mat
+Фитбол | Fitness ball | swiss ball
+Турник | Pull-up bar | horizontal bar
+Сетка | Net | 
+Ворота | Goal | 
+Лук | Bow | 
+Шлем | Helmet | 
+Канат | Rope | 
+Сноуборд | Snowboard | 
+Лыжные палки | Ski poles | 
+Шест | Pole | 
+Брусья | Parallel bars | 
+Гимнастический мат | Gym mat | 
+Свисток | Whistle | 
+Гимнастический конь | Pommel horse | vault horse
+Ядро | Shot | 
+Секундомер | Stopwatch | 
+Кегли | Skittles | bowling pins
+Копьё | Javelin | 
+Диск | Discus | 
+Молот | Hammer | 
+Дротик | Dart | 
+Волан | Shuttlecock | 
+Баскетбольное кольцо | Basketball hoop | 
+Степ-платформа | Step platform | 

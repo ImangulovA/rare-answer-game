@@ -1,0 +1,770 @@
+# English layer for content/days/day19.json (written by scripts/gen_day19.py; format: see day0_en.txt).
+
+## d19r1
+text: Name a country where Spanish is an official language
+note: The only one or one of the official ones
+hint: Count sovereign states where Spanish is the only or one of the official languages (also alongside Guarani, Quechua, French or Portuguese). Dependent territories and countries where Spanish is only widely spoken do not count.
+strip: country, the
+reject: brazil, portugal, philippines, belize, andorra, italy, france, morocco, puerto rico, guyana
+why: brazil = the official language there is Portuguese
+why: portugal = the official language there is Portuguese
+why: philippines = Spanish is not an official language there
+why: belize = the official language there is English
+why: andorra = the official language there is Catalan
+why: italy = the official language there is Italian
+why: france = the official language there is French
+why: morocco = the official languages there are Arabic and Berber
+why: puerto rico = it is a US territory, not a separate country
+why: guyana = the official language there is English
+golden: it is the only sovereign country in Africa where Spanish is an official language
+Испания | Spain | 
+Мексика | Mexico | 
+Аргентина | Argentina | 
+Колумбия | Colombia | 
+Чили | Chile | 
+Куба | Cuba | 
+Перу | Peru | 
+Венесуэла | Venezuela | 
+Уругвай | Uruguay | 
+Боливия | Bolivia | 
+Эквадор | Ecuador | 
+Парагвай | Paraguay | 
+Коста-Рика | Costa Rica | 
+Панама | Panama | 
+Доминиканская Республика | Dominican Republic | dominica republic
+Гватемала | Guatemala | 
+Гондурас | Honduras | 
+Никарагуа | Nicaragua | 
+Сальвадор | El Salvador | salvador
+Экваториальная Гвинея | Equatorial Guinea | 
+
+## d19r2
+text: Name a Russian word with two identical vowel letters side by side
+note: Letters next to each other, no consonant between them
+hint: Count any real Russian word (in any form) that has two identical vowel letters next to each other: oo, ee, aa, ii, uu and so on (zoopark, krasivee, Isaak, armii). Words where the vowels are split by a consonant, and pairs of different vowels, do not count. Proper names count if they are written in Russian with such a pair.
+strip: word, the
+reject: moloko, молоко, kolobok, ananas, poet, aeroport, radio
+why: moloko = a consonant stands between the two o's
+why: молоко = a consonant stands between the two o's
+why: kolobok = the vowels are separated by consonants
+why: ananas = the vowels are separated by consonants
+why: poet = o and e are different letters
+why: aeroport = a and e are different letters
+why: radio = a and i are different letters
+golden: it has three letters "e" in a row
+Зоопарк | Zoopark (zoo) | zoo
+Сообщение | Soobshcheniye (message) | message
+Красивее | Krasivee (prettier) | prettier
+Кооператив | Kooperativ (cooperative) | cooperative
+Зоология | Zoologiya (zoology) | zoology, zoologist
+Сооружение | Sooruzheniye (structure) | structure, construction
+Поощрение | Pooshchreniye (encouragement) | encouragement, reward
+Соответствие | Sootvetstviye (correspondence) | correspondence
+Соотечественник | Sootechestvennik (compatriot) | compatriot, fellow countryman
+Линии | Linii (lines) | lines
+Армии | Armii (armies) | armies
+Станции | Stantsii (stations) | stations
+Исаак | Isaak (Isaac) | isaac
+Иисус | Iisus (Jesus) | jesus
+Истории | Istorii (histories) | histories, stories
+Новее | Novee (newer) | newer
+Сильнее | Silnee (stronger) | stronger
+Быстрее | Bystree (faster) | faster
+Координаты | Koordinaty (coordinates) | coordinates
+Соотношение | Sootnosheniye (ratio) | ratio
+Соорганизатор | Soorganizator (co-organizer) | co-organizer
+Соотнести | Sootnesti (to correlate) | correlate
+Синее | Sinee (blue, neuter) | blue
+Последнее | Posledneye (the last one) | the last
+Аахен | Aachen | 
+Гаага | The Hague | hague
+Маастрихт | Maastricht | 
+Саамы | Saami (Sami people) | sami, saami
+Баал | Baal | 
+Аарон | Aaron | 
+Поощрительный | Pooshchritelnyy (encouraging) | encouraging
+Сообща | Soobshcha (together) | together, jointly
+Микроорганизм | Mikroorganizm (microorganism) | microorganism
+Неестественный | Neyestestvennyy (unnatural) | unnatural
+Неевклидов | Neyevklidov (non-Euclidean) | non-euclidean
+Зоомагазин | Zoomagazin (pet shop) | pet shop
+Зоосад | Zoosad (zoo) | 
+Дуумвират | Duumvirat (duumvirate) | duumvirate
+Заарканить | Zaarkanit (to lasso) | lasso
+Саакашвили | Saakashvili | 
+Сааремаа | Saaremaa | 
+Зоопсихология | Zoopsikhologiya (zoopsychology) | zoopsychology
+Биоорганический | Bioorganicheskiy (bioorganic) | bioorganic
+Шииты | Shiity (Shiites) | shiite, shia
+Соучастник | Souchastnik (accomplice) | accomplice
+Сосуществование | Sosuschestvovaniye (coexistence) | coexistence
+Сооснователь | Soosnovatel (co-founder) | co-founder
+Пооттаивать | Poottaivat (to thaw one after another) | 
+Длинношеее | Dlinnosheye (long-necked) | long-necked
+Сооружать | Sooruzhat (to build) | 
+Сообразительный | Soobrazitelnyy (quick-witted) | quick-witted
+
+## d19r3
+text: Name a Game of Thrones character
+note: The Martin books or the TV series
+hint: Count characters of George R. R. Martin's A Song of Ice and Fire and of the TV series Game of Thrones, also by nickname (the Imp, the Hound, Littlefinger) and by first name alone. Named dragons and direwolves count. Actors, authors, places and characters of other works do not count.
+strip: character, the
+reject: geralt, gandalf, harry potter, frodo, peter dinklage, kit harington, george martin, winterfell, westeros
+why: geralt = a character of The Witcher, not Game of Thrones
+why: gandalf = a character of The Lord of the Rings
+why: harry potter = a character of another book series
+why: frodo = a character of The Lord of the Rings
+why: peter dinklage = an actor; name the character
+why: kit harington = an actor; name the character
+why: george martin = the author of the books, not a character
+why: winterfell = a castle, not a character
+why: westeros = a continent, not a character
+golden: the actress Bella Ramsey made her debut in the role at 11, and the character was originally planned for a single scene
+Тирион Ланнистер | Tyrion Lannister | tyrion, the imp
+Джон Сноу | Jon Snow | snow
+Дейенерис Таргариен | Daenerys Targaryen | daenerys, dany, khaleesi, mother of dragons
+Арья Старк | Arya Stark | arya
+Серсея Ланнистер | Cersei Lannister | cersei
+Санса Старк | Sansa Stark | sansa
+Джейме Ланнистер | Jaime Lannister | jaime, kingslayer
+Нед Старк | Ned Stark | eddard stark, eddard
+Джоффри Баратеон | Joffrey Baratheon | joffrey
+Бран Старк | Bran Stark | bran
+Тайвин Ланнистер | Tywin Lannister | tywin
+Ходор | Hodor | 
+Теон Грейджой | Theon Greyjoy | theon, reek
+Сандор Клиган | Sandor Clegane | the hound, hound
+Бриенна Тарт | Brienne of Tarth | brienne
+Петир Бейлиш | Petyr Baelish | littlefinger, baelish
+Тормунд | Tormund Giantsbane | tormund
+Бронн | Bronn | 
+Русе Болтон | Roose Bolton | 
+Рамси Болтон | Ramsay Bolton | ramsay
+Станнис Баратеон | Stannis Baratheon | stannis
+Роберт Баратеон | Robert Baratheon | robert
+Давос Сиворт | Davos Seaworth | davos
+Мелисандра | Melisandre | 
+Варис | Varys | 
+Игритт | Ygritte | 
+Сэмвелл Тарли | Samwell Tarly | sam, samwell
+Джорах Мормонт | Jorah Mormont | jorah
+Безупречный | Grey Worm | 
+Визерис Таргариен | Viserys Targaryen | viserys
+Оберин Мартелл | Oberyn Martell | oberyn, red viper
+Ренли Баратеон | Renly Baratheon | renly
+Робб Старк | Robb Stark | robb
+Кэтелин Старк | Catelyn Stark | catelyn, cat
+Маргери Тирелл | Margaery Tyrell | margaery
+Оленна Тирелл | Olenna Tyrell | olenna, queen of thorns
+Мирцелла Баратеон | Myrcella Baratheon | myrcella
+Томмен Баратеон | Tommen Baratheon | tommen
+Пицель | Pycelle | 
+Шае | Shae | 
+Оша | Osha | 
+Джендри | Gendry | 
+Лианна Мормонт | Lyanna Mormont | lyanna
+Тысячеликий | Jaqen H'ghar | jaqen
+Сирио Форель | Syrio Forel | syrio
+Кхал Дрого | Khal Drogo | drogo
+Уолдер Фрей | Walder Frey | frey
+Эйемон Таргариен | Maester Aemon | aemon
+Высокий Воробей | High Sparrow | 
+Ночной Король | The Night King | night king
+Призрак | Ghost | jon's direwolf
+Нимерия | Nymeria | 
+Дрогон | Drogon | 
+Рейегаль | Rhaegal | 
+Визерион | Viserion | 
+Эллария Сэнд | Ellaria Sand | ellaria
+Джон Аррен | Jon Arryn | 
+Лиза Аррен | Lysa Arryn | lysa
+Мансе Райдер | Mance Rayder | mance
+Эдмар Талли | Edmure Tully | edmure
+Бринден Талли | Brynden Tully | blackfish
+Лансель Ланнистер | Lancel Lannister | lancel
+Подрик Пейн | Podrick Payne | podrick
+Мейстер Лювин | Maester Luwin | luwin
+Илин Пейн | Ilyn Payne | 
+Григор Клиган | Gregor Clegane | the mountain, mountain
+Бенджен Старк | Benjen Stark | benjen
+Рикон Старк | Rickon Stark | rickon
+Вэл | Val | 
+Эддисон Толлетт | Eddison Tollett | edd
+Охотник Беррик | Beric Dondarrion | beric
+Торос из Мира | Thoros of Myr | thoros
+
+## d19r4
+text: Name a dish or a dessert named after a person
+note: Real or fictional; by the accepted version of the name
+hint: Count dishes, desserts and sauces whose name, by the accepted version, comes from the name of a real or fictional person (Caesar, Stroganoff, Pavlova, Olivier, Margherita, Sandwich). Names from places (Hamburger, Kiev cake) or objects do not count.
+strip: dish, dessert, the
+reject: borscht, hamburger, kiev cake, pelmeni, butterbrot
+why: borscht = the name has nothing to do with a person
+why: hamburger = named after a city
+why: kiev cake = named after a city
+why: pelmeni = the name has nothing to do with a person
+why: butterbrot = from German words for butter and bread
+golden: chef Auguste Escoffier created it in 1892 or 1893 to honour the Australian soprano Nellie Melba
+Салат «Цезарь» | Caesar salad | caesar
+Бефстроганов | Beef Stroganoff | stroganoff, beef stroganov
+Оливье | Olivier salad | russian salad
+Наполеон | Napoleon cake | millefeuille, napoleon
+Павлова | Pavlova | 
+Пицца «Маргарита» | Pizza Margherita | margherita
+Шарлотка | Charlotte | apple charlotte
+Пожарские котлеты | Pozharsky cutlets | pozharsky cutlet
+Бенедикт | Eggs Benedict | benedict
+Бешамель | Béchamel | bechamel
+Захер | Sachertorte | sacher torte, sacher
+Паста Альфредо | Fettuccine Alfredo | alfredo
+Гурьевская каша | Guryev porridge | 
+Сэндвич | Sandwich | 
+Эстерхази | Esterházy torte | esterhazy
+Карпаччо | Carpaccio | 
+Картофель «Дюшес» | Duchess potatoes | pommes duchesse
+Тарт Татен | Tarte Tatin | tatin
+Блинчики Сюзетт | Crêpes Suzette | crepe suzette, suzette
+Говядина Веллингтон | Beef Wellington | wellington
+Салат «Уолдорф» | Waldorf salad | waldorf
+Яйца Сардо | Eggs Sardou | sardou
+Тосты Мельба | Melba toast | 
+Персик Мельба | Peach Melba | melba, pêche melba
+Бисквит Виктория | Victoria sponge | victoria sandwich
+Картофель Анна | Pommes Anna | anna potatoes
+Бутерброд Рубен | Reuben sandwich | reuben
+Сэндвич «Монте-Кристо» | Monte Cristo sandwich | monte cristo
+Пирожное «Шарлотка Русс» | Charlotte russe | 
+Бананы Фостер | Bananas Foster | banana foster
+Клубника Романов | Strawberries Romanoff | strawberries romanov
+Торт «Добош» | Dobos torte | dobos
+Сен-Оноре | Saint-Honoré cake | st honore, gateau saint honore
+Бифштекс Салисбери | Salisbury steak | salisbury
+Стейк «Диана» | Steak Diane | diane
+Суп «Дюбарри» | Potage Dubarry | du barry, dubarry
+Соус Морне | Mornay sauce | mornay
+Картофель Пармантье | Parmentier potatoes | parmentier
+Турнедо Россини | Tournedos Rossini | rossini
+Шатобриан | Chateaubriand | 
+Сэндвич «Дагвуд» | Dagwood sandwich | dagwood
+Котлета «Марешаль» | Côtelette Maréchal | 
+
+## d19r5
+text: Name something that can be rubber
+note: An object wholly or almost wholly made of rubber
+hint: Count objects made wholly or almost wholly of rubber: boots, a ball, a balloon, a tyre, a hot-water bottle, seals. Other materials (plastic, silicone, foam), expressions (rubber time) and things where rubber is only one component do not count.
+strip: rubber, the, a
+reject: rubber time, plastic, silicone, sponge, rag, chewing gum
+why: rubber time = it is an expression, not an object
+why: plastic = a different material, not rubber
+why: silicone = a different material, not rubber
+why: sponge = usually foam, not rubber
+why: rag = it is cloth
+why: chewing gum = rubber is only one of its ingredients
+golden: in the cold such rings failed to seal the booster joint, and in 1986 Challenger broke apart
+Сапоги | Rubber boots | wellies, boots, wellington boots, gumboots
+Мяч | Ball | rubber ball, bouncy ball
+Шарик | Balloon | balloons
+Перчатки | Rubber gloves | gloves, glove
+Лодка | Rubber boat | inflatable boat, dinghy, raft
+Утка | Rubber duck | duck, rubber ducky
+Ластик | Eraser | rubber, erasers
+Шина | Tire | tyre, tires, tyres
+Грелка | Hot-water bottle | hot water bottle
+Шланг | Hose | rubber hose, garden hose
+Жгут | Tourniquet | rubber band tourniquet
+Соска | Pacifier | dummy, soother
+Резинка для волос | Hair tie | hair band, elastic band
+Галоши | Galoshes | overshoes
+Подошва | Sole | rubber sole
+Коврик | Rubber mat | mat
+Тапочки | Flip-flops | slippers, jelly shoes, sandals
+Игрушка | Toy | rubber toy
+Круг | Swim ring | rubber ring, lifebuoy
+Матрас | Air mattress | inflatable mattress
+Дубинка | Baton | rubber baton, truncheon
+Пуля | Rubber bullet | rubber bullets
+Презерватив | Condom | 
+Прокладка | Washer | gasket, seal
+Шапочка для плавания | Swimming cap | swim cap, bathing cap
+Костюм | Wetsuit | diving suit
+Уплотнитель | Weatherstrip | door seal, sealant strip
+Пробка | Stopper | rubber stopper, bung
+Бинт | Elastic bandage | bandage
+Противогаз | Gas mask | 
+Эспандер | Resistance band | expander, exercise band
+Кольцо | Rubber ring | ring
+Попрыгунчик | Bouncy ball | super ball
+Швабра | Squeegee | rubber mop
+Спринцовка | Enema bulb | rubber bulb, syringe bulb
+Амортизатор | Shock absorber | bump stop
+Уплотнительное кольцо | O-ring | oring, rubber seal ring
+Бампер | Bumper | rubber bumper
+Присоска | Plunger | suction cup, toilet plunger
+Рогатка | Slingshot | catapult
+Бахилы | Shoe covers | shoe protectors
+Трубка | Tube | rubber tube, tubing
+Камера | Inner tube | bicycle tube
+
+## d19r6
+text: Name a city on the Volga
+note: On the bank of the Volga or its reservoirs
+hint: Count cities and towns standing on the bank of the Volga or its reservoirs (Rybinsk, Uglich, Kuibyshev, Volgograd reservoirs and others), Kazan included. Cities on tributaries (Moscow, Perm, Ufa) and cities near the Volga but not on it do not count.
+strip: city, town, the
+reject: moscow, saint petersburg, perm, ufa, yekaterinburg, kirov, vladimir, ivanovo, yoshkar-ola, saransk, naberezhnye chelny, ryazan, voronezh
+why: moscow = it stands on the Moskva, not the Volga
+why: saint petersburg = it stands on the Neva, not the Volga
+why: perm = it stands on the Kama, not the Volga
+why: ufa = it stands on the Belaya, not the Volga
+why: yekaterinburg = it stands on the Iset, not the Volga
+why: kirov = it stands on the Vyatka, not the Volga
+why: vladimir = it stands on the Klyazma, not the Volga
+why: ivanovo = it stands on the Uvod, not the Volga
+why: yoshkar-ola = it stands on the Malaya Kokshaga, not the Volga
+why: saransk = it stands on the Insar, not the Volga
+why: naberezhnye chelny = it stands on the Kama, not the Volga
+why: ryazan = it stands on the Oka, not the Volga
+why: voronezh = it stands on the Voronezh and the Don, not the Volga
+golden: by legend a prince lay down to rest on the Volga bank and a mouse saved him from a snake creeping up, and the town was named after the mouse
+Волгоград | Volgograd | stalingrad, tsaritsyn
+Нижний Новгород | Nizhny Novgorod | nizhny, gorky
+Самара | Samara | kuybyshev
+Казань | Kazan | 
+Саратов | Saratov | 
+Ярославль | Yaroslavl | 
+Тверь | Tver | kalinin
+Астрахань | Astrakhan | 
+Ульяновск | Ulyanovsk | simbirsk
+Тольятти | Tolyatti | togliatti
+Кострома | Kostroma | 
+Чебоксары | Cheboksary | 
+Рыбинск | Rybinsk | 
+Углич | Uglich | 
+Дубна | Dubna | 
+Сызрань | Syzran | 
+Балаково | Balakovo | 
+Кинешма | Kineshma | 
+Плёс | Plyos | ples
+Городец | Gorodets | 
+Ржев | Rzhev | 
+Вольск | Volsk | 
+Камышин | Kamyshin | 
+Энгельс | Engels | 
+Волжский | Volzhsky | 
+Мышкин | Myshkin | 
+Кимры | Kimry | 
+Конаково | Konakovo | 
+Юрьевец | Yuryevets | yurevets
+Тутаев | Tutayev | romanov-borisoglebsk
+Козьмодемьянск | Kozmodemyansk | 
+Зеленодольск | Zelenodolsk | 
+Свияжск | Sviyazhsk | 
+Хвалынск | Khvalynsk | 
+Ахтубинск | Akhtubinsk | 
+Лысково | Lyskovo | 
+Кстово | Kstovo | 
+Бор | Bor | 
+Балахна | Balakhna | 
+Зубцов | Zubtsov | 
+Старица | Staritsa | 
+Волжск | Volzhsk | 
+Болгар | Bolgar | 
+Тетюши | Tetyushi | 
+Октябрьск | Oktyabrsk | 
+Новоульяновск | Novoulyanovsk | 
+Приволжск | Privolzhsk | 
+Пучеж | Puchezh | 
+Наволоки | Navoloki | 
+Ставрополь-на-Волге | Stavropol-on-Volga | old togliatti
+Верхневолжск | Verkhnevolzhsk | 
+Васильсурск | Vasilsursk | 
+Красновидово | Krasnovidovo | 
+Оленино | Olenino | 
+Селижарово | Selizharovo | 
+
+## d19r7
+text: Name a geometric figure
+note: Flat or solid
+hint: Count flat and solid geometric figures: polygons, circles and ovals, polyhedra, solids of revolution, and also a point, a line, a segment, a ray and an angle. Formulas, theorems, numbers and everyday objects do not count.
+strip: figure, shape, the
+reject: pythagorean theorem, hypotenuse, formula, pi, sine, egg
+why: pythagorean theorem = a theorem, not a figure
+why: hypotenuse = a side of a triangle, not a figure
+why: formula = an expression, not a figure
+why: pi = a number, not a figure
+why: sine = a function, not a figure
+why: egg = an object, not a geometric figure
+golden: Plato wrote that the god used this fifth regular solid for arranging the constellations on the whole heaven
+Круг | Circle | 
+Квадрат | Square | 
+Треугольник | Triangle | 
+Прямоугольник | Rectangle | 
+Ромб | Rhombus | diamond
+Куб | Cube | 
+Шар | Ball (solid sphere) | ball
+Овал | Oval | 
+Трапеция | Trapezoid | trapezium
+Пирамида | Pyramid | 
+Конус | Cone | 
+Цилиндр | Cylinder | 
+Параллелограмм | Parallelogram | 
+Пятиугольник | Pentagon | 
+Шестиугольник | Hexagon | 
+Эллипс | Ellipse | 
+Окружность | Circumference | circle line
+Сфера | Sphere | 
+Призма | Prism | 
+Параллелепипед | Parallelepiped | cuboid
+Звезда | Star | 
+Восьмиугольник | Octagon | 
+Многоугольник | Polygon | 
+Тетраэдр | Tetrahedron | 
+Октаэдр | Octahedron | 
+Додекаэдр | Dodecahedron | 
+Икосаэдр | Icosahedron | 
+Тор | Torus | donut
+Лента Мёбиуса | Möbius strip | mobius strip, mobius band
+Тессеракт | Tesseract | 
+Полукруг | Semicircle | 
+Отрезок | Line segment | segment
+Прямая | Line | 
+Точка | Point | dot
+Угол | Angle | 
+Луч | Ray | 
+Дельтоид | Kite | deltoid
+Сектор | Sector | 
+Кольцо | Ring | annulus
+Семиугольник | Heptagon | 
+Десятиугольник | Decagon | 
+Двенадцатиугольник | Dodecagon | 
+Эллипсоид | Ellipsoid | 
+Шестигранник | Hexahedron | 
+Бипирамида | Bipyramid | 
+Пентаграмма | Pentagram | 
+Гексаграмма | Hexagram | star of david
+Усечённая пирамида | Frustum | 
+Гиперкуб | Hypercube | 
+Клин | Wedge | 
+Бесконечность | Lemniscate | infinity
+Полусфера | Hemisphere | 
+Трапецоэдр | Trapezohedron | 
+Арбелос | Arbelos | 
+Лунула | Lune | lunula
+Сфероид | Spheroid | 
+Спираль | Spiral | 
+Астроида | Astroid | 
+Кардиоида | Cardioid | 
+
+## d19c1
+text: Name something people do on the last day of the New Year holidays
+Отсыпаются | Catch up on sleep | sleep, sleep in, sleeping
+Убирают ёлку | Take down the tree | take down the christmas tree, take down decorations, put away decorations
+Отдыхают | Rest | relax, do nothing, lie around, chill
+Доедают салаты | Finish the leftover salads | eat leftovers, eat, finish leftovers
+Готовятся к работе | Get ready to go back to work | prepare for work, get ready for work
+Смотрят фильмы | Watch films | watch tv, watch movies, watch series
+Гуляют | Go for a walk | walk, stroll
+Грустят | Feel sad | be sad, mope
+Убирают | Clean up | cleaning, tidy up
+Ходят в гости | Visit people | visit friends, visit family
+Едут домой | Travel home | go home, return home, pack suitcases
+Катаются на лыжах | Go skiing | skiing, skating, go skating, sledging
+Читают | Read | reading, read books
+Стирают | Do laundry | laundry, iron clothes, ironing
+Планируют | Make plans | plan the year, set goals
+Едят | Eat | eat tangerines
+Готовят | Cook | cooking
+Вспоминают каникулы | Remember the holidays | reminisce
+Играют в игры | Play games | board games, play video games
+Ложатся рано | Go to bed early | 
+Ставят будильник | Set an alarm | set the alarm clock, alarm
+Ходят в кино | Go to the cinema | cinema, movies
+Ходят в церковь | Go to church | church
+Покупают продукты | Buy groceries | go shopping, shopping
+Звонят родным | Call relatives | call family, phone
+Едят мандарины | Eat tangerines | eat mandarins
+Пьют чай | Drink tea | tea
+Приходят в себя | Recover | come to
+Путешествуют | Travel | go on a trip
+Работают | Work | 
+Сидят дома | Stay at home | stay in
+Ходят в баню | Go to the bathhouse | sauna
+Ходят на каток | Go ice skating | 
+Завидуют тем, кто ещё отдыхает | Envy those still on holiday | envy
+
+## d19c2
+text: Name a Soyuzmultfilm cartoon
+hint: Count cartoons and animated series made at the Soyuzmultfilm studio (from 1936 to the present), also by the title character's name. Cartoons of other studios do not count.
+strip: cartoon, the
+reject: masha and the bear, smeshariki, luntik, fixies, tom and jerry, the lion king
+why: masha and the bear = made by another studio
+why: smeshariki = made by another studio
+why: luntik = made by another studio
+why: fixies = made by another studio
+why: tom and jerry = an American cartoon
+why: the lion king = an American film
+Ну, погоди! | Nu, Pogodi! | well just you wait, nu pogodi, just you wait
+Трое из Простоквашино | Three from Prostokvashino | prostokvashino, uncle fyodor, uncle fedya
+Крокодил Гена | Gena the Crocodile | cheburashka, crocodile gena
+Винни-Пух | Winnie-the-Pooh | winnie the pooh, pooh
+Карлсон | Karlsson-on-the-Roof | karlsson, karlson
+Маугли | Mowgli | 
+Бременские музыканты | The Bremen Town Musicians | bremen musicians
+Падал прошлогодний снег | Last Year's Snow Was Falling | last years snow was falling
+Ёжик в тумане | Hedgehog in the Fog | hedgehog in the fog
+Снежная королева | The Snow Queen | snow queen
+Мама для мамонтёнка | A Mother for Baby Mammoth | mama for a baby mammoth, mother for baby mammoth
+Тайна третьей планеты | The Mystery of the Third Planet | mystery of the third planet
+Котёнок по имени Гав | A Kitten Named Woof | kitten named woof
+38 попугаев | 38 Parrots | thirty-eight parrots
+Бобик в гостях у Барбоса | Bobik Visiting Barbos | 
+Золотая антилопа | The Golden Antelope | golden antelope
+Летучий корабль | The Flying Ship | flying ship
+Вовка в Тридевятом царстве | Vovka in the Far Far Away Kingdom | vovka
+Жил-был пёс | Once Upon a Time There Was a Dog | once upon a time there was a dog
+Варежка | The Mitten | mitten
+Шапокляк | Shapoklyak | 
+Серая шейка | Grey Neck | gray neck
+Дюймовочка | Thumbelina | 
+Барбоскины | Barboskins | 
+Каникулы в Простоквашино | Holidays in Prostokvashino | 
+Зима в Простоквашино | Winter in Prostokvashino | 
+Мойдодыр | Moydodyr | 
+Львёнок и черепаха | The Lion Cub and the Turtle | lion cub and turtle
+Приключения Буратино | Adventures of Buratino | buratino
+Сказка о царе Салтане | Tale of Tsar Saltan | tsar saltan
+Сказка о рыбаке и рыбке | Tale of the Fisherman and the Fish | golden fish
+Русалочка | The Little Mermaid | 
+Следствие ведут колобки | Kolobki Investigate | kolobki
+Чиполлино | Cipollino | 
+Цветик-семицветик | The Magic Flower | flower of seven colors, tsvetik-semitsvetik
+Баба-яга против | Baba Yaga Against | 
+
+## d19c3
+text: Name something that is in the fridge
+reject: fridge, refrigerator, stove
+why: fridge = it is the appliance itself, not what is in it
+why: refrigerator = it is the appliance itself, not what is in it
+why: stove = a different appliance
+Молоко | Milk | 
+Сыр | Cheese | 
+Колбаса | Sausage | salami, cold cuts
+Яйца | Eggs | egg
+Масло | Butter | 
+Майонез | Mayonnaise | mayo
+Кефир | Kefir | 
+Йогурт | Yogurt | yoghurt
+Овощи | Vegetables | veg
+Фрукты | Fruit | fruits
+Сосиски | Frankfurters | wieners, hot dogs
+Мясо | Meat | chicken
+Сметана | Sour cream | 
+Творог | Cottage cheese | 
+Кетчуп | Ketchup | 
+Вода | Water | 
+Пиво | Beer | 
+Соус | Sauce | sauces
+Огурцы | Cucumbers | pickles, cucumber
+Зелень | Greens | herbs, parsley, dill
+Еда | Food | groceries
+Сок | Juice | 
+Торт | Cake | 
+Рыба | Fish | 
+Горчица | Mustard | 
+Салат | Salad | salads
+Лимон | Lemon | 
+Шампанское | Champagne | wine
+Холодец | Aspic | jellied meat
+Икра | Caviar | roe
+Компот | Compote | 
+Лекарства | Medicines | medicine, pills
+Мышь | A hanged mouse | mouse
+Свет | Light | lamp, light bulb
+Пустота | Nothing | emptiness
+
+## d19c4
+text: Name a dish made of eggs
+hint: Count dishes where the egg is the main ingredient or base: fried eggs, omelette, boiled and baked eggs, shakshuka, frittata. Dishes where the egg is only one ingredient of a batter or salad (pancakes, cake, Olivier) do not count.
+strip: dish, eggs, the
+reject: olivier, cake, pancakes, pie, mayonnaise
+why: olivier = egg is only one of the ingredients
+why: cake = egg is only one of the ingredients
+why: pancakes = egg is only one of the ingredients of the batter
+why: pie = egg is only one of the ingredients
+why: mayonnaise = a sauce, not an egg dish
+Яичница | Fried eggs | sunny side up, fried egg
+Омлет | Omelette | omelet
+Яйца вкрутую | Hard-boiled eggs | boiled eggs, boiled egg
+Яйца всмятку | Soft-boiled eggs | soft boiled egg
+Яичница-болтунья | Scrambled eggs | scrambled egg, scramble
+Яйца Бенедикт | Eggs Benedict | benedict
+Яйца пашот | Poached eggs | poached egg
+Шакшука | Shakshuka | 
+Фаршированные яйца | Stuffed eggs | deviled eggs, devilled eggs
+Фриттата | Frittata | 
+Скрэмбл | Scramble | 
+Яйцо по-шотландски | Scotch egg | scotch eggs
+Испанская тортилья | Spanish tortilla | tortilla espanola
+Гоголь-моголь | Gogol-mogol | eggnog
+Яичный салат | Egg salad | 
+Яйца в кокотнице | Eggs en cocotte | oeufs en cocotte
+Омлет-суфле | Omelette soufflé | souffle omelette
+Тамагояки | Tamagoyaki | 
+Чаванмуши | Chawanmushi | 
+Яйца по-польски | Polish-style eggs | 
+Яйцо в хлебе | Egg in a hole | egg in a basket, toad in the hole
+Яйцо в авокадо | Egg in avocado | 
+Яичный рулет | Egg roll | omelette roll
+Яйца по-флорентийски | Eggs Florentine | florentine
+Яйца Роял | Eggs Royale | royale
+Чилакилес | Chilaquiles | 
+Хуэвос ранчерос | Huevos rancheros | 
+
+## d19c5
+text: Name something that can be long
+strip: long, the, a
+reject: long, short
+why: long = name a thing, not the word itself
+why: short = that is the opposite
+Волосы | Hair | hair, long hair
+Шарф | Scarf | 
+Дорога | Road | path, way
+Река | River | 
+Очередь | Queue | line
+Нос | Nose | 
+Язык | Tongue | 
+Ноги | Legs | leg
+Поезд | Train | 
+Забор | Fence | 
+Коридор | Corridor | hallway
+Фильм | Film | movie
+Ночь | Night | 
+Руки | Arms | hands
+Шея | Neck | 
+Сериал | Series | tv series
+Ремень | Belt | 
+Верёвка | Rope | cord, string
+Юбка | Skirt | 
+Платье | Dress | 
+Список | List | 
+Хвост | Tail | 
+Ногти | Nails | nail
+Тень | Shadow | 
+Зима | Winter | 
+Урок | Lesson | 
+Рассказ | Story | 
+Цепь | Chain | 
+Мост | Bridge | 
+Труба | Pipe | 
+Жизнь | Life | 
+Праздники | Holidays | weekend
+Слово | Word | 
+Путешествие | Journey | trip
+Поход | Hike | 
+
+## d19c6
+text: Name a Queen song
+note: Title or a line
+hint: Count songs by the band Queen (in English, Russian transliteration or a translated title) and a recognisable line from the chorus. Solo songs of Freddie Mercury and Brian May and songs of other bands do not count.
+strip: song, the
+reject: hotel california, imagine, stairway to heaven, barcelona, dancing queen
+why: hotel california = a song by the Eagles
+why: imagine = a song by John Lennon
+why: stairway to heaven = a song by Led Zeppelin
+why: barcelona = a solo song by Freddie Mercury
+why: dancing queen = a song by ABBA
+Bohemian Rhapsody | Bohemian Rhapsody | is this the real life
+We Will Rock You | We Will Rock You | we will we will rock you
+We Are the Champions | We Are the Champions | champions
+Don't Stop Me Now | Don't Stop Me Now | dont stop me now
+Another One Bites the Dust | Another One Bites the Dust | another one bites dust
+Radio Ga Ga | Radio Ga Ga | radio gaga
+I Want to Break Free | I Want to Break Free | break free
+Somebody to Love | Somebody to Love | 
+Killer Queen | Killer Queen | 
+Under Pressure | Under Pressure | 
+The Show Must Go On | The Show Must Go On | show must go on
+Innuendo | Innuendo | 
+Who Wants to Live Forever | Who Wants to Live Forever | 
+A Kind of Magic | A Kind of Magic | kind of magic
+Crazy Little Thing Called Love | Crazy Little Thing Called Love | 
+Bicycle Race | Bicycle Race | bicycle
+Fat Bottomed Girls | Fat Bottomed Girls | 
+Love of My Life | Love of My Life | 
+Hammer to Fall | Hammer to Fall | 
+I Want It All | I Want It All | 
+Tie Your Mother Down | Tie Your Mother Down | 
+Flash | Flash | flash gordon
+Seven Seas of Rhye | Seven Seas of Rhye | 
+You're My Best Friend | You're My Best Friend | youre my best friend
+Spread Your Wings | Spread Your Wings | 
+It's a Hard Life | It's a Hard Life | its a hard life
+Friends Will Be Friends | Friends Will Be Friends | 
+One Vision | One Vision | 
+Breakthru | Breakthru | breakthrough
+These Are the Days of Our Lives | These Are the Days of Our Lives | days of our lives
+Heaven for Everyone | Heaven for Everyone | 
+Too Much Love Will Kill You | Too Much Love Will Kill You | 
+Princes of the Universe | Princes of the Universe | highlander
+Save Me | Save Me | 
+Now I'm Here | Now I'm Here | now im here
+Good Old-Fashioned Lover Boy | Good Old-Fashioned Lover Boy | lover boy
+Play the Game | Play the Game | 
+Las Palabras de Amor | Las Palabras de Amor | 
+The Miracle | The Miracle | miracle
+I'm Going Slightly Mad | I'm Going Slightly Mad | im going slightly mad
+I Was Born to Love You | I Was Born to Love You | 
+Mother Love | Mother Love | 
+Made in Heaven | Made in Heaven | 
+Headlong | Headlong | 
+Ride the Wild Wind | Ride the Wild Wind | 
+Brighton Rock | Brighton Rock | 
+Stone Cold Crazy | Stone Cold Crazy | 
+
+## d19c7
+text: Name a cat breed
+hint: Count recognised breeds of domestic cat, also by a short name (British, Scottish, Persian). Dog breeds, wild cats and cats without a breed do not count.
+strip: breed, cat, the
+reject: labrador, corgi, mongrel, tiger
+why: labrador = a dog breed
+why: corgi = a dog breed
+why: mongrel = not a breed
+why: tiger = a wild cat, not a breed of domestic cat
+Британская | British Shorthair | british, british shorthair cat
+Шотландская вислоухая | Scottish Fold | scottish, fold
+Сфинкс | Sphynx | sphinx, canadian sphynx
+Мейн-кун | Maine Coon | mainecoon
+Сиамская | Siamese | siam
+Персидская | Persian | persian cat
+Бенгальская | Bengal | 
+Сибирская | Siberian | 
+Русская голубая | Russian Blue | russian
+Абиссинская | Abyssinian | abyssinian cat
+Невская маскарадная | Neva Masquerade | nebelung
+Рэгдолл | Ragdoll | ragdolls
+Бурманская | Burmese | burma
+Девон-рекс | Devon Rex | devon
+Корниш-рекс | Cornish Rex | cornish
+Норвежская лесная | Norwegian Forest Cat | norwegian forest, norwegian
+Экзотическая короткошёрстная | Exotic Shorthair | exotic
+Турецкий ван | Turkish Van | van
+Ангорская | Turkish Angora | angora
+Саванна | Savannah | savanna
+Манчкин | Munchkin | 
+Ориентальная | Oriental Shorthair | oriental
+Бомбейская | Bombay | 
+Курильский бобтейл | Kurilian Bobtail | kurilian, bobtail
+Шартрез | Chartreux | 
+Сомалийская | Somali | 
+Египетская мау | Egyptian Mau | mau
+Американский керл | American Curl | curl
+Американская короткошёрстная | American Shorthair | american
+Селкирк-рекс | Selkirk Rex | selkirk
+Лаперм | LaPerm | la perm
+Тонкинская | Tonkinese | tonkinese
+Петерболд | Peterbald | 
+Балинезийская | Balinese | 
+Бирманская священная | Sacred Birman | birman
+Корат | Korat | 
+Сингапура | Singapura | 
+Пиксибоб | Pixie-bob | pixiebob
+Рэгамаффин | Ragamuffin | 
